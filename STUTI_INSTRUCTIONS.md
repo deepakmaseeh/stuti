@@ -27,10 +27,10 @@ Same hymn numbers as the printed books. Progressive Web App (installable, offlin
 
 | What | Value |
 |------|--------|
-| **Live site** | https://stuti.deepakmaseeh121.workers.dev |
-| **API report endpoint** | `POST https://stuti.deepakmaseeh121.workers.dev/api/report` |
-| **v3 Admin** | https://stuti.deepakmaseeh121.workers.dev/admin/ (`FLAGS.admin = true`) |
-| **Legacy Decap CMS** | https://stuti.deepakmaseeh121.workers.dev/admin/cms/ |
+| **Live site** | https://stutisong.in (`workers_dev = false` — `*.workers.dev` disabled) |
+| **API report endpoint** | `POST https://stutisong.in/api/report` |
+| **v3 Admin** | https://stutisong.in/admin/ (`FLAGS.admin = true`) |
+| **Legacy Decap CMS** | https://stutisong.in/admin/cms/ |
 | **CMS OAuth Worker (Decap)** | https://stuti-cms-auth.deepakmaseeh121.workers.dev |
 | **GitHub repo** | https://github.com/deepakmaseeh/stuti |
 | **Git remote** | `origin` → `https://github.com/deepakmaseeh/stuti.git` |
@@ -284,7 +284,7 @@ npx wrangler secret list
 
 | Var | Value |
 |-----|--------|
-| `APP_ORIGIN` | `https://stuti.deepakmaseeh121.workers.dev` (CORS allowlist for `/api/report`) |
+| `APP_ORIGIN` | `https://stutisong.in` (CORS allowlist for `/api/report`) |
 
 ### Rate limit
 

@@ -1,7 +1,12 @@
 name = "stuti"
 main = "workers/report.ts"
 compatibility_date = "2026-11-19"
-workers_dev = true
+# Custom domain only — free workers.dev subdomain disabled.
+workers_dev = false
+routes = [
+  { pattern = "stutisong.in", custom_domain = true },
+  { pattern = "www.stutisong.in", custom_domain = true },
+]
 
 [assets]
 directory = "./dist"
@@ -16,4 +21,4 @@ namespace_id = "1001"
 simple = { limit = 20, period = 60 }
 
 [vars]
-APP_ORIGIN = "https://stuti.deepakmaseeh121.workers.dev"
+APP_ORIGIN = "https://stutisong.in"
