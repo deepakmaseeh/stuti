@@ -8,6 +8,7 @@
   --gold-soft: oklch(0.9 0.07 85);
   --gold-ink: oklch(0.5 0.1 75);
   --ribbon: oklch(0.55 0.19 25);
+  --ribbon-deep: oklch(0.43 0.17 22);
   --ribbon-ink: var(--ribbon);
   --ribbon-tint: oklch(0.95 0.03 20);
   --chorus-bg: oklch(0.95 0.03 20);
@@ -61,23 +62,25 @@
 
 [data-scheme='dark'] {
   color-scheme: dark;
-  --paper: oklch(0.17 0.02 15);
-  --page: oklch(0.21 0.025 15);
-  --card: oklch(0.25 0.03 15);
-  --ink: oklch(0.93 0.01 60);
-  --muted: oklch(0.72 0.02 40);
-  --line: oklch(0.32 0.03 15);
-  --leather: oklch(0.42 0.11 15);
-  --leather-deep: oklch(0.14 0.03 15);
-  --gold: oklch(0.82 0.12 82);
-  --gold-soft: oklch(0.82 0.08 85);
-  --ribbon: oklch(0.66 0.17 25);
-  --ribbon-ink: oklch(0.72 0.15 25);
-  --ribbon-tint: oklch(0.26 0.05 20);
-  --chorus-bg: oklch(0.26 0.05 20);
-  --ok-ink: oklch(0.75 0.1 175);
-  --ok-tint: oklch(0.28 0.04 175);
-  --bar: oklch(0.14 0.03 15);
+  --paper: oklch(0.16 0.022 15);
+  --page: oklch(0.24 0.03 15);
+  --card: oklch(0.29 0.035 15);
+  --ink: oklch(0.97 0.012 60);
+  --muted: oklch(0.8 0.03 40);
+  --line: oklch(0.38 0.04 20);
+  --leather: oklch(0.5 0.13 18);
+  --leather-deep: oklch(0.2 0.055 18);
+  --gold: oklch(0.88 0.14 82);
+  --gold-soft: oklch(0.9 0.1 85);
+  --gold-ink: oklch(0.86 0.125 82);
+  --ribbon: oklch(0.76 0.17 25);
+  --ribbon-deep: oklch(0.54 0.165 22);
+  --ribbon-ink: oklch(0.82 0.14 25);
+  --ribbon-tint: oklch(0.32 0.07 20);
+  --chorus-bg: oklch(0.28 0.055 20);
+  --ok-ink: oklch(0.8 0.12 175);
+  --ok-tint: oklch(0.3 0.05 175);
+  --bar: oklch(0.2 0.055 18);
 }
 
 input[type='radio'],

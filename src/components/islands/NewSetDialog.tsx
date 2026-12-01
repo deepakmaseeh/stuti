@@ -36,13 +36,15 @@ export default function NewSetDialog({
   open,
   onClose,
   onCreated,
+  initialDate,
 }: {
   open: boolean;
   onClose: () => void;
   onCreated: (id: string) => void;
+  initialDate?: string;
 }) {
   const [service, setService] = useState<ServiceType>('sunday_morning');
-  const [date, setDate] = useState(() => defaultDateForService('sunday_morning'));
+  const [date, setDate] = useState(() => initialDate || defaultDateForService('sunday_morning'));
   const [time, setTime] = useState('10:00');
   const [title, setTitle] = useState(() => serviceLabel('sunday_morning'));
   const [leader, setLeader] = useState('');
@@ -52,6 +54,11 @@ export default function NewSetDialog({
     document.body.classList.toggle('modal-open', open);
     return () => document.body.classList.remove('modal-open');
   }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+    if (initialDate) setDate(initialDate);
+  }, [open, initialDate]);
 
   if (!open) return null;
 

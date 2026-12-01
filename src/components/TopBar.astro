@@ -44,10 +44,17 @@ import { t } from '../i18n';
 </header>
 <script is:inline>
   (function () {
-    var path = location.pathname;
-    document.querySelectorAll('.topbar__nav-link[href]').forEach(function (a) {
-      var href = a.getAttribute('href') || '';
-      if (href === '/' ? path === '/' : path.indexOf(href) === 0) a.setAttribute('aria-current', 'page');
-    });
+    function markTopNav() {
+      var path = location.pathname;
+      document.querySelectorAll('.topbar__nav-link[href]').forEach(function (a) {
+        var href = a.getAttribute('href') || '';
+        var on = href === '/' ? path === '/' : path.indexOf(href) === 0;
+        if (on) a.setAttribute('aria-current', 'page');
+        else a.removeAttribute('aria-current');
+      });
+    }
+    markTopNav();
+    document.addEventListener('astro:page-load', markTopNav);
+    document.addEventListener('astro:after-swap', markTopNav);
   })();
 </script>

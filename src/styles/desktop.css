@@ -25,10 +25,14 @@
     gap: 1.25rem;
     height: 60px;
     padding: 0 1.25rem 0 1.5rem;
-    background: var(--leather-deep);
+    background:
+      linear-gradient(180deg, oklch(0.34 0.09 18), var(--leather-deep, var(--bar)) 55%, oklch(0.18 0.05 15));
     color: var(--gold-soft);
     position: relative;
     z-index: 30;
+    box-shadow:
+      inset 0 1px 0 oklch(1 0 0 / 0.14),
+      inset 0 -1px 0 color-mix(in oklch, var(--gold) 55%, transparent);
   }
   .topbar__brand {
     display: flex;
@@ -148,10 +152,9 @@
   html[data-desktop] .desktop-finder {
     display: block;
     flex: 0 0 auto;
-    width: min(36vw, 420px);
+    width: var(--desktop-finder-w, min(36vw, 420px));
     min-width: 240px;
     max-width: min(48vw, 520px);
-    resize: horizontal;
     overflow: auto;
     scrollbar-width: thin;
     background: var(--page);
@@ -215,20 +218,14 @@
     display: flex;
     flex-direction: column;
     flex: 0 0 auto;
-    width: min(34vw, 440px);
+    width: var(--desktop-set-w, min(34vw, 440px));
     min-width: 280px;
     max-width: min(50vw, 560px);
-    resize: horizontal;
     overflow: auto;
     scrollbar-width: thin;
     background: var(--page);
     border-left: 1px solid var(--line);
     padding: 0 1.125rem 1.5rem;
-    /* Resize handle on the left edge of the set pane */
-    direction: rtl;
-  }
-  html[data-desktop='wide'] .desktop-set > * {
-    direction: ltr;
   }
   html[data-desktop] .app-header {
     display: none;
@@ -247,6 +244,15 @@
   }
   html[data-desktop] .song-header {
     position: static;
+    background: var(--surface, var(--page, var(--paper)));
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+  }
+  html[data-desktop] .song-header__num {
+    color: var(--ink);
+  }
+  html[data-desktop] .song-header .icon-btn {
+    color: var(--ink);
   }
 
   /* Split width: Set as drawer */
@@ -414,9 +420,10 @@
   margin: 1rem -0.25rem 1rem;
   padding: 1rem 1rem 1.1rem;
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--ribbon), oklch(0.42 0.16 25));
+  background: linear-gradient(135deg, var(--ribbon), var(--ribbon-deep, oklch(0.43 0.17 22)));
   color: white;
   position: relative;
+  box-shadow: 0 8px 22px color-mix(in oklab, var(--ribbon) 28%, transparent);
 }
 .set-panel__ribbon-label {
   font-size: 0.75rem;

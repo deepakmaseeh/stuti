@@ -33,8 +33,11 @@ function writeSession(s: Session) {
 type Props = {
   books?: { id: string; lang: string; native: string; en: string }[];
   onSelect?: (hit: Hit) => void;
-  /** Show plus on rows (editor browse sheet). */
+  /** Show plus/check on rows (editor browse sheet). */
   pickMode?: boolean;
+  addedCounts?: Record<string, number>;
+  flashId?: string | null;
+  allowMulti?: boolean;
 };
 
 function readHash(): Session {
@@ -57,10 +60,20 @@ function readHash(): Session {
 }
 
 /** Tap language → letter grid → songs. No text box (MASTER §6). */
-export default function LetterBrowser({ books = [], onSelect }: Props) {
+export default function LetterBrowser({
+  books = [],
+  onSelect,
+  pickMode = false,
+  addedCounts = {},
+  flashId = null,
+  allowMulti = true,
+}: Props) {
   const fromHash = !onSelect ? readHash() : {};
   const saved = typeof sessionStorage !== 'undefined' ? readSession() : {};
-  const [lang, setLang] = useState<Script | null>(fromHash.lang ?? saved.lang ?? null);
+  // Letter search is the main path: start on a language so the alphabet shows immediately.
+  const [lang, setLang] = useState<Script | null>(
+    fromHash.lang ?? saved.lang ?? site.languages[0] ?? 'hi',
+  );
   const [letter, setLetter] = useState<string | null>(fromHash.letter ?? saved.letter ?? null);
   const [book, setBook] = useState(fromHash.book ?? saved.book ?? 'all');
   const [topic, setTopic] = useState(fromHash.topic ?? saved.topic ?? 'all');
@@ -350,7 +363,10 @@ export default function LetterBrowser({ books = [], onSelect }: Props) {
               <ChevronLeft size={22} strokeWidth={1.75} aria-hidden="true" />
             </button>
             <span>
-              {LANG_NATIVE[lang]} › <span class="hi" style={{ fontSize: 20 }}>{letter}</span>{' '}
+              {lang ? LANG_NATIVE[lang] : ''} ›{' '}
+              <span class="hi" style={{ fontSize: 20 }}>
+                {letter}
+              </span>{' '}
               <span class="muted" style={{ fontWeight: 500 }}>
                 · {hits.length === 1 ? t('desktop.songCount.one') : t('desktop.songCount', { n: hits.length })}
               </span>
@@ -360,9 +376,39 @@ export default function LetterBrowser({ books = [], onSelect }: Props) {
             </button>
           </div>
           <div class="browse-list">
-            {hits.slice(0, 400).map((hit) => (
-              <SongHitRow key={hit.id} hit={hit} onSelect={onSelect} />
-            ))}
+            {hits.length === 0 ? (
+              <div class="sets-empty">
+                <p>No songs match these filters.</p>
+                {filtersOn ? (
+                  <button
+                    type="button"
+                    class="btn btn--secondary"
+                    onClick={() => {
+                      clearFilters();
+                      backToLetters();
+                    }}
+                  >
+                    Reset filters
+                  </button>
+                ) : (
+                  <button type="button" class="btn btn--ghost" onClick={backToLetters}>
+                    Back to letters
+                  </button>
+                )}
+              </div>
+            ) : (
+              hits.slice(0, 400).map((hit) => (
+                <SongHitRow
+                  key={hit.id}
+                  hit={hit}
+                  onSelect={onSelect}
+                  pickMode={pickMode}
+                  addedCount={addedCounts[hit.id] ?? 0}
+                  flash={flashId === hit.id}
+                  allowMulti={allowMulti}
+                />
+              ))
+            )}
           </div>
         </div>
       )}

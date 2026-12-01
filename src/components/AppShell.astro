@@ -6,6 +6,7 @@ import Finder from './islands/Finder';
 import SetPanel from './islands/SetPanel';
 import SettingsSheet from './islands/SettingsSheet';
 import KeyboardShortcuts from './islands/KeyboardShortcuts';
+import DesktopPaneResize from './islands/DesktopPaneResize';
 import type { BookChip } from './islands/Keypad';
 import { getBooks } from '../lib/content';
 import { site } from '../site.config';
@@ -140,4 +141,5 @@ const books: BookChip[] = (await getBooks()).map((b) => ({
     }
   </script>
   <KeyboardShortcuts client:media={`(min-width: ${site.layout.desktopMin}px)`} />
+  <DesktopPaneResize client:media={`(min-width: ${site.layout.wideMin}px)`} />
 </Base>

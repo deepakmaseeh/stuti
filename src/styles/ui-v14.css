@@ -75,7 +75,7 @@
   flex: none;
 }
 .topbar__nav-link[aria-current='page'] {
-  background: oklch(0.36 0.11 15);
+  background: color-mix(in oklch, var(--leather) 88%, black);
   color: var(--gold);
   box-shadow: inset 0 -2px 0 var(--gold);
   border-radius: 9px;
@@ -151,8 +151,8 @@
   border-radius: 10px;
   padding: 10px;
   font: 600 14px var(--font-ui);
-  background: #fff;
-  color: inherit;
+  background: var(--surface, var(--page, var(--paper)));
+  color: var(--ink);
   text-align: left;
   cursor: pointer;
 }
@@ -173,12 +173,12 @@
 }
 .chip-row .chip {
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--surface, var(--page, var(--paper)));
   border-radius: 999px;
   padding: 6px 14px;
   font: 600 14px var(--font-ui);
   cursor: pointer;
-  color: inherit;
+  color: var(--ink);
 }
 .chip-row .chip.is-on {
   background: var(--leather);
@@ -193,11 +193,12 @@
 }
 .sets-home__tabs {
   display: flex;
-  background: var(--card);
+  background: var(--card, var(--surface2));
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 4px;
-  max-width: 280px;
+  max-width: 360px;
+  width: 100%;
 }
 .sets-home__tabs button {
   flex: 1;
@@ -434,13 +435,13 @@
 /* ---- Home This Sunday (C07/C09) ---- */
 .sunday-card {
   display: block;
-  background: linear-gradient(160deg, var(--ribbon), oklch(0.45 0.17 22));
+  background: linear-gradient(160deg, var(--ribbon), var(--ribbon-deep, oklch(0.43 0.17 22)));
   color: #fff;
   border-radius: 14px;
   padding: 16px;
   text-decoration: none;
   border: 0;
-  box-shadow: 0 10px 28px color-mix(in oklab, var(--ribbon) 25%, transparent);
+  box-shadow: 0 10px 28px color-mix(in oklab, var(--ribbon) 32%, transparent);
 }
 .sunday-card__label {
   font-size: 13px;
@@ -485,11 +486,12 @@
 
 /* ---- Set panel (C27–C29) ---- */
 .set-panel__ribbon {
-  background: linear-gradient(160deg, var(--ribbon), oklch(0.45 0.17 22));
+  background: linear-gradient(160deg, var(--ribbon), var(--ribbon-deep, oklch(0.43 0.17 22)));
   color: #fff;
   border-radius: 14px;
   padding: 16px;
   margin-bottom: 0.75rem;
+  box-shadow: 0 8px 22px color-mix(in oklab, var(--ribbon) 28%, transparent);
 }
 .set-panel__ribbon-label {
   font-size: 13px;

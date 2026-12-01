@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
+import { Check } from 'lucide-preact';
 import { t } from '../../i18n';
 import { loadMeta, loadNumbers, type Hit, type MetaRow, type NumbersMap } from '../../lib/search';
 import { site } from '../../site.config';
@@ -31,49 +32,63 @@ function serialList(numbers: NumbersMap, meta: Record<string, MetaRow>): SongPic
   return out;
 }
 
-type Mode = 'list' | 'browse';
+type Mode = 'browse' | 'list';
 
 export default function SongsPicker({
   open,
   onClose,
   onPick,
   excludeIds = [],
+  /** Sets allow the same song more than once; My lists usually do not. */
+  allowMulti = true,
 }: {
   open: boolean;
   onClose: () => void;
-  onPick: (song: SongPick) => void;
+  onPick: (song: SongPick) => boolean | void;
   excludeIds?: string[];
+  allowMulti?: boolean;
 }) {
   const [meta, setMeta] = useState<Record<string, MetaRow> | null>(null);
   const [numbers, setNumbers] = useState<NumbersMap>({});
   const [q, setQ] = useState('');
   const [failed, setFailed] = useState(false);
-  const [mode, setMode] = useState<Mode>('list');
+  const [mode, setMode] = useState<Mode>('browse');
+  const [addedCounts, setAddedCounts] = useState<Record<string, number>>({});
+  const [flashId, setFlashId] = useState<string | null>(null);
 
   useEffect(() => {
     if (!open) return;
     setFailed(false);
-    setMode('list');
+    setMode('browse');
     setQ('');
+    setFlashId(null);
+    // Snapshot membership only when the sheet opens so ✓ / ×N survive mid-session adds.
+    const initial: Record<string, number> = {};
+    for (const id of excludeIds) initial[id] = 1;
+    setAddedCounts(initial);
     Promise.all([loadMeta(), loadNumbers()])
       .then(([m, n]) => {
         setMeta(m);
         setNumbers(n);
       })
       .catch(() => setFailed(true));
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- init from excludeIds only on open
   }, [open]);
+
+  useEffect(() => {
+    if (!flashId) return;
+    const tmr = window.setTimeout(() => setFlashId(null), 800);
+    return () => window.clearTimeout(tmr);
+  }, [flashId]);
 
   const all = useMemo(() => {
     if (!meta) return [];
     return serialList(numbers, meta);
   }, [meta, numbers]);
 
-  const excluded = useMemo(() => new Set(excludeIds), [excludeIds]);
-
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
     return all.filter((s) => {
-      if (excluded.has(s.songId)) return false;
       if (!needle) return true;
       return (
         s.badge.toLowerCase().includes(needle) ||
@@ -81,12 +96,24 @@ export default function SongsPicker({
         s.songId.toLowerCase().includes(needle)
       );
     });
-  }, [all, q, excluded]);
+  }, [all, q]);
+
+  const markAdded = (songId: string) => {
+    setAddedCounts((prev) => ({ ...prev, [songId]: (prev[songId] ?? 0) + 1 }));
+    setFlashId(songId);
+  };
+
+  const handlePick = (song: SongPick) => {
+    const count = addedCounts[song.songId] ?? 0;
+    if (!allowMulti && count > 0) return;
+    const ok = onPick(song);
+    if (ok === false) return;
+    markAdded(song.songId);
+  };
 
   const pickHit = (hit: Hit) => {
-    if (excluded.has(hit.id)) return;
     const [b = site.defaultBookId] = hit.badge.split(' ');
-    onPick({ songId: hit.id, book: b, badge: hit.badge, title: hit.title });
+    handlePick({ songId: hit.id, book: b, badge: hit.badge, title: hit.title });
   };
 
   return (
@@ -97,19 +124,19 @@ export default function SongsPicker({
             type="button"
             role="tab"
             class="segmented__btn"
-            aria-selected={mode === 'list'}
-            onClick={() => setMode('list')}
+            aria-selected={mode === 'browse'}
+            onClick={() => setMode('browse')}
           >
-            {t('sets.list')}
+            {t('desktop.browse')}
           </button>
           <button
             type="button"
             role="tab"
             class="segmented__btn"
-            aria-selected={mode === 'browse'}
-            onClick={() => setMode('browse')}
+            aria-selected={mode === 'list'}
+            onClick={() => setMode('list')}
           >
-            {t('desktop.browse')}
+            {t('sets.list')}
           </button>
         </div>
 
@@ -128,26 +155,63 @@ export default function SongsPicker({
             {failed ? <p class="notice">{t('desktop.previewError')}</p> : null}
             {!meta && !failed ? <p class="muted">{t('desktop.loading')}</p> : null}
             <ol class="songs-picker__list">
-              {filtered.map((s) => (
-                <li key={s.songId}>
-                  <button
-                    type="button"
-                    class="songs-picker__row"
-                    onClick={() => onPick(s)}
-                  >
-                    <span class="songs-picker__badge">{s.badge}</span>
-                    <span class="songs-picker__title">{s.title}</span>
-                    <span class="songs-picker__add" aria-hidden="true">
-                      +
-                    </span>
-                  </button>
-                </li>
-              ))}
+              {filtered.map((s) => {
+                const count = addedCounts[s.songId] ?? 0;
+                const added = count > 0;
+                return (
+                  <li key={s.songId}>
+                    <button
+                      type="button"
+                      class={[
+                        'songs-picker__row',
+                        added ? 'is-added' : '',
+                        flashId === s.songId ? 'is-flash' : '',
+                      ]
+                        .filter(Boolean)
+                        .join(' ')}
+                      onClick={() => handlePick(s)}
+                      aria-label={
+                        added
+                          ? count > 1
+                            ? `Added ${count} times: ${s.title}`
+                            : `Added: ${s.title}`
+                          : `Add ${s.title}`
+                      }
+                    >
+                      <span class="songs-picker__badge">{s.badge}</span>
+                      <span class="songs-picker__title">{s.title}</span>
+                      <span
+                        class={['songs-picker__add', added ? 'is-check' : ''].filter(Boolean).join(' ')}
+                        aria-hidden="true"
+                      >
+                        {added ? (
+                          count > 1 ? (
+                            <>
+                              <Check size={16} strokeWidth={2.5} />
+                              <span class="songs-picker__count">×{count}</span>
+                            </>
+                          ) : (
+                            <Check size={18} strokeWidth={2.5} />
+                          )
+                        ) : (
+                          '+'
+                        )}
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
             </ol>
             {meta && filtered.length === 0 ? <p class="muted">{t('set.noSongsMatch')}</p> : null}
           </>
         ) : (
-          <LetterBrowser onSelect={pickHit} />
+          <LetterBrowser
+            onSelect={pickHit}
+            pickMode
+            addedCounts={addedCounts}
+            flashId={flashId}
+            allowMulti={allowMulti}
+          />
         )}
       </div>
     </Sheet>

@@ -1,23 +1,11 @@
-import { useEffect, useState } from 'preact/hooks';
-import { t } from '../../i18n';
+import { useEffect } from 'preact/hooks';
 import { loadNumbers, lookupNumber } from '../../lib/search';
 import { songUrl } from '../../lib/songs';
-import { site } from '../../site.config';
 import LetterBrowser from './LetterBrowser';
 import type { BookChip } from './Keypad';
 
-/** Search tab = language → letter → songs (MASTER §6). No text box / number keypad. */
+/** Search = language → letter → songs only (MASTER §6). No text box / number keypad / extra tabs. */
 export default function SearchTabs({ books }: { books: BookChip[] }) {
-  const [desktop, setDesktop] = useState(false);
-
-  useEffect(() => {
-    const mq = matchMedia(`(min-width: ${site.layout.desktopMin}px)`);
-    const sync = () => setDesktop(mq.matches);
-    sync();
-    mq.addEventListener('change', sync);
-    return () => mq.removeEventListener('change', sync);
-  }, []);
-
   useEffect(() => {
     const p = new URLSearchParams(location.search);
     const book = p.get('book');
@@ -33,10 +21,6 @@ export default function SearchTabs({ books }: { books: BookChip[] }) {
       history.replaceState(null, '', `/search/${location.hash}`);
     }
   }, []);
-
-  if (desktop) {
-    return <p class="notice muted">{t('desktop.useFinder')}</p>;
-  }
 
   return (
     <div class="search search--unified" data-feature="search">

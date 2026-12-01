@@ -178,16 +178,6 @@ export default function SetEditorV2() {
   const startHref = songs[0] ? songInWorshipSetUrl(set, 0) : undefined;
   const presentHref = songs[0] ? `/present/?id=${encodeURIComponent(set.id)}&i=0` : undefined;
 
-  const badgeFor = (songId: string, book?: string) => {
-    const row = meta?.[songId];
-    if (!row) return book ?? '';
-    if (book && numbers[book]) {
-      const n = Object.keys(numbers[book]!).find((k) => numbers[book]![k] === songId);
-      if (n) return `${book} ${n}`;
-    }
-    return row[3];
-  };
-
   const headings = useMemo(
     () => (set ? set.items.filter((x): x is Extract<typeof x, { kind: 'heading' }> => x.kind === 'heading') : []),
     [set],
@@ -535,7 +525,6 @@ export default function SetEditorV2() {
           }
 
           if (r.k === 'slide') {
-            const isExpanded = expandedUid === r.id;
             return (
               <li
                 class="set-editor-v2__row-wrap"
@@ -549,73 +538,51 @@ export default function SetEditorV2() {
                   setDragIdx(null);
                 }}
               >
-                <div
-                  class="srow"
-                  onClick={(e) => {
-                    if ((e.target as Element).closest('a,button')) return;
-                    setExpandedUid(isExpanded ? null : r.id);
-                  }}
-                >
+                <div class="srow">
                   <span class="drag-handle" aria-hidden="true" style={{ cursor: 'grab', color: 'var(--muted)' }}>
                     <GripVertical size={16} strokeWidth={1.75} />
                   </span>
-                  <span class="set-editor-v2__badge">SLIDE</span>
                   <span class="set-editor-v2__name" style={{ flex: 1 }}>
                     {r.title || (r.style === 'blank' ? 'Blank slide' : 'Custom slide')}
                   </span>
-                  <span class="sum">{r.style}</span>
-                  <button
-                    type="button"
-                    class="ib ink"
-                    aria-label={isExpanded ? 'Collapse slide options' : 'Edit slide'}
-                    onClick={() => setExpandedUid(isExpanded ? null : r.id)}
-                  >
-                    <Icon>
-                      <path d="M12 12h.01M12 5h.01M12 19h.01" />
-                    </Icon>
-                  </button>
-                </div>
-                {isExpanded ? (
-                  <div class="exp">
-                    <div class="set-editor-v2__move">
-                      <button
-                        type="button"
-                        class="icon-btn"
-                        aria-label={t('set.moveUp')}
-                        disabled={idx === 0}
-                        onClick={() => doMove(idx, idx - 1)}
-                      >
-                        <Icon>
-                          <path d="M12 19V5M5 12l7-7 7 7" />
-                        </Icon>
-                      </button>
-                      <button
-                        type="button"
-                        class="icon-btn"
-                        aria-label={t('set.moveDown')}
-                        disabled={idx === set.rows.length - 1}
-                        onClick={() => doMove(idx, idx + 1)}
-                      >
-                        <Icon>
-                          <path d="M12 5v14M19 12l-7 7-7-7" />
-                        </Icon>
-                      </button>
-                      <button
-                        type="button"
-                        class="icon-btn"
-                        aria-label={t('set.remove')}
-                        onClick={() => {
-                          removeItem(set.id, r.id);
-                          flashSaved();
-                        }}
-                      >
-                        <Icon>
-                          <path d="M6 6l12 12M18 6L6 18" />
-                        </Icon>
-                      </button>
-                    </div>
+                  <div class="set-editor-v2__move set-editor-v2__move--inline">
+                    <button
+                      type="button"
+                      class="icon-btn"
+                      aria-label={t('set.moveUp')}
+                      disabled={idx === 0}
+                      onClick={() => doMove(idx, idx - 1)}
+                    >
+                      <Icon>
+                        <path d="M12 19V5M5 12l7-7 7 7" />
+                      </Icon>
+                    </button>
+                    <button
+                      type="button"
+                      class="icon-btn"
+                      aria-label={t('set.moveDown')}
+                      disabled={idx === set.rows.length - 1}
+                      onClick={() => doMove(idx, idx + 1)}
+                    >
+                      <Icon>
+                        <path d="M12 5v14M19 12l-7 7-7-7" />
+                      </Icon>
+                    </button>
+                    <button
+                      type="button"
+                      class="icon-btn"
+                      aria-label={t('set.remove')}
+                      onClick={() => {
+                        removeItem(set.id, r.id);
+                        flashSaved();
+                      }}
+                    >
+                      <Icon>
+                        <path d="M6 6l12 12M18 6L6 18" />
+                      </Icon>
+                    </button>
                   </div>
-                ) : null}
+                </div>
               </li>
             );
           }
@@ -628,10 +595,6 @@ export default function SetEditorV2() {
             (r.seq ?? []).filter((x) => /^v\d+$/i.test(x)).map((x) => Number(x.slice(1)) - 1),
           );
           const isExpanded = expandedUid === r.id;
-          const verseSum = selectedVerses.size
-            ? [...selectedVerses].map((v) => v + 1).join(' ')
-            : 'All';
-          const noteCount = r.notes?.length ?? 0;
 
           const updateSongRow = (fn: (row: SongRow) => SongRow) => {
             patch(set.id, {
@@ -674,24 +637,45 @@ export default function SetEditorV2() {
                 </span>
                 <span class="set-editor-v2__ord">{songIndex >= 0 ? songIndex + 1 : '·'}</span>
                 <a class="set-editor-v2__song" href={songInWorshipSetUrl(set, Math.max(0, songIndex))} data-astro-reload>
-                  <span class="set-editor-v2__badge">{badgeFor(r.song, r.book)}</span>
                   <span class="set-editor-v2__name">{title}</span>
                 </a>
-                <span class="sum">
-                  {musician && r.key ? <span class="k">{r.key}</span> : null}
-                  {verseSum}
-                  {noteCount > 0 ? ` · ${noteCount} note${noteCount > 1 ? 's' : ''}` : ''}
-                </span>
-                <button
-                  type="button"
-                  class="ib ink"
-                  aria-label={isExpanded ? 'Collapse options' : 'Edit key and verses'}
-                  onClick={() => setExpandedUid(isExpanded ? null : r.id)}
-                >
-                  <Icon>
-                    <path d="M12 12h.01M12 5h.01M12 19h.01" />
-                  </Icon>
-                </button>
+                <div class="set-editor-v2__move set-editor-v2__move--inline">
+                  <button
+                    type="button"
+                    class="icon-btn"
+                    aria-label={t('set.moveUp')}
+                    disabled={idx === 0}
+                    onClick={() => doMove(idx, idx - 1)}
+                  >
+                    <Icon>
+                      <path d="M12 19V5M5 12l7-7 7 7" />
+                    </Icon>
+                  </button>
+                  <button
+                    type="button"
+                    class="icon-btn"
+                    aria-label={t('set.moveDown')}
+                    disabled={idx === set.rows.length - 1}
+                    onClick={() => doMove(idx, idx + 1)}
+                  >
+                    <Icon>
+                      <path d="M12 5v14M19 12l-7 7-7-7" />
+                    </Icon>
+                  </button>
+                  <button
+                    type="button"
+                    class="icon-btn"
+                    aria-label={t('set.remove')}
+                    onClick={() => {
+                      removeItem(set.id, r.id);
+                      flashSaved();
+                    }}
+                  >
+                    <Icon>
+                      <path d="M6 6l12 12M18 6L6 18" />
+                    </Icon>
+                  </button>
+                </div>
               </div>
               {isExpanded ? (
                 <div class="exp">
@@ -882,43 +866,6 @@ export default function SetEditorV2() {
                   </div>
                 </div>
               ) : null}
-              <div class="set-editor-v2__move" style={{ display: isExpanded ? undefined : 'none' }}>
-                <button
-                  type="button"
-                  class="icon-btn"
-                  aria-label={t('set.moveUp')}
-                  disabled={idx === 0}
-                  onClick={() => doMove(idx, idx - 1)}
-                >
-                  <Icon>
-                    <path d="M12 19V5M5 12l7-7 7 7" />
-                  </Icon>
-                </button>
-                <button
-                  type="button"
-                  class="icon-btn"
-                  aria-label={t('set.moveDown')}
-                  disabled={idx === set.rows.length - 1}
-                  onClick={() => doMove(idx, idx + 1)}
-                >
-                  <Icon>
-                    <path d="M12 5v14M19 12l-7 7-7-7" />
-                  </Icon>
-                </button>
-                <button
-                  type="button"
-                  class="icon-btn"
-                  aria-label={t('set.remove')}
-                  onClick={() => {
-                    removeItem(set.id, r.id);
-                    flashSaved();
-                  }}
-                >
-                  <Icon>
-                    <path d="M6 6l12 12M18 6L6 18" />
-                  </Icon>
-                </button>
-              </div>
             </li>
           );
           if (!nextIsHeading) return row;
@@ -1045,13 +992,15 @@ export default function SetEditorV2() {
         open={songsOpen}
         onClose={() => setSongsOpen(false)}
         excludeIds={songs.map((s) => s.songId)}
+        allowMulti
         onPick={(song) => {
           if (!addSongToSet(set.id, { songId: song.songId, book: song.book }, { afterHeadingUid: effectiveTarget })) {
             showToast(t('set.fullToast'));
-            return;
+            return false;
           }
           flashSaved();
-          showToast(t('set.addedToast'));
+          showToast(t('set.addedToToast', { title: `${song.badge}: ${song.title}` }));
+          return true;
         }}
       />
 
