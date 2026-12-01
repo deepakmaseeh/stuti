@@ -67,20 +67,21 @@
   --card: oklch(0.29 0.035 15);
   --ink: oklch(0.97 0.012 60);
   --muted: oklch(0.8 0.03 40);
-  --line: oklch(0.38 0.04 20);
-  --leather: oklch(0.5 0.13 18);
-  --leather-deep: oklch(0.2 0.055 18);
-  --gold: oklch(0.88 0.14 82);
-  --gold-soft: oklch(0.9 0.1 85);
-  --gold-ink: oklch(0.86 0.125 82);
-  --ribbon: oklch(0.76 0.17 25);
-  --ribbon-deep: oklch(0.54 0.165 22);
-  --ribbon-ink: oklch(0.82 0.14 25);
-  --ribbon-tint: oklch(0.32 0.07 20);
-  --chorus-bg: oklch(0.28 0.055 20);
+  --line: oklch(0.4 0.045 20);
+  --leather: oklch(0.48 0.14 18);
+  --leather-deep: oklch(0.2 0.06 18);
+  --gold: oklch(0.9 0.145 82);
+  --gold-soft: oklch(0.92 0.11 85);
+  --gold-ink: oklch(0.88 0.13 82);
+  /* Same deep red as light — not the washed coral */
+  --ribbon: oklch(0.55 0.19 25);
+  --ribbon-deep: oklch(0.43 0.17 22);
+  --ribbon-ink: oklch(0.72 0.17 25);
+  --ribbon-tint: oklch(0.3 0.08 22);
+  --chorus-bg: oklch(0.28 0.06 20);
   --ok-ink: oklch(0.8 0.12 175);
   --ok-tint: oklch(0.3 0.05 175);
-  --bar: oklch(0.2 0.055 18);
+  --bar: oklch(0.2 0.06 18);
 }
 
 input[type='radio'],

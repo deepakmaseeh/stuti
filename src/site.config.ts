@@ -1,7 +1,7 @@
 export const site = {
   name: 'Stuti Songs',
   tagline: 'Christian hymnal for Indian churches',
-  url: 'https://stuti.deepakmaseeh121.workers.dev',
+  url: 'https://stutisong.in',
   languages: ['hi', 'en'] as const,
   defaultBookId: 'TLBC',
   includeDemo: import.meta.env.PUBLIC_INCLUDE_DEMO === 'true',

@@ -527,7 +527,30 @@ export default function AdminApp({
     <div class="adm">
       <aside class="side">
         <div class="brand">
-          Stuti Songs<small>ADMIN</small>
+          <div>
+            Stuti Songs<small>ADMIN</small>
+          </div>
+          {userEmail ? (
+            <button
+              type="button"
+              class="link-v3"
+              style={{
+                fontSize: 13,
+                color: 'var(--gold)',
+                background: 'none',
+                border: 0,
+                padding: '4px 8px',
+                cursor: 'pointer',
+              }}
+              onClick={() => void logout()}
+            >
+              Sign out
+            </button>
+          ) : (
+            <a href="/" style={{ fontSize: 13, color: 'var(--gold)', textDecoration: 'none' }}>
+              ← App
+            </a>
+          )}
         </div>
         <nav class="side-nav" aria-label="Admin">
           {NAV.map(([id, label, Icon, count]) => (

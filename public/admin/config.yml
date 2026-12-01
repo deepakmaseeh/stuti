@@ -12,7 +12,7 @@ local_backend: true
 publish_mode: editorial_workflow
 media_folder: public/uploads
 public_folder: /uploads
-site_url: https://stuti.deepakmaseeh121.workers.dev
+site_url: https://stutisong.in
 locale: en
 
 # YAML helper: the song form, shared by the 5 song collections below.

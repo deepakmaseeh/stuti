@@ -43,3 +43,7 @@ Song.zip
 Thumbs.db
 *.log
 .lighthouseci/
+
+# Media / Promo video generation workspace (kept local only)
+promo-video/
+*.mp4

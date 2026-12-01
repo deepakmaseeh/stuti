@@ -221,7 +221,7 @@ function parseCsv(text: string): string[][] {
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
-    const allow = env.APP_ORIGIN || 'https://stuti.deepakmaseeh121.workers.dev';
+    const allow = env.APP_ORIGIN || 'https://stutisong.in';
     const origin = request.headers.get('Origin');
 
     if (url.pathname.startsWith('/api/admin')) {

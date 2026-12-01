@@ -32,7 +32,16 @@
     z-index: 30;
     box-shadow:
       inset 0 1px 0 oklch(1 0 0 / 0.14),
-      inset 0 -1px 0 color-mix(in oklch, var(--gold) 55%, transparent);
+      inset 0 -1px 0 color-mix(in oklch, var(--gold) 55%, transparent),
+      0 8px 20px oklch(0.12 0.04 15 / 0.28);
+  }
+  html[data-desktop][data-scheme='dark'] .topbar {
+    background:
+      linear-gradient(180deg, oklch(0.4 0.12 18), var(--leather-deep, var(--bar)) 52%, oklch(0.14 0.05 15));
+    box-shadow:
+      inset 0 1px 0 oklch(1 0 0 / 0.22),
+      inset 0 -1px 0 color-mix(in oklch, var(--gold) 65%, transparent),
+      0 10px 26px oklch(0.08 0.03 15 / 0.5);
   }
   .topbar__brand {
     display: flex;

@@ -26,25 +26,25 @@
   --r-sheet: 24px;
 }
 
-/* Dark: glossy leather + bright gold/ribbon (prototype shell shine) */
+/* Dark: same deep ribbon red as light + glossy leather/gold shell */
 [data-scheme='dark'] .v3,
 [data-theme='dark'] .v3 {
   --bg: oklch(0.16 0.022 15);
   --surface: oklch(0.24 0.03 15);
-  --surface2: oklch(0.29 0.035 15);
-  --line: oklch(0.38 0.04 20);
+  --surface2: oklch(0.3 0.038 18);
+  --line: oklch(0.4 0.045 20);
   --ink: oklch(0.97 0.012 60);
   --muted: oklch(0.8 0.03 40);
-  --leather: oklch(0.5 0.13 18);
-  --bar: oklch(0.2 0.055 18);
-  --gold: oklch(0.88 0.14 82);
-  --gold-soft: oklch(0.9 0.1 85);
-  --gold-ink: oklch(0.86 0.125 82);
-  --ribbon: oklch(0.76 0.17 25);
-  --ribbon-deep: oklch(0.54 0.165 22);
-  --ribbon-tint: oklch(0.32 0.07 20);
+  --leather: oklch(0.48 0.14 18);
+  --bar: oklch(0.2 0.06 18);
+  --gold: oklch(0.9 0.145 82);
+  --gold-soft: oklch(0.92 0.11 85);
+  --gold-ink: oklch(0.88 0.13 82);
+  --ribbon: oklch(0.55 0.19 25);
+  --ribbon-deep: oklch(0.43 0.17 22);
+  --ribbon-tint: oklch(0.3 0.08 22);
   --ok: oklch(0.8 0.12 175);
   --ok-tint: oklch(0.3 0.05 175);
-  --chorus: oklch(0.28 0.055 20);
+  --chorus: oklch(0.28 0.06 20);
   color-scheme: dark;
 }
