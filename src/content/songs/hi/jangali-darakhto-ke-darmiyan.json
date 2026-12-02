@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जंगली दरख्तों के दर्मियान",
-    "roman": "",
+    "roman": "jangalee darakhton ke darmiyaan",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,15 @@
       "lines": [
         {
           "n": "जंगली दरख्तों के दर्मियान, एक सेब के पेड़ के समान",
-          "r": "",
-          "e": ""
+          "r": "jangalee darakhton ke darmiyaan, ek seb ke pe ke samaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "नजर आता है मुझे ऐ मसीह, सारे सन्तों के बीच में तू।",
-          "r": "",
-          "e": ""
+          "r": "najar aataa hai mujhe ai maseeh, saare santon ke beech men too.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,18 +36,19 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हम्द करुँ तेरी ऐ प्रभु, अपने जीवन भर इस, जंगल के सफर में",
-          "r": "",
+          "n": "हम्द करूँ मैं तेरी ऐ प्रभु,अपने जीवन भर इस जंगल के सफ़र में।गाऊँ शुक्रगुज़ारी से मैं।",
+          "r": "hamd karoon main teree ai prabhu,apane jeevan bhar is jangal ke safar men.gaaoon shukraguzaaree se main.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "गाऊॅ शुक्र गुजारी से मैं, गाऊॅ शुक्र गुजारी से मैं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू ही है नरगिस खास शारोन का, हाँ तू सोसन भी वादियों का,",
-          "r": "",
+          "n": "तू ही है नर्गिस ख़ास शारोन का,हाँ तू सोसन भी वादियों का।..संतों में तू है अति पवित्र,..कैसा कामिल और शान से भरा",
+          "r": "too hee hai nargis khaas shaaron kaa,haan too sosan bhee vaadiyon kaa...santon men too hai ati pavitr,..kaisaa kaamil aur shaan se bharaa",
           "e": ""
         }
       ]
@@ -55,13 +58,8 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "सन्तों से भी तू है अति पवित्र, कैसा कामिल और शान से भरा।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "इत्र के समान है तेरा नाम, खुशबू फैलाता है जहाँ में,",
-          "r": "",
+          "n": "इत्र के समान है तेरा नाम,ख़ुशबू फैलाता है जहाँ में।..तंगी, मुसीबत और बदनामी में,..बनूँ ख़ुशबूदार तेरे समान।",
+          "r": "itr ke samaan hai teraa naam,khushaboo phailaataa hai jahaan men...tangee, museebat aur badanaamee men,..banoon khushaboodaar tere samaan.",
           "e": ""
         }
       ]
@@ -71,40 +69,8 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तंगी, मुसीबत और बदनामी में, बना खुशबूदार तेरे समान।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "घबराहट की लहरों से गर, डूबूं दुःख के सागर में,",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "अपने जोरावर हाथ को बढ़ा, मुझे अपने सीने से लगा।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अभी आ रहा हूँ तेरे पास, पूरी करने को तेरी मर्जी,",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "ताकि दे दूँ मैं काम को अंजाम, पाऊॅ तेरे दीदार में इनाम।",
-          "r": "",
+          "n": "घबराहट की लहरों से गर,डूबूँ दुख के सागर में।..अपने ज़ोरावर हाथ को बढ़ा,..मुझे अपने सीने से लगा।",
+          "r": "ghabaraahat kee laharon se gar,dooboon dukh ke saagar men...apane zoraavar haath ko barhaa,..mujhe apane seene se lagaa.",
           "e": ""
         }
       ]
@@ -132,7 +98,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

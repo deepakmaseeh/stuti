@@ -20,16 +20,24 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "Jesus loves me! This I know,"
+          "n": "Jesus loves me! This I know,",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "For the Bible tells me so;"
+          "n": "For the Bible tells me so;",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "Little ones to Him belong;"
+          "n": "Little ones to Him belong;",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "They are weak, but He is strong."
+          "n": "They are weak, but He is strong.",
+          "r": "",
+          "e": ""
         }
       ]
     },
@@ -38,16 +46,24 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "Yes, Jesus loves me!"
+          "n": "Yes, Jesus loves me!",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "Yes, Jesus loves me!"
+          "n": "Yes, Jesus loves me!",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "Yes, Jesus loves me!"
+          "n": "Yes, Jesus loves me!",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "The Bible tells me so."
+          "n": "The Bible tells me so.",
+          "r": "",
+          "e": ""
         }
       ]
     }

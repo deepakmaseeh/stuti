@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तो जीवन में सब कुछ मिला",
-    "roman": "",
+    "roman": "to jeevan men sab kuchh milaa",
     "en": ""
   },
   "aliases": [],
@@ -18,28 +18,42 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तो जीवन में सब कुछ मिला",
-          "r": "",
+          "n": "येशु मिल गया मुझको",
+          "r": "yeshu mil gayaa mujhako",
           "e": ""
         },
         {
+          "n": "तो जीवन में सब कुछ मिला",
+          "r": "to jeevan men sab kuchh milaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
           "n": "भटक रहा था मैं, अंधेरी राह पर",
-          "r": "",
+          "r": "bhatak rahaa thaa main, andheree raah par",
           "e": ""
         },
         {
           "n": "तन्हा अकेला, जाता किधर ?",
-          "r": "",
-          "e": ""
+          "r": "tanhaa akelaa, jaataa kidhar ?",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खोजते मुझको, यीशु चला आया",
-          "r": "",
-          "e": ""
+          "r": "khojate mujhako, yeeshu chalaa aayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "और जीवन में, सब कुछ मिला",
-          "r": "",
+          "r": "aur jeevan men, sab kuchh milaa",
           "e": ""
         }
       ]
@@ -50,33 +64,35 @@
       "lines": [
         {
           "n": "यीशु मिल गया.........",
-          "r": "",
+          "r": "yeeshu mil gayaa.........",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "सूली पे ले लिया, पापों को मेरे",
-          "r": "",
+          "r": "soolee pe le liyaa, paapon ko mere",
           "e": ""
         },
         {
           "n": "जान दे दी बदले, जान के मेरे",
-          "r": "",
-          "e": ""
+          "r": "jaan de dee badale, jaan ke mere",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तोड़े सारे बंधन, आजाद है किया",
-          "r": "",
-          "e": ""
+          "r": "to saare bandhan, aajaad hai kiyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "और जीने का, मकसद मिला",
-          "r": "",
+          "r": "aur jeene kaa, makasad milaa",
           "e": ""
         }
       ]
@@ -104,7 +120,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

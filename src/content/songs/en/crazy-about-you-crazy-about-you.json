@@ -21,6 +21,17 @@
           "n": "CRAZY about you, CRAZY about you",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "CRAZY about you, CRAZY about you",
+          "r": "",
+          "e": ""
         },
         {
           "n": "I lost my mind I know its true,",
@@ -36,15 +47,10 @@
           "n": "CRAZY about you",
           "r": "",
           "e": "",
-          "x": 3
+          "x": 2
         },
         {
-          "n": "You touch my body I am crazy about",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "you",
+          "n": "You touch my body I am crazy about you",
           "r": "",
           "e": ""
         },

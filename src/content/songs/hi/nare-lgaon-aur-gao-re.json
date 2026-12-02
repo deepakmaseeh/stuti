@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "नारे लगाओं और गाओ रे",
-    "roman": "",
+    "roman": "naare lagaaon aur gaao re",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,21 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "नारे लगाओं और गाओ रे…",
-          "r": "",
+          "n": "नारे लगाओं और गाओ रे",
+          "r": "naare lagaaon aur gaao re",
           "e": ""
         },
         {
           "n": "झंडा मसीह का फैलाओ रे",
-          "r": "",
-          "e": ""
+          "r": "jhandaa maseeh kaa phailaao re",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हालेलुयाह॥ हालेलुयाह… 2",
-          "r": "",
-          "e": ""
+          "n": "हालेलुयाह॥ हालेलुयाह",
+          "r": "haaleluyaah. haaleluyaah",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,14 +41,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "लम्बा सफर जिंदगी का…सच्चाई कोई न जाने रे",
-          "r": "",
-          "e": ""
+          "n": "लम्बा सफर जिंदगी कासच्चाई कोई न जाने रे",
+          "r": "lambaa saphar jindagee kaasachchaaee koee n jaane re",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आंखे ऊपर तो लगाओ…येशुके पास तुम आओ रे",
-          "r": "",
-          "e": ""
+          "n": "आंखे ऊपर तो लगाओयेशुके पास तुम आओ रे",
+          "r": "aankhe oopar to lagaaoyeshuke paas tum aao re",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,14 +59,16 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जीवन से उल्झा हुआ राही…येशुके पास तुम आओ रे",
-          "r": "",
-          "e": ""
+          "n": "जीवन से उल्झा हुआ राहीयेशुके पास तुम आओ रे",
+          "r": "jeevan se uljhaa huaa raaheeyeshuke paas tum aao re",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "गंदगी ये राहे सब छोडा… जिंदगी में अब कुछ जोडो रे",
-          "r": "",
-          "e": ""
+          "n": "गंदगी ये राहे सब छोडा जिंदगी में अब कुछ जोडो रे",
+          "r": "gandagee ye raahe sab chhodaa jindagee men ab kuchh jodo re",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -71,14 +77,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "येशु का जन्म हुआ है… पापों का अंत हुआ है…",
-          "r": "",
-          "e": ""
+          "n": "येशु का जन्म हुआ है पापों का अंत हुआ है",
+          "r": "yeshu kaa janm huaa hai paapon kaa ant huaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "खुशियाँ वो बाट रहा है… प्रेम की धारा वही है…",
-          "r": "",
-          "e": ""
+          "n": "खुशियाँ वो बाट रहा है प्रेम की धारा वही है",
+          "r": "khushiyaan vo baat rahaa hai prem kee dhaaraa vahee hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -110,7 +118,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

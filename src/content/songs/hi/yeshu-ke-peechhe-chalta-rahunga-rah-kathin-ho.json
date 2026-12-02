@@ -8,34 +8,46 @@
   ],
   "title": {
     "native": "यीशु के पीछे, चलता रहूँगा",
-    "roman": "",
+    "roman": "yeeshu ke peechhe, chalataa rahoongaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यीशु के पीछे, चलता रहूँगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "51142907683500कोरस:- यीशु के पीछे, चलता रहूँगा",
-          "r": "",
+          "n": "यीशु के पीछे, चलता रहूँगा",
+          "r": "yeeshu ke peechhe, chalataa rahoongaa",
           "e": ""
         },
         {
           "n": "राह कठिन हो, मौत भी आवे",
-          "r": "",
+          "r": "raah kathin ho, maut bhee aave",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "दिल से चाहूँगा, महिमा हो उसकी",
+          "r": "dil se chaahoongaa, mahimaa ho usakee",
+          "e": ""
+        },
+        {
+          "n": "पूरी करूँगा इच्छा भी उसकी",
+          "r": "pooree karoongaa ichchhaa bhee usakee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अर्पण.... तुझको ...., जैसे तू चाहे वैसे ही हो जाये ...।",
+          "r": "arpan.... tujhako ...., jaise too chaahe vaise hee ho jaaye ....",
           "e": ""
         }
       ]
@@ -45,18 +57,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "51161956985000दिल से चाहूँगा, महिमा हो उसकी",
-          "r": "",
+          "n": "कितने ही हम से आगे गये हैं",
+          "r": "kitane hee ham se aage gaye hain",
           "e": ""
         },
         {
-          "n": "पूरी करूँगा इच्छा भी उसकी",
-          "r": "",
-          "e": ""
+          "n": "दौड़ यहाँ की पूरी किये हैं",
+          "r": "dau yahaan kee pooree kiye hain",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अर्पण.... तुझको ...., जैसे तू चाहे वैसे ही हो जाये ...।",
-          "r": "",
+          "n": "तू ही... निशाना.... उनके समान तू मुझको बना ले",
+          "r": "too hee... nishaanaa.... unake samaan too mujhako banaa le",
           "e": ""
         }
       ]
@@ -66,39 +79,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "511746514605000कितने ही हम से आगे गये हैं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दौड़ यहाँ की पूरी किये हैं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू ही... निशाना.... उनके समान तू मुझको बना ले",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "आगे बढ़ाता प्रेम यीशु का,",
-          "r": "",
+          "r": "aage btaa prem yeeshu kaa,",
           "e": ""
         },
         {
           "n": "सेवा में मुझको आनन्द दिलाता",
-          "r": "",
-          "e": ""
+          "r": "sevaa men mujhako aanand dilaataa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू ही..... भरोसा ...... कदमों में तेरे चलना है मुझको।",
-          "r": "",
+          "r": "too hee..... bharosaa ...... kadamon men tere chalanaa hai mujhako.",
           "e": ""
         }
       ]
@@ -126,7 +119,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

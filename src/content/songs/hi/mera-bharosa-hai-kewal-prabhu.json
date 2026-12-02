@@ -8,41 +8,30 @@
   ],
   "title": {
     "native": "मेरा भरोसा है केवल प्रभु, वह ही मेरा बल मेरी ढ़ाल",
-    "roman": "",
+    "roman": "meraa bharosaa hai keval prabhu, vah hee meraa bal meree rhaal",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "मेरा भरोसा है केवल प्रभु, वह ही मेरा बल मेरी ढ़ाल",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "मेरा भरोसा है केवल प्रभु, वह ही मेरा बल मेरी ढ़ाल",
-          "r": "",
+          "r": "meraa bharosaa hai keval prabhu, vah hee meraa bal meree rhaal",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरी आँखें सदा उसकी ओर उठे, क्योंकि मुझको सहायता उसी से मिले",
-          "r": "",
+          "r": "meree aankhen sadaa usakee or uthe, kyonki mujhako sahaayataa usee se mile",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरा भरोसा है केवल प्रभु, वह ही मेरा बल मेरी ढ़ाल",
-          "r": "",
+          "r": "meraa bharosaa hai keval prabhu, vah hee meraa bal meree rhaal",
           "e": "",
           "x": 2
         }
@@ -54,13 +43,13 @@
       "lines": [
         {
           "n": "मैं हूँ मिट्टी प्रभु और तू है कुम्हार, जैसा चाहे मुझे ढाल दे",
-          "r": "",
+          "r": "main hoon mittee prabhu aur too hai kumhaar, jaisaa chaahe mujhe dhaal de",
           "e": "",
           "x": 2
         },
         {
           "n": "ऐसा बर्तन बना जो तेरी आत्मा से, हर पल हर कदम भरता रहे",
-          "r": "",
+          "r": "aisaa bartan banaa jo teree aatmaa se, har pal har kadam bharataa rahe",
           "e": "",
           "x": 2
         }
@@ -72,13 +61,13 @@
       "lines": [
         {
           "n": "चाहे घोर अन्धकार की तराई में चलूँ, तौभी हानी से मैं न डरुँ",
-          "r": "",
+          "r": "chaahe ghor andhakaar kee taraaee men chaloon, taubhee haanee se main n darun",
           "e": "",
           "x": 2
         },
         {
           "n": "क्योंकि तेरे सोंटे और तेरी लाठी से, सदा शान्ति मुझे मिलती रहे",
-          "r": "",
+          "r": "kyonki tere sonte aur teree laathee se, sadaa shaanti mujhe milatee rahe",
           "e": "",
           "x": 2
         }
@@ -90,13 +79,13 @@
       "lines": [
         {
           "n": "है समर्पित यीशु मेरा जीवन तुझे, तेरे चरणों में इसको रखूँ",
-          "r": "",
+          "r": "hai samarpit yeeshu meraa jeevan tujhe, tere charanon men isako rakhoon",
           "e": "",
           "x": 2
         },
         {
           "n": "अपनी सेवा करा अपनी राह पर चला, अपनी आत्मा से अगुवाई कर",
-          "r": "",
+          "r": "apanee sevaa karaa apanee raah par chalaa, apanee aatmaa se aguvaaee kar",
           "e": "",
           "x": 2
         }
@@ -125,7 +114,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,35 +8,49 @@
   ],
   "title": {
     "native": "यीशु तुम्हें बुला रहा, एक नज़र तो मोड़ लो",
-    "roman": "",
+    "roman": "yeeshu tumhen bulaa rahaa, ek nr to mo lo",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यीशु तुम्हें बुला रहा, एक नज़र तो मोड़ लो",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "453644069850कोरस:- यीशु तुम्हें बुला रहा, एक नज़र तो मोड़ लो।",
-          "r": "",
+          "n": "यीशु तुम्हें बुला रहा, एक नज़र तो मोड़ लो।",
+          "r": "yeeshu tumhen bulaa rahaa, ek nr to mo lo.",
           "e": ""
         },
         {
           "n": "क्यों यह गुनाह लिए चले, इनको यहीं पर छोड़ दो।",
-          "r": "",
-          "e": ""
+          "r": "kyon yah gunaah lie chale, inako yaheen par chho do.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "रुक के जरा तो सोचो तुम, मरने के बाद होगा क्या",
+          "r": "ruk ke jaraa to socho tum, marane ke baad hogaa kyaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मिली तुम्हें जो ज़िन्दगी, प्रभु को उससे दोगे क्या",
+          "r": "milee tumhen jo ndagee, prabhu ko usase doge kyaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ले लो तुम ज़िन्दगी नई, नये कदम भी मोड़ लो।",
+          "r": "le lo tum ndagee naee, naye kadam bhee mo lo.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,20 +59,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "रुक के जरा तो सोचो तुम, मरने के बाद होगा क्या",
-          "r": "",
+          "n": "राहें हैं ज़िन्दगी की दो, जिस पर सभी को चलना है",
+          "r": "raahen hain ndagee kee do, jis par sabhee ko chalanaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "मिली तुम्हें जो ज़िन्दगी, प्रभु को उससे दोगे क्या",
-          "r": "",
+          "n": "दुनियाँ की राहों में चल रहे, या राहें मसीही चलना है",
+          "r": "duniyaan kee raahon men chal rahe, yaa raahen maseehee chalanaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "ले लो तुम ज़िन्दगी नई, नये कदम भी मोड़ लो।",
-          "r": "",
+          "n": "अब तुम नये इंन्सान बनो, दुनियाँ से रिश्ता तोड़ दो।",
+          "r": "ab tum naye innsaan bano, duniyaan se rishtaa to do.",
           "e": "",
           "x": 2
         }
@@ -69,44 +83,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "राहें हैं ज़िन्दगी की दो, जिस पर सभी को चलना है",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "दुनियाँ की राहों में चल रहे, या राहें मसीही चलना है",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "अब तुम नये इंन्सान बनो, दुनियाँ से रिश्ता तोड़ दो।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "देखो कोई सलीब से, तुम को अभी बुला रहा",
-          "r": "",
+          "r": "dekho koee saleeb se, tum ko abhee bulaa rahaa",
           "e": "",
           "x": 2
         },
         {
           "n": "अपने पिता से ज़िन्दगी, नई तुम्हें दिला रहा",
-          "r": "",
+          "r": "apane pitaa se ndagee, naee tumhen dilaa rahaa",
           "e": "",
           "x": 2
         },
         {
           "n": "आ जाओ तुम सलीब से, अपना भी नाता जोड़ लो।",
-          "r": "",
+          "r": "aa jaao tum saleeb se, apanaa bhee naataa jo lo.",
           "e": "",
           "x": 2
         }
@@ -124,7 +114,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Commitment and Calling"
   ],
   "rights": {
     "status": "licensed",
@@ -135,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु ने हमे प्रेम किया है",
-    "roman": "",
+    "roman": "yeeshu ne hame prem kiyaa hai",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,36 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यीशु ने हमे प्रेम किया है",
-          "r": "",
+          "n": "यीशु ने हमे प्रेम किया है, यीशु ने हमे प्रेम किया है",
+          "r": "yeeshu ne hame prem kiyaa hai, yeeshu ne hame prem kiyaa hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "इसलिए गाएंगे सबको सुनायेंगे",
+          "r": "isalie gaaenge sabako sunaayenge",
+          "e": ""
+        },
+        {
+          "n": "एक ही राजा यीशु मसीह है",
+          "r": "ek hee raajaa yeeshu maseeh hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हल्लेलुय्याह आमीन हल्लेलुय्याह, हल्लेलुय्याह आमीन हल्लेलुय्याह",
+          "r": "halleluyyaah aameen halleluyyaah, halleluyyaah aameen halleluyyaah",
+          "e": ""
+        },
+        {
+          "n": "हल्लेलुय्याह आमीन हल्लेलुय्याह, हल्लेलुय्याह अमीन हल्लेलुय्याह",
+          "r": "halleluyyaah aameen halleluyyaah, halleluyyaah ameen halleluyyaah",
           "e": ""
         }
       ]
@@ -29,25 +57,10 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "यीशु ने हमे प्रेम किया है, यीशु ने हमे प्रेम किया है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "284392011596500कोरस:- इसलिए गाएंगे सबको सुनायेंगे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "एक ही राजा यीशु मसीह है",
-          "r": "",
-          "e": ""
+          "n": "यीशु ने हमे आत्मा दिया है, यीशु ने हमे आत्मा दिया है",
+          "r": "yeeshu ne hame aatmaa diyaa hai, yeeshu ne hame aatmaa diyaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -56,14 +69,10 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "हल्लेलुय्याह आमीन हल्लेलुय्याह, हल्लेलुय्याह आमीन हल्लेलुय्याह",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हल्लेलुय्याह आमीन हल्लेलुय्याह, हल्लेलुय्याह अमीन हल्लेलुय्याह",
-          "r": "",
-          "e": ""
+          "n": "यीशु ने हमे खुशी दी है, यीशु ने हमे खुशी दी है",
+          "r": "yeeshu ne hame khushee dee hai, yeeshu ne hame khushee dee hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -72,8 +81,8 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "यीशु ने हमे आत्मा दिया है, यीशु ने हमे आत्मा दिया है",
-          "r": "",
+          "n": "यीशु ने हमे जीवन दिया है, यीशु ने हमे जीवन दिया है",
+          "r": "yeeshu ne hame jeevan diyaa hai, yeeshu ne hame jeevan diyaa hai",
           "e": "",
           "x": 2
         }
@@ -84,8 +93,8 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "यीशु ने हमे खुशी दी है, यीशु ने हमे खुशी दी है",
-          "r": "",
+          "n": "यीशु ने हमे शान्ति दी है, यीशु ने हमे शान्ति दी है",
+          "r": "yeeshu ne hame shaanti dee hai, yeeshu ne hame shaanti dee hai",
           "e": "",
           "x": 2
         }
@@ -96,32 +105,8 @@
       "label": "Verse 6",
       "lines": [
         {
-          "n": "यीशु ने हमे जीवन दिया है, यीशु ने हमे जीवन दिया है",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 7",
-      "lines": [
-        {
-          "n": "यीशु ने हमे शान्ति दी है, यीशु ने हमे शान्ति दी है",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 8",
-      "lines": [
-        {
           "n": "यीशु ने हमे सगं जोड़ है, यीशु ने हमे सगं जोड़ है",
-          "r": "",
+          "r": "yeeshu ne hame sagan jor hai, yeeshu ne hame sagan jor hai",
           "e": "",
           "x": 2
         }
@@ -150,7 +135,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

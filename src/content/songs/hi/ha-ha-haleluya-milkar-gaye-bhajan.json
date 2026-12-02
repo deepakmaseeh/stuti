@@ -8,29 +8,18 @@
   ],
   "title": {
     "native": "हाँ हाँ हल्लिलूयाह मिलकर गाएं भजन प्रभु जी के",
-    "roman": "",
+    "roman": "haan haan hallilooyaah milakar gaaen bhajan prabhu jee ke",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "हाँ हाँ हल्लिलूयाह मिलकर गाएं भजन प्रभु जी के",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": ";- हाँ हाँ हल्लिलूयाह मिलकर गाएं भजन प्रभु जी के",
-          "r": "",
+          "n": "हाँ हाँ हल्लिलूयाह मिलकर गाएं भजन प्रभु जी के",
+          "r": "haan haan hallilooyaah milakar gaaen bhajan prabhu jee ke",
           "e": "",
           "x": 2
         }
@@ -42,19 +31,19 @@
       "lines": [
         {
           "n": "वह है राजाओं का राजा उसके चरणों में तू अब आजा।",
-          "r": "",
+          "r": "vah hai raajaaon kaa raajaa usake charanon men too ab aajaa.",
           "e": "",
           "x": 2
         },
         {
           "n": "उसकी स्तुती सुनी, उसकी महिमा में गा।",
-          "r": "",
+          "r": "usakee stutee sunee, usakee mahimaa men gaa.",
           "e": "",
           "x": 2
         },
         {
-          "n": "तन मन में उसे भज ले। हाँ हाँ………….",
-          "r": "",
+          "n": "तन मन में उसे भज ले। हाँ हाँ.",
+          "r": "tan man men use bhaj le. haan haan.",
           "e": ""
         }
       ]
@@ -65,19 +54,19 @@
       "lines": [
         {
           "n": "जब जान निकल जायेगी, देह मिट्टी में मिल जायेगी।",
-          "r": "",
+          "r": "jab jaan nikal jaayegee, deh mittee men mil jaayegee.",
           "e": "",
           "x": 2
         },
         {
           "n": "तब ये माया तेरी जिस पे आस धरी।",
-          "r": "",
+          "r": "tab ye maayaa teree jis pe aas dharee.",
           "e": "",
           "x": 2
         },
         {
-          "n": "कुछ काम ने आवे तेरे। हाँ हाँ…………..",
-          "r": "",
+          "n": "कुछ काम ने आवे तेरे। हाँ हाँ..",
+          "r": "kuchh kaam ne aave tere. haan haan..",
           "e": ""
         }
       ]
@@ -88,19 +77,19 @@
       "lines": [
         {
           "n": "यीशु ख्रीष्ट जगत में आया तेरे पापों का भार उठाया।",
-          "r": "",
+          "r": "yeeshu khreesht jagat men aayaa tere paapon kaa bhaar uthaayaa.",
           "e": "",
           "x": 2
         },
         {
           "n": "उस पर विश्वास ला, उसके चरणों मे आ।",
-          "r": "",
+          "r": "us par vishvaas laa, usake charanon me aa.",
           "e": "",
           "x": 2
         },
         {
-          "n": "मिले मुक्ति का दान तुझे। हाँ हाँ……………..",
-          "r": "",
+          "n": "मिले मुक्ति का दान तुझे। हाँ हाँ..",
+          "r": "mile mukti kaa daan tujhe. haan haan..",
           "e": ""
         }
       ]
@@ -111,19 +100,19 @@
       "lines": [
         {
           "n": "जाति जाति के लोगों आओ, प्रभु यीशु के गुण अब गाओ।",
-          "r": "",
+          "r": "jaati jaati ke logon aao, prabhu yeeshu ke gun ab gaao.",
           "e": "",
           "x": 2
         },
         {
           "n": "वही पाप हरे मन मे शान्ति भरे",
-          "r": "",
+          "r": "vahee paap hare man me shaanti bhare",
           "e": "",
           "x": 2
         },
         {
-          "n": "वही बेड़ा पार करे। हाँ हाँ……………..",
-          "r": "",
+          "n": "वही बेड़ा पार करे। हाँ हाँ..",
+          "r": "vahee be paar kare. haan haan..",
           "e": ""
         }
       ]
@@ -151,7 +140,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

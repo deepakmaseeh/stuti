@@ -8,35 +8,48 @@
   ],
   "title": {
     "native": "यीशु ने अपना खून बहा के मुझे बचा लिया",
-    "roman": "",
+    "roman": "yeeshu ne apanaa khoon bahaa ke mujhe bachaa liyaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यीशु ने अपना खून बहा के मुझे बचा लिया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "यीशु ने अपना खून बहा के मुझे बचा लिया,",
-          "r": "",
+          "r": "yeeshu ne apanaa khoon bahaa ke mujhe bachaa liyaa,",
           "e": ""
         },
         {
           "n": "क्यों न मैं गाऊंगा गीत उसी के मुझे बचा लिया।",
-          "r": "",
+          "r": "kyon n main gaaoongaa geet usee ke mujhe bachaa liyaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मैं जब गुनाहों में पड़ा हुआ था यीशु आ गया,",
+          "r": "main jab gunaahon men p huaa thaa yeeshu aa gayaa,",
           "e": ""
+        },
+        {
+          "n": "उसी के मारे जाने से मैं जीवन भी पा गया,",
+          "r": "usee ke maare jaane se main jeevan bhee paa gayaa,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "इसलिए गाऊंगा गुण उसी के मुझे बचा लिया",
+          "r": "isalie gaaoongaa gun usee ke mujhe bachaa liyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,18 +58,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैं जब गुनाहों में पड़ा हुआ था यीशु आ गया,",
-          "r": "",
+          "n": "मेरे गुनाहों का बोझ उठा कर, क्याक्या न उसने सहा",
+          "r": "mere gunaahon kaa bojh uthaa kar, kyaa-kyaa n usane sahaa",
           "e": ""
         },
         {
-          "n": "उसी के मारे जाने से मैं जीवन भी पा गया,",
-          "r": "",
-          "e": ""
+          "n": "मेरे गुनाहों को माफ कराने खून भी उसका बहा,",
+          "r": "mere gunaahon ko maaph karaane khoon bhee usakaa bahaa,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "इसलिए गाऊंगा गुण उसी के मुझे बचा लिया",
-          "r": "",
+          "n": "कितना अनोखा है प्यार मसीह का मुझे बचा लिया",
+          "r": "kitanaa anokhaa hai pyaar maseeh kaa mujhe bachaa liyaa",
           "e": "",
           "x": 2
         }
@@ -67,40 +81,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मेरे गुनाहों का बोझ उठा कर, क्या-क्या न उसने सहा;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे गुनाहों को माफ कराने खून भी उसका बहा,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "कितना अनोखा है प्यार मसीह का मुझे बचा लिया",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "583755411066000सेवा करेंगे प्यारे प्रभु की जैसा कि उसने कहा,",
-          "r": "",
+          "n": "सेवा करेंगे प्यारे प्रभु की जैसा कि उसने कहा,",
+          "r": "sevaa karenge pyaare prabhu kee jaisaa ki usane kahaa,",
           "e": ""
         },
         {
           "n": "मर भी मिटेगें प्यारे प्रभु में जैसा कि उसने सहा,",
-          "r": "",
-          "e": ""
+          "r": "mar bhee mitegen pyaare prabhu men jaisaa ki usane sahaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हरदम हम गाएँगे गीत उसी के हमें बचा लिया",
-          "r": "",
+          "r": "haradam ham gaaenge geet usee ke hamen bachaa liyaa",
           "e": "",
           "x": 2
         }
@@ -118,7 +111,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Good Friday"
   ],
   "rights": {
     "status": "licensed",
@@ -129,7 +123,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

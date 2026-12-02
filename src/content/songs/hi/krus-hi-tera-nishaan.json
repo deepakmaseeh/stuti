@@ -8,44 +8,62 @@
   ],
   "title": {
     "native": "क्रूस ही तेरा निशान",
-    "roman": "",
+    "roman": "kroos hee teraa nishaan",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "क्रूस ही तेरा निशान",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "क्रूस ही तेरा निशान",
-          "r": "",
+          "r": "kroos hee teraa nishaan",
           "e": ""
         },
         {
-          "n": "आगे बढ़-ऐ-जवान!",
-          "r": "",
+          "n": "आगे बढ़ऐजवान!",
+          "r": "aage b-ai-javaan!",
           "e": ""
         },
         {
           "n": "पीछे न हटना कभी,",
-          "r": "",
+          "r": "peechhe n hatanaa kabhee,",
           "e": ""
         },
         {
           "n": "यीशु है तेरी चट्टान।",
-          "r": "",
+          "r": "yeeshu hai teree chattaan.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "नैय्या तेरी मझधार में डूबी,",
+          "r": "naiyyaa teree majhadhaar men doobee,",
+          "e": ""
+        },
+        {
+          "n": "कौन लगाएगा पार?",
+          "r": "kaun lagaaegaa paar?",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "केवल यीशु हो सकता है,",
+          "r": "keval yeeshu ho sakataa hai,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरी नैय्या का पतवार।",
+          "r": "teree naiyyaa kaa patavaar.",
           "e": ""
         }
       ]
@@ -55,23 +73,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "नैय्या तेरी मझधार में डूबी,",
-          "r": "",
+          "n": "तेरे ही खातिर आया जगत में,",
+          "r": "tere hee khaatir aayaa jagat men,",
           "e": ""
         },
         {
-          "n": "कौन लगाएगा पार?",
-          "r": "",
-          "e": ""
+          "n": "तुझको बचाने को,",
+          "r": "tujhako bachaane ko,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "केवल यीशु हो सकता है,",
-          "r": "",
-          "e": ""
+          "n": "तेरे लिए ही यीशु ने खोला,",
+          "r": "tere lie hee yeeshu ne kholaa,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरी नैय्या का पतवार।",
-          "r": "",
+          "n": "मुक्ति के द्वार को।",
+          "r": "mukti ke dvaar ko.",
           "e": ""
         }
       ]
@@ -81,49 +101,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तेरे ही खातिर आया जगत में,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तुझको बचाने को,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे लिए ही यीशु ने खोला,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मुक्ति के द्वार को।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "सबके लिए है सुसंदेशा,",
-          "r": "",
+          "r": "sabake lie hai susandeshaa,",
           "e": ""
         },
         {
           "n": "उसके ही प्यार का,",
-          "r": "",
-          "e": ""
+          "r": "usake hee pyaar kaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सबके दिलों का प्यारा मसीह है,",
-          "r": "",
-          "e": ""
+          "r": "sabake dilon kaa pyaaraa maseeh hai,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "राजा है शांति का।",
-          "r": "",
+          "r": "raajaa hai shaanti kaa.",
           "e": ""
         }
       ]
@@ -151,7 +147,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

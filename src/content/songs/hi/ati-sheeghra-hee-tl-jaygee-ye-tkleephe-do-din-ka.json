@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अति शीघ्रा ही टल जायगी…ये तकलीफे दो दिन का",
-    "roman": "",
+    "roman": "ati sheeghraa hee tal jaayageeye takaleephe do din kaa",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "अति शीघ्रा ही टल जायगी…ये तकलीफे दो दिन का",
-          "r": "",
-          "e": ""
+          "n": "अति शीघ्रा ही टल जायगीये तकलीफे दो दिन का",
+          "r": "ati sheeghraa hee tal jaayageeye takaleephe do din kaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "ना होना निराश तू … ना होना निराश",
-          "r": "",
-          "e": ""
+          "n": "ना होना निराश तू ना होना निराश",
+          "r": "naa honaa niraash too naa honaa niraash",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,12 +37,18 @@
       "lines": [
         {
           "n": "भीतरी मनुष्य के दिन ब दिन",
-          "r": "",
+          "r": "bheetaree manushy ke din b din",
           "e": ""
         },
         {
-          "n": "नया बनने की रूत है अभी… ना होना निराश",
-          "r": "",
+          "n": "नया बनने की रूत है अभी",
+          "r": "nayaa banane kee root hai abhee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ना होना निराश",
+          "r": "naa honaa niraash",
           "e": ""
         }
       ]
@@ -51,12 +59,18 @@
       "lines": [
         {
           "n": "अपरम्पार महिमा",
-          "r": "",
+          "r": "aparampaar mahimaa",
           "e": ""
         },
         {
-          "n": "इसी में हमको मिलेगी … ना होना निराश",
-          "r": "",
+          "n": "इसी में हमको मिलेगी",
+          "r": "isee men hamako milegee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ना होना निराश",
+          "r": "naa honaa niraash",
           "e": ""
         }
       ]
@@ -67,17 +81,18 @@
       "lines": [
         {
           "n": "देखी दुनिया से मोह नही",
-          "r": "",
+          "r": "dekhee duniyaa se moh nahee",
           "e": ""
         },
         {
           "n": "अनदखी स्वर्ग पे आँख लगी",
-          "r": "",
-          "e": ""
+          "r": "anadakhee svarg pe aankh lagee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "न होंगे निराश… हम न होंगे निराश",
-          "r": "",
+          "n": "न होंगे निराश हम न होंगे निराश",
+          "r": "n honge niraash ham n honge niraash",
           "e": ""
         }
       ]
@@ -88,12 +103,18 @@
       "lines": [
         {
           "n": "यीशु की खातिर मरना पड,े",
-          "r": "",
+          "r": "yeeshu kee khaatir maranaa pad,",
           "e": ""
         },
         {
-          "n": "तो ये हमारा सौभाग्य है… ना होंगे निराश",
-          "r": "",
+          "n": "तो ये हमारा सौभाग्य है",
+          "r": "to ye hamaaraa saubhaagy hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ना होंगे निराश",
+          "r": "naa honge niraash",
           "e": ""
         }
       ]
@@ -104,12 +125,18 @@
       "lines": [
         {
           "n": "महाराजा यीशु आयेंगे",
-          "r": "",
+          "r": "mahaaraajaa yeeshu aayenge",
           "e": ""
         },
         {
-          "n": "तब हम खुशियाँ मनायेंगे… ना होंगे निराश",
-          "r": "",
+          "n": "तब हम खुशियाँ मनायेंगे",
+          "r": "tab ham khushiyaan manaayenge",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ना होंगे निराश",
+          "r": "naa honge niraash",
           "e": ""
         }
       ]
@@ -142,7 +169,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

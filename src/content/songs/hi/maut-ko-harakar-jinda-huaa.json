@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मौत को हरा कर जिंदा हुआ, जिंदा हुआ है मसीह",
-    "roman": "",
+    "roman": "maut ko haraa kar jindaa huaa, jindaa huaa hai maseeh",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,18 @@
       "lines": [
         {
           "n": "मौत को हरा कर जिंदा हुआ, जिंदा हुआ है मसीह",
-          "r": "",
+          "r": "maut ko haraa kar jindaa huaa, jindaa huaa hai maseeh",
           "e": ""
         },
         {
           "n": "महिमा से भरी नयी देह पाकर, जिंदा हुआ है मसीह",
-          "r": "",
-          "e": ""
+          "r": "mahimaa se bharee nayee deh paakar, jindaa huaa hai maseeh",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वो जिंदा हुआ, जैसे उसने कहा था",
-          "r": "",
+          "r": "vo jindaa huaa, jaise usane kahaa thaa",
           "e": "",
           "x": 2
         }
@@ -41,23 +42,24 @@
       "lines": [
         {
           "n": "ऐ मौत तेरा ज़ोर अब कहाँ, अब तू बोल तेरा डंक है कहाँ",
-          "r": "",
+          "r": "ai maut teraa zor ab kahaan, ab too bol teraa dank hai kahaan",
           "e": ""
         },
         {
           "n": "तुझे यीशु ने पराजित किया, तेरा कोई न काम अब यहाँ",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "वो जिंदा हुआ, जैसे उसने कहा था",
-          "r": "",
+          "r": "tujhe yeeshu ne paraajit kiyaa, teraa koee n kaam ab yahaan",
           "e": "",
           "x": 2
         },
         {
-          "n": "मौत को हरा कर......",
-          "r": "",
+          "n": "वो जिंदा हुआ, जैसे उसने कहा था",
+          "r": "vo jindaa huaa, jaise usane kahaa thaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मौत को हरा कर.....",
+          "r": "maut ko haraa kar.....",
           "e": ""
         }
       ]
@@ -68,23 +70,24 @@
       "lines": [
         {
           "n": "जो यीशु पर ईमान लाएगा, वो कभी भी मरेगा नहीं",
-          "r": "",
+          "r": "jo yeeshu par eemaan laaegaa, vo kabhee bhee maregaa naheen",
           "e": ""
         },
         {
           "n": "उसके पाप सारे होंगे क्षमा, उसमें श्राप का कोई ज़ोर ही नहीं",
-          "r": "",
-          "e": ""
+          "r": "usake paap saare honge kshamaa, usamen shraap kaa koee zor hee naheen",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वो भी जिंदा रहेगा, प्रभु यीशु की तरह",
-          "r": "",
+          "r": "vo bhee jindaa rahegaa, prabhu yeeshu kee tarah",
           "e": "",
           "x": 2
         },
         {
           "n": "मौत को हराकर......",
-          "r": "",
+          "r": "maut ko haraakar......",
           "e": ""
         }
       ]
@@ -95,25 +98,25 @@
       "lines": [
         {
           "n": "जिंदा हुआ है मेरा खुदा है",
-          "r": "",
+          "r": "jindaa huaa hai meraa khudaa hai",
           "e": "",
           "x": 4
         },
         {
           "n": "आओ उसके दर्शन कर लो, यीशु की जय जयकार कर लो",
-          "r": "",
+          "r": "aao usake darshan kar lo, yeeshu kee jay jayakaar kar lo",
           "e": "",
           "x": 2
         },
         {
           "n": "वो जिंदा हुआ, जैसे उसने कहा था",
-          "r": "",
+          "r": "vo jindaa huaa, jaise usane kahaa thaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मौत को हराकर.......",
-          "r": "",
+          "r": "maut ko haraakar.......",
           "e": ""
         }
       ]
@@ -141,7 +144,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

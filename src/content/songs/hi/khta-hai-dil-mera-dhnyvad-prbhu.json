@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "कहता है दिल मेरा धन्यवाद प्रभु",
-    "roman": "",
+    "roman": "kahataa hai dil meraa dhanyavaad prabhu",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "कहता है दिल मेरा धन्यवाद प्रभु",
-          "r": "",
+          "r": "kahataa hai dil meraa dhanyavaad prabhu",
           "e": ""
         },
         {
           "n": "किये तूने कार्य महान मेरे प्रभु",
-          "r": "",
-          "e": ""
+          "r": "kiye toone kaary mahaan mere prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,13 +35,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तूने चुना एक निर्बल को… 2",
-          "r": "",
-          "e": ""
+          "n": "तूने चुना एक निर्बल को",
+          "r": "toone chunaa ek nirbal ko",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "कैसे कहूँ धन्यवाद मेरे प्रभु… 2… कहता है",
-          "r": "",
+          "n": "कैसे कहूँ धन्यवाद मेरे प्रभु",
+          "r": "kaise kahoon dhanyavaad mere prabhu",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "कहता है...",
+          "r": "kahataa hai...",
           "e": ""
         }
       ]
@@ -50,13 +58,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तूने दिया जीवन नया… 2",
-          "r": "",
-          "e": ""
+          "n": "तूने दिया जीवन नया",
+          "r": "toone diyaa jeevan nayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "लाखो बार धन्यवाद मेरे प्रभु…2… कहता है",
-          "r": "",
+          "n": "लाखो बार धन्यवाद मेरे प्रभु",
+          "r": "laakho baar dhanyavaad mere prabhu",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "कहता है.",
+          "r": "kahataa hai.",
           "e": ""
         }
       ]
@@ -89,7 +104,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

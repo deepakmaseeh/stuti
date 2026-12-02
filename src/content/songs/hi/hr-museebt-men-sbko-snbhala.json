@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "हर मुसीबत में सबको संभाला",
-    "roman": "Rakhwala Yeshu Hai Rakhwala",
+    "roman": "har museebat men sabako sanbhaalaa",
     "en": ""
   },
   "aliases": [
@@ -25,7 +25,7 @@
       "lines": [
         {
           "n": "हर मुसीबत में सबको संभाला",
-          "r": "",
+          "r": "har museebat men sabako sanbhaalaa",
           "e": ""
         }
       ]
@@ -35,28 +35,28 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "रखवाला…... यीशु है रखवाला - 2",
-          "r": "",
+          "n": "रखवाला... यीशु है रखवाला",
+          "r": "rakhavaalaa... yeeshu hai rakhavaalaa -",
           "e": ""
         },
         {
-          "n": "रखवाला…. आ...आ...आ... - 2",
-          "r": "",
+          "n": "रखवाला. आ...आ...आ...",
+          "r": "rakhavaalaa. aa...aa...aa... -",
           "e": ""
         },
         {
-          "n": "ओ रखवाला रखवाला ….रखवाला ……",
-          "r": "",
+          "n": "ओ रखवाला रखवाला .रखवाला",
+          "r": "o rakhavaalaa rakhavaalaa .rakhavaalaa",
           "e": ""
         },
         {
           "n": "रखवाला यीशु है रखवाला।",
-          "r": "",
+          "r": "rakhavaalaa yeeshu hai rakhavaalaa.",
           "e": ""
         },
         {
-          "n": "हर मुसीबत में सबको संभाला - 2",
-          "r": "",
+          "n": "हर मुसीबत में सबको संभाला",
+          "r": "har museebat men sabako sanbhaalaa -",
           "e": ""
         }
       ]
@@ -66,18 +66,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "हर मुसीबत में वो काम आया मुझे -2",
-          "r": "",
+          "n": "हर मुसीबत में वो काम आया मुझे",
+          "r": "har museebat men vo kaam aayaa mujhe -",
           "e": ""
         },
         {
-          "n": "मरते- मरते यीशु ने बचाया मुझे - 2",
-          "r": "",
+          "n": "मरते मरते यीशु ने बचाया मुझे",
+          "r": "marate- marate yeeshu ne bachaayaa mujhe -",
           "e": ""
         },
         {
-          "n": "मरते- मरते यीशु ने बचाया मुझे",
-          "r": "",
+          "n": "मरते मरते यीशु ने बचाया मुझे",
+          "r": "marate- marate yeeshu ne bachaayaa mujhe",
           "e": ""
         }
       ]
@@ -87,18 +87,18 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "जब मसीहा का दीदार हो जायेगा – 2",
-          "r": "",
+          "n": "जब मसीहा का दीदार हो जायेगा",
+          "r": "jab maseehaa kaa deedaar ho jaayegaa",
           "e": ""
         },
         {
-          "n": "तेरा बिगड़ा हुआ काम बन जायेगा-2",
-          "r": "",
+          "n": "तेरा बिगड़ा हुआ काम बन जायेगा",
+          "r": "teraa bigaraa huaa kaam ban jaayegaa-",
           "e": ""
         },
         {
           "n": "तेरा बिगड़ा हुआ काम बन जायेगा।",
-          "r": "",
+          "r": "teraa bigaraa huaa kaam ban jaayegaa.",
           "e": ""
         }
       ]
@@ -108,18 +108,18 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "वो धरती का राजा वो सरकार है-2",
-          "r": "",
+          "n": "वो धरती का राजा वो सरकार है",
+          "r": "vo dharatee kaa raajaa vo sarakaar hai-",
           "e": ""
         },
         {
-          "n": "वह निराला मसीहा का दरबार है-2",
-          "r": "",
+          "n": "वह निराला मसीहा का दरबार है",
+          "r": "vah niraalaa maseehaa kaa darabaar hai-",
           "e": ""
         },
         {
           "n": "वह निराला मसीहा का दरबार है।",
-          "r": "",
+          "r": "vah niraalaa maseehaa kaa darabaar hai.",
           "e": ""
         }
       ]
@@ -152,7 +152,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "धन्य धन्य येशु को धन्य कहो",
-    "roman": "",
+    "roman": "dhany dhany yeshu ko dhany kaho",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "धन्य धन्य येशु को धन्य कहो",
-          "r": "",
+          "r": "dhany dhany yeshu ko dhany kaho",
           "e": ""
         },
         {
           "n": "स्तुति योग्य प्रभु को धन्य कहो",
-          "r": "",
+          "r": "stuti yogy prabhu ko dhany kaho",
           "e": ""
         }
       ]
@@ -35,22 +35,22 @@
       "lines": [
         {
           "n": "सेनाओं का यहोवा पवित्र है",
-          "r": "",
+          "r": "senaaon kaa yahovaa pavitr hai",
           "e": ""
         },
         {
           "n": "सेनाओं का यहोवा उद्धारख है",
-          "r": "",
+          "r": "senaaon kaa yahovaa uddhaarakh hai",
           "e": ""
         },
         {
           "n": "सेनाओं का यहोवा महाराजा",
-          "r": "",
+          "r": "senaaon kaa yahovaa mahaaraajaa",
           "e": ""
         },
         {
           "n": "उसी राजा के बेठे है धन्य कहो",
-          "r": "",
+          "r": "usee raajaa ke bethe hai dhany kaho",
           "e": ""
         }
       ]
@@ -60,23 +60,23 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "पापों का क्षमा किया… धन्य कहो",
-          "r": "",
+          "n": "पापों का क्षमा किया धन्य कहो",
+          "r": "paapon kaa kshamaa kiyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "श्रापों से छुडालीया… धन्य कहो",
-          "r": "",
+          "n": "श्रापों से छुडालीया धन्य कहो",
+          "r": "shraapon se chhudaaleeyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "रोगों का चंगा किया… धन्य कहो",
-          "r": "",
+          "n": "रोगों का चंगा किया धन्य कहो",
+          "r": "rogon kaa changaa kiyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "मधुर गीतों के साथ उस्से… धन्य कहो",
-          "r": "",
+          "n": "मधुर गीतों के साथ उस्से धन्य कहो",
+          "r": "madhur geeton ke saath usse dhany kaho",
           "e": ""
         }
       ]
@@ -86,23 +86,23 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "परिक्षा में संभाला… धन्य कहो…",
-          "r": "",
+          "n": "परिक्षा में संभाला धन्य कहो",
+          "r": "parikshaa men sanbhaalaa dhany kaho",
           "e": ""
         },
         {
-          "n": "परिश्रम में विश्राम दिया… धन्य कहो…",
-          "r": "",
+          "n": "परिश्रम में विश्राम दिया धन्य कहो",
+          "r": "parishram men vishraam diyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "कष्टों से छुडाया… धन्य कहो…",
-          "r": "",
+          "n": "कष्टों से छुडाया धन्य कहो",
+          "r": "kashton se chhudaayaa dhany kaho",
           "e": ""
         },
         {
-          "n": "अपनी शांति से भर दिया… धन्य कहो…",
-          "r": "",
+          "n": "अपनी शांति से भर दिया धन्य कहो",
+          "r": "apanee shaanti se bhar diyaa dhany kaho",
           "e": ""
         }
       ]
@@ -112,23 +112,23 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "सुबे शाम हमेशा… धन्य कहो…",
-          "r": "",
+          "n": "सुबे शाम हमेशा धन्य कहो",
+          "r": "sube shaam hameshaa dhany kaho",
           "e": ""
         },
         {
-          "n": "रात और दिन को… धन्य कहो…",
-          "r": "",
+          "n": "रात और दिन को धन्य कहो",
+          "r": "raat aur din ko dhany kaho",
           "e": ""
         },
         {
-          "n": "अपनी जीवन को दे दिया… धन्य कहो…",
-          "r": "",
+          "n": "अपनी जीवन को दे दिया धन्य कहो",
+          "r": "apanee jeevan ko de diyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "और सदा जीवित है… धन्य कहो…",
-          "r": "",
+          "n": "और सदा जीवित है धन्य कहो",
+          "r": "aur sadaa jeevit hai dhany kaho",
           "e": ""
         }
       ]
@@ -161,7 +161,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

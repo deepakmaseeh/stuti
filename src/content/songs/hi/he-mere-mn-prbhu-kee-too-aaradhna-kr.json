@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे मेरे मन प्रभु की तू आराधना कर",
-    "roman": "",
+    "roman": "he mere man prabhu kee too aaraadhanaa kar",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "हे मेरे मन प्रभु की तू आराधना कर",
-          "r": "",
+          "r": "he mere man prabhu kee too aaraadhanaa kar",
           "e": ""
         },
         {
-          "n": "क्योंकि वो भला है … 2",
-          "r": "",
-          "e": ""
+          "n": "क्योंकि वो भला है",
+          "r": "kyonki vo bhalaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,12 +36,28 @@
       "lines": [
         {
           "n": "उपकर किये है तुझपर",
-          "r": "",
+          "r": "upakar kiye hai tujhapar",
           "e": ""
         },
         {
           "n": "जब तुने ये नही जाना",
-          "r": "",
+          "r": "jab tune ye nahee jaanaa",
+          "e": ""
+        },
+        {
+          "n": "फिर भी गले लगाया",
+          "r": "phir bhee gale lagaayaa",
+          "e": ""
+        },
+        {
+          "n": "क्योंकि यीशु भला है",
+          "r": "kyonki yeeshu bhalaa hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हे,मेरे मन प्रभु कि तू आराधना कर",
+          "r": "he,mere man prabhu ki too aaraadhanaa kar",
           "e": ""
         }
       ]
@@ -50,49 +67,29 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "फिर भी गले लगाया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "क्योंकि यीशु भला है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हे,मेरे मन प्रभु कि तू आराधना कर",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "जब जा रहा अंधकार से",
-          "r": "",
+          "r": "jab jaa rahaa andhakaar se",
           "e": ""
         },
         {
           "n": "हात पकडकर चलाया",
-          "r": "",
+          "r": "haat pakadakar chalaayaa",
           "e": ""
         },
         {
           "n": "ले आया उजयाले में",
-          "r": "",
+          "r": "le aayaa ujayaale men",
           "e": ""
         },
         {
           "n": "क्योंकि यीशु भला है",
-          "r": "",
-          "e": ""
+          "r": "kyonki yeeshu bhalaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हे मेरे मन प्रभु कि तू आराधना कर",
-          "r": "",
+          "r": "he mere man prabhu ki too aaraadhanaa kar",
           "e": ""
         }
       ]
@@ -125,7 +122,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

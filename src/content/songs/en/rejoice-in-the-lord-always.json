@@ -21,15 +21,15 @@
           "n": "Rejoice in the lord always",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "And again I say Rejoice",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "Rejoice, Rejoice and again I say",
+          "n": "Rejoice in the Lord alwaysAnd again I say Rejoice,Rejoice in the Lord alwaysAnd again I say rejoice,Rejoice, rejoiceAnd again I say rejoice,Rejoice, rejoiceAnd again I say rejoice",
           "r": "",
           "e": ""
         }
@@ -40,10 +40,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "Rejoice",
+          "n": "Rejoice in the Lord alwaysAnd again I say rejoice,Rejoice in the Lord alwaysAnd again I say rejoice",
           "r": "",
-          "e": "",
-          "x": 2
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "Rejoice, rejoiceAnd again I say rejoice,Rejoice, rejoiceAnd again I say rejoice",
+          "r": "",
+          "e": ""
         }
       ]
     }

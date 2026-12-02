@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "स्वर्ग से उण्डेल प्रभु अग्नि सा जीवन",
-    "roman": "",
+    "roman": "svarg se undel prabhu agni saa jeevan",
     "en": ""
   },
   "aliases": [],
@@ -19,78 +19,123 @@
       "lines": [
         {
           "n": "स्वर्ग से उण्डेल प्रभु अग्नि सा जीवन,",
-          "r": "",
-          "e": ""
+          "r": "svarg se undel prabhu agni saa jeevan,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुझको तू दे प्रभु भरपूर जीवन,",
-          "r": "",
-          "e": ""
-        },
+          "r": "mujhako too de prabhu bharapoor jeevan,",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "आत्मा की आग अब लगा मेरे अन्दर",
-          "r": "",
-          "e": ""
+          "r": "aatmaa kee aag ab lagaa mere andar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मन में भर दे प्रभु परिशुद्ध जीवन।",
-          "r": "",
-          "e": ""
-        },
+          "r": "man men bhar de prabhu parishuddh jeevan.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "अग्नि जला प्रभु प्रेम की मन में।",
-          "r": "",
-          "e": ""
+          "r": "agni jalaa prabhu prem kee man men.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "प्रेम करूँ तुझे पूरे लगन से,",
-          "r": "",
-          "e": ""
-        },
+          "r": "prem karoon tujhe poore lagan se,",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "तन, मन, धन सब देता तुझे मैं",
-          "r": "",
-          "e": ""
+          "r": "tan, man, dhan sab detaa tujhe main",
+          "e": "",
+          "x": 2
         },
         {
           "n": "विनती करूँ प्रभु दे स्वर्गीय जीवन।",
-          "r": "",
-          "e": ""
-        },
+          "r": "vinatee karoon prabhu de svargeey jeevan.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "आत्मा की प्यास मेरे मन में लगा दे,",
-          "r": "",
-          "e": ""
+          "r": "aatmaa kee pyaas mere man men lagaa de,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "स्तुति गाना मुझ को सिखा दे,",
-          "r": "",
-          "e": ""
-        },
+          "r": "stuti gaanaa mujh ko sikhaa de,",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "जीवन के जल से पीऊँ मैं आ के,",
-          "r": "",
-          "e": ""
+          "r": "jeevan ke jal se peeoon main aa ke,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुझ में बहा प्रभु, नदियों सा जीवन।",
-          "r": "",
-          "e": ""
-        },
+          "r": "mujh men bahaa prabhu, nadiyon saa jeevan.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 6",
+      "lines": [
         {
           "n": "यीशु के लहू से कर तू पवित्र",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ke lahoo se kar too pavitr",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पाप और मृत्यु से कर तू स्वतन्त्र",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे लिए पूरी कर अब प्रतिज्ञा,",
-          "r": "",
-          "e": ""
+          "r": "paap aur mrityu se kar too svatantr",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -106,7 +151,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Prayer"
   ],
   "rights": {
     "status": "licensed",
@@ -117,7 +163,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अब्बा पिता है… प्रेमी परमेश्वर",
-    "roman": "",
+    "roman": "abbaa pitaa hai premee parameshvar",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "अब्बा पिता है… प्रेमी परमेश्वर",
-          "r": "",
+          "n": "अब्बा पिता है प्रेमी परमेश्वर",
+          "r": "abbaa pitaa hai premee parameshvar",
           "e": ""
         },
         {
-          "n": "दयालु तारणहार… त्रिएक परमेश्वर",
-          "r": "",
-          "e": ""
+          "n": "दयालु तारणहार त्रिएक परमेश्वर",
+          "r": "dayaalu taaranahaar triek parameshvar",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,18 +35,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "खोए हुए थे…भटके हुए थे…ढूंढते हमे आया",
-          "r": "",
-          "e": ""
+          "n": "खोए हुए थेभटके हुए थेढूंढते हमे आया",
+          "r": "khoe hue thebhatake hue thedhoondhate hame aayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "गले लगाया… चूमा है हमको … शरण में ले आया",
-          "r": "",
-          "e": ""
+          "n": "गले लगाया चूमा है हमको शरण में ले आया",
+          "r": "gale lagaayaa choomaa hai hamako sharan men le aayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है…",
-          "r": "",
+          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
       ]
@@ -55,18 +58,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "हम तो दलित थे…हम तो पतित थे…",
-          "r": "",
-          "e": ""
+          "n": "हम तो दलित थेहम तो पतित थे",
+          "r": "ham to dalit theham to patit the",
+          "e": "",
+          "x": 2
         },
         {
           "n": "ड,ाली नजर ओ नाथ",
-          "r": "",
-          "e": ""
+          "r": "d,lee najar o naath",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "ढ,ाढ,स बढ,ाया…आसु को पोंछा…थामा हमारा हाथ",
-          "r": "",
+          "n": "ढ,ाढ,स बढ,ायाआसु को पोंछाथामा हमारा हाथ",
+          "r": "dh,dh,s badh,yaaaasu ko ponchhaathaamaa hamaaraa haath",
           "e": ""
         }
       ]
@@ -76,8 +81,8 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है…",
-          "r": "",
+          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
       ]
@@ -87,23 +92,25 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "दल दल की कीच में…हम तो पड,े थे…",
-          "r": "",
-          "e": ""
+          "n": "दल, दल की कीच मेंहम तो पड,े थे",
+          "r": "dal, dal kee keech menham to pad, the",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तूने निकाला हमे",
-          "r": "",
+          "r": "toone nikaalaa hame",
           "e": ""
         },
         {
-          "n": "कलवरी खून से हमे खरीदा… अपना बनय हमे",
-          "r": "",
-          "e": ""
+          "n": "कलवरी खून से हमे खरीदा अपना बनय हमे",
+          "r": "kalavaree khoon se hame khareedaa apanaa banay hame",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है…",
-          "r": "",
+          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
       ]
@@ -113,24 +120,20 @@
       "label": "Verse 6",
       "lines": [
         {
-          "n": "हर दम हमारे साथ रहकर… हमे संभालता है",
-          "r": "",
-          "e": ""
+          "n": "हर दम हमारे साथ रहकर हमे संभालता है",
+          "r": "har dam hamaare saath rahakar hame sanbhaalataa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अटल प्रभु जो अनंत प्रेमी… महिम के योग्य है तू",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 7",
-      "lines": [
+          "n": "अटल प्रभु जो अनंत प्रेमी महिम के योग्य है तू",
+          "r": "atal prabhu jo anant premee mahim ke yogy hai too",
+          "e": "",
+          "x": 2
+        },
         {
-          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है…",
-          "r": "",
+          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
       ]
@@ -163,7 +166,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

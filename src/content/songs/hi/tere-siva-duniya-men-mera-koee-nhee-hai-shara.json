@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरे सिवा… दुनिया में मेरा… कोई नही है सहारा",
-    "roman": "",
+    "roman": "tere sivaa duniyaa men meraa koee nahee hai sahaaraa",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,18 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरे सिवा… दुनिया में मेरा… कोई नही है सहारा",
-          "r": "",
+          "n": "तेरे सिवा दुनिया में मेरा कोई नही है सहारा",
+          "r": "tere sivaa duniyaa men meraa koee nahee hai sahaaraa",
           "e": ""
         },
         {
-          "n": "कोई नही है सहारा…2",
-          "r": "",
+          "n": "कोई नही है सहारा",
+          "r": "koee nahee hai sahaaraa",
           "e": ""
         },
         {
-          "n": "कोई नही है हमारा…2",
-          "r": "",
+          "n": "कोई नही है हमारा",
+          "r": "koee nahee hai hamaaraa",
           "e": ""
         }
       ]
@@ -39,13 +39,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "सुख और दु:ख में… रहता है तू प्रभु…",
-          "r": "",
+          "n": "सुख और दुख में रहता है तू प्रभु",
+          "r": "sukh aur dukh men rahataa hai too prabhu",
           "e": ""
         },
         {
-          "n": "बे सहारों का तू ही है सहारा… तू ही है सहारा…",
-          "r": "",
+          "n": "बे सहारों का तू ही है सहारा तू ही है सहारा",
+          "r": "be sahaaron kaa too hee hai sahaaraa too hee hai sahaaraa",
           "e": ""
         }
       ]
@@ -55,13 +55,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जीवन के पथ पर… ले चल प्रभु तू",
-          "r": "",
+          "n": "जीवन के पथ पर ले चल प्रभु तू",
+          "r": "jeevan ke path par le chal prabhu too",
           "e": ""
         },
         {
-          "n": "तेरी राहों में मुझे चलना सिखादे…चलना सिखादे…",
-          "r": "",
+          "n": "तेरी राहों में मुझे चलना सिखादेचलना सिखादे",
+          "r": "teree raahon men mujhe chalanaa sikhaadechalanaa sikhaade",
           "e": ""
         }
       ]
@@ -94,7 +94,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

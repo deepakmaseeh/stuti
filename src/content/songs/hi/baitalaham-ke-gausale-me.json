@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "बैतलहम के गौशाले में, जीवन का उजियाला है",
-    "roman": "",
+    "roman": "baitalaham ke gaushaale men, jeevan kaa ujiyaalaa hai",
     "en": ""
   },
   "aliases": [],
@@ -23,13 +23,14 @@
       "lines": [
         {
           "n": "बैतलहम के गौशाले में, जीवन का उजियाला है,",
-          "r": "",
+          "r": "baitalaham ke gaushaale men, jeevan kaa ujiyaalaa hai,",
           "e": ""
         },
         {
           "n": "यहाँ स्वयं आकाश उतर कर, इस धरती पर आया है ।",
-          "r": "",
-          "e": ""
+          "r": "yahaan svayan aakaash utar kar, is dharatee par aayaa hai .",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,22 +40,22 @@
       "lines": [
         {
           "n": "नभ में होती उसकी महिमा,",
-          "r": "",
+          "r": "nabh men hotee usakee mahimaa,",
           "e": ""
         },
         {
           "n": "दूतों की वाणी में गौरव,",
-          "r": "",
+          "r": "dooton kee vaanee men gaurav,",
           "e": ""
         },
         {
           "n": "गाती हैं सागर की लहरें,",
-          "r": "",
+          "r": "gaatee hain saagar kee laharen,",
           "e": ""
         },
         {
           "n": "यीशु जग में आया है ।",
-          "r": "",
+          "r": "yeeshu jag men aayaa hai .",
           "e": ""
         }
       ]
@@ -65,22 +66,22 @@
       "lines": [
         {
           "n": "खोज रहा संसार जिस था,",
-          "r": "",
+          "r": "khoj rahaa sansaar jis thaa,",
           "e": ""
         },
         {
           "n": "युग युग का संताप लिये",
-          "r": "",
+          "r": "yug yug kaa santaap liye",
           "e": ""
         },
         {
-          "n": "नव-जीवन की आशा बन कर,",
-          "r": "",
+          "n": "नवजीवन की आशा बन कर,",
+          "r": "nav-jeevan kee aashaa ban kar,",
           "e": ""
         },
         {
           "n": "जग का तारक आया है",
-          "r": "",
+          "r": "jag kaa taarak aayaa hai",
           "e": ""
         }
       ]
@@ -91,22 +92,22 @@
       "lines": [
         {
           "n": "क्यों होते मायूस ओ साथी,",
-          "r": "",
+          "r": "kyon hote maayoos o saathee,",
           "e": ""
         },
         {
           "n": "देख जगत का अन्धियारा",
-          "r": "",
+          "r": "dekh jagat kaa andhiyaaraa",
           "e": ""
         },
         {
-          "n": "दुख -चिता सब दूर करेगा",
-          "r": "",
+          "n": "दुख चिता सब दूर करेगा",
+          "r": "dukh -chitaa sab door karegaa",
           "e": ""
         },
         {
           "n": "जो मरियम का जाया है ।",
-          "r": "",
+          "r": "jo mariyam kaa jaayaa hai .",
           "e": ""
         }
       ]
@@ -117,22 +118,22 @@
       "lines": [
         {
           "n": "गाओं मिलकर यीशु की जय,",
-          "r": "",
+          "r": "gaaon milakar yeeshu kee jay,",
           "e": ""
         },
         {
-          "n": "जय-जय यीशु मसीह की",
-          "r": "",
+          "n": "जयजय यीशु मसीह की",
+          "r": "jay-jay yeeshu maseeh kee",
           "e": ""
         },
         {
           "n": "जो पापों से मुक्ति देने,",
-          "r": "",
+          "r": "jo paapon se mukti dene,",
           "e": ""
         },
         {
           "n": "जग में जन्म ले आया है ।",
-          "r": "",
+          "r": "jag men janm le aayaa hai .",
           "e": ""
         }
       ]
@@ -161,7 +162,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

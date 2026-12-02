@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "योग्य केवल तू, योग्य केवल तू",
-    "roman": "",
+    "roman": "yogy keval too, yogy keval too",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,20 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "योग्य केवल तू… योग्य केवल तू…",
-          "r": "",
+          "n": "योग्य केवल तू योग्य केवल तू",
+          "r": "yogy keval too yogy keval too",
           "e": ""
         },
         {
           "n": "योग्य केवल तू ही प्रभु",
-          "r": "",
+          "r": "yogy keval too hee prabhu",
           "e": ""
         },
         {
           "n": "मेरा प्रभु येशु",
-          "r": "",
-          "e": ""
+          "r": "meraa prabhu yeshu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,13 +40,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "आदर ओर महिमा हो तेरी … 2",
-          "r": "",
+          "n": "आदर ओर महिमा हो तेरी",
+          "r": "aadar or mahimaa ho teree",
           "e": ""
         },
         {
-          "n": "आदर ओर महिमा हो तेरी है प्रभु… मेरा प्रभु येशु",
-          "r": "",
+          "n": "आदर ओर महिमा हो तेरी है प्रभु मेरा प्रभु येशु",
+          "r": "aadar or mahimaa ho teree hai prabhu meraa prabhu yeshu",
           "e": ""
         }
       ]
@@ -55,13 +56,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "पवित्र केवल तू… पवित्र केवल तू…",
-          "r": "",
+          "n": "पवित्र केवल तू पवित्र केवल तू",
+          "r": "pavitr keval too pavitr keval too",
           "e": ""
         },
         {
           "n": "पवित्र केवल तू ही प्रभु॥ मेरा प्रभु येशु",
-          "r": "",
+          "r": "pavitr keval too hee prabhu. meraa prabhu yeshu",
           "e": ""
         }
       ]
@@ -71,13 +72,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "स्तुति प्राशंसा हो तेरी… स्तुति प्राशंसा हो तेरी…",
-          "r": "",
+          "n": "स्तुति प्राशंसा हो तेरी स्तुति प्राशंसा हो तेरी",
+          "r": "stuti praashansaa ho teree stuti praashansaa ho teree",
           "e": ""
         },
         {
-          "n": "स्तुति प्राशंसा हो तेरी तू ही प्रभु… मेरा प्रभु येशु",
-          "r": "",
+          "n": "स्तुति प्राशंसा हो तेरी तू ही प्रभु मेरा प्रभु येशु",
+          "r": "stuti praashansaa ho teree too hee prabhu meraa prabhu yeshu",
           "e": ""
         }
       ]
@@ -87,13 +88,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "तु ही हमारा भरोसा… तु ही हमारा भरोसा…",
-          "r": "",
+          "n": "तु ही हमारा भरोसा तु ही हमारा भरोसा",
+          "r": "tu hee hamaaraa bharosaa tu hee hamaaraa bharosaa",
           "e": ""
         },
         {
-          "n": "तु ही हमारा भरोसा… मेरा प्रभु येशु",
-          "r": "",
+          "n": "तु ही हमारा भरोसा मेरा प्रभु येशु",
+          "r": "tu hee hamaaraa bharosaa meraa prabhu yeshu",
           "e": ""
         }
       ]
@@ -113,7 +114,8 @@
     "tlbc",
     "bhajan",
     "worship",
-    "ccf-5"
+    "ccf-5",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -124,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

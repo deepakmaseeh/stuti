@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आनंद ही आनंद है",
-    "roman": "",
+    "roman": "aanand hee aanand hai",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "आनंद ही आनंद है",
-          "r": "",
+          "r": "aanand hee aanand hai",
           "e": ""
         },
         {
           "n": "मेरे येशु के चरणों में",
-          "r": "",
-          "e": ""
+          "r": "mere yeshu ke charanon men",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,24 +35,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "पाप मेरा क्षमा हुआ… श्राप मेरा निकल गया",
-          "r": "",
+          "n": "पाप मेरा क्षमा हुआ श्राप मेरा निकल गया",
+          "r": "paap meraa kshamaa huaa shraap meraa nikal gayaa",
           "e": ""
         },
         {
           "n": "येशु के रक्त द्दारा",
-          "r": "",
-          "e": ""
+          "r": "yeshu ke rakt ddaaraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "नया जीवन येशु में… कॄपा जीवन येशु में",
-          "r": "",
+          "n": "नया जीवन येशु में कॄपा जीवन येशु में",
+          "r": "nayaa jeevan yeshu men kpaa jeevan yeshu men",
           "e": ""
         },
         {
           "n": "पवित्र आत्मा द्दारा",
-          "r": "",
-          "e": ""
+          "r": "pavitr aatmaa ddaaraa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,24 +63,26 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "बाजे के शब्द में… दुतों की सेना में",
-          "r": "",
+          "n": "बाजे के शब्द में दुतों की सेना में",
+          "r": "baaje ke shabd men duton kee senaa men",
           "e": ""
         },
         {
           "n": "आयेगा येशु राजा",
-          "r": "",
-          "e": ""
+          "r": "aayegaa yeshu raajaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "क्षणमात्र में हम रूपांतर होकर",
-          "r": "",
+          "r": "kshanamaatr men ham roopaantar hokar",
           "e": ""
         },
         {
           "n": "महिमा में जायेंगे",
-          "r": "",
-          "e": ""
+          "r": "mahimaa men jaayenge",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -86,24 +91,26 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "सर्वशक्तिमान येशु… विजय का दाता…",
-          "r": "",
+          "n": "सर्वशक्तिमान येशु विजय का दाता",
+          "r": "sarvashaktimaan yeshu vijay kaa daataa",
           "e": ""
         },
         {
           "n": "जय देनेवाला है",
-          "r": "",
-          "e": ""
+          "r": "jay denevaalaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "एक कंठ से हम… होसन्ना गाकर",
-          "r": "",
+          "n": "एक कंठ से हम होसन्ना गाकर",
+          "r": "ek kanth se ham hosannaa gaakar",
           "e": ""
         },
         {
           "n": "सब को बतायेंगे हम",
-          "r": "",
-          "e": ""
+          "r": "sab ko bataayenge ham",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -135,7 +142,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

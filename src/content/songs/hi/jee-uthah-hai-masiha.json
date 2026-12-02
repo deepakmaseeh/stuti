@@ -8,41 +8,52 @@
   ],
   "title": {
     "native": "जी उठा है मसीहा, जी उठा है मसीहा",
-    "roman": "",
+    "roman": "jee uthaa hai maseehaa, jee uthaa hai maseehaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जी उठा है मसीहा, जी उठा है मसीहा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "48418751524000 कोरस:- जी उठा है मसीहा, जी उठा है मसीहा",
-          "r": "",
+          "n": "जी उठा है मसीहा, जी उठा है मसीहा",
+          "r": "jee uthaa hai maseehaa, jee uthaa hai maseehaa",
           "e": ""
         },
         {
           "n": "जी उठा है मसीहा, वो मरके जी उठा है",
-          "r": "",
+          "r": "jee uthaa hai maseehaa, vo marake jee uthaa hai",
           "e": ""
         },
         {
           "n": "मौत का बन्धन तोड़कर, मेरा मसीह जी उठा है",
-          "r": "",
+          "r": "maut kaa bandhan torakar, meraa maseeh jee uthaa hai",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "हम गुनाहगारों के लिए, कुर्बान यीशु हुआ है,",
+          "r": "ham gunaahagaaron ke lie, kurbaan yeeshu huaa hai,",
+          "e": ""
+        },
+        {
+          "n": "अपनी शक्ति महिमा से, तीसरे दिन जी उठा है।",
+          "r": "apanee shakti mahimaa se, teesare din jee uthaa hai.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जी उठा है मसीहा....",
+          "r": "jee uthaa hai maseehaa....",
+          "e": ""
         }
       ]
     },
@@ -51,39 +62,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "48418753302000 हम गुनाहगारों के लिए, कुर्बान यीशु हुआ है,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अपनी शक्ति महिमा से, तीसरे दिन जी उठा है।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जी उठा है मसीहा....",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "मेरा यीशु बादलों पर, फिर से आने वाला है",
-          "r": "",
+          "r": "meraa yeeshu baadalon par, phir se aane vaalaa hai",
           "e": ""
         },
         {
           "n": "तुरही फूंकी जब जायेगी, होगें क्या तुम भी वहाँ",
-          "r": "",
-          "e": ""
+          "r": "turahee phoonkee jab jaayegee, hogen kyaa tum bhee vahaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जी उठा है मसीहा....",
-          "r": "",
+          "r": "jee uthaa hai maseehaa....",
           "e": ""
         }
       ]
@@ -111,7 +102,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "क्यों तू डरता है तेरे लिए वो लड़ता है -2",
-    "roman": "jab sath hai masiha",
+    "roman": "kyon too darataa hai tere lie vo ltaa hai -",
     "en": ""
   },
   "aliases": [
@@ -20,138 +20,166 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "क्यों तू डरता है तेरे लिए वो लड़ता है -2",
-          "r": "",
-          "e": ""
+          "n": "क्यों तू डरता है तेरे लिए वो लड़ता है",
+          "r": "kyon too darataa hai tere lie vo ltaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "न रथ न घोड़े, विजय दिलाएंगे -2",
-          "r": "",
-          "e": ""
+          "n": "न रथ न घोड़े, विजय दिलाएंगे",
+          "r": "n rath n gho, vijay dilaaenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
-          "r": "",
+          "r": "jab saath hai maseehaa, jab saath hai maseehaa",
           "e": ""
         },
         {
-          "n": "जब साथ है मसीहा, जीत हम जायेंगे -2",
-          "r": "",
-          "e": ""
+          "n": "जब साथ है मसीहा, जीत हम जायेंगे",
+          "r": "jab saath hai maseehaa, jeet ham jaayenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जीत हम जायेंगे, जीत हम जायेंगे",
-          "r": "",
+          "r": "jeet ham jaayenge, jeet ham jaayenge",
           "e": ""
         },
         {
           "n": "जीत हम जायेंगे, हम फ़तेह पाएंगे",
-          "r": "",
-          "e": ""
-        },
+          "r": "jeet ham jaayenge, ham teh paaenge",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "उसके लोगो को जो भी कोई ललकारता है,",
-          "r": "",
+          "r": "usake logo ko jo bhee koee lalakaarataa hai,",
           "e": ""
         },
         {
-          "n": "बच्चे से फिर वो ही बलवान को मरता है -2",
-          "r": "",
-          "e": ""
+          "n": "बच्चे से फिर वो ही बलवान को मरता है",
+          "r": "bachche se phir vo hee balavaan ko marataa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दाऊद जैसे गोलियाथ हराएंगे",
-          "r": "",
-          "e": ""
+          "r": "daaood jaise goliyaath haraaenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
-          "r": "",
+          "r": "jab saath hai maseehaa, jab saath hai maseehaa",
           "e": ""
         },
         {
-          "n": "जब साथ है मसीहा, जीत हम जायेंगे -2",
-          "r": "",
+          "n": "जब साथ है मसीहा, जीत हम जायेंगे",
+          "r": "jab saath hai maseehaa, jeet ham jaayenge",
           "e": ""
         },
         {
           "n": "जीत हम जायेंगे, जीत हम जायेंगे",
-          "r": "",
+          "r": "jeet ham jaayenge, jeet ham jaayenge",
           "e": ""
         },
         {
           "n": "जीत हम जायेंगे, हम फ़तेह पाएंगे",
-          "r": "",
+          "r": "jeet ham jaayenge, ham teh paaenge",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "हम लेके चलेंगे अपने साथ हथियार रूहानी,",
-          "r": "",
+          "r": "ham leke chalenge apane saath hathiyaar roohaanee,",
           "e": ""
         },
         {
-          "n": "शैतान भी हारेगा हमसे दुश्मन जो जाने -2",
-          "r": "",
-          "e": ""
+          "n": "शैतान भी हारेगा हमसे दुश्मन जो जाने",
+          "r": "shaitaan bhee haaregaa hamase dushman jo jaane",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु नाम में हम तो बढते जायेंगे",
-          "r": "",
-          "e": ""
+          "r": "yeeshu naam men ham to badhate jaayenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
-          "r": "",
+          "r": "jab saath hai maseehaa, jab saath hai maseehaa",
           "e": ""
         },
         {
-          "n": "जब साथ है मसीहा, जीत हम जायेंगे -2",
-          "r": "",
+          "n": "जब साथ है मसीहा, जीत हम जायेंगे",
+          "r": "jab saath hai maseehaa, jeet ham jaayenge",
           "e": ""
         },
         {
           "n": "जीत हम जायेंगे, जीत हम जायेंगे",
-          "r": "",
+          "r": "jeet ham jaayenge, jeet ham jaayenge",
           "e": ""
         },
         {
           "n": "जीत हम जायेंगे, हम फ़तेह पाएंगे",
-          "r": "",
+          "r": "jeet ham jaayenge, ham teh paaenge",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "पैगाम मोहब्बत का घर, घर पहुचाएंगे,",
+          "r": "paigaam mohabbat kaa ghar, ghar pahuchaaenge,",
           "e": ""
         },
         {
-          "n": "पैगाम मोहब्बत का घर घर पहुचाएंगे,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "नफरत को भी हम प्यार से जीत दिखायेंगे -2",
-          "r": "",
-          "e": ""
+          "n": "नफरत को भी हम प्यार से जीत दिखायेंगे",
+          "r": "napharat ko bhee ham pyaar se jeet dikhaayenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु आनेवाला सबको बताएँगे",
-          "r": "",
-          "e": ""
+          "r": "yeeshu aanevaalaa sabako bataaenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
-          "r": "",
+          "r": "jab saath hai maseehaa, jab saath hai maseehaa",
           "e": ""
         },
         {
-          "n": "जब साथ है मसीहा, जीत हम जायेंगे -2",
-          "r": "",
+          "n": "जब साथ है मसीहा, जीत हम जायेंगे",
+          "r": "jab saath hai maseehaa, jeet ham jaayenge",
           "e": ""
         },
         {
           "n": "जीत हम जायेंगे, जीत हम जायेंगे",
-          "r": "",
+          "r": "jeet ham jaayenge, jeet ham jaayenge",
           "e": ""
         },
         {
           "n": "जीत हम जायेंगे, हम फ़तेह पाएंगे",
-          "r": "",
+          "r": "jeet ham jaayenge, ham teh paaenge",
           "e": ""
         }
       ]
@@ -183,7 +211,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

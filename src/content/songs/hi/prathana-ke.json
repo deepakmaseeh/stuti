@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रार्थना के सुनने वाले प्रभु, प्रार्थना की चाहत",
-    "roman": "",
+    "roman": "praarthanaa ke sunane vaale prabhu, praarthanaa kee chaahat",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "प्रार्थना के सुनने वाले प्रभु, प्रार्थना की चाहत, हम में तू भर,",
-          "r": "",
+          "r": "praarthanaa ke sunane vaale prabhu, praarthanaa kee chaahat, ham men too bhar,",
           "e": ""
         },
         {
           "n": "प्रार्थना में सदा ठहरे रहें, प्रार्थना का गौरव पाते रहें।",
-          "r": "",
+          "r": "praarthanaa men sadaa thahare rahen, praarthanaa kaa gaurav paate rahen.",
           "e": ""
         }
       ]
@@ -35,18 +35,14 @@
       "lines": [
         {
           "n": "प्रार्थना ही जीवन, प्रार्थना ही जय, जीने के लिए नियम ये हैं",
-          "r": "",
+          "r": "praarthanaa hee jeevan, praarthanaa hee jay, jeene ke lie niyam ye hain",
           "e": ""
         },
         {
           "n": "प्रार्थना ही जीवन, प्रार्थना ही जय, जीने के लिए नियम ये हैं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उत्साह के साथ और एकता के साथ, प्रतिज्ञाओं को हम पायेंगे,",
-          "r": "",
-          "e": ""
+          "r": "praarthanaa hee jeevan, praarthanaa hee jay, jeene ke lie niyam ye hain",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,13 +51,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "सच्चे विचारों पर अटल रहें, प्रार्थना के लिए जीवन जिऐ।",
-          "r": "",
+          "n": "उत्साह के साथ और एकता के साथ, प्रतिज्ञाओं को हम पायेंगे,",
+          "r": "utsaah ke saath aur ekataa ke saath, pratigyaaon ko ham paayenge,",
           "e": ""
         },
         {
-          "n": "सदैव ही प्रार्थना करने हेतु, सारी रूकावटें कर दे तू दूर,",
-          "r": "",
+          "n": "सच्चे विचारों पर अटल रहें, प्रार्थना के लिए जीवन जिऐ।",
+          "r": "sachche vichaaron par atal rahen, praarthanaa ke lie jeevan jiai.",
+          "e": ""
+        },
+        {
+          "n": "सदैव ही प्रार्थना करने हेतु, सारी रूकावटें कर दे तू दूर,..",
+          "r": "sadaiv hee praarthanaa karane hetu, saaree rookaavaten kar de too door,..",
           "e": ""
         }
       ]
@@ -72,23 +73,17 @@
       "lines": [
         {
           "n": "दुर्बल शरीर पर जय पाने को, आत्मा उण्डेल कर अग्निमय कर।",
-          "r": "",
+          "r": "durbal shareer par jay paane ko, aatmaa undel kar agnimay kar.",
           "e": ""
         },
         {
           "n": "आत्मा के बोझ और आँसुओं के साथ, रात और दिन तेरे लोगों के साथ,",
-          "r": "",
+          "r": "aatmaa ke bojh aur aansuon ke saath, raat aur din tere logon ke saath,",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
+        },
         {
-          "n": "प्रार्थना की सेवा करने हेतु, अनुग्रह हम पर प्रभु कर तू।",
-          "r": "",
+          "n": "प्रार्थना की सेवा करने हेतु, अनुग्रह हम पर प्रभु कर तू।.",
+          "r": "praarthanaa kee sevaa karane hetu, anugrah ham par prabhu kar too..",
           "e": ""
         }
       ]
@@ -105,7 +100,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Prayer"
   ],
   "rights": {
     "status": "licensed",
@@ -116,7 +112,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

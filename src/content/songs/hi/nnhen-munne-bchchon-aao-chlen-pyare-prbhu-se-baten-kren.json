@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "नन्हें मुन्ने बच्चों आओ चलें, प्यारे प्रभु से बातें करें,",
-    "roman": "Nanhe munne bachche aao chale",
+    "roman": "nanhen munne bachchon aao chalen, pyaare prabhu se baaten karen,",
     "en": ""
   },
   "aliases": [
@@ -21,13 +21,14 @@
       "lines": [
         {
           "n": "नन्हें मुन्ने बच्चों आओ चलें, प्यारे प्रभु से बातें करें,",
-          "r": "",
+          "r": "nanhen munne bachchon aao chalen, pyaare prabhu se baaten karen,",
           "e": ""
         },
         {
           "n": "मिलके चले, मिलके चलें, प्यारे प्रभु से बातें करें",
-          "r": "",
-          "e": ""
+          "r": "milake chale, milake chalen, pyaare prabhu se baaten karen",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -37,17 +38,18 @@
       "lines": [
         {
           "n": "छोटा प्यारा यीशु कभी न लड़ा,",
-          "r": "",
+          "r": "chhotaa pyaaraa yeeshu kabhee n l,",
           "e": ""
         },
         {
           "n": "हम भी किसी से कभी न लड़े",
-          "r": "",
-          "e": ""
+          "r": "ham bhee kisee se kabhee n l",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मिलके चले, मिलके चलें, प्यारे प्रभु से बातें करें",
-          "r": "",
+          "r": "milake chale, milake chalen, pyaare prabhu se baaten karen",
           "e": ""
         }
       ]
@@ -58,17 +60,18 @@
       "lines": [
         {
           "n": "कितनी अच्छी चीजें, वह देता हमें,",
-          "r": "",
+          "r": "kitanee achchhee cheejen, vah detaa hamen,",
           "e": ""
         },
         {
           "n": "छोटा सा दिल भी उसी को दे दें",
-          "r": "",
-          "e": ""
+          "r": "chhotaa saa dil bhee usee ko de den",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मिलके चले, मिलके चलें, प्यारे प्रभु से बातें करें",
-          "r": "",
+          "r": "milake chale, milake chalen, pyaare prabhu se baaten karen",
           "e": ""
         }
       ]
@@ -79,17 +82,18 @@
       "lines": [
         {
           "n": "प्यार से बुलाता है, यीशु तुम्हें,",
-          "r": "",
+          "r": "pyaar se bulaataa hai, yeeshu tumhen,",
           "e": ""
         },
         {
           "n": "उछलते और कूदते और गाते चलें",
-          "r": "",
-          "e": ""
+          "r": "uchhalate aur koodate aur gaate chalen",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मिलके चले, मिलके चलें, प्यारे प्रभु से बातें करें",
-          "r": "",
+          "r": "milake chale, milake chalen, pyaare prabhu se baaten karen",
           "e": ""
         }
       ]
@@ -121,7 +125,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

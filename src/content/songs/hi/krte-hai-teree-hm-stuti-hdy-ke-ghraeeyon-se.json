@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "करते है तेरी हम स्तुति… हृदय के गहराईयों से",
-    "roman": "",
+    "roman": "karate hai teree ham stuti hriday ke gaharaaeeyon se",
     "en": ""
   },
   "aliases": [],
@@ -18,33 +18,53 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "करते है तेरी हम स्तुति… हृदय के गहराईयों से",
-          "r": "",
-          "e": ""
+          "n": "करते है तेरी हम स्तुति हृदय के गहराईयों से",
+          "r": "karate hai teree ham stuti hriday ke gaharaaeeyon se",
+          "e": "",
+          "x": 2
         },
         {
           "n": "येशु तु ही है, तु ही है, हमारा प्रभु",
-          "r": "",
+          "r": "yeshu tu hee hai, tu hee hai, hamaaraa prabhu",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "महिमा हो तेरी, महिमा हो तेरी,,",
+          "r": "mahimaa ho teree, mahimaa ho teree,,",
           "e": ""
         },
         {
           "n": "महिमा हो तेरी, महिमा हो तेरी,,",
-          "r": "",
+          "r": "mahimaa ho teree, mahimaa ho teree,,",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "आत्मा और सच्चाई से तेरी आराधना करे हम",
+          "r": "aatmaa aur sachchaaee se teree aaraadhanaa kare ham",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ऊँचा और ऊँचा सबसे ऊँचा रहे तेरा नाम",
+          "r": "oonchaa aur oonchaa sabase oonchaa rahe teraa naam",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "महिमा हो तेरी, महिमा हो तेरी,,",
+          "r": "mahimaa ho teree, mahimaa ho teree,,",
           "e": ""
         },
         {
           "n": "महिमा हो तेरी, महिमा हो तेरी,,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आत्मा और सच्चाई से… तेरी आराधना करे हम",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ऊँचा और ऊँचा… सबसे ऊँचा रहे तेरा नाम",
-          "r": "",
+          "r": "mahimaa ho teree, mahimaa ho teree,,",
           "e": ""
         }
       ]
@@ -77,7 +97,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

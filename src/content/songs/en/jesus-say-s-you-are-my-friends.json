@@ -21,6 +21,17 @@
           "n": "Jesus say’s you are my friends",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Jesus say’s you are my friends",
+          "r": "",
+          "e": ""
         },
         {
           "n": "If you do what ever I say",
@@ -28,12 +39,7 @@
           "e": ""
         },
         {
-          "n": "John 15:14 says John 15:14 says",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "you are friends of mine",
+          "n": "You are friends of mine",
           "r": "",
           "e": ""
         }
@@ -44,12 +50,7 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "He said you’r not my servant’s",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "but friends",
+          "n": "He said you’r not my servant’s but friends",
           "r": "",
           "e": ""
         },
@@ -57,20 +58,9 @@
           "n": "So thank you Jesus I say",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "He died for you and me, so thank",
-          "r": "",
-          "e": ""
         },
         {
-          "n": "you Jesus I say",
+          "n": "He died for you and me, so thank you Jesus I say",
           "r": "",
           "e": ""
         }

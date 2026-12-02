@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "खुदको मैं देता हूँ, पूरे दिल से अर्पण करता हूँ",
-    "roman": "KHUDKO MAI DETA HUN PURE DIL SE ARPAN KARTA HUN",
+    "roman": "khudako main detaa hoon, poore dil se arpan karataa hoon",
     "en": ""
   },
   "aliases": [
@@ -21,23 +21,25 @@
       "lines": [
         {
           "n": "खुदको मैं देता हूँ, पूरे दिल से अर्पण करता हूँ",
-          "r": "",
+          "r": "khudako main detaa hoon, poore dil se arpan karataa hoon",
           "e": ""
         },
         {
           "n": "कुम्हार के हाथो मे बर्तन समान, मुझको बना दे तू मेरे प्रभु।",
-          "r": "",
-          "e": ""
+          "r": "kumhaar ke haatho me bartan samaan, mujhako banaa de too mere prabhu.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मैं थक न जाऊं प्रभु, इस ज़िन्दगी में कभी",
-          "r": "",
+          "r": "main thak n jaaoon prabhu, is zindagee men kabhee",
           "e": ""
         },
         {
           "n": "जब तक ये जान है प्रभु, संग तेरे रहना है।",
-          "r": "",
-          "e": ""
+          "r": "jab tak ye jaan hai prabhu, sang tere rahanaa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -47,18 +49,18 @@
       "lines": [
         {
           "n": "अनुग्रह दे तेरी आत्मा से, ताकी बना रहू मैं सर्वदा।",
-          "r": "",
+          "r": "anugrah de teree aatmaa se, taakee banaa rahoo main sarvadaa.",
           "e": "",
           "x": 2
         },
         {
           "n": "आपनी जान दी है तुने, यीशु मैं तेरा हूँ।",
-          "r": "",
+          "r": "aapanee jaan dee hai tune, yeeshu main teraa hoon.",
           "e": ""
         },
         {
           "n": "पीछे न हट जाऊं मैं, ऐसा दे सामर्थ प्रभु।",
-          "r": "",
+          "r": "peechhe n hat jaaoon main, aisaa de saamarth prabhu.",
           "e": "",
           "x": 2
         }
@@ -70,18 +72,18 @@
       "lines": [
         {
           "n": "उद्धार की घोषणा करने, सामर्थ से मुझको तू भर दे प्रभु।",
-          "r": "",
+          "r": "uddhaar kee ghoshanaa karane, saamarth se mujhako too bhar de prabhu.",
           "e": "",
           "x": 2
         },
         {
           "n": "वचनो पर स्थिर रहूँ मैं, यीशु तेरे आने तक।",
-          "r": "",
+          "r": "vachano par sthir rahoon main, yeeshu tere aane tak.",
           "e": ""
         },
         {
           "n": "तुझसे लिपटा रहूँ मैं, यीशु तू काफ़ी मुझे।",
-          "r": "",
+          "r": "tujhase lipataa rahoon main, yeeshu too kaafee mujhe.",
           "e": "",
           "x": 2
         }
@@ -114,7 +116,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

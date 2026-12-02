@@ -20,31 +20,16 @@
         {
           "n": "God’s love is so wonderful",
           "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "So … wonderful love",
-          "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "So high, you can’t get over it",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "So deep, you can’t get under it",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "So wide, you can’t get around it",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "So … wonderful love",
+          "n": "God's love it's so wonderfulGod's love it's so wonderfulGod's love it's so wonderfulOh! Wonderful love!",
           "r": "",
           "e": ""
         }
@@ -55,32 +40,40 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "<ûeÚ ç|eT m+ÔÃ n<óTÒÔá+",
+          "n": "So high you can't get over itSo high you can't get over itSo high you can't get over itOh! Wonderful love!",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "<ûeÚ ç|eT m+ÔÃ n<óTÒÔá+ m+ÔÃ n<óTÒÔá+",
+          "n": "So deep you can't get under itSo deep you can't get under itSo deep you can't get under itOh! Wonderful love!",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
-          "n": "m+ÔÃ mÔáTï < m¿£ØýñeTT",
+          "n": "So wide you can't get around itSo wide you can't get around itSo wide you can't get around itOh! Wonderful love!",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
-          "n": "m+ÔÃ ýËÔáT < ýñ|ýñeTT",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "m+ÔÃ yî&\\TÎ #áT³T¼eTT³¼ýñeTT",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "m+ÔÃ n<óTÒÔá+",
+          "n": "God's love it's so wonderfulGod's love it's so wonderfulGod's love it's so wonderfulOh! Wonderful love!",
           "r": "",
           "e": ""
         }

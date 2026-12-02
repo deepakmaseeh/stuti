@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आशिक हूँ मैं तेरा, मैं ना घबराऊंगा (2)",
-    "roman": "Mai ashiq tera yeshu",
+    "roman": "aashik hoon main teraa, main naa ghabaraaoongaa",
     "en": ""
   },
   "aliases": [
@@ -20,50 +20,61 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आशिक हूँ मैं तेरा, मैं ना घबराऊंगा",
-          "r": "",
+          "n": "आया हूँ मैं यहाँ यीशु तेरे दरबार मेंदरबार में हो तेरी स्तुतिदरबार में हो आराधना",
+          "r": "aayaa hoon main yahaan yeeshu tere darabaar mendarabaar men ho teree stutidarabaar men ho aaraadhanaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "यीशु तू मेरा जिन्दा खुदा, तू ही तो मेरा मसीहा -2",
-          "r": "",
+          "n": "आया हूँ मैं यहाँमैं आशिक़ तेरा यीशुमैं आशिक़ तेरा",
+          "r": "aayaa hoon main yahaanmain aashiq teraa yeeshumain aashiq teraa",
           "e": ""
-        },
-        {
-          "n": "दाऊद की तरह मैं नाचूँगा... यीशु...",
-          "r": "",
-          "e": "",
-          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "आज तो मैं यीशु, कुछ ऐसा गाऊंगा",
-          "r": "",
+          "n": "आशिक़ हूँ मैं तेरा मैं न शरमाऊँगाआशिक़ हूँ मैं तेरा मैं न घबराऊँगा",
+          "r": "aashiq hoon main teraa main n sharamaaoongaaaashiq hoon main teraa main n ghabaraaoongaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु तू मेरा ज़िंदा ख़ुदातू ही तो मेरा है मसीहा",
+          "r": "yeeshu too meraa zindaa khudaatoo hee to meraa hai maseehaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अरे दाऊद की तरह मैं नाचूँगा यीशु मैं नाचूँगामैं आशिक़ तेरा यीशु मैं आशिक़ तेरा",
+          "r": "are daaood kee tarah main naachoongaa yeeshu main naachoongaamain aashiq teraa yeeshu main aashiq teraa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "आज तो मैं यीशु, कुछ ऐसा नाचुंगा",
-          "r": "",
+          "n": "आज तो मैं यीशु कुछ ऐसा गाऊँगाआज तो मैं यीशु कुछ ऐसा नाचूँगा",
+          "r": "aaj to main yeeshu kuchh aisaa gaaoongaaaaj to main yeeshu kuchh aisaa naachoongaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "शांति का राजा तू बादशाह मौत को तूने हरा दिया",
-          "r": "",
+          "n": "शांति का राजा तू बादशाहमौत को तूने हरा दिया",
+          "r": "shaanti kaa raajaa too baadashaahamaut ko toone haraa diyaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "तू-जो ज़िंदा है मैं झूमंगा...येशु...",
-          "r": "",
-          "e": "",
-          "x": 2
+          "n": "तू जो ज़िंदा है मैं झूमूँगायीशु मैं झूमूँगा",
+          "r": "too jo zindaa hai main jhoomoongaayeeshu main jhoomoongaa",
+          "e": ""
         }
       ]
     }
@@ -94,7 +105,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

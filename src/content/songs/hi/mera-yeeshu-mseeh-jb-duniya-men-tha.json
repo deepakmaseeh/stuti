@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरा यीशु मसीह जब दुनिया में था",
-    "roman": "",
+    "roman": "meraa yeeshu maseeh jab duniyaa men thaa",
     "en": ""
   },
   "aliases": [],
@@ -19,32 +19,33 @@
       "lines": [
         {
           "n": "मेरा यीशु मसीह जब दुनिया में था",
-          "r": "",
+          "r": "meraa yeeshu maseeh jab duniyaa men thaa",
           "e": ""
         },
         {
           "n": "उसने अच्छे अच्छे काम किये",
-          "r": "",
+          "r": "usane achchhe achchhe kaam kiye",
           "e": ""
         },
         {
-          "n": "कभी भीड को खिलाया… कभी मुर्दो को जिलाया",
-          "r": "",
+          "n": "कभी भीड को खिलाया कभी मुर्दो को जिलाया",
+          "r": "kabhee bheed ko khilaayaa kabhee murdo ko jilaayaa",
           "e": ""
         },
         {
           "n": "और रोगों को चंगा किया",
-          "r": "",
-          "e": ""
+          "r": "aur rogon ko changaa kiyaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "जय जयकार… जय जयकार…",
-          "r": "",
+          "n": "जय जयकार जय जयकार",
+          "r": "jay jayakaar jay jayakaar",
           "e": ""
         },
         {
           "n": "यीशु के लिये जय जयकार",
-          "r": "",
+          "r": "yeeshu ke liye jay jayakaar",
           "e": ""
         }
       ]
@@ -54,29 +55,30 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "भीड थी पांच हजार… चेले थे बिलकुल लाचार",
-          "r": "",
+          "n": "भीड थी पांच हजार चेले थे बिलकुल लाचार",
+          "r": "bheed thee paanch hajaar chele the bilakul laachaar",
           "e": ""
         },
         {
           "n": "उनको सूझा न कोई उपाय",
-          "r": "",
+          "r": "unako soojhaa n koee upaay",
           "e": ""
         },
         {
           "n": "एक लडका वहाँ आया",
-          "r": "",
+          "r": "ek ladakaa vahaan aayaa",
           "e": ""
         },
         {
           "n": "मछली पाँच रोटी लाया",
-          "r": "",
+          "r": "machhalee paanch rotee laayaa",
           "e": ""
         },
         {
           "n": "यीशु ने दिया सबको खिला",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne diyaa sabako khilaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -85,29 +87,30 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "चारा दिन का बदन… आती उसमें से दुगंध",
-          "r": "",
+          "n": "चारा दिन का बदन आती उसमें से दुगंध",
+          "r": "chaaraa din kaa badan aatee usamen se dugandh",
           "e": ""
         },
         {
           "n": "लोगों को ना था कोई विश्वास",
-          "r": "",
+          "r": "logon ko naa thaa koee vishvaas",
           "e": ""
         },
         {
           "n": "यीशु ने पुकारा",
-          "r": "",
+          "r": "yeeshu ne pukaaraa",
           "e": ""
         },
         {
           "n": "लाजार बाहर निकल आ",
-          "r": "",
+          "r": "laajaar baahar nikal aa",
           "e": ""
         },
         {
           "n": "यीशु ने दिया लाजार को जिला",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne diyaa laajaar ko jilaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -139,7 +142,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

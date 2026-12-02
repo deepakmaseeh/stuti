@@ -8,35 +8,42 @@
   ],
   "title": {
     "native": "तेरे नाम के लिए, जिए हम, तेरे नाम के लिए, मरे हम",
-    "roman": "",
+    "roman": "tere naam ke lie, jie ham, tere naam ke lie, mare ham",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "तेरे नाम के लिए, जिए हम, तेरे नाम के लिए, मरे हम",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "तेरे नाम के लिए, जिए हम, तेरे नाम के लिए, मरें हम",
-          "r": "",
+          "r": "tere naam ke lie, jie ham, tere naam ke lie, maren ham",
           "e": "",
           "x": 2
         },
         {
-          "n": "तू बढ़े मैं घटूँ, - मेरे जीवन से महिमा तुझे मिले",
-          "r": "",
+          "n": "तू बढ़े मैं घटूँ, मेरे जीवन से महिमा तुझे मिले",
+          "r": "too barhe main ghatoon, - mere jeevan se mahimaa tujhe mile",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "महिमा के बीच में, विराजमान प्रभु़, तू बढ़े और मैं घटूँ",
+          "r": "mahimaa ke beech men, viraajamaan prabhu, too barhe aur main ghatoon",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू बढ़े मैं घटूँ, मेरे जीवन से महिमा तुझे मिले",
+          "r": "too barhe main ghatoon, - mere jeevan se mahimaa tujhe mile",
           "e": "",
           "x": 2
         }
@@ -47,36 +54,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "महिमा के बीच में, विराजमान प्रभु़, तू बढ़े और मैं घटूँ",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तू बढ़े मैं घटूँ, - मेरे जीवन से महिमा तुझे मिले",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "470090524130यीशु नाम की हो बड़ाई, यीशु नाम में है सच्चाई",
-          "r": "",
+          "n": "यीशु नाम की हो बड़ाई, यीशु नाम में है सच्चाई",
+          "r": "yeeshu naam kee ho bee, yeeshu naam men hai sachchaaee",
           "e": ""
         },
         {
           "n": "यीशु नाम में है रिहाई, यीशु नाम में है भलाई",
-          "r": "",
-          "e": ""
+          "r": "yeeshu naam men hai rihaaee, yeeshu naam men hai bhalaaee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तू बढ़े मैं घटूँ, - मेरे जीवन से महिमा तुझे मिले",
-          "r": "",
+          "n": "तू बढ़े मैं घटूँ, मेरे जीवन से महिमा तुझे मिले",
+          "r": "too barhe main ghatoon, - mere jeevan se mahimaa tujhe mile",
           "e": "",
           "x": 2
         }
@@ -105,7 +95,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

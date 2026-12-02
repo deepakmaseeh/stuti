@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हालेलुयाह",
-    "roman": "",
+    "roman": "haaleluyaah",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,13 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हालेलुयाह … हालेलुयाह…",
-          "r": "",
+          "n": "हालेलुयाह हालेलुयाह",
+          "r": "haaleluyaah haaleluyaah",
           "e": ""
         },
         {
-          "n": "कॄपालु येशु तुम हो … 2",
-          "r": "",
+          "n": "कॄपालु येशु तुम हो",
+          "r": "kpaalu yeshu tum ho",
           "e": ""
         }
       ]
@@ -35,17 +35,17 @@
       "lines": [
         {
           "n": "मेरे जीवन दाता तुम ही तो हो",
-          "r": "",
+          "r": "mere jeevan daataa tum hee to ho",
           "e": ""
         },
         {
           "n": "दुख दर्द दया संकट हो कुछ",
-          "r": "",
+          "r": "dukh dard dayaa sankat ho kuchh",
           "e": ""
         },
         {
           "n": "तेरे याद में गुण गान के मिट जाते है",
-          "r": "",
+          "r": "tere yaad men gun gaan ke mit jaate hai",
           "e": ""
         }
       ]
@@ -56,22 +56,22 @@
       "lines": [
         {
           "n": "खून का रिश्ता भुल गया है भुलने वाले",
-          "r": "",
+          "r": "khoon kaa rishtaa bhul gayaa hai bhulane vaale",
           "e": ""
         },
         {
           "n": "भाई बंदू छोड दिए है",
-          "r": "",
+          "r": "bhaaee bandoo chhod die hai",
           "e": ""
         },
         {
-          "n": "इस दुनिया से मुझे वास्ता क्या … 2",
-          "r": "",
+          "n": "इस दुनिया से मुझे वास्ता क्या",
+          "r": "is duniyaa se mujhe vaastaa kyaa",
           "e": ""
         },
         {
-          "n": "मिला है प्यार तेरा जीवन भरका … 2",
-          "r": "",
+          "n": "मिला है प्यार तेरा जीवन भरका",
+          "r": "milaa hai pyaar teraa jeevan bharakaa",
           "e": ""
         }
       ]
@@ -82,12 +82,12 @@
       "lines": [
         {
           "n": "मेरे पापोंसे मुझे मुक्त किया है तुम ने प्रभु",
-          "r": "",
+          "r": "mere paaponse mujhe mukt kiyaa hai tum ne prabhu",
           "e": ""
         },
         {
           "n": "प्रेम अमॄत का प्याला दिया है",
-          "r": "",
+          "r": "prem amt kaa pyaalaa diyaa hai",
           "e": ""
         }
       ]
@@ -97,13 +97,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "सुली स्विकार किया जीवन नया दया … 2",
-          "r": "",
+          "n": "सुली स्विकार किया जीवन नया दया",
+          "r": "sulee svikaar kiyaa jeevan nayaa dayaa",
           "e": ""
         },
         {
           "n": "अपरंम्पार महिमा कैसे भुल जाऊ",
-          "r": "",
+          "r": "aparanmpaar mahimaa kaise bhul jaaoo",
           "e": ""
         }
       ]
@@ -134,7 +134,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

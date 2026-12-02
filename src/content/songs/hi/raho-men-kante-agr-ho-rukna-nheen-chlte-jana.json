@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "राहो में कांटे अगर हो, रुकना नहीं, चलते जाना",
-    "roman": "Raho mein kaante agar ho",
+    "roman": "raaho men kaante agar ho, rukanaa naheen, chalate jaanaa",
     "en": ""
   },
   "aliases": [
@@ -17,11 +17,38 @@
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 1",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "राहो में कांटे अगर हो, रुकना नहीं, चलते जाना",
-          "r": "",
+          "r": "raaho men kaante agar ho, rukanaa naheen, chalate jaanaa",
+          "e": ""
+        },
+        {
+          "n": "यीशु तेरे साथ है, ये तू विश्वास करना",
+          "r": "yeeshu tere saath hai, ye too vishvaas karanaa",
+          "e": ""
+        },
+        {
+          "n": "संसार के अंत तक, वो तेरे साथ है",
+          "r": "sansaar ke ant tak, vo tere saath hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "या आने दो तूफानआंधी आने दो,",
+          "r": "yaa aane do toophaanaaandhee aane do,",
+          "e": ""
+        },
+        {
+          "n": "या आने दो तूफानवो नईया क्या डूबेगी, जिसमें है यीशु महान?",
+          "r": "yaa aane do toophaanavo naeeyaa kyaa doobegee, jisamen hai yeeshu mahaan?",
           "e": ""
         }
       ]
@@ -31,24 +58,16 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "राहो में कांटे अगर हो, रुकना नहीं, चलते जानायीशु तेरे साथ है, ये तू विश्वास करना",
-          "r": "",
-          "e": ""
+          "n": "दुख से भरी है जिंदगी, मुसीबत भरे रास्ते हैं",
+          "r": "dukh se bharee hai jindagee, museebat bhare raaste hain",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "संसार के अंत तक, वो तेरे साथ है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आंधी आने दो, या आने दो तूफानआंधी आने दो, या आने दो तूफानवो नईया क्या डूबेगी, जिसमें है यीशु महान?",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दुख से भरी है जिंदगी, मुसीबत भरे रास्ते हैंदुख से भरी है जिंदगी, मुसीबत भरे रास्ते हैंदुःख दूर हो जाएंगे तेरे, अगर तू यीशु के साथ हैं",
-          "r": "",
-          "e": ""
+          "n": "दुःख दूर हो जाएंगे तेरे, अगर तू यीशु के साथ हैं",
+          "r": "duhkh door ho jaaenge tere, agar too yeeshu ke saath hain",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -58,17 +77,17 @@
       "lines": [
         {
           "n": "अगर मौत का डर सताए तुझे, सलीब पर तू गौर कर",
-          "r": "",
+          "r": "agar maut kaa dar sataae tujhe, saleeb par too gaur kar",
           "e": ""
         },
         {
           "n": "अगर मौत का डर सताए तुझे, सलीब पर तू गौर कर",
-          "r": "",
+          "r": "agar maut kaa dar sataae tujhe, saleeb par too gaur kar",
           "e": ""
         },
         {
           "n": "यीशु ने मौत को जीत लिया हैं, उसपर तू विश्वास कर",
-          "r": "",
+          "r": "yeeshu ne maut ko jeet liyaa hain, usapar too vishvaas kar",
           "e": ""
         }
       ]
@@ -100,7 +119,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

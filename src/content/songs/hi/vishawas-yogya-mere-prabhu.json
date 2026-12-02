@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "विश्वास योग्य मेरे प्रभु",
-    "roman": "",
+    "roman": "vishvaas yogy mere prabhu",
     "en": ""
   },
   "aliases": [],
@@ -19,72 +19,101 @@
       "lines": [
         {
           "n": "विश्वास योग्य मेरे प्रभु, मैं तेरी स्तुति करूँगा",
-          "r": "",
+          "r": "vishvaas yogy mere prabhu, main teree stuti karoongaa",
           "e": ""
         },
         {
           "n": "मैं तेरी स्तुति करूँगा, विश्वास योग्य मेरे प्रभु",
-          "r": "",
-          "e": ""
-        },
+          "r": "main teree stuti karoongaa, vishvaas yogy mere prabhu",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "करुणा से बुलाया है और मुझे संभाला है",
-          "r": "",
+          "r": "karunaa se bulaayaa hai aur mujhe sanbhaalaa hai",
           "e": ""
         },
         {
           "n": "और मुझे संभाला है",
-          "r": "",
-          "e": ""
+          "r": "aur mujhe sanbhaalaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "इसलिए मैं तुझे भजूँगा और तेरी स्तुति करूँगा।",
-          "r": "",
+          "r": "isalie main tujhe bhajoongaa aur teree stuti karoongaa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "मैं तेरे प्रेम से हे प्रभु कितनी ही बार दूर गया",
-          "r": "",
+          "r": "main tere prem se he prabhu kitanee hee baar door gayaa",
           "e": ""
         },
         {
           "n": "कितनी ही बार दूर गया",
-          "r": "",
-          "e": ""
+          "r": "kitanee hee baar door gayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पर जब मैं तेरे पास आया, तूने मुझे क्षमा कर दिया।",
-          "r": "",
+          "r": "par jab main tere paas aayaa, toone mujhe kshamaa kar diyaa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "तू मेरा सच्चा साक्षी है विश्वास योग्य तू प्रभु है",
-          "r": "",
+          "r": "too meraa sachchaa saakshee hai vishvaas yogy too prabhu hai",
           "e": ""
         },
         {
           "n": "विश्वास योग्य तू प्रभु है",
-          "r": "",
-          "e": ""
+          "r": "vishvaas yogy too prabhu hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सनातन का मेरा प्रभु मैं तेरी स्तुति करूँगा।",
-          "r": "",
+          "r": "sanaatan kaa meraa prabhu main teree stuti karoongaa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "तू मेरा शरणस्थान है, और तू ही मेरा गढ़ भी है",
-          "r": "",
+          "r": "too meraa sharanasthaan hai, aur too hee meraa g bhee hai",
           "e": ""
         },
         {
           "n": "और तू ही मेरा गढ़ भी है",
-          "r": "",
-          "e": ""
+          "r": "aur too hee meraa g bhee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे किलें के चारों ओर मेरा रक्षक तू ही है।",
-          "r": "",
+          "r": "mere kilen ke chaaron or meraa rakshak too hee hai.",
           "e": ""
         }
       ]
@@ -101,7 +130,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -112,7 +142,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

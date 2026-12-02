@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु ने कहा, जीवन की रोटी, जीवन की रोटी मैं ही हूँ",
-    "roman": "",
+    "roman": "yeeshu ne kahaa, jeevan kee rotee, jeevan kee rotee main hee hoon",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,18 @@
       "lines": [
         {
           "n": "यीशु ने कहा, जीवन की रोटी, जीवन की रोटी मैं ही हूँ।",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne kahaa, jeevan kee rotee, jeevan kee rotee main hee hoon.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जीवन की रोटी मैं ही हूँ, प्यारों जीवन की रोटी मैं ही हूँ।",
-          "r": "",
+          "r": "jeevan kee rotee main hee hoon, pyaaron jeevan kee rotee main hee hoon.",
           "e": ""
         },
         {
           "n": "यीशु ने कहा, जीवन की रोटी, जीवन की रोटी मैं ही हूँ।",
-          "r": "",
+          "r": "yeeshu ne kahaa, jeevan kee rotee, jeevan kee rotee main hee hoon.",
           "e": ""
         }
       ]
@@ -40,17 +41,18 @@
       "lines": [
         {
           "n": "यीशु ने कहा सच्चा गड़रिया सच्चा गड़रिया मैं ही हूँ।",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne kahaa sachchaa garariyaa sachchaa garariyaa main hee hoon.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सच्चा गड़रिया मैं ही हूँ प्यारों सच्चा गड़रिया मैं ही हूँ।",
-          "r": "",
+          "r": "sachchaa garariyaa main hee hoon pyaaron sachchaa garariyaa main hee hoon.",
           "e": ""
         },
         {
           "n": "यीशु ने कहा सच्चा गड़रिया, सच्चा गड़रिया मैं ही हूँ।",
-          "r": "",
+          "r": "yeeshu ne kahaa sachchaa garariyaa, sachchaa garariyaa main hee hoon.",
           "e": ""
         }
       ]
@@ -61,17 +63,18 @@
       "lines": [
         {
           "n": "यीशु ने कहा मार्ग और जीवन, मार्ग और जीवन मैं ही हूँ।",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne kahaa maarg aur jeevan, maarg aur jeevan main hee hoon.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मार्ग और जीवन मैं ही हूँ प्यारों मार्ग और जीवन मैं ही हूँ।",
-          "r": "",
+          "r": "maarg aur jeevan main hee hoon pyaaron maarg aur jeevan main hee hoon.",
           "e": ""
         },
         {
           "n": "यीशु ने कहा मार्ग और जीवन, मार्ग और जीवन मैं ही हूँ।",
-          "r": "",
+          "r": "yeeshu ne kahaa maarg aur jeevan, maarg aur jeevan main hee hoon.",
           "e": ""
         }
       ]
@@ -88,7 +91,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Commitment and Calling"
   ],
   "rights": {
     "status": "licensed",
@@ -99,7 +103,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

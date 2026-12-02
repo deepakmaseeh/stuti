@@ -8,47 +8,49 @@
   ],
   "title": {
     "native": "परमेश्वर की पवित्र वेदी में, अपने जीवन को मैं चढ़ाता हूँ",
-    "roman": "",
+    "roman": "parameshvar kee pavitr vedee men, apane jeevan ko main chtaa hoon",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "-725698-483079परमेश्वर की पवित्र वेदी में",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "00परमेश्वर की पवित्र वेदी में",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "परमेश्वर की पवित्र वेदी में, अपने जीवन को मैं चढ़ाता हूँ",
-          "r": "",
+          "r": "parameshvar kee pavitr vedee men, apane jeevan ko main chtaa hoon",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरे सारे ह्रदय से",
-          "r": "",
+          "r": "mere saare hraday se",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरे प्रभु की महिमा हो, मेरे यीशु की प्रशंसा हो, परमेश्वर की पवित्र……",
-          "r": "",
+          "n": "मेरे प्रभु की महिमा हो, मेरे यीशु की प्रशंसा हो, परमेश्वर की पवित्र",
+          "r": "mere prabhu kee mahimaa ho, mere yeeshu kee prashansaa ho, parameshvar kee pavitr",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मैं उठाता हूँ अपने दोनों हाथ, धन्यवाद की भेंट देने के लिए",
+          "r": "main uthaataa hoon apane donon haath, dhanyavaad kee bhent dene ke lie",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरे सारे ह्रदय से , तुझको ही महिमा दूँ",
+          "r": "mere saare hraday se , tujhako hee mahimaa doon",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -57,14 +59,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैं उठाता हूँ अपने दोनों हाथ, धन्यवाद की भेंट देने के लिए",
-          "r": "",
+          "n": "मेरा परमेश्वर, मेरी चट्टान, तेरा वचन मेरी ज्योति",
+          "r": "meraa parameshvar, meree chattaan, teraa vachan meree jyoti",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरे सारे ह्रदय से (2), तुझको ही महिमा दूँ",
-          "r": "",
+          "n": "अंधकार में भी ज्योति बने , तेरी सदा जय जयकार हो",
+          "r": "andhakaar men bhee jyoti bane , teree sadaa jay jayakaar ho",
           "e": "",
           "x": 2
         }
@@ -75,38 +77,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मेरा परमेश्वर, मेरी चट्टान, तेरा वचन मेरी ज्योति",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "अंधकार में भी ज्योति बने (2), तेरी सदा जय जयकार हो",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "मेरा यीशु, मेरी आशा, तुझको अर्पण मेरा जीवन",
-          "r": "",
+          "r": "meraa yeeshu, meree aashaa, tujhako arpan meraa jeevan",
           "e": "",
           "x": 2
         },
         {
           "n": "चलूँगा मैं तेरे ही साथ,",
-          "r": "",
+          "r": "chaloongaa main tere hee saath,",
           "e": "",
           "x": 2
         },
         {
           "n": "ये समर्पण है यीशु",
-          "r": "",
+          "r": "ye samarpan hai yeeshu",
           "e": "",
           "x": 2
         }
@@ -135,7 +119,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

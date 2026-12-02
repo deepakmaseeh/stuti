@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे यीशु मेरे राजा, मैं तुझको सराहूँगा",
-    "roman": "",
+    "roman": "he yeeshu mere raajaa, main tujhako saraahoongaa",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "हे यीशु मेरे राजा, मैं तुझको सराहूँगा",
-          "r": "",
+          "r": "he yeeshu mere raajaa, main tujhako saraahoongaa",
           "e": ""
         },
         {
           "n": "और तेरे नाम को सदा मैं धन्य कहता रहूँगा।",
-          "r": "",
-          "e": ""
+          "r": "aur tere naam ko sadaa main dhany kahataa rahoongaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,15 @@
       "lines": [
         {
           "n": "हर रोज तुझको धन्य कहूँगा,",
-          "r": "",
-          "e": ""
+          "r": "har roj tujhako dhany kahoongaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "स्तुति तेरी मैं करता रहूँगा।",
-          "r": "",
-          "e": ""
+          "r": "stuti teree main karataa rahoongaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +54,15 @@
       "lines": [
         {
           "n": "तेरे कामों का वर्णन करूँगा,",
-          "r": "",
-          "e": ""
+          "r": "tere kaamon kaa varnan karoongaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "भलाई तेरी मैं स्मरण करूँगा।",
-          "r": "",
-          "e": ""
+          "r": "bhalaaee teree main smaran karoongaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,23 +72,15 @@
       "lines": [
         {
           "n": "उद्धार के गीतें मैं तो गाऊँगा,",
-          "r": "",
-          "e": ""
+          "r": "uddhaar ke geeten main to gaaoongaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "स्तुति के नारे सदा मारूँगा।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "4 विजय के संगीत जग में सुनाऊँगा,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जीवन भर उसको मैं तो भजूँगा",
-          "r": "",
-          "e": ""
+          "r": "stuti ke naare sadaa maaroongaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -92,9 +89,16 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "आशा से भरपूर सदा रहूँगा,",
-          "r": "",
-          "e": ""
+          "n": "विजय के संगीत जग में सुनाऊँगा,",
+          "r": "vijay ke sangeet jag men sunaaoongaa,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जीवन भर उसको मैं तो भजूँगा",
+          "r": "jeevan bhar usako main to bhajoongaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -121,7 +125,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

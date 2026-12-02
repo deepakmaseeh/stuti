@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ये ज़िन्दगी तेरी महिमा, गाती रहे अब सदा",
-    "roman": "",
+    "roman": "ye ndagee teree mahimaa, gaatee rahe ab sadaa",
     "en": ""
   },
   "aliases": [],
@@ -19,47 +19,63 @@
       "lines": [
         {
           "n": "ये ज़िन्दगी तेरी महिमा, गाती रहे अब सदा",
-          "r": "",
-          "e": ""
+          "r": "ye ndagee teree mahimaa, gaatee rahe ab sadaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब तक जीयूँ तेरी महिमा, करता रहूँ ऐ खुदा",
-          "r": "",
+          "r": "jab tak jeeyoon teree mahimaa, karataa rahoon ai khudaa",
           "e": ""
         },
         {
-          "n": "ये ज़िन्दगी तेरी महिमा…..",
-          "r": "",
-          "e": ""
-        },
+          "n": "ये ज़िन्दगी तेरी महिमा",
+          "r": "ye ndagee teree mahimaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "जब से है छुआ तू ने मुझे, नई सांस जैसे फिर से आ गई",
-          "r": "",
+          "r": "jab se hai chhuaa too ne mujhe, naee saans jaise phir se aa gaee",
           "e": ""
         },
         {
           "n": "जब से थामा हाथ तेरा, बन्धी राहे जैसे फिर से खुल गई",
-          "r": "",
-          "e": ""
+          "r": "jab se thaamaa haath teraa, bandhee raahe jaise phir se khul gaee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू ही प्रभु मेरे यीशु, तेरे सिवा ना होगा कोई",
-          "r": "",
+          "r": "too hee prabhu mere yeeshu, tere sivaa naa hogaa koee",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "जब भी पुकारा मैंने तुझे, मेरी हर दुआ को तूने है सुना",
-          "r": "",
+          "r": "jab bhee pukaaraa mainne tujhe, meree har duaa ko toone hai sunaa",
           "e": ""
         },
         {
           "n": "हर एक कदम पर साथ रहा, पास तुझको महसूस किया",
-          "r": "",
-          "e": ""
+          "r": "har ek kadam par saath rahaa, paas tujhako mahasoos kiyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अब हो सन्ना तेरी खुदा, ये ज़िन्दगी को तुझको दिया",
-          "r": "",
+          "r": "ab ho sannaa teree khudaa, ye ndagee ko tujhako diyaa",
           "e": ""
         }
       ]
@@ -87,7 +103,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

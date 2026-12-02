@@ -8,44 +8,45 @@
   ],
   "title": {
     "native": "तुझसा इस जहां में और कोई है नहीं, तुझ बिन आसरा मेरा है ना कहीं।",
-    "roman": "",
+    "roman": "tujhasaa is jahaan men aur koee hai naheen, tujh bin aasaraa meraa hai naa kaheen.",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "-100157-200834आराधना तेरी आराधना",
-          "r": "",
+          "n": "तुझसा इस जहां में और कोई है नहीं, तुझ बिन आसरा मेरा है ना कहीं।",
+          "r": "tujhasaa is jahaan men aur koee hai naheen, tujh bin aasaraa meraa hai naa kaheen.",
           "e": ""
         },
         {
-          "n": "0आराधना तेरी आराधना",
-          "r": "",
+          "n": "रहूँ तेरी बाहों में प्रियतम मेरे, तू ही मेरा सर्वस्व यीशु मेरे।",
+          "r": "rahoon teree baahon men priyatam mere, too hee meraa sarvasv yeeshu mere.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "आराधना तेरी आराधना, यीशु मेरे, तेरी आराधना",
+          "r": "aaraadhanaa teree aaraadhanaa, yeeshu mere, teree aaraadhanaa",
           "e": ""
         }
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "57841005859300 तुझसा इस जहां में और कोई है नहीं, तुझ बिन आसरा मेरा है ना कहीं।",
-          "r": "",
+          "n": "अर्पण करता हूँ खुद को हाथों में तेरे, धो दे मुझको तू प्रभु वचनों से तेरे",
+          "r": "arpan karataa hoon khud ko haathon men tere, dho de mujhako too prabhu vachanon se tere",
           "e": ""
         },
         {
-          "n": "रहूँ तेरी बाहों में प्रियतम मेरे, तू ही मेरा सर्वस्व यीशु मेरे।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आराधना तेरी आराधना, यीशु मेरे, तेरी आराधना",
-          "r": "",
+          "n": "तेरी इच्छा पर ही तू मुझको चला, भर दे पवित्र आत्मा से मुझको ख़ुदा",
+          "r": "teree ichchhaa par hee too mujhako chalaa, bhar de pavitr aatmaa se mujhako khudaa",
           "e": "",
           "x": 2
         }
@@ -56,51 +57,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "57838116228700अर्पण करता हूँ खुद को हाथों में तेरे, धो दे मुझको तू प्रभु वचनों से तेरे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरी इच्छा पर ही तू मुझको चला, भर दे पवित्र आत्मा से मुझको ख़ुदा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "आराधना तेरी आराधना…………………….",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "57839262921000चलता मैं रहूँ तेरी राहों पर सदा, बनके रहबर मेरा तू चलना संग ख़ुदा",
-          "r": "",
+          "n": "चलता मैं रहूँ तेरी राहों पर सदा, बनके रहबर मेरा तू चलना संग ख़ुदा",
+          "r": "chalataa main rahoon teree raahon par sadaa, banake rahabar meraa too chalanaa sang khudaa",
           "e": ""
         },
         {
           "n": "तुझ पर ही बना रहे मेरा भरोसा, तू मेरी चट्टान, रहूँ तुझ में स्थिर सदा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+          "r": "tujh par hee banaa rahe meraa bharosaa, too meree chattaan, rahoon tujh men sthir sadaa",
+          "e": "",
+          "x": 2
+        },
         {
-          "n": "आराधना तेरी आराधना……………………..",
-          "r": "",
+          "n": "आराधना तेरी आराधना..",
+          "r": "aaraadhanaa teree aaraadhanaa..",
           "e": ""
         }
       ]
@@ -128,7 +97,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,76 +8,68 @@
   ],
   "title": {
     "native": "तुमसा कोई नहीं, तुमसा कहीं नहीं",
-    "roman": "",
+    "roman": "tumasaa koee naheen, tumasaa kaheen naheen",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "अब है पूरा यकीन, तुमसा कोई नहीं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु मसीह हो महिमा तेरी, गाएं आसमां गाएं यह ज़मीं",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "तुमसा कोई नहीं, तुमसा कहीं नहीं",
-          "r": "",
+          "r": "tumasaa koee naheen, tumasaa kaheen naheen",
+          "e": ""
+        },
+        {
+          "n": "अब है पूरा यकीन, तुमसा कोई नहीं",
+          "r": "ab hai pooraa yakeen, tumasaa koee naheen",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु मसीह हो महिमा तेरी, गाएं आसमां गाएं यह ज़मीं",
+          "r": "yeeshu maseeh ho mahimaa teree, gaaen aasamaan gaaen yah meen",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तुमसा कोई नहीं",
+          "r": "tumasaa koee naheen",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "अब है पूरा यकीन, तुमसा कोई नहीं",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "अंधेरों में तू रोशनी है, तू ही मंजिल तू रास्ता भी है",
-          "r": "",
-          "e": ""
+          "r": "andheron men too roshanee hai, too hee manjil too raastaa bhee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू है जहाँ न कुछ कमी है, तेरा ही नाम ज़िन्दगी है",
-          "r": "",
+          "r": "too hai jahaan n kuchh kamee hai, teraa hee naam ndagee hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हाले लू याह, हाले लू याह",
+          "r": "haale loo yaah, haale loo yaah",
           "e": ""
         },
         {
           "n": "हाले लू याह, हाले लू याह",
-          "r": "",
+          "r": "haale loo yaah, haale loo yaah",
           "e": ""
         },
         {
-          "n": "हाले लू याह, हाले लू याह",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "अब है पूरा यकीन, तुमसा कोई नहीं",
-          "r": "",
+          "n": "तुमसा कोई नहीं.",
+          "r": "tumasaa koee naheen.",
           "e": ""
         }
       ]
@@ -105,7 +97,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

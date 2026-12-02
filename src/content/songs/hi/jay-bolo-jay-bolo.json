@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जय बोलो जय बोलो",
-    "roman": "",
+    "roman": "jay bolo jay bolo",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "जय बोलो जय बोलो, यीशु मसीहा की जय बोलो",
-          "r": "",
+          "r": "jay bolo jay bolo, yeeshu maseehaa kee jay bolo",
           "e": "",
           "x": 2
         }
@@ -30,74 +30,104 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "38195701467730अंधों को आंख दिया यीशु ने",
-          "r": "",
+          "n": "अंधों को आंख दिया यीशु ने",
+          "r": "andhon ko aankh diyaa yeeshu ne",
           "e": "",
           "x": 2
         },
         {
           "n": "लगड़ों को चला दिया यीशु ने",
-          "r": "",
+          "r": "lagaron ko chalaa diyaa yeeshu ne",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
-          "n": "37633791409550गूंगों को बोली दिया यीशु ने",
-          "r": "",
+          "n": "गूंगों को बोली दिया यीशु ने",
+          "r": "goongon ko bolee diyaa yeeshu ne",
           "e": "",
           "x": 2
         },
         {
           "n": "बहरों को सुना दिया यीशु ने",
-          "r": "",
+          "r": "baharon ko sunaa diyaa yeeshu ne",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "37411841637120कोढियों को चंगा किया यीशु ने",
-          "r": "",
+          "n": "कोढियों को चंगा किया यीशु ने",
+          "r": "kodhiyon ko changaa kiyaa yeeshu ne",
           "e": "",
           "x": 2
         },
         {
           "n": "मूर्दों को जिला दिया यीशु ने",
-          "r": "",
+          "r": "moordon ko jilaa diyaa yeeshu ne",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
-          "n": "37639261340440पापियों से प्रेम किया यीशु ने",
-          "r": "",
+          "n": "पापियों से प्रेम किया यीशु ने",
+          "r": "paapiyon se prem kiyaa yeeshu ne",
           "e": "",
           "x": 2
         },
         {
           "n": "पाप को मिटा दिया यीशु ने",
-          "r": "",
+          "r": "paap ko mitaa diyaa yeeshu ne",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
-          "n": "37639261340440रोगियों को चंगा किया यीशु ने",
-          "r": "",
+          "n": "रोगियों को चंगा किया यीशु ने",
+          "r": "rogiyon ko changaa kiyaa yeeshu ne",
           "e": "",
           "x": 2
         },
         {
           "n": "शैतान को हरा दिया यीशु ने",
-          "r": "",
+          "r": "shaitaan ko haraa diyaa yeeshu ne",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 6",
+      "lines": [
         {
-          "n": "37639261340440पापों से छुड़ा लिया यीशु ने",
-          "r": "",
+          "n": "पापों से छुड़ा लिया यीशु ने",
+          "r": "paapon se chhuraa liyaa yeeshu ne",
           "e": "",
           "x": 2
         },
         {
           "n": "हम सबको बचा लिया यीशु ने",
-          "r": "",
+          "r": "ham sabako bachaa liyaa yeeshu ne",
           "e": "",
           "x": 2
         }
@@ -126,7 +156,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

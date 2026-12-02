@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "गिन-गिन के स्तुति करुँ, बेशुमार तेरे दानों के लिए",
-    "roman": "",
+    "roman": "gin-gin ke stuti karun, beshumaar tere daanon ke lie",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,15 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "गिन-गिन के स्तुति करुँ, बेशुमार तेरे दानों के लिए",
-          "r": "",
+          "n": "गिनगिन के स्तुति करुँ, बेशुमार तेरे दानों के लिए",
+          "r": "gin-gin ke stuti karun, beshumaar tere daanon ke lie",
           "e": ""
         },
         {
           "n": "अब तक तूने सँभाला मुझे, अपनी बाँहो में लिए हुए",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे शत्रु का निशाना, तुझ पर होगा न सफल",
-          "r": "",
-          "e": ""
+          "r": "ab tak toone sanbhaalaa mujhe, apanee baanho men lie hue",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,14 +35,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आँखो की पुतली जैसे वो रखेगा तुझे हर पल",
-          "r": "",
-          "e": ""
+          "n": "तेरे शत्रु का निशाना, तुझ पर होगा न सफल",
+          "r": "tere shatru kaa nishaanaa, tujh par hogaa n saphal",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आँधिया बन के आये ज़िन्दगी के फिकर",
-          "r": "",
-          "e": ""
+          "n": "आँखो की पुतली जैसे वो रखेगा तुझे हर पल",
+          "r": "aankho kee putalee jaise vo rakhegaa tujhe har pal",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,9 +53,16 @@
       "label": "Verse 2",
       "lines": [
         {
+          "n": "आँधिया बन के आये ज़िन्दगी के फिकर",
+          "r": "aandhiyaa ban ke aaye zindagee ke phikar",
+          "e": "",
+          "x": 2
+        },
+        {
           "n": "कौन हैं तेरा खेवनहारा है भरोसा तेरा किधर",
-          "r": "",
-          "e": ""
+          "r": "kaun hain teraa khevanahaaraa hai bharosaa teraa kidhar",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +72,15 @@
       "lines": [
         {
           "n": "आये तुझे जो मिटाने वे शस्त्र होंगे बेअसर",
-          "r": "",
-          "e": ""
+          "r": "aaye tujhe jo mitaane ve shastr honge beasar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरा रचने वाला तुझ पर रखता है अपनी नज़र",
-          "r": "",
-          "e": ""
+          "r": "teraa rachane vaalaa tujh par rakhataa hai apanee nazar",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -103,7 +110,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

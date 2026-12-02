@@ -21,9 +21,15 @@
           "n": "The savior loves me, he died to save",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "me",
+          "n": "The savior loves me, he died to save me",
           "r": "",
           "e": ""
         },
@@ -33,28 +39,12 @@
           "e": ""
         },
         {
-          "n": "One day he’ll come to take me",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "home",
+          "n": "One day he’ll come to take me home",
           "r": "",
           "e": ""
         },
         {
           "n": "To live with him for evermore",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
-          "n": "(repeat last 2 lines)",
           "r": "",
           "e": ""
         }

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "दुनिया बनानेवाले तेरी जय हो…3",
-    "roman": "",
+    "roman": "duniyaa banaanevaale teree jay ho",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "दुनिया बनानेवाले तेरी जय हो…3",
-          "r": "",
-          "e": ""
+          "n": "दुनिया बनानेवाले तेरी जय हो",
+          "r": "duniyaa banaanevaale teree jay ho",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "जय हो सदा के लिए…4",
-          "r": "",
-          "e": ""
+          "n": "जय हो सदा के लिए",
+          "r": "jay ho sadaa ke lie",
+          "e": "",
+          "x": 4
         }
       ]
     },
@@ -35,22 +37,23 @@
       "lines": [
         {
           "n": "तुम्हारे कहने से दुनिया बनि",
-          "r": "",
+          "r": "tumhaare kahane se duniyaa bani",
           "e": ""
         },
         {
           "n": "तुम्हारे कहने से आंधी थमी",
-          "r": "",
-          "e": ""
+          "r": "tumhaare kahane se aandhee thamee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तुम्हारे जैसा चित्रकार कोई नही",
-          "r": "",
+          "r": "tumhaare jaisaa chitrakaar koee nahee",
           "e": ""
         },
         {
           "n": "ओ मेरे प्यारे पिता",
-          "r": "",
+          "r": "o mere pyaare pitaa",
           "e": ""
         }
       ]
@@ -60,18 +63,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "दुनिया सजानेवाले तेरी जय हौ…2",
-          "r": "",
+          "n": "दुनिया सजानेवाले तेरी जय हौ",
+          "r": "duniyaa sajaanevaale teree jay hau",
           "e": ""
         },
         {
           "n": "दुनिया रचानेवाले तेरी जय हौ",
-          "r": "",
+          "r": "duniyaa rachaanevaale teree jay hau",
           "e": ""
         },
         {
-          "n": "जय हो सदा के लिए…4",
-          "r": "",
+          "n": "जय हो सदा के लिए",
+          "r": "jay ho sadaa ke lie",
           "e": ""
         }
       ]
@@ -82,22 +85,23 @@
       "lines": [
         {
           "n": "येशु को तू ने कुर्बान कीया",
-          "r": "",
+          "r": "yeshu ko too ne kurbaan keeyaa",
           "e": ""
         },
         {
           "n": "पाँपो को मेरे स्वीकार कीया",
-          "r": "",
-          "e": ""
+          "r": "paanpo ko mere sveekaar keeyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तुम्हारे जैसा कोई और नही",
-          "r": "",
+          "r": "tumhaare jaisaa koee aur nahee",
           "e": ""
         },
         {
           "n": "ओ मेरे प्यारे पिता",
-          "r": "",
+          "r": "o mere pyaare pitaa",
           "e": ""
         }
       ]
@@ -107,18 +111,18 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "दुनिया बचानेवाले तेरी जय हौ…2",
-          "r": "",
+          "n": "दुनिया बचानेवाले तेरी जय हौ",
+          "r": "duniyaa bachaanevaale teree jay hau",
           "e": ""
         },
         {
           "n": "दुनिया रचानेवाले तेरी जय हौ",
-          "r": "",
+          "r": "duniyaa rachaanevaale teree jay hau",
           "e": ""
         },
         {
-          "n": "जय हो सदा के लिए…4",
-          "r": "",
+          "n": "जय हो सदा के लिए",
+          "r": "jay ho sadaa ke lie",
           "e": ""
         }
       ]
@@ -151,7 +155,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

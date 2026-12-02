@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ऐ मसीह तेरे बिना जिंदगी में",
-    "roman": "",
+    "roman": "ai maseeh tere binaa jindagee men",
     "en": ""
   },
   "aliases": [],
@@ -19,27 +19,29 @@
       "lines": [
         {
           "n": "ऐ मसीह तेरे बिना जिंदगी में",
-          "r": "",
+          "r": "ai maseeh tere binaa jindagee men",
           "e": ""
         },
         {
           "n": "है ना कोई खुशी",
-          "r": "",
-          "e": ""
+          "r": "hai naa koee khushee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू आ॥ मेरे दिल में समा जा॥",
-          "r": "",
+          "r": "too aa. mere dil men samaa jaa.",
           "e": ""
         },
         {
           "n": "तेरे बिना जिंदगी है सुनी",
-          "r": "",
-          "e": ""
+          "r": "tere binaa jindagee hai sunee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "ऐ मसीह…",
-          "r": "",
+          "n": "ऐ मसीह",
+          "r": "ai maseeh",
           "e": ""
         }
       ]
@@ -49,13 +51,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "गम के बदलों का… छाया अंधेरा था…",
-          "r": "",
-          "e": ""
+          "n": "गम के बदलों का छाया अंधेरा था",
+          "r": "gam ke badalon kaa chhaayaa andheraa thaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तूने आकर मुझे… जीवन दिया … तू आ॥मेरे",
-          "r": "",
+          "n": "तूने आकर मुझे जीवन दिया तू आ॥मेरे",
+          "r": "toone aakar mujhe jeevan diyaa too aa.mere",
           "e": ""
         }
       ]
@@ -66,12 +69,13 @@
       "lines": [
         {
           "n": "ऐ मसीह तूने क्रूस पर जान अपनी दी",
-          "r": "",
-          "e": ""
+          "r": "ai maseeh toone kroos par jaan apanee dee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "ताकि जिससें मिले मुझको नई जिदगी…तू आ॥मेरे",
-          "r": "",
+          "n": "ताकि जिससें मिले मुझको नई जिदगीतू आ॥मेरे",
+          "r": "taaki jisasen mile mujhako naee jidageetoo aa.mere",
           "e": ""
         }
       ]
@@ -104,7 +108,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

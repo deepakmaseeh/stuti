@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरी स्तुति हम करें आराधना करें",
-    "roman": "",
+    "roman": "teree stuti ham karen aaraadhanaa karen",
     "en": ""
   },
   "aliases": [],
@@ -19,67 +19,83 @@
       "lines": [
         {
           "n": "तेरी स्तुति हम करें आराधना करें",
-          "r": "",
+          "r": "teree stuti ham karen aaraadhanaa karen",
           "e": ""
         },
         {
-          "n": "सच्चाई से... सच्चाई से...",
-          "r": "",
-          "e": ""
+          "n": "सच्चाई से... सच्चाई से",
+          "r": "sachchaaee se... sachchaaee se",
+          "e": "",
+          "x": 2
         },
         {
           "n": "इस जहांन में तेरा राज्य हो",
-          "r": "",
+          "r": "is jahaann men teraa raajy ho",
           "e": ""
         },
         {
-          "n": "ऐ प्रभु... तू ही तू...",
-          "r": "",
-          "e": ""
-        },
+          "n": "ऐ प्रभु... तू ही तू",
+          "r": "ai prabhu... too hee too",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "चाहे जहाँ... हम रहें… वहाँ तेरी स्तुति हो",
-          "r": "",
-          "e": ""
+          "n": "चाहे जहाँ... हम रहें वहाँ तेरी स्तुति हो",
+          "r": "chaahe jahaan... ham rahen vahaan teree stuti ho",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पापियों को बचाता तू",
-          "r": "",
+          "r": "paapiyon ko bachaataa too",
           "e": ""
         },
         {
-          "n": "ऐ यीशु… तू ही तू...",
-          "r": "",
+          "n": "ऐ यीशु तू ही तू...",
+          "r": "ai yeeshu too hee too...",
           "e": ""
         },
         {
-          "n": "तेरी स्तुति...",
-          "r": "",
+          "n": "तेरी स्तुति",
+          "r": "teree stuti",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "खुशी और गम में, साथ है तेरा",
-          "r": "",
+          "r": "khushee aur gam men, saath hai teraa",
           "e": ""
         },
         {
-          "n": "आरम्भ और अन्त में, नाम है तेरा...",
-          "r": "",
-          "e": ""
+          "n": "आरम्भ और अन्त में, नाम है तेरा",
+          "r": "aarambh aur ant men, naam hai teraa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "विश्वासियों का सहारा तू",
-          "r": "",
+          "r": "vishvaasiyon kaa sahaaraa too",
           "e": ""
         },
         {
           "n": "ऐ प्रभु ... तू ही तू...",
-          "r": "",
+          "r": "ai prabhu ... too hee too...",
           "e": ""
         },
         {
           "n": "तेरी स्तुति...",
-          "r": "",
+          "r": "teree stuti...",
           "e": ""
         }
       ]
@@ -96,7 +112,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -107,7 +124,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

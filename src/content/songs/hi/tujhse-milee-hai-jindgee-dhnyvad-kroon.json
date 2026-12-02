@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "- तुझसे मिली है जिंदगी, धन्यवाद करूँ",
-    "roman": "",
+    "native": "तुझसे मिली है जिंदगी, धन्यवाद करूँ",
+    "roman": "tujhase milee hai jindagee, dhanyavaad karoon",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "तुझसे मिली है जिंदगी, धन्यवाद करूँ",
-          "r": "",
+          "r": "tujhase milee hai jindagee, dhanyavaad karoon",
           "e": ""
         },
         {
           "n": "प्रभु से जुड़ी है जिंदगी, इसको बयां करुँ",
-          "r": "",
+          "r": "prabhu se juree hai jindagee, isako bayaan karun",
           "e": ""
         }
       ]
@@ -34,23 +34,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "439674010160000दुनिया की राहों में खो गया था, प्रभु ने बचा लिया",
-          "r": "",
+          "n": "दुनिया की राहों में खो गया था, प्रभु ने बचा लिया",
+          "r": "duniyaa kee raahon men kho gayaa thaa, prabhu ne bachaa liyaa",
           "e": ""
         },
         {
           "n": "पास आकर गले लगाकर, मुझे जिवन दिया",
-          "r": "",
+          "r": "paas aakar gale lagaakar, mujhe jivan diyaa",
           "e": ""
         },
         {
           "n": "तुझसे मिली है जिंदगी, धन्यवाद करूँ",
-          "r": "",
+          "r": "tujhase milee hai jindagee, dhanyavaad karoon",
           "e": ""
         },
         {
           "n": "प्रभु से जुड़ी है जिंदगी, इसको बयां करुँ",
-          "r": "",
+          "r": "prabhu se juree hai jindagee, isako bayaan karun",
           "e": ""
         }
       ]
@@ -60,23 +60,23 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "46194828826500उसका वचन सुनकर मैंने, प्रभु को ग्रहण किया",
-          "r": "",
+          "n": "उसका वचन सुनकर मैंने, प्रभु को ग्रहण किया",
+          "r": "usakaa vachan sunakar mainne, prabhu ko grahan kiyaa",
           "e": ""
         },
         {
           "n": "चरणों में आकर, मुझको मिली है, खुशियाँ प्रेम अपार",
-          "r": "",
+          "r": "charanon men aakar, mujhako milee hai, khushiyaan prem apaar",
           "e": ""
         },
         {
           "n": "तुझसे मिली है जिंदगी, धन्यवाद करूँ",
-          "r": "",
+          "r": "tujhase milee hai jindagee, dhanyavaad karoon",
           "e": ""
         },
         {
           "n": "प्रभु से जुड़ी है जिंदगी, इसको बयां करुँ",
-          "r": "",
+          "r": "prabhu se juree hai jindagee, isako bayaan karun",
           "e": ""
         }
       ]
@@ -86,23 +86,23 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "431800011366500जब जब मैने तुझको पुकारा, तूने मेरी सुन ली है",
-          "r": "",
+          "n": "जब, जब मैने तुझको पुकारा, तूने मेरी सुन ली है",
+          "r": "jab, jab maine tujhako pukaaraa, toone meree sun lee hai",
           "e": ""
         },
         {
           "n": "हाथ पकड़कर संग चलकर, प्रभु ने राह दिखाई है",
-          "r": "",
+          "r": "haath pakarakar sang chalakar, prabhu ne raah dikhaaee hai",
           "e": ""
         },
         {
           "n": "तुझसे मिली है जिंदगी, धन्यवाद करूँ",
-          "r": "",
+          "r": "tujhase milee hai jindagee, dhanyavaad karoon",
           "e": ""
         },
         {
           "n": "प्रभु से जुड़ी है जिंदगी, इसको बयां करुँ",
-          "r": "",
+          "r": "prabhu se juree hai jindagee, isako bayaan karun",
           "e": ""
         }
       ]
@@ -134,7 +134,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

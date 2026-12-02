@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "गुन्जी है हर दिल में, कोई प्यारी सी एक धुन",
-    "roman": "",
+    "roman": "gunjee hai har dil men, koee pyaaree see ek dhun",
     "en": ""
   },
   "aliases": [],
@@ -19,27 +19,27 @@
       "lines": [
         {
           "n": "गुन्जी है हर दिल में, कोई प्यारी सी एक धुन",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "गुन्जी है हर दिल में, कोई प्यारी सी एक धुन",
-          "r": "",
+          "r": "gunjee hai har dil men, koee pyaaree see ek dhun",
           "e": ""
         },
         {
           "n": "वो तारा जब देखा, सब हो गये मगन",
-          "r": "",
+          "r": "vo taaraa jab dekhaa, sab ho gaye magan",
           "e": ""
         },
         {
           "n": "ऑखों में आशा के, उनके जागे ये किरन",
-          "r": "",
+          "r": "okhon men aashaa ke, unake jaage ye kiran",
           "e": ""
         },
         {
-          "n": "आलम बदल गया, झूमें धरती और गगन…….. गुन्जी है हर दिल में...",
-          "r": "",
+          "n": "आलम बदल गया, झूमें धरती और गगन..",
+          "r": "aalam badal gayaa, jhoomen dharatee aur gagan..",
+          "e": ""
+        },
+        {
+          "n": "गुन्जी है हर दिल में...",
+          "r": "gunjee hai har dil men...",
           "e": ""
         }
       ]
@@ -50,32 +50,37 @@
       "lines": [
         {
           "n": "एक दूत वहाँ आया देने को दर्शन",
-          "r": "",
+          "r": "ek doot vahaan aayaa dene ko darshan",
           "e": ""
         },
         {
           "n": "चरवाहे डर गये, और हो गये बेदम",
-          "r": "",
+          "r": "charavaahe dar gaye, aur ho gaye bedam",
           "e": ""
         },
         {
           "n": "उस दूत ने कहा, जाओ तुम भी बैतलहम",
-          "r": "",
+          "r": "us doot ne kahaa, jaao tum bhee baitalaham",
           "e": ""
         },
         {
           "n": "चरनी में पाओगे, प्रभु यीशु के दर्शन",
-          "r": "",
+          "r": "charanee men paaoge, prabhu yeeshu ke darshan",
           "e": ""
         },
         {
           "n": "पाके इतनी खुशियाँ, सब हो गये मगन",
-          "r": "",
+          "r": "paake itanee khushiyaan, sab ho gaye magan",
           "e": ""
         },
         {
-          "n": "वो तारा जब देखा, सब हो गये मगन…….. गुन्जी है हर दिल में...",
-          "r": "",
+          "n": "वो तारा जब देखा, सब हो गये मगन..",
+          "r": "vo taaraa jab dekhaa, sab ho gaye magan..",
+          "e": ""
+        },
+        {
+          "n": "गुन्जी है हर दिल में.",
+          "r": "gunjee hai har dil men.",
           "e": ""
         }
       ]
@@ -85,23 +90,28 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "32994604318000एक बालक ने रखा, इस दुनियाँ में कदम",
-          "r": "",
+          "n": "एक बालक ने रखा, इस दुनियाँ में कदम",
+          "r": "ek baalak ne rakhaa, is duniyaan men kadam",
           "e": ""
         },
         {
           "n": "जीवन देने हमको, उसने लिया जनम",
-          "r": "",
+          "r": "jeevan dene hamako, usane liyaa janam",
           "e": ""
         },
         {
           "n": "ऑखों में आशा के, उनके जागे ये किरन",
-          "r": "",
+          "r": "okhon men aashaa ke, unake jaage ye kiran",
           "e": ""
         },
         {
-          "n": "आलम बदल गया, झूमें धरती और गगन…….. गुन्जी है हर दिल में...",
-          "r": "",
+          "n": "आलम बदल गया, झूमें धरती और गगन..",
+          "r": "aalam badal gayaa, jhoomen dharatee aur gagan..",
+          "e": ""
+        },
+        {
+          "n": "गुन्जी है हर दिल में.",
+          "r": "gunjee hai har dil men.",
           "e": ""
         }
       ]
@@ -129,7 +139,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

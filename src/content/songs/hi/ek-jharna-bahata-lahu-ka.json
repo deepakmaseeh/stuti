@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "एक झरना बहता लहु का, प्रभु यीशु की देह से",
-    "roman": "",
+    "roman": "ek jharanaa bahataa lahu kaa, prabhu yeeshu kee deh se",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,22 @@
       "lines": [
         {
           "n": "एक झरना बहता लहू का, प्रभु यीशु की देह से ।",
-          "r": "",
+          "r": "ek jharanaa bahataa lahoo kaa, prabhu yeeshu kee deh se .",
           "e": ""
         },
         {
-          "n": "डूबते पापी जब इस धारा में, धुलते सारे पाप उनके ।",
-          "r": "",
+          "n": "डूबते पापी जब इस धारा में, धुलते सारे पाप उनके",
+          "r": "doobate paapee jab is dhaaraa men, dhulate saare paap unake",
           "e": ""
         },
         {
           "n": "धुलते सारे पाप उनके, धुलते सारे पाप उनके ।",
-          "r": "",
+          "r": "dhulate saare paap unake, dhulate saare paap unake .",
           "e": ""
         },
         {
           "n": "डूबते पापी जब इस धारा में, धुलते सारे पाप उनके।।",
-          "r": "",
+          "r": "doobate paapee jab is dhaaraa men, dhulate saare paap unake..",
           "e": ""
         }
       ]
@@ -45,22 +45,22 @@
       "lines": [
         {
           "n": "वो मरता डाकू खुश हुआ, देख कर लहु के सोते को।",
-          "r": "",
+          "r": "vo marataa daakoo khush huaa, dekh kar lahu ke sote ko.",
           "e": ""
         },
         {
           "n": "उसके जैसा भ्रष्ट तो मैं भी हूँ, धो दो पाप मेरे सारे ।।",
-          "r": "",
+          "r": "usake jaisaa bhrasht to main bhee hoon, dho do paap mere saare ..",
           "e": ""
         },
         {
           "n": "धो दो पाप मेरे सारे, धो दो पाप मेरे सारे ।",
-          "r": "",
+          "r": "dho do paap mere saare, dho do paap mere saare .",
           "e": ""
         },
         {
           "n": "उसके जैसा भ्रष्ट तो मैं भी हूँ, धो दो पाप मेरे सारे ।।",
-          "r": "",
+          "r": "usake jaisaa bhrasht to main bhee hoon, dho do paap mere saare ..",
           "e": ""
         }
       ]
@@ -71,22 +71,22 @@
       "lines": [
         {
           "n": "वह झरना देखा विश्वास से, बहता यीशु की चोटों से।",
-          "r": "",
+          "r": "vah jharanaa dekhaa vishvaas se, bahataa yeeshu kee choton se.",
           "e": ""
         },
         {
           "n": "उसका प्रेम ही मेरा जीवन है, रहेगा हमेशा के लिए ।।",
-          "r": "",
+          "r": "usakaa prem hee meraa jeevan hai, rahegaa hameshaa ke lie ..",
           "e": ""
         },
         {
           "n": "रहेगा हमेशा के लिए, रहेगा हमेशा के लिए ।",
-          "r": "",
+          "r": "rahegaa hameshaa ke lie, rahegaa hameshaa ke lie .",
           "e": ""
         },
         {
           "n": "उसका प्रेम ही मेरा जीवन है, रहेगा हमेशा के लिए ।।",
-          "r": "",
+          "r": "usakaa prem hee meraa jeevan hai, rahegaa hameshaa ke lie ..",
           "e": ""
         }
       ]
@@ -114,7 +114,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरे गुनाहों की तूने सज़ा ली चाबुक की मार से",
-    "roman": "",
+    "roman": "mere gunaahon kee toone s lee chaabuk kee maar se",
     "en": ""
   },
   "aliases": [],
@@ -18,44 +18,67 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "कुछ ना किया मैंने कुछ न दिया बदले में प्यार के",
-          "r": "",
+          "n": "मेरे गुनाहों की तूने सज़ा ली चाबुक की मार से",
+          "r": "mere gunaahon kee toone s lee chaabuk kee maar se",
           "e": ""
+        },
+        {
+          "n": "कुछ ना किया मैंने कुछ न दिया बदले में प्यार के",
+          "r": "kuchh naa kiyaa mainne kuchh n diyaa badale men pyaar ke",
+          "e": "",
+          "x": 2
         },
         {
           "n": "ये क्या किया तूने क्यों ये किया, जान देके तूने ये जीवन दिया",
-          "r": "",
-          "e": ""
-        },
+          "r": "ye kyaa kiyaa toone kyon ye kiyaa, jaan deke toone ye jeevan diyaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "दर्द था मेरा जो तूने सहा, चढ़ के सलीब पे",
-          "r": "",
+          "r": "dard thaa meraa jo toone sahaa, charh ke saleeb pe",
           "e": ""
         },
         {
           "n": "कर्ज़ा किया तूने मेरा अदा कांटो और कीलों से",
-          "r": "",
-          "e": ""
+          "r": "kar kiyaa toone meraa adaa kaanto aur keelon se",
+          "e": "",
+          "x": 2
         },
         {
           "n": "फिर भी न कम हुआ प्रेम तेरा, जान देके तूने ये जीवन दिया",
-          "r": "",
-          "e": ""
-        },
+          "r": "phir bhee n kam huaa prem teraa, jaan deke toone ye jeevan diyaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "मरते हुए माफ़ करके गया ज़ुल्म ओ सितम मेरे",
-          "r": "",
+          "r": "marate hue maa karake gayaa lm o sitam mere",
           "e": ""
         },
         {
           "n": "मेरे लिए तूने खायी सदा दुनियाँ की ठोकरे",
-          "r": "",
-          "e": ""
+          "r": "mere lie toone khaayee sadaa duniyaan kee thokare",
+          "e": "",
+          "x": 2
         },
         {
           "n": "ये क्या किया तूने क्यों ये किया जान देके तूने ये जीवन दिया",
-          "r": "",
-          "e": ""
+          "r": "ye kyaa kiyaa toone kyon ye kiyaa jaan deke toone ye jeevan diyaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -82,7 +105,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

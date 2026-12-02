@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरी स्तूति मैं करुँ आराधना करुँ",
-    "roman": "Teri stuti main karu",
+    "roman": "teree stooti main karun aaraadhanaa karun",
     "en": ""
   },
   "aliases": [
@@ -20,23 +20,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "346710013525600तेरी स्तूति मैं करुँ आराधना करुँ",
-          "r": "",
+          "n": "तेरी स्तूति मैं करुँ आराधना करुँ",
+          "r": "teree stooti main karun aaraadhanaa karun",
           "e": ""
         },
         {
           "n": "दिल से... दिल से...",
-          "r": "",
+          "r": "dil se... dil se...",
           "e": ""
         },
         {
-          "n": "मेरी साँसो में तेरा नाम रहे-2",
-          "r": "",
+          "n": "मेरी साँसो में तेरा नाम रहे",
+          "r": "meree saanso men teraa naam rahe-",
           "e": ""
         },
         {
-          "n": "ऐ प्रभू... तू हीa तू...",
-          "r": "",
+          "n": "ऐ प्रभू... तू ही तू...",
+          "r": "ai prabhoo... too hee too...",
           "e": ""
         }
       ]
@@ -46,23 +46,23 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जहाँ मेरी… नज़र जाए…, वहाँ तेरी स्तुती हो-2",
-          "r": "",
+          "n": "जहाँ मेरी नज़र जाए, वहाँ तेरी स्तुती हो",
+          "r": "jahaan meree nazar jaae, vahaan teree stutee ho-",
           "e": ""
         },
         {
-          "n": "सारी दुनिया का रखवाला तू-2",
-          "r": "",
+          "n": "सारी दुनिया का रखवाला तू",
+          "r": "saaree duniyaa kaa rakhavaalaa too-",
           "e": ""
         },
         {
-          "n": "ऐ यीशु… तू ही तू...",
-          "r": "",
+          "n": "ऐ यीशु तू ही तू...",
+          "r": "ai yeeshu too hee too...",
           "e": ""
         },
         {
           "n": "तेरी स्तुति...",
-          "r": "",
+          "r": "teree stuti...",
           "e": ""
         }
       ]
@@ -72,28 +72,28 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "32099257810500खुशी और गम में, साथ हो तेरा",
-          "r": "",
+          "n": "खुशी और गम में, साथ हो तेरा",
+          "r": "khushee aur gam men, saath ho teraa",
           "e": ""
         },
         {
           "n": "प्रारम्भ और अन्त में, नाम हो तेरा...",
-          "r": "",
+          "r": "praarambh aur ant men, naam ho teraa...",
           "e": ""
         },
         {
-          "n": "मेरे जीवन का सहारा तू-2",
-          "r": "",
+          "n": "मेरे जीवन का सहारा तू",
+          "r": "mere jeevan kaa sahaaraa too-",
           "e": ""
         },
         {
           "n": "ऐ प्रभू ... तू ही तू...",
-          "r": "",
+          "r": "ai prabhoo ... too hee too...",
           "e": ""
         },
         {
           "n": "तेरी स्तुति...",
-          "r": "",
+          "r": "teree stuti...",
           "e": ""
         }
       ]
@@ -125,7 +125,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

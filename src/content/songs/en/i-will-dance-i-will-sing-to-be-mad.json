@@ -21,9 +21,15 @@
           "n": "I will dance I will sing to be mad",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "for my king",
+          "n": "I will dance I will sing to be mad for my king",
           "r": "",
           "e": ""
         },
@@ -33,48 +39,28 @@
           "e": ""
         },
         {
-          "n": "passion in my soul",
+          "n": "Passion in my soul",
           "r": "",
           "e": ""
         },
         {
-          "n": "And",
+          "n": "And I’ll become even more",
           "r": "",
           "e": ""
         },
         {
-          "n": "I’ll",
+          "n": "Undignified than this",
           "r": "",
           "e": ""
         },
         {
-          "n": "become",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "even",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "more",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "undignified than this",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Na na na na na na na hey",
+          "n": "Na, na, na, na, na, na, na hey",
           "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "Na na na na",
+          "n": "Na, na, na, na",
           "r": "",
           "e": ""
         }

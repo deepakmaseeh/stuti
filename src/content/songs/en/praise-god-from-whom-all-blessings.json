@@ -21,9 +21,15 @@
           "n": "Praise God from whom all blessings",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "flow",
+          "n": "Praise God from whom all blessings flow",
           "r": "",
           "e": ""
         },
@@ -33,19 +39,15 @@
           "e": ""
         },
         {
-          "n": "Praise him above, ye heavenly",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "hosts,",
+          "n": "Praise him above, ye heavenly hosts,",
           "r": "",
           "e": ""
         },
         {
           "n": "Praise father, son and holy ghost",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

@@ -8,55 +8,44 @@
   ],
   "title": {
     "native": "प्यार प्यार प्यार यीशु से प्यार प्यार प्यार",
-    "roman": "",
+    "roman": "pyaar pyaar pyaar yeeshu se pyaar pyaar pyaar",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "प्यार प्यार प्यार यीशु से प्यार प्यार प्यार",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
       "label": "Verse 2",
       "lines": [
         {
-          "n": "ला ला ला ला ला",
-          "r": "",
+          "n": "ला, ला, ला, ला, ला",
+          "r": "laa, laa, laa, laa, laa",
           "e": ""
         },
         {
           "n": "प्यार प्यार प्यार प्यार प्यार प्यार प्यार",
-          "r": "",
+          "r": "pyaar pyaar pyaar pyaar pyaar pyaar pyaar",
           "e": ""
         },
         {
           "n": "प्यार प्यार प्यार यीशु से प्यार प्यार प्यार",
-          "r": "",
+          "r": "pyaar pyaar pyaar yeeshu se pyaar pyaar pyaar",
           "e": ""
         },
         {
           "n": "क्या हुआ क्या हुआ, क्या हुआ तुझे क्या हुआ",
-          "r": "",
+          "r": "kyaa huaa kyaa huaa, kyaa huaa tujhe kyaa huaa",
           "e": ""
         },
         {
           "n": "मुझे यीशु से प्यार हो गया",
-          "r": "",
+          "r": "mujhe yeeshu se pyaar ho gayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "चैन मिला सुकून मिला, चैन मिला रे बाबा चैन मिला",
-          "r": "",
+          "r": "chain milaa sukoon milaa, chain milaa re baabaa chain milaa",
           "e": ""
         }
       ]
@@ -67,12 +56,12 @@
       "lines": [
         {
           "n": "जब से यीशु मेरा हो गया, मेरा सारा जीवन बदल गया",
-          "r": "",
+          "r": "jab se yeeshu meraa ho gayaa, meraa saaraa jeevan badal gayaa",
           "e": ""
         },
         {
           "n": "दिल गया मुझको सच्चा दोस्त, जो कभी ना छोड़ेगा",
-          "r": "",
+          "r": "dil gayaa mujhako sachchaa dost, jo kabhee naa chhoregaa",
           "e": ""
         }
       ]
@@ -83,13 +72,13 @@
       "lines": [
         {
           "n": "यीशु देखे जो मेरी ओर, नाचू गांव मचाऊं मैं शोर",
-          "r": "",
+          "r": "yeeshu dekhe jo meree or, naachoo gaanv machaaoon main shor",
           "e": "",
           "x": 2
         },
         {
           "n": "उसे पाने के लिए मैं दौड़ उसकी ओर",
-          "r": "",
+          "r": "use paane ke lie main daur usakee or",
           "e": ""
         }
       ]
@@ -121,7 +110,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

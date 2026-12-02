@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "उपकार की भेंटे अपनी",
-    "roman": "",
+    "roman": "upakaar kee bhente apanee",
     "en": ""
   },
   "aliases": [],
@@ -19,23 +19,23 @@
       "lines": [
         {
           "n": "उपकार की भेंटे अपनी",
-          "r": "",
+          "r": "upakaar kee bhente apanee",
           "e": ""
         },
         {
-          "n": "44888721928100कोरस:- उपकार की भेंटे अपनी,",
-          "r": "",
+          "n": "उपकार की भेंटे अपनी,",
+          "r": "upakaar kee bhente apanee,",
+          "e": ""
+        },
+        {
+          "n": "प्रभु को चढ़ाना है।",
+          "r": "prabhu ko chnaa hai.",
           "e": "",
           "x": 2
         },
         {
-          "n": "प्रभु को चढ़ाना है।",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "प्रभु को चढ़ाना है। प्रभु को चढ़ाना है।",
-          "r": "",
+          "r": "prabhu ko chnaa hai. prabhu ko chnaa hai.",
           "e": ""
         }
       ]
@@ -46,30 +46,30 @@
       "lines": [
         {
           "n": "जो भी हमारा प्रभु का सारा,",
-          "r": "",
+          "r": "jo bhee hamaaraa prabhu kaa saaraa,",
           "e": "",
           "x": 2
         },
         {
           "n": "जिसका उसको देना है।",
-          "r": "",
+          "r": "jisakaa usako denaa hai.",
           "e": "",
           "x": 2
         },
         {
           "n": "भण्डारी हम प्रभु के जग में,",
-          "r": "",
+          "r": "bhandaaree ham prabhu ke jag men,",
+          "e": ""
+        },
+        {
+          "n": "दसवां ही लौटाना है।",
+          "r": "dasavaan hee lautaanaa hai.",
           "e": "",
           "x": 2
         },
         {
-          "n": "दसवां ही लौटाना है।",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "दसवां ही लौटाना है। प्रभु को चढ़ाना है।",
-          "r": "",
+          "r": "dasavaan hee lautaanaa hai. prabhu ko chnaa hai.",
           "e": ""
         }
       ]
@@ -80,30 +80,30 @@
       "lines": [
         {
           "n": "ईश्वर की है कृपा भारी,",
-          "r": "",
+          "r": "eeshvar kee hai kripaa bhaaree,",
           "e": "",
           "x": 2
         },
         {
           "n": "हमको धन्य मनाना है।",
-          "r": "",
+          "r": "hamako dhany manaanaa hai.",
           "e": "",
           "x": 2
         },
         {
           "n": "हिस्सा दो प्रभु को जो कुछ हो,",
-          "r": "",
+          "r": "hissaa do prabhu ko jo kuchh ho,",
+          "e": ""
+        },
+        {
+          "n": "निज भेंटे भी लाना है।",
+          "r": "nij bhente bhee laanaa hai.",
           "e": "",
           "x": 2
         },
         {
-          "n": "निज भेंटे भी लाना है।",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "निज भेंटे भी लाना है। प्रभु को चढ़ाना है।",
-          "r": "",
+          "r": "nij bhente bhee laanaa hai. prabhu ko chnaa hai.",
           "e": ""
         }
       ]
@@ -114,36 +114,36 @@
       "lines": [
         {
           "n": "ख्रीष्ट प्रभु ने स्वर्ग को त्यागा,",
-          "r": "",
+          "r": "khreesht prabhu ne svarg ko tyaagaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "हमको प्रेम दिखाना है।",
-          "r": "",
+          "r": "hamako prem dikhaanaa hai.",
           "e": "",
           "x": 2
         },
         {
           "n": "सारा जीवन दे दो प्रभु को,",
-          "r": "",
+          "r": "saaraa jeevan de do prabhu ko,",
           "e": "",
           "x": 2
         },
         {
           "n": "तब आशीषें पाना है।",
-          "r": "",
+          "r": "tab aasheeshen paanaa hai.",
           "e": ""
         },
         {
           "n": "तब आशीषें पाना है।",
-          "r": "",
+          "r": "tab aasheeshen paanaa hai.",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रभु को चढ़ाना है।",
-          "r": "",
+          "r": "prabhu ko chnaa hai.",
           "e": ""
         }
       ]
@@ -160,7 +160,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Commitment and Calling"
   ],
   "rights": {
     "status": "licensed",
@@ -171,7 +172,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

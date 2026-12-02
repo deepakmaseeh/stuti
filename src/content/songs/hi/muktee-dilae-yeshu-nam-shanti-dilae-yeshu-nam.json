@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मुक्ती दिलाए येशु नाम… शांति दिलाए येशु नाम",
-    "roman": "",
+    "roman": "muktee dilaae yeshu naam shaanti dilaae yeshu naam",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मुक्ती दिलाए येशु नाम… शांति दिलाए येशु नाम",
-          "r": "",
+          "n": "मुक्ती दिलाए येशु नाम शांति दिलाए येशु नाम",
+          "r": "muktee dilaae yeshu naam shaanti dilaae yeshu naam",
           "e": ""
         },
         {
-          "n": "मुक्ती दिलाए येशु नाम… शांति दिलाए येशु नाम",
-          "r": "",
-          "e": ""
+          "n": "मुक्ती दिलाए येशु नाम शांति दिलाए येशु नाम",
+          "r": "muktee dilaae yeshu naam shaanti dilaae yeshu naam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,15 @@
       "lines": [
         {
           "n": "चरणों मे तुने जनम लिया येशु",
-          "r": "",
-          "e": ""
+          "r": "charanon me tune janam liyaa yeshu",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सूलीपे किया विश्राम",
-          "r": "",
-          "e": ""
+          "r": "sooleepe kiyaa vishraam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +54,15 @@
       "lines": [
         {
           "n": "येशु दया का गहरा सागर",
-          "r": "",
-          "e": ""
+          "r": "yeshu dayaa kaa gaharaa saagar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "येशु है दाता महान",
-          "r": "",
-          "e": ""
+          "r": "yeshu hai daataa mahaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +72,15 @@
       "lines": [
         {
           "n": "हम पर भी येशु कॄपा करना",
-          "r": "",
-          "e": ""
+          "r": "ham par bhee yeshu kpaa karanaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हम है पापी निहार",
-          "r": "",
-          "e": ""
+          "r": "ham hai paapee nihaar",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,13 +90,15 @@
       "lines": [
         {
           "n": "हम सबके पापों को मिटाने",
-          "r": "",
-          "e": ""
+          "r": "ham sabake paapon ko mitaane",
+          "e": "",
+          "x": 2
         },
         {
           "n": "येशु हुआ बलिदान",
-          "r": "",
-          "e": ""
+          "r": "yeshu huaa balidaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -99,13 +108,15 @@
       "lines": [
         {
           "n": "क्रुस पर अपना खून बहाया",
-          "r": "",
-          "e": ""
+          "r": "krus par apanaa khoon bahaayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सारा चुकाया दाम",
-          "r": "",
-          "e": ""
+          "r": "saaraa chukaayaa daam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -115,13 +126,15 @@
       "lines": [
         {
           "n": "क्रूस पर ही येशु विजयी हुआ है",
-          "r": "",
-          "e": ""
+          "r": "kroos par hee yeshu vijayee huaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "देने को अनंत जीवदान",
-          "r": "",
-          "e": ""
+          "r": "dene ko anant jeevadaan",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -153,7 +166,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु नाम गाते रहेंगे… साथ साथ हम चलते रहेंगे",
-    "roman": "",
+    "roman": "yeshu naam gaate rahenge saath saath ham chalate rahenge",
     "en": ""
   },
   "aliases": [],
@@ -18,24 +18,26 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "येशु नाम गाते रहेंगे… साथ साथ हम चलते रहेंगे",
-          "r": "",
+          "n": "येशु नाम गाते रहेंगे साथ,साथ हम चलते रहेंगे",
+          "r": "yeshu naam gaate rahenge saath,saath ham chalate rahenge",
           "e": ""
         },
         {
-          "n": "इस जीवन के अन्त तक हम…",
-          "r": "",
+          "n": "इस जीवन के अन्त तक हम",
+          "r": "is jeevan ke ant tak ham",
           "e": ""
         },
         {
           "n": "उसकी साथ ही रहेंगे",
-          "r": "",
-          "e": ""
+          "r": "usakee saath hee rahenge",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हालेलुयाह…10",
-          "r": "",
-          "e": ""
+          "n": "हालेलुयाह",
+          "r": "haaleluyaah",
+          "e": "",
+          "x": 3
         }
       ]
     },
@@ -44,23 +46,24 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "वह नाम में शांती… वह नाम में मुक्ति…",
-          "r": "",
+          "n": "वह नाम में शांती वह नाम में मुक्ति",
+          "r": "vah naam men shaantee vah naam men mukti",
           "e": ""
         },
         {
           "n": "वह नाम को हम करते है भक्ति",
-          "r": "",
+          "r": "vah naam ko ham karate hai bhakti",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "पवित्र है येशु का नाम",
+          "r": "pavitr hai yeshu kaa naam",
           "e": ""
         },
         {
-          "n": "पवित्र है… येशु का नाम…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "महान है… येशु का नाम…2",
-          "r": "",
+          "n": "महान है येशु का नाम",
+          "r": "mahaan hai yeshu kaa naam",
           "e": ""
         }
       ]
@@ -70,23 +73,24 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तु ही है दाता… तु ही है त्राता…",
-          "r": "",
+          "n": "तु ही है दाता तु ही है त्राता",
+          "r": "tu hee hai daataa tu hee hai traataa",
           "e": ""
         },
         {
-          "n": "तु ही हमारा स्वर्गीय पिता…",
-          "r": "",
+          "n": "तु ही हमारा स्वर्गीय पिता",
+          "r": "tu hee hamaaraa svargeey pitaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "पवित्र है येशु का नाम",
+          "r": "pavitr hai yeshu kaa naam",
           "e": ""
         },
         {
-          "n": "पवित्र है… येशु का नाम…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "महान है… येशु का नाम…2",
-          "r": "",
+          "n": "महान है येशु का नाम",
+          "r": "mahaan hai yeshu kaa naam",
           "e": ""
         }
       ]
@@ -119,7 +123,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

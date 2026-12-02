@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "येशु की जय जय बोलो… 5",
-    "roman": "",
+    "native": "येशु की जय,जय बोलो… 5",
+    "roman": "yeshu kee jay,jay bolo",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,8 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु की जय जय बोलो… 5",
-          "r": "",
+          "n": "येशु की जय,जय बोलो",
+          "r": "yeshu kee jay,jay bolo",
           "e": ""
         }
       ]
@@ -29,18 +29,18 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "शांति मुक्ति हमें देने आया… 2",
-          "r": "",
+          "n": "शांति मुक्ति हमें देने आया",
+          "r": "shaanti mukti hamen dene aayaa",
           "e": ""
         },
         {
-          "n": "दुख और कष्ट खुद लेने आया… 2",
-          "r": "",
+          "n": "दुख और कष्ट खुद लेने आया",
+          "r": "dukh aur kasht khud lene aayaa",
           "e": ""
         },
         {
-          "n": "हालेलुयाह आमेन… 3",
-          "r": "",
+          "n": "हालेलुयाह आमेन",
+          "r": "haaleluyaah aamen",
           "e": ""
         }
       ]
@@ -50,18 +50,18 @@
       "label": "Chorus 2",
       "lines": [
         {
-          "n": "आओ प्यारो उसे अपनाओ… 2",
-          "r": "",
+          "n": "आओ प्यारो उसे अपनाओ",
+          "r": "aao pyaaro use apanaao",
           "e": ""
         },
         {
-          "n": "अपना बोझ उसे दिए जाओ… 2",
-          "r": "",
+          "n": "अपना बोझ उसे दिए जाओ",
+          "r": "apanaa bojh use die jaao",
           "e": ""
         },
         {
-          "n": "हालेलुयाह आमेन… 3",
-          "r": "",
+          "n": "हालेलुयाह आमेन",
+          "r": "haaleluyaah aamen",
           "e": ""
         }
       ]
@@ -94,7 +94,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

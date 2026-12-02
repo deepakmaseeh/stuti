@@ -8,45 +8,51 @@
   ],
   "title": {
     "native": "पावन है वो प्रभु हमारा, उसकी जय जयकार करो",
-    "roman": "",
+    "roman": "paavan hai vo prabhu hamaaraa, usakee jay jayakaar karo",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
+          "n": "पावन है वो प्रभु हमारा, उसकी जय जयकार करो",
+          "r": "paavan hai vo prabhu hamaaraa, usakee jay jayakaar karo",
+          "e": ""
+        },
+        {
           "n": "निर्बल का वह बल है न्यारा, उसकी जय जयकार करो,",
-          "r": "",
+          "r": "nirbal kaa vah bal hai nyaaraa, usakee jay jayakaar karo,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जय हो, जय हो, जय हो।",
+          "r": "jay ho, jay ho, jay ho.",
           "e": ""
         }
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "जय हो, जय हो, जय हो।",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "दीन दुखियों का है वह दाता, भटके हुओं को राह बताता",
-          "r": "",
+          "r": "deen dukhiyon kaa hai vah daataa, bhatake huon ko raah bataataa",
           "e": ""
         },
         {
           "n": "सीधे मार्ग में हमें चलाता,",
-          "r": "",
+          "r": "seedhe maarg men hamen chalaataa,",
           "e": "",
           "x": 2
         },
         {
           "n": "उसकी जय जयकार करो।",
-          "r": "",
+          "r": "usakee jay jayakaar karo.",
           "e": ""
         }
       ]
@@ -57,18 +63,18 @@
       "lines": [
         {
           "n": "प्रभु हमारा बड़ा महान, निर्बुद्धियों को देता ज्ञान",
-          "r": "",
+          "r": "prabhu hamaaraa b mahaan, nirbuddhiyon ko detaa gyaan",
           "e": ""
         },
         {
           "n": "पतितों का वह बचाता प्राण,",
-          "r": "",
+          "r": "patiton kaa vah bachaataa praan,",
           "e": "",
           "x": 2
         },
         {
           "n": "उसकी जय जयकार करो।",
-          "r": "",
+          "r": "usakee jay jayakaar karo.",
           "e": ""
         }
       ]
@@ -79,18 +85,18 @@
       "lines": [
         {
           "n": "प्रभु की महिमा अपरम्पार, जग का वह है तारणहार",
-          "r": "",
+          "r": "prabhu kee mahimaa aparampaar, jag kaa vah hai taaranahaar",
           "e": ""
         },
         {
           "n": "मानो उसे अपना आधार,",
-          "r": "",
+          "r": "maano use apanaa aadhaar,",
           "e": "",
           "x": 2
         },
         {
           "n": "उसकी जय जयकार करो।",
-          "r": "",
+          "r": "usakee jay jayakaar karo.",
           "e": ""
         }
       ]
@@ -107,7 +113,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -118,7 +125,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

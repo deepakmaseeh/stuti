@@ -21,30 +21,35 @@
           "n": "If you happy and you know it clap",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "your hands",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "If you happy and you know it and",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "you really want to show",
+          "n": "If you're happy and you know it, clap your hands",
           "r": "",
           "e": ""
         },
         {
-          "n": "If you happy and you know it clap",
+          "n": "If you're happy and you know it, clap your hands",
           "r": "",
           "e": ""
         },
         {
-          "n": "your hands",
+          "n": "If you're happy and you know it",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "And you really want to show it",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "If you're happy and you know it, clap your hands.",
           "r": "",
           "e": ""
         }
@@ -55,12 +60,27 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "If you happy and you know it stamp",
+          "n": "If you're happy and you know it, stamp your feet",
           "r": "",
           "e": ""
         },
         {
-          "n": "your fingers",
+          "n": "If you're happy and you know it, stamp your feet",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "If you're happy and you know it",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "And you really want to show it",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "If you're happy and you know it, stamp your feet.",
           "r": "",
           "e": ""
         }
@@ -71,12 +91,27 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "If you happy and you know it stamp",
+          "n": "If you're happy and you know it, shout ‘Hurray!’",
           "r": "",
           "e": ""
         },
         {
-          "n": "your thighs",
+          "n": "If you're happy and you know it, shout ‘Hurray!’",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "If you're happy and you know it",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "And you really want to show it",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "If you're happy and you know it, shout ‘Hurray!’",
           "r": "",
           "e": ""
         }
@@ -87,44 +122,27 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "If you happy and you know it stamp",
+          "n": "If you're happy and you know it, do all three",
           "r": "",
           "e": ""
         },
         {
-          "n": "your legs",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "If you happy and you know it say",
+          "n": "If you're happy and you know it, do all three",
           "r": "",
           "e": ""
         },
         {
-          "n": "amen",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "If you happy and you know it do all",
+          "n": "If you're happy and you know it",
           "r": "",
           "e": ""
         },
         {
-          "n": "five",
+          "n": "And you really want to show it",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "If you're happy and you know it, do all three",
           "r": "",
           "e": ""
         }

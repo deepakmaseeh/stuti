@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आराधना में है छुटकारा,",
-    "roman": "",
+    "roman": "aaraadhanaa men hai chhutakaaraa,",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आराधना में है छुटकारा… आराधना में है चंगाई…",
-          "r": "",
-          "e": ""
+          "n": "आराधना में है छुटकारा आराधना में है चंगाई",
+          "r": "aaraadhanaa men hai chhutakaaraa aaraadhanaa men hai changaaee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "शरीर में आत्मा में… शांती आनंद देता है…",
-          "r": "",
+          "n": "शरीर में आत्मा में शांती आनंद देता है",
+          "r": "shareer men aatmaa men shaantee aanand detaa hai",
           "e": ""
         },
         {
           "n": "जान से प्यारा प्रभु",
-          "r": "",
-          "e": ""
+          "r": "jaan se pyaaraa prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,19 +41,21 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "प्राार्थना करे… आराधना करे…",
-          "r": "",
+          "n": "प्राार्थना करे आराधना करे",
+          "r": "praarthanaa kare aaraadhanaa kare",
           "e": ""
         },
         {
           "n": "वो अच्छा है॥कितना भला है॥",
-          "r": "",
-          "e": ""
+          "r": "vo achchhaa hai.kitanaa bhalaa hai.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "छुटकारा पाये हमेशा",
-          "r": "",
-          "e": ""
+          "r": "chhutakaaraa paaye hameshaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,19 +64,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मांँगोगे तुम्हे मिलेगा… ढूँठोगे तुम पाओगे…",
-          "r": "",
-          "e": ""
+          "n": "मांँगोगे तुम्हे मिलेगा ढूँठोगे तुम पाओगे",
+          "r": "maanngoge tumhe milegaa dhoonthoge tum paaoge",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "खटखटाओ खुलेगी… स्वर्ग की आशीषे…",
-          "r": "",
+          "n": "खटखटाओ खुलेगी स्वर्ग की आशीषे",
+          "r": "khatakhataao khulegee svarg kee aasheeshe",
           "e": ""
         },
         {
           "n": "पाओ तुम उसे अभी",
-          "r": "",
-          "e": ""
+          "r": "paao tum use abhee",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -81,19 +87,21 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "प्राार्थना करो निरंतर… प्राार्थना करो विश्वास से…",
-          "r": "",
-          "e": ""
+          "n": "प्राार्थना करो निरंतर प्राार्थना करो विश्वास से",
+          "r": "praarthanaa karo nirantar praarthanaa karo vishvaas se",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "धर्मिओं की प्राार्थना… विश्वास की प्राार्थना",
-          "r": "",
+          "n": "धर्मिओं की प्राार्थना विश्वास की प्राार्थना",
+          "r": "dharmion kee praarthanaa vishvaas kee praarthanaa",
           "e": ""
         },
         {
           "n": "तोडती है सारे बंधन",
-          "r": "",
-          "e": ""
+          "r": "todatee hai saare bandhan",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -123,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

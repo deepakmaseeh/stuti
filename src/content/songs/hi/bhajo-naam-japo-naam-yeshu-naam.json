@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "भजो नाम, जप्पो नाम; प्यारा नाम, यीशु नाम",
-    "roman": "",
+    "roman": "bhajo naam, jappo naam pyaaraa naam, yeeshu naam",
     "en": ""
   },
   "aliases": [],
@@ -18,29 +18,24 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "भजो नाम, जप्पो नाम; प्यारा नाम, यीशु नाम",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "3909060133350कोरस- भजो नाम, जप्पो नाम; प्यारा नाम, यीशु नाम।",
-          "r": "",
+          "n": "भजो नाम, जप्पो नाम प्यारा नाम, यीशु नाम।",
+          "r": "bhajo naam, jappo naam pyaaraa naam, yeeshu naam.",
           "e": "",
           "x": 2
         },
         {
-          "n": "चाहे सुबह हो या शाम, चाहे सुबह हो या शाम;",
-          "r": "",
+          "n": "चाहे सुबह हो या शाम, चाहे सुबह हो या शाम",
+          "r": "chaahe subah ho yaa shaam, chaahe subah ho yaa shaam",
           "e": ""
         },
         {
           "n": "यीशु नाम रे .......",
-          "r": "",
+          "r": "yeeshu naam re .......",
           "e": ""
         },
         {
           "n": "सब भक्ति करो मिल गाओ, यीशु नाम रे।",
-          "r": "",
+          "r": "sab bhakti karo mil gaao, yeeshu naam re.",
           "e": "",
           "x": 2
         }
@@ -51,23 +46,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "40538404508500भक्त बिना भक्ति अधूरी, ख्रीष्ट शरण तुझे आना है,",
-          "r": "",
+          "n": "भक्त बिना भक्ति अधूरी, ख्रीष्ट शरण तुझे आना है,",
+          "r": "bhakt binaa bhakti adhooree, khreesht sharan tujhe aanaa hai,",
           "e": ""
         },
         {
           "n": "छोड़ दे अपनी शक्ति बल, ख्रीष्ट में मोह लगाना है,",
-          "r": "",
+          "r": "chhor de apanee shakti bal, khreesht men moh lagaanaa hai,",
           "e": ""
         },
         {
           "n": "जीवन अर्पण कर दो प्रभु में, प्रभु की आशीष पाना है,",
-          "r": "",
+          "r": "jeevan arpan kar do prabhu men, prabhu kee aasheesh paanaa hai,",
           "e": ""
         },
         {
           "n": "जय जयकार करो मिल सारे, धन्य मनाना है।",
-          "r": "",
+          "r": "jay jayakaar karo mil saare, dhany manaanaa hai.",
           "e": ""
         }
       ]
@@ -77,23 +72,23 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "41009466194200 2. पाप की राह को छोड़ना है, स्वर्ग की मंज़िल पाना है,",
-          "r": "",
+          "n": "पाप की राह को छोड़ना है, स्वर्ग की मंज़िल पाना है,",
+          "r": "paap kee raah ko chhoranaa hai, svarg kee manl paanaa hai,",
           "e": ""
         },
         {
           "n": "इस दुनिया में चैन नहीं, स्वर्गिय पिता को जाना है,",
-          "r": "",
+          "r": "is duniyaa men chain naheen, svargiy pitaa ko jaanaa hai,",
           "e": ""
         },
         {
           "n": "शान्ति मुक्ति का मार्ग वही है, उसमें मोह लगाना है,",
-          "r": "",
+          "r": "shaanti mukti kaa maarg vahee hai, usamen moh lagaanaa hai,",
           "e": ""
         },
         {
           "n": "सच्चा साथी प्रभु हमारा, उसे अपनाना है।",
-          "r": "",
+          "r": "sachchaa saathee prabhu hamaaraa, use apanaanaa hai.",
           "e": ""
         }
       ]
@@ -110,7 +105,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Youth"
   ],
   "rights": {
     "status": "licensed",
@@ -121,7 +117,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,39 +8,50 @@
   ],
   "title": {
     "native": "यीशु के पीछे मैं चलने लगा",
-    "roman": "",
+    "roman": "yeeshu ke peechhe main chalane lagaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यीशु के पीछे मैं चलने लगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "यीशु के पीछे मैं चलने लगा, यीशु के पीछे मैं चलने लगा;",
-          "r": "",
+          "n": "यीशु के पीछे मैं चलने लगा, यीशु के पीछे मैं चलने लगा",
+          "r": "yeeshu ke peechhe main chalane lagaa, yeeshu ke peechhe main chalane lagaa",
           "e": ""
         },
         {
           "n": "यीशु के पीछे मैं चलने लगा।",
-          "r": "",
+          "r": "yeeshu ke peechhe main chalane lagaa.",
           "e": ""
         },
         {
           "n": "न लौटूँगा, न लौटूँगा।",
-          "r": "",
+          "r": "n lautoongaa, n lautoongaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "संसार को छोड़कर सलीब को लेकर, संसार को छोड़कर सलीब को लेकर,",
+          "r": "sansaar ko chhokar saleeb ko lekar, sansaar ko chhokar saleeb ko lekar,",
+          "e": ""
+        },
+        {
+          "n": "संसार को छोड़कर सलीब को लेकर।",
+          "r": "sansaar ko chhokar saleeb ko lekar.",
+          "e": ""
+        },
+        {
+          "n": "न लौटूँगा, न लौटूँगा।",
+          "r": "n lautoongaa, n lautoongaa.",
           "e": "",
           "x": 2
         }
@@ -51,18 +62,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "संसार को छोड़कर सलीब को लेकर, संसार को छोड़कर सलीब को लेकर,",
-          "r": "",
+          "n": "गर कोई मेरे साथ न आए, गर कोई मेरे साथ न आए",
+          "r": "gar koee mere saath n aae, gar koee mere saath n aae",
           "e": ""
         },
         {
-          "n": "संसार को छोड़कर सलीब को लेकर।",
-          "r": "",
+          "n": "गर कोई मेरे साथ न आए।",
+          "r": "gar koee mere saath n aae.",
           "e": ""
         },
         {
           "n": "न लौटूँगा, न लौटूँगा।",
-          "r": "",
+          "r": "n lautoongaa, n lautoongaa.",
           "e": "",
           "x": 2
         }
@@ -73,40 +84,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "गर कोई मेरे साथ न आए, गर कोई मेरे साथ न आए;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "गर कोई मेरे साथ न आए।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "न लौटूँगा, न लौटूँगा।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "अगर मैं उसका इन्कार न करूँ, अगर मैं उसका इन्कार न करूँ;",
-          "r": "",
+          "n": "अगर मैं उसका इन्कार न करूँ, अगर मैं उसका इन्कार न करूँ",
+          "r": "agar main usakaa inkaar n karoon, agar main usakaa inkaar n karoon",
           "e": ""
         },
         {
           "n": "अगर मैं उसका इन्कार न करूँ।",
-          "r": "",
+          "r": "agar main usakaa inkaar n karoon.",
           "e": ""
         },
         {
           "n": "ताज पाऊँगा, ताज पाऊँगा।",
-          "r": "",
+          "r": "taaj paaoongaa, taaj paaoongaa.",
           "e": "",
           "x": 2
         }
@@ -127,7 +116,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-67"
+    "ccf-67",
+    "Commitment and Calling"
   ],
   "rights": {
     "status": "licensed",
@@ -138,7 +128,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

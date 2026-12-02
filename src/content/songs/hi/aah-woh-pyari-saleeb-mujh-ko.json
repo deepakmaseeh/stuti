@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आह! वह प्यारी सलीब, मुझ को दिख पड़ती है;",
-    "roman": "",
+    "roman": "aah! vah pyaaree saleeb, mujh ko dikh ptee hai",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,18 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आह! वह प्यारी सलीब, मुझ को दिख पड़ती है;",
-          "r": "",
+          "n": "आह! वह प्यारी सलीब, मुझ को दिख पड़ती है",
+          "r": "aah! vah pyaaree saleeb, mujh ko dikh ptee hai",
           "e": ""
         },
         {
-          "n": "एक पहाड़ी पर जो खड़ी थी, कि कू्रस मसीह-ए-मसलूब।",
-          "r": "",
+          "n": "एक पहाड़ी पर जो खड़ी थी, कि कू्रस मसीहएमसलूब।",
+          "r": "ek pahaa par jo kh thee, ki kooras maseeh-e-masaloob.",
           "e": ""
         },
         {
           "n": "ने नदामत उठा, गुनाहगारों की खातिर जान दी।",
-          "r": "",
+          "r": "ne nadaamat uthaa, gunaahagaaron kee khaatir jaan dee.",
           "e": ""
         }
       ]
@@ -40,22 +40,22 @@
       "lines": [
         {
           "n": "पर न छोड़ूगाँ प्यारी सलीब,",
-          "r": "",
+          "r": "par n chhogaan pyaaree saleeb,",
           "e": ""
         },
         {
-          "n": "जब तक दुनिया में होगा कयाम;",
-          "r": "",
+          "n": "जब तक दुनिया में होगा कयाम",
+          "r": "jab tak duniyaa men hogaa kayaam",
           "e": ""
         },
         {
           "n": "लिपटा रहूगाँ मैं उसी से,",
-          "r": "",
+          "r": "lipataa rahoogaan main usee se,",
           "e": ""
         },
         {
           "n": "कि मसलूब में है अब्दी आराम।",
-          "r": "",
+          "r": "ki masaloob men hai abdee aaraam.",
           "e": ""
         }
       ]
@@ -65,18 +65,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "आह! वह प्यारी सलीब, जिसकी होती तहकीर;",
-          "r": "",
+          "n": "आह! वह प्यारी सलीब, जिसकी होती तहकीर",
+          "r": "aah! vah pyaaree saleeb, jisakee hotee tahakeer",
           "e": ""
         },
         {
           "n": "है मुझको बेहद दिल पजीर, कि खुदा के महबूब।",
-          "r": "",
+          "r": "hai mujhako behad dil pajeer, ki khudaa ke mahaboob.",
           "e": ""
         },
         {
           "n": "और जलाली मसीह, ने पहॅुंचाया उसे कलवरी।",
-          "r": "",
+          "r": "aur jalaalee maseeh, ne pahenchaayaa use kalavaree.",
           "e": ""
         }
       ]
@@ -86,18 +86,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मुझे प्यारी सलीब में, जो लहू-लूहान;",
-          "r": "",
+          "n": "मुझे प्यारी सलीब में, जो लहूलूहान",
+          "r": "mujhe pyaaree saleeb men, jo lahoo-loohaan",
           "e": ""
         },
         {
-          "n": "नजर आती है खूब-सूरती, कि खुदा के मसीह ने।",
-          "r": "",
+          "n": "नजर आती है खूबसूरती, कि खुदा के मसीह ने।",
+          "r": "najar aatee hai khoob-sooratee, ki khudaa ke maseeh ne.",
           "e": ""
         },
         {
           "n": "कफारा दिया, ताकि मिले मुझे जिन्दगी।",
-          "r": "",
+          "r": "kaphaaraa diyaa, taaki mile mujhe jindagee.",
           "e": ""
         }
       ]
@@ -107,18 +107,18 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "मैं उस प्यारी सलीब का, रहॅूं वफादार;",
-          "r": "",
+          "n": "मैं उस प्यारी सलीब का, रहॅूं वफादार",
+          "r": "main us pyaaree saleeb kaa, rahen vaphaadaar",
           "e": ""
         },
         {
           "n": "सिपाही हमेशा ज़रूर, जब तक मेरा मसीह न।",
-          "r": "",
+          "r": "sipaahee hameshaa zaroor, jab tak meraa maseeh n.",
           "e": ""
         },
         {
           "n": "करेगा मुझे,अपने अबदी जलाल में मंजूर।",
-          "r": "",
+          "r": "karegaa mujhe,apane abadee jalaal men manjoor.",
           "e": ""
         }
       ]
@@ -146,7 +146,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

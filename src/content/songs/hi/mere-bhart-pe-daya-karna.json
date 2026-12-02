@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरे भारत पे दया करना सृष्टि के सृजनहार",
-    "roman": "",
+    "roman": "mere bhaarat pe dayaa karanaa srishti ke srijanahaar",
     "en": ""
   },
   "aliases": [],
@@ -18,29 +18,18 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मेरे भारत पे दया करना सृष्टि के सृजनहार",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
           "n": "दर बदर भटके रहे, दीन दुखी लाचार, हर तरफ आतंक है",
-          "r": "",
+          "r": "dar badar bhatake rahe, deen dukhee laachaar, har taraph aatank hai",
           "e": ""
         },
         {
           "n": "जाति धर्म की दीवार, हो एकता प्यार,",
-          "r": "",
+          "r": "jaati dharm kee deevaar, ho ekataa pyaar,",
           "e": ""
         },
         {
-          "n": "यीशु आ.. यीशु आ.. यीशु आ..",
-          "r": "",
+          "n": "यीशु आ.. यीशु आ.. यीशु आ",
+          "r": "yeeshu aa.. yeeshu aa.. yeeshu aa",
           "e": "",
           "x": 2
         }
@@ -52,21 +41,48 @@
       "lines": [
         {
           "n": "मेरे भारत पे दया करना सृष्टि के सृजनहार",
-          "r": "",
+          "r": "mere bhaarat pe dayaa karanaa srishti ke srijanahaar",
           "e": "",
           "x": 2
         },
         {
           "n": "कोई नहीं बचाने वाला तुम बिन तारणहारा",
-          "r": "",
+          "r": "koee naheen bachaane vaalaa tum bin taaranahaaraa",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरे भारत पे दया करना सृष्टि के सृजनहार",
-          "r": "",
+          "r": "mere bhaarat pe dayaa karanaa srishti ke srijanahaar",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "तोड़ दे नफरत की दीवार को, भर दे हर दिल की दरार को",
+          "r": "tor de napharat kee deevaar ko, bhar de har dil kee daraar ko",
+          "e": ""
+        },
+        {
+          "n": "घायल यहां हर आदमी, दे शिफा तू हर गुनहगार को",
+          "r": "ghaayal yahaan har aadamee, de shiphaa too har gunahagaar ko",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "दे शिफा तू हर गुनहगार को",
+          "r": "de shiphaa too har gunahagaar ko",
+          "e": ""
+        },
+        {
+          "n": "मेरे भारत की दुआ सुनना है यही हमारी पुकार",
+          "r": "mere bhaarat kee duaa sunanaa hai yahee hamaaree pukaar",
+          "e": ""
         }
       ]
     },
@@ -75,44 +91,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "520236373025 तोड़ दे नफरत की दीवार को, भर दे हर दिल की दरार को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "घायल यहां हर आदमी, दे शिफा तू हर गुनहगार को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दे शिफा तू हर गुनहगार को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे भारत की दुआ सुनना है यही हमारी पुकार",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "52484081052620नाश हो रहे हैं तेरे बिना, हर कोई गैर न कोई अपना,",
-          "r": "",
+          "n": "नाश हो रहे हैं तेरे बिना, हर कोई गैर न कोई अपना,",
+          "r": "naash ho rahe hain tere binaa, har koee gair n koee apanaa,",
           "e": ""
         },
         {
           "n": "आ के तू ही बचा ले प्रभु, इन आंखो का है यही सपना",
-          "r": "",
+          "r": "aa ke too hee bachaa le prabhu, in aankho kaa hai yahee sapanaa",
           "e": ""
         },
         {
           "n": "इन आंखों का है यही सपना, मेरे भारत की रक्षा करना, यीशु तू है उद्धार",
-          "r": "",
+          "r": "in aankhon kaa hai yahee sapanaa, mere bhaarat kee rakshaa karanaa, yeeshu too hai uddhaar",
           "e": ""
         }
       ]
@@ -140,7 +130,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

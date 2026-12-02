@@ -8,35 +8,41 @@
   ],
   "title": {
     "native": "जाएँगे उत्तम एक देश में ज़रूर",
-    "roman": "",
+    "roman": "jaaenge uttam ek desh men roor",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जाएँगे उत्तम एक देश में ज़रूर",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "जाएँगे उत्तम एक देश में ज़रूर, रहेंगे प्रभु के साथ हम ज़रूर।",
-          "r": "",
+          "r": "jaaenge uttam ek desh men roor, rahenge prabhu ke saath ham roor.",
           "e": "",
           "x": 2
         },
         {
           "n": "स्वर्गीय देश उत्तम भी वह है, हमारा वह देश जो अद्भुत है।",
-          "r": "",
+          "r": "svargeey desh uttam bhee vah hai, hamaaraa vah desh jo adbhut hai.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "पिता को भाया है, हमें एक राज्य दे",
+          "r": "pitaa ko bhaayaa hai, hamen ek raajy de",
+          "e": ""
+        },
+        {
+          "n": "दुनियाँ की सृष्टि से, पहले बनाया है।",
+          "r": "duniyaan kee srishti se, pahale banaayaa hai.",
           "e": "",
           "x": 2
         }
@@ -47,14 +53,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "पिता को भाया है, हमें एक राज्य दे;",
-          "r": "",
+          "n": "अद्भुत वह नगर है, प्रभु की रचना है",
+          "r": "adbhut vah nagar hai, prabhu kee rachanaa hai",
           "e": ""
         },
         {
-          "n": "दुनियाँ की सृष्टि से, पहले बनाया है।",
-          "r": "",
-          "e": ""
+          "n": "दृढ़ता से नींव डाली, स्थिर भी किया है।",
+          "r": "dritaa se neenv daalee, sthir bhee kiyaa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -63,14 +70,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "अद्भुत वह नगर है, प्रभु की रचना है;",
-          "r": "",
+          "n": "पवित्र नगर वह है, धार्मिकता रहती है",
+          "r": "pavitr nagar vah hai, dhaarmikataa rahatee hai",
           "e": ""
         },
         {
-          "n": "दृढ़ता से नींव डाली, स्थिर भी किया है।",
-          "r": "",
-          "e": ""
+          "n": "स्वर्गीय स्वभाव से, तैयार भी किया है।",
+          "r": "svargeey svabhaav se, taiyaar bhee kiyaa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -79,30 +87,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "359981511112500पवित्र नगर वह है, धार्मिकता रहती है;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "स्वर्गीय स्वभाव से, तैयार भी किया है।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "365125011112500प्रभु को देखेंगे, आनन्द से भर जाएंगे;",
-          "r": "",
+          "n": "प्रभु को देखेंगे, आनन्द से भर जाएंगे",
+          "r": "prabhu ko dekhenge, aanand se bhar jaaenge",
           "e": ""
         },
         {
           "n": "उसके समान होंगे, हमारा जीवन वह है।",
-          "r": "",
-          "e": ""
+          "r": "usake samaan honge, hamaaraa jeevan vah hai.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -129,7 +122,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

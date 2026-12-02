@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "In moments like these",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "In moments like these,",
           "r": "",
           "e": ""

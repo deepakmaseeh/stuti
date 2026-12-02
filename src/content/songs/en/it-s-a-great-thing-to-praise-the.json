@@ -21,9 +21,15 @@
           "n": "It’s a great thing to praise the",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "lord",
+          "n": "It’s a great thing to praise the lord",
           "r": "",
           "e": "",
           "x": 3
@@ -34,12 +40,7 @@
           "e": ""
         },
         {
-          "n": "Walk, walk, walk, walk in the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "light",
+          "n": "Walk, walk, walk, walk in the light",
           "r": "",
           "e": "",
           "x": 2
@@ -58,6 +59,23 @@
         {
           "n": "It’s a great thing to love the lord",
           "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "Walking in the light of the lord.",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Walk, walk, walk, walk in the light",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "Walking in the light of the lord.",
+          "r": "",
           "e": ""
         }
       ]
@@ -68,6 +86,23 @@
       "lines": [
         {
           "n": "It’s a great thing to serve the lord",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "Walking in the light of the lord.",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Walk, walk, walk, walk in the light",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "Walking in the light of the lord.",
           "r": "",
           "e": ""
         }

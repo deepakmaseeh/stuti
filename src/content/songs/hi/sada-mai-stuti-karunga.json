@@ -8,35 +8,43 @@
   ],
   "title": {
     "native": "सदा मैं स्तुति करुंगा, सदा मैं सेवा करुंगा",
-    "roman": "",
+    "roman": "sadaa main stuti karungaa, sadaa main sevaa karungaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "सदा मैं स्तुति करुंगा, सदा मैं सेवा करुंगा (Capo on 3rd)",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "396942310922000कोरस:- सदा मैं स्तुति करुंगा, सदा मैं सेवा करुंगा",
-          "r": "",
+          "n": "सदा मैं स्तुति करुंगा, सदा मैं सेवा करुंगा",
+          "r": "sadaa main stuti karungaa, sadaa main sevaa karungaa",
           "e": ""
         },
         {
           "n": "मुझे बचाया यीशु ने, सदा मैं स्तुति करूँगा",
-          "r": "",
-          "e": ""
+          "r": "mujhe bachaayaa yeeshu ne, sadaa main stuti karoongaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मुझे बचाने आया जब मैं गुनाहों में था",
+          "r": "mujhe bachaane aayaa jab main gunaahon men thaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "स्वर्ग को छोड़कर जगत में आया, मुझे बचाने को",
+          "r": "svarg ko chhorakar jagat men aayaa, mujhe bachaane ko",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,14 +53,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मुझे बचाने आया… जब मैं गुनाहों में था",
-          "r": "",
+          "n": "जब मैं निराशा में था, तूने मुझे आशा दी",
+          "r": "jab main niraashaa men thaa, toone mujhe aashaa dee",
           "e": "",
           "x": 2
         },
         {
-          "n": "स्वर्ग को छोड़कर जगत में आया, मुझे बचाने को",
-          "r": "",
+          "n": "जगत में आया, जीवन को दिया, पवित्र प्रेमी यीशु",
+          "r": "jagat men aayaa, jeevan ko diyaa, pavitr premee yeeshu",
           "e": "",
           "x": 2
         }
@@ -63,14 +71,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जब मैं निराशा में था, तूने मुझे आशा दी",
-          "r": "",
+          "n": "प्रेमी प्रभु यीशु बचाया तू ने मुझे",
+          "r": "premee prabhu yeeshu bachaayaa too ne mujhe",
           "e": "",
           "x": 2
         },
         {
-          "n": "जगत में आया, जीवन को दिया, पवित्र प्रेमी यीशु",
-          "r": "",
+          "n": "देता हूं मैं सारा जीवन, सम्पूर्ण आनन्द से",
+          "r": "detaa hoon main saaraa jeevan, sampoorn aanand se",
           "e": "",
           "x": 2
         }
@@ -81,32 +89,14 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "प्रेमी प्रभु यीशु… बचाया तू ने मुझे",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "देता हूं मैं सारा जीवन, सम्पूर्ण आनन्द से",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "अनादि परमेश्वर, सत्य और जीवन है तू",
-          "r": "",
+          "r": "anaadi parameshvar, saty aur jeevan hai too",
           "e": "",
           "x": 2
         },
         {
           "n": "स्तुति प्रशंसा करता रहूंगा, तेरे आने समय तक",
-          "r": "",
+          "r": "stuti prashansaa karataa rahoongaa, tere aane samay tak",
           "e": "",
           "x": 2
         }
@@ -135,7 +125,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

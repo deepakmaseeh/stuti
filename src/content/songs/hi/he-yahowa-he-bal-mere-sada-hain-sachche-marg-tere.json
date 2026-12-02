@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे यहोवा हे बल मेरे, सदा हैं सच्चे मार्ग तेरे",
-    "roman": "",
+    "roman": "he yahovaa he bal mere, sadaa hain sachche maarg tere",
     "en": ""
   },
   "aliases": [],
@@ -19,93 +19,128 @@
       "lines": [
         {
           "n": "हे यहोवा हे बल मेरे, सदा हैं सच्चे मार्ग तेरे,",
-          "r": "",
+          "r": "he yahovaa he bal mere, sadaa hain sachche maarg tere,",
           "e": ""
         },
         {
-          "n": "करता है सिद्ध सब मार्ग मेरे - हे यहोवा !",
-          "r": "",
+          "n": "करता है सिद्ध सब मार्ग मेरे हे यहोवा !",
+          "r": "karataa hai siddh sab maarg mere - he yahovaa !",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "मेरे शत्रु घेरें मुझको, बन्धनों से पाताल के जकड़े,",
-          "r": "",
-          "e": ""
+          "r": "mere shatru gheren mujhako, bandhanon se paataal ke jak,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "बाढ़ अधर्म की मुझको डराए,",
-          "r": "",
+          "r": "baa adharm kee mujhako daraae,",
           "e": "",
           "x": 2
         },
         {
           "n": "पर प्रभु मुझको कभी न छोड़े",
-          "r": "",
-          "e": ""
-        },
+          "r": "par prabhu mujhako kabhee n chho",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "मृत्यु के जाल से जब दी दुहाई, बन गया रक्षक और ऊंचा गढ़,",
-          "r": "",
+          "r": "mrityu ke jaal se jab dee duhaaee, ban gayaa rakshak aur oonchaa g,",
           "e": ""
         },
         {
           "n": "मन्दिर से सुनी मेरी दुहाई,",
-          "r": "",
+          "r": "mandir se sunee meree duhaaee,",
           "e": "",
           "x": 2
         },
         {
           "n": "तब पृथ्वी कांपी और थर्राई।",
-          "r": "",
+          "r": "tab prithvee kaanpee aur tharraaee.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "जब प्रभु कोप में क्रोधित हुआ, नेवें पहाड़ों की सब हिल गई,",
-          "r": "",
+          "n": "जब प्रभु कोप में क्रोधित हुआ, नेवें पहाड़ों की सब हिल गई..,",
+          "r": "jab prabhu kop men krodhit huaa, neven pahaan kee sab hil gaee..,",
           "e": ""
         },
         {
           "n": "उसके मुख से अग्नि निकलकर,",
-          "r": "",
+          "r": "usake mukh se agni nikalakar,",
           "e": "",
           "x": 2
         },
         {
           "n": "शत्रुओं को चट कर गईं।",
-          "r": "",
+          "r": "shatruon ko chat kar gaeen.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "दयावन्तों पर दयालु बनता, टेड़े पर तू तिर्छा बनता,",
-          "r": "",
-          "e": ""
+          "r": "dayaavanton par dayaalu banataa, te par too tirchhaa banataa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "घमण्डियों को नीचा करता,",
-          "r": "",
+          "r": "ghamandiyon ko neechaa karataa,",
           "e": "",
           "x": 2
         },
         {
           "n": "तू सर्व ज्ञान और सामर्थ रखता।",
-          "r": "",
+          "r": "too sarv gyaan aur saamarth rakhataa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
-          "n": "तू ही मेरा दीपक जलाता, मेरे अन्धियारे को ज्योति बनाता,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अपनी शक्ति का हाथ बढ़ाता,",
-          "r": "",
+          "n": "तू ही मेरा दीपक जलाता, मेरे अन्धियारे को ज्योति बनाता",
+          "r": "too hee meraa deepak jalaataa, mere andhiyaare ko jyoti banaataa",
           "e": "",
           "x": 2
         },
         {
-          "n": "अपनी सामर्थ से मुझको उठाता। (2)",
-          "r": "",
-          "e": ""
+          "n": "अपनी शक्ति का हाथ बढ़ाता,",
+          "r": "apanee shakti kaa haath btaa,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अपनी सामर्थ से मुझको उठाता।",
+          "r": "apanee saamarth se mujhako uthaataa.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -121,7 +156,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Prayer"
   ],
   "rights": {
     "status": "licensed",
@@ -132,7 +168,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

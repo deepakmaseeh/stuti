@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आत्मा मण्डराता…पवित्र आत्मा मण्डराता",
-    "roman": "",
+    "roman": "aatmaa mandaraataapavitr aatmaa mandaraataa",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,19 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आत्मा मण्डराता…पवित्र आत्मा मण्डराता…",
-          "r": "",
-          "e": ""
+          "n": "आत्मा मण्डरातापवित्र आत्मा मण्डराता",
+          "r": "aatmaa mandaraataapavitr aatmaa mandaraataa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पेन्टेकोस्ट के दिन समान",
-          "r": "",
+          "r": "pentekost ke din samaan",
           "e": ""
         },
         {
-          "n": "आत्मा मण्डराता…",
-          "r": "",
+          "n": "आत्मा मण्डराता",
+          "r": "aatmaa mandaraataa",
           "e": ""
         }
       ]
@@ -39,18 +40,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "अन्धे देखते है… बहरे सुनते है…",
-          "r": "",
-          "e": ""
+          "n": "अन्धे देखते है बहरे सुनते है",
+          "r": "andhe dekhate hai bahare sunate hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "येशु मसीह के नाम से",
-          "r": "",
+          "r": "yeshu maseeh ke naam se",
           "e": ""
         },
         {
-          "n": "भिमारी चंगा पाते… आत्मा मण्डराता",
-          "r": "",
+          "n": "भिमारी चंगा पाते आत्मा मण्डराता",
+          "r": "bhimaaree changaa paate aatmaa mandaraataa",
           "e": ""
         }
       ]
@@ -61,17 +63,18 @@
       "lines": [
         {
           "n": "लंगडे चलते है॥गुंगे बोलते है॥",
-          "r": "",
-          "e": ""
+          "r": "langade chalate hai.gunge bolate hai.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "येशु मसीह के नाम से",
-          "r": "",
+          "r": "yeshu maseeh ke naam se",
           "e": ""
         },
         {
-          "n": "भिमारी चंगा पाते… आत्मा मण्डराता",
-          "r": "",
+          "n": "भिमारी चंगा पाते आत्मा मण्डराता",
+          "r": "bhimaaree changaa paate aatmaa mandaraataa",
           "e": ""
         }
       ]
@@ -81,18 +84,19 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "पापी क्षमा पाते… भिमारी चंगा पाते…",
-          "r": "",
-          "e": ""
+          "n": "पापी क्षमा पाते भिमारी चंगा पाते",
+          "r": "paapee kshamaa paate bhimaaree changaa paate",
+          "e": "",
+          "x": 2
         },
         {
           "n": "येशु मसीह के नाम से",
-          "r": "",
+          "r": "yeshu maseeh ke naam se",
           "e": ""
         },
         {
-          "n": "भिमारी चंगा पाते… आत्मा मण्डराता",
-          "r": "",
+          "n": "भिमारी चंगा पाते आत्मा मण्डराता",
+          "r": "bhimaaree changaa paate aatmaa mandaraataa",
           "e": ""
         }
       ]
@@ -125,7 +129,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

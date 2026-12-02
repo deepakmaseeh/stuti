@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यहोवा यिरे… दाता मेरे",
-    "roman": "",
+    "roman": "yahovaa yire daataa mere",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,20 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यहोवा यिरे… दाता मेरे",
-          "r": "",
+          "n": "यहोवा यिरे दाता मेरे",
+          "r": "yahovaa yire daataa mere",
           "e": ""
         },
         {
-          "n": "तू काफी है मेरे लिए…",
-          "r": "",
+          "n": "तू काफी है मेरे लिए",
+          "r": "too kaaphee hai mere lie",
           "e": ""
         },
         {
-          "n": "यहोवा राफा… तू करता चंगा",
-          "r": "",
-          "e": ""
+          "n": "यहोवा राफा तू करता चंगा",
+          "r": "yahovaa raaphaa too karataa changaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,22 +41,22 @@
       "lines": [
         {
           "n": "मिली चंगाई घाव से",
-          "r": "",
+          "r": "milee changaaee ghaav se",
           "e": ""
         },
         {
-          "n": "यहोवा शम्मा… तू संग रहता",
-          "r": "",
+          "n": "यहोवा शम्मा तू संग रहता",
+          "r": "yahovaa shammaa too sang rahataa",
           "e": ""
         },
         {
           "n": "हर जरूरत पूरी करता है",
-          "r": "",
+          "r": "har jaroorat pooree karataa hai",
           "e": ""
         },
         {
-          "n": "तू काफी है … 3 मेरे लिए…",
-          "r": "",
+          "n": "तू काफी है मेरे लिए",
+          "r": "too kaaphee hai  mere lie",
           "e": ""
         }
       ]
@@ -65,48 +66,49 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "यहोवा एलोहिम… सॄजन हारे…",
-          "r": "",
+          "n": "यहोवा एलोहिम सॄजन हारे",
+          "r": "yahovaa elohim sjan haare",
           "e": ""
         },
         {
           "n": "सब रचा वचन से तेरे",
-          "r": "",
+          "r": "sab rachaa vachan se tere",
           "e": ""
         },
         {
-          "n": "यहोवा एलशड,ाय… तू सर्वशक्तीमान",
-          "r": "",
+          "n": "यहोवा एलशड,ाय तू सर्वशक्तीमान",
+          "r": "yahovaa elashad,y too sarvashakteemaan",
           "e": ""
         },
         {
           "n": "तेरे जैसा नही कोई और",
-          "r": "",
+          "r": "tere jaisaa nahee koee aur",
           "e": ""
         },
         {
           "n": "यहोवा शालोम तू शान्ती दाता",
-          "r": "",
+          "r": "yahovaa shaalom too shaantee daataa",
           "e": ""
         },
         {
           "n": "तू शान्ती दी है मन में",
-          "r": "",
+          "r": "too shaantee dee hai man men",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू काफी है मेरे लिए",
+          "r": "too kaaphee hai  mere lie",
           "e": ""
         },
         {
-          "n": "तू काफी है … 3 मेरे लिए…",
-          "r": "",
+          "n": "यहोवा यिरे दाता मेरे",
+          "r": "yahovaa yire daataa mere",
           "e": ""
         },
         {
-          "n": "यहोवा यिरे… दाता मेरे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू काफी है मेरे लिए…",
-          "r": "",
+          "n": "तू काफी है मेरे लिए",
+          "r": "too kaaphee hai mere lie",
           "e": ""
         }
       ]
@@ -139,7 +141,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

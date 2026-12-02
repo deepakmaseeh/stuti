@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यहोवा निस्सी॥ यहोवा निस्सी॥ 2",
-    "roman": "",
+    "roman": "yahovaa nissee. yahovaa nissee.",
     "en": ""
   },
   "aliases": [],
@@ -18,24 +18,26 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "यहोवा निस्सी॥ यहोवा निस्सी॥ 2",
-          "r": "",
+          "n": "यहोवा निस्सी॥ यहोवा निस्सी॥",
+          "r": "yahovaa nissee. yahovaa nissee.",
           "e": ""
         },
         {
           "n": "यहोवा निस्सी॥ यहोवा निस्सी",
-          "r": "",
+          "r": "yahovaa nissee. yahovaa nissee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धन्य तेरा नाम",
+          "r": "dhany teraa naam",
           "e": ""
         },
         {
-          "n": "धन्य तेरा नाम…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "धन्य धन्य धन्य तेरा नाम… हालेलुयाह… 2",
-          "r": "",
-          "e": ""
+          "n": "धन्य धन्य धन्य तेरा नाम हालेलुयाह",
+          "r": "dhany dhany dhany teraa naam haaleluyaah",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,17 +47,24 @@
       "lines": [
         {
           "n": "शत्रुओं की सेना को हराता तू",
-          "r": "",
+          "r": "shatruon kee senaa ko haraataa too",
           "e": ""
         },
         {
           "n": "जय का झण्डा है हमारा तू",
-          "r": "",
-          "e": ""
+          "r": "jay kaa jhandaa hai hamaaraa too",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "धन्य धन्य धन्य तेरा नाम … यहोवा निस्सी",
-          "r": "",
+          "n": "धन्य धन्य धन्य तेरा नाम",
+          "r": "dhany dhany dhany teraa naam",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यहोवा निस्सी",
+          "r": "yahovaa nissee",
           "e": ""
         }
       ]
@@ -66,17 +75,24 @@
       "lines": [
         {
           "n": "शैतान के सिर को कुचल के तू",
-          "r": "",
+          "r": "shaitaan ke sir ko kuchal ke too",
           "e": ""
         },
         {
           "n": "मॄत्यु पर जयवंत हुआ है तू",
-          "r": "",
-          "e": ""
+          "r": "mtyu par jayavant huaa hai too",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "धन्य धन्य धन्य तेरा नाम … यहोवा निस्सी",
-          "r": "",
+          "n": "धन्य धन्य धन्य तेरा नाम",
+          "r": "dhany dhany dhany teraa naam",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यहोवा निस्सी",
+          "r": "yahovaa nissee",
           "e": ""
         }
       ]
@@ -87,17 +103,24 @@
       "lines": [
         {
           "n": "जल के उत्सव में लिए चलाता तू",
-          "r": "",
+          "r": "jal ke utsav men lie chalaataa too",
           "e": ""
         },
         {
           "n": "सुगंध वचन हमसे है फैलाता तू",
-          "r": "",
-          "e": ""
+          "r": "sugandh vachan hamase hai phailaataa too",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "धन्य धन्य धन्य तेरा नाम … यहोवा निस्सी",
-          "r": "",
+          "n": "धन्य धन्य धन्य तेरा नाम",
+          "r": "dhany dhany dhany teraa naam",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यहोवा निस्सी",
+          "r": "yahovaa nissee",
           "e": ""
         }
       ]
@@ -130,7 +153,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -20,6 +20,17 @@
         {
           "n": "To love only you O’ Lord",
           "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "To love only you O’ Lord",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -34,12 +45,7 @@
           "e": ""
         },
         {
-          "n": "To bow before your thrown o",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "lord",
+          "n": "To bow before your thrown o lord",
           "r": "",
           "e": ""
         },
@@ -68,13 +74,7 @@
           "n": "To serve only you O’ Lord",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "To praise only you O’ Lord",
           "r": "",

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जैसे माता संभालती है",
-    "roman": "",
+    "roman": "jaise maataa sanbhaalatee hai",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "जैसे माता संभालती है",
-          "r": "",
+          "r": "jaise maataa sanbhaalatee hai",
           "e": ""
         },
         {
           "n": "वैसे येशु संभालेगा",
-          "r": "",
-          "e": ""
+          "r": "vaise yeshu sanbhaalegaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,8 +35,8 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हालेलुयाह॥हालेलुयाह॥2",
-          "r": "",
+          "n": "हालेलुयाह॥हालेलुयाह॥",
+          "r": "haaleluyaah.haaleluyaah.",
           "e": ""
         }
       ]
@@ -45,9 +46,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "सीने से लगायेगा॥चिंता सब हटायेगा…जैसे",
-          "r": "",
+          "n": "सीने से लगायेगा॥",
+          "r": "seene se lagaayegaa.",
           "e": ""
+        },
+        {
+          "n": "चिंता सब हटायेगा",
+          "r": "chintaa sab hataayegaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -57,12 +64,12 @@
       "lines": [
         {
           "n": "हाथ धर के ले जायेगा॥",
-          "r": "",
+          "r": "haath dhar ke le jaayegaa.",
           "e": ""
         },
         {
-          "n": "चट,टान पर चढायेगा॥|…जैसे माता",
-          "r": "",
+          "n": "चट,टान पर चढायेगा॥...जैसे माता",
+          "r": "chat,taan par chadhaayegaa....jaise maataa",
           "e": ""
         }
       ]
@@ -73,12 +80,12 @@
       "lines": [
         {
           "n": "मेरा कारण वो घायल हुआ",
-          "r": "",
+          "r": "meraa kaaran vo ghaayal huaa",
           "e": ""
         },
         {
-          "n": "मेरे पापों को उठा लिया॥|…जैसे माता",
-          "r": "",
+          "n": "मेरे पापों को उठा लिया॥...जैसे माता",
+          "r": "mere paapon ko uthaa liyaa....jaise maataa",
           "e": ""
         }
       ]
@@ -89,12 +96,12 @@
       "lines": [
         {
           "n": "कभी भी ना छोडेगा",
-          "r": "",
+          "r": "kabhee bhee naa chhodegaa",
           "e": ""
         },
         {
-          "n": "कभी भी ना त्यागेगा॥|…जैसे माता",
-          "r": "",
+          "n": "कभी भी ना त्यागेगा॥...जैसे माता",
+          "r": "kabhee bhee naa tyaagegaa....jaise maataa",
           "e": ""
         }
       ]
@@ -127,7 +134,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

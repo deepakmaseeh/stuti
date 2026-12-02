@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "गाओ गाओ, जय के गीत गाओ ताली बजा के तुम गाओ",
-    "roman": "",
+    "roman": "gaao gaao, jay ke geet gaao taalee bajaa ke tum gaao",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,15 @@
       "lines": [
         {
           "n": "गाओ गाओ, जय के गीत गाओ, ताली बजा के तुम गाओ",
-          "r": "",
-          "e": ""
+          "r": "gaao gaao, jay ke geet gaao, taalee bajaa ke tum gaao",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यीशु राजा जिन्दा हुआ हाल्लेलूयाह, खुशी से यह सबको सुनाओ।",
-          "r": "",
-          "e": ""
+          "n": "यीशु राजा जिन्दा हुआ हाल्लेलूयाह, खुशी से यह सबको सुनाओ",
+          "r": "yeeshu raajaa jindaa huaa haallelooyaah, khushee se yah sabako sunaao",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +37,15 @@
       "lines": [
         {
           "n": "कबर पर था एक बड़ा पत्थर, देखो कैसे हट गया वो",
-          "r": "",
-          "e": ""
+          "r": "kabar par thaa ek b patthar, dekho kaise hat gayaa vo",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "रोमी राज्य की मुहर, बंद न रख सकी, कभी भी ईश्वर के पुत्र को।",
-          "r": "",
-          "e": ""
+          "n": "रोमी राज्य की मुहर, बंद न रख सकी, कभी भी ईश्वर के पुत्र को",
+          "r": "romee raajy kee muhar, band n rakh sakee, kabhee bhee eeshvar ke putr ko",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +55,15 @@
       "lines": [
         {
           "n": "रो मत, रो मत, विलाप करो मत, गलील में जाकर कहो यह बात",
-          "r": "",
-          "e": ""
+          "r": "ro mat, ro mat, vilaap karo mat, galeel men jaakar kaho yah baat",
+          "e": "",
+          "x": 2
         },
         {
           "n": "कि वह वचन अनुसार कबर से निकला, जाओ सुनाओ समाचार।",
-          "r": "",
-          "e": ""
+          "r": "ki vah vachan anusaar kabar se nikalaa, jaao sunaao samaachaar.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +73,15 @@
       "lines": [
         {
           "n": "हन्ना कैफा पुरनियों की सभा, खतरे से हुई परेशान",
-          "r": "",
-          "e": ""
+          "r": "hannaa kaiphaa puraniyon kee sabhaa, khatare se huee pareshaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अंधकार की सामर्थ खत्म होने पर, बहुत घबराया शैतान।",
-          "r": "",
-          "e": ""
+          "r": "andhakaar kee saamarth khatm hone par, bahut ghabaraayaa shaitaan.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,13 +91,15 @@
       "lines": [
         {
           "n": "ऊँचे करो सिर दरवाजों, आता है बड़ा बादशाह",
-          "r": "",
-          "e": ""
+          "r": "oonche karo sir daravaajon, aataa hai b baadashaah",
+          "e": "",
+          "x": 2
         },
         {
           "n": "नरसिंगे सितार और तबले बजाकर, गाओ तुम हल्लेलूयाह।",
-          "r": "",
-          "e": ""
+          "r": "narasinge sitaar aur tabale bajaakar, gaao tum hallelooyaah.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -105,7 +115,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Easter"
   ],
   "rights": {
     "status": "licensed",
@@ -116,7 +127,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

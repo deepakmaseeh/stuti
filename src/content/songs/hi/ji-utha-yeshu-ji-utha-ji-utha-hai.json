@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जी उठा, यीशु जी उठा, यीशु जी उठा, हाँ जी उठा है",
-    "roman": "",
+    "roman": "jee uthaa, yeeshu jee uthaa, yeeshu jee uthaa, haan jee uthaa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,30 +19,30 @@
       "lines": [
         {
           "n": "जी उठा, यीशु जी उठा, यीशु जी उठा, हाँ जी उठा है",
-          "r": "",
+          "r": "jee uthaa, yeeshu jee uthaa, yeeshu jee uthaa, haan jee uthaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "266925310731500हालेलुय्याह, हालेलुय्याह",
-          "r": "",
+          "n": "हालेलुय्याह, हालेलुय्याह",
+          "r": "haaleluyyaah, haaleluyyaah",
           "e": ""
         },
         {
           "n": "यीशु मेरा ज़िंदा है हालेलुय्याह",
-          "r": "",
+          "r": "yeeshu meraa zindaa hai haaleluyyaah",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरा यीशु ज़िंदा हुआ है",
-          "r": "",
+          "r": "meraa yeeshu zindaa huaa hai",
           "e": "",
-          "x": 6
+          "x": 4
         },
         {
           "n": "जी उठा......",
-          "r": "",
+          "r": "jee uthaa......",
           "e": ""
         }
       ]
@@ -53,34 +53,34 @@
       "lines": [
         {
           "n": "तीसरे दिन जब कब्र पे आयी,",
-          "r": "",
+          "r": "teesare din jab kabr pe aayee,",
           "e": ""
         },
         {
           "n": "पाया कब्र को खाली",
-          "r": "",
+          "r": "paayaa kabr ko khaalee",
           "e": "",
           "x": 2
         },
         {
-          "n": "26670009715500हुई घबराहट डर कर बोली।",
-          "r": "",
+          "n": "हुई घबराहट डर कर बोली।",
+          "r": "huee ghabaraahat dar kar bolee.",
           "e": ""
         },
         {
           "n": "किसने लाश चुरा ली",
-          "r": "",
+          "r": "kisane laash churaa lee",
           "e": "",
           "x": 2
         },
         {
           "n": "वो हाज़िर बोला फरिश्ता, मत ढूंढो वो जी उठा है,",
-          "r": "",
+          "r": "vo haazir bolaa pharishtaa, mat dhoondho vo jee uthaa hai,",
           "e": ""
         },
         {
           "n": "मेरा यीशु ज़िंदा खुदा है । जी उठा...........",
-          "r": "",
+          "r": "meraa yeeshu zindaa khudaa hai . jee uthaa...........",
           "e": ""
         }
       ]
@@ -91,34 +91,34 @@
       "lines": [
         {
           "n": "खून बहाया सब की खातिर,",
-          "r": "",
+          "r": "khoon bahaayaa sab kee khaatir,",
           "e": ""
         },
         {
           "n": "सबके पाप उठाये",
-          "r": "",
+          "r": "sabake paap uthaaye",
           "e": "",
           "x": 2
         },
         {
-          "n": "26606506794500धुंधले जीवन सब हो उजागर,",
-          "r": "",
+          "n": "धुंधले जीवन सब हो उजागर,",
+          "r": "dhundhale jeevan sab ho ujaagar,",
           "e": ""
         },
         {
           "n": "नूर जो उसका छाये",
-          "r": "",
+          "r": "noor jo usakaa chhaaye",
           "e": "",
           "x": 2
         },
         {
           "n": "रहमत का बानी बड़ा है, यीशु ही फ़कत खुदा है,",
-          "r": "",
+          "r": "rahamat kaa baanee baraa hai, yeeshu hee fakat khudaa hai,",
           "e": ""
         },
         {
           "n": "मेरा यीशु ज़िंदा खुदा है। जी उठा...........",
-          "r": "",
+          "r": "meraa yeeshu zindaa khudaa hai. jee uthaa...........",
           "e": ""
         }
       ]
@@ -129,34 +129,34 @@
       "lines": [
         {
           "n": "उसकी तम्मना मुक्त हो हर रूह,",
-          "r": "",
+          "r": "usakee tammanaa mukt ho har rooh,",
           "e": ""
         },
         {
           "n": "और हर रूह बच जाए",
-          "r": "",
+          "r": "aur har rooh bach jaae",
           "e": "",
           "x": 2
         },
         {
-          "n": "267970010287000हर कोई हो स्वर्ग का वासी",
-          "r": "",
+          "n": "हर कोई हो स्वर्ग का वासी",
+          "r": "har koee ho svarg kaa vaasee",
           "e": ""
         },
         {
           "n": "दोज़क से बच जाए",
-          "r": "",
+          "r": "dozak se bach jaae",
           "e": "",
           "x": 2
         },
         {
           "n": "बलिदान का वो ही बर्रा है, जीवन हक़ वो ही राह है,",
-          "r": "",
+          "r": "balidaan kaa vo hee barraa hai, jeevan haq vo hee raah hai,",
           "e": ""
         },
         {
           "n": "मेरा यीशु ज़िंदा खुदा है। जी उठा...........",
-          "r": "",
+          "r": "meraa yeeshu zindaa khudaa hai. jee uthaa...........",
           "e": ""
         }
       ]
@@ -184,7 +184,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

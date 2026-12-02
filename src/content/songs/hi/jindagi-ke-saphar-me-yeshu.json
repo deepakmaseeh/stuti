@@ -8,43 +8,64 @@
   ],
   "title": {
     "native": "जिन्दगी के सफर में यीशु है तेरे संग",
-    "roman": "",
+    "roman": "jindagee ke saphar men yeeshu hai tere sang",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जिन्दगी के सफर में यीशु है तेरे संग",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "जिन्दगी के सफर में यीशु है तेरे संग",
-          "r": "",
+          "r": "jindagee ke saphar men yeeshu hai tere sang",
           "e": "",
           "x": 2
         },
         {
           "n": "तू भूलना नहीं, प्यारे छोड़ना नहीं, यीशु का दामन",
-          "r": "",
+          "r": "too bhoolanaa naheen, pyaare chhoranaa naheen, yeeshu kaa daaman",
           "e": "",
           "x": 2
         },
         {
           "n": "जिन्दगी के सफर में यीशु है तेरे संग",
-          "r": "",
+          "r": "jindagee ke saphar men yeeshu hai tere sang",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "यीशु का फज़ल तेरे साथ रहेगा,",
+          "r": "yeeshu kaa phazal tere saath rahegaa,",
+          "e": ""
+        },
+        {
+          "n": "निराशा में नई आशा वो देगा",
+          "r": "niraashaa men naee aashaa vo degaa",
+          "e": ""
+        },
+        {
+          "n": "संकट के समय तुझे सहारा देगा,",
+          "r": "sankat ke samay tujhe sahaaraa degaa,",
+          "e": ""
+        },
+        {
+          "n": "हाथों को थाम कर साथ चलेगा",
+          "r": "haathon ko thaam kar saath chalegaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू भूलना नहीं........",
+          "r": "too bhoolanaa naheen........",
+          "e": ""
         }
       ]
     },
@@ -53,59 +74,29 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "31203908953500यीशु का फज़ल तेरे साथ रहेगा,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "निराशा में नई आशा वो देगा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "संकट के समय तुझे सहारा देगा,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हाथों को थाम कर साथ चलेगा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू भूलना नहीं........",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "दर्शन के साथ तुझे सेवा वो देगा,",
-          "r": "",
+          "r": "darshan ke saath tujhe sevaa vo degaa,",
           "e": ""
         },
         {
           "n": "प्रभु की महिमा तेरे जीवन से होगी",
-          "r": "",
+          "r": "prabhu kee mahimaa tere jeevan se hogee",
           "e": ""
         },
         {
           "n": "भलाई से बुराई को जीत तू लेगा,",
-          "r": "",
+          "r": "bhalaaee se buraaee ko jeet too legaa,",
           "e": ""
         },
         {
           "n": "विश्वास की दौड़ को तू पूरी करेगा",
-          "r": "",
-          "e": ""
+          "r": "vishvaas kee daur ko too pooree karegaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू भूलना नहीं........",
-          "r": "",
+          "r": "too bhoolanaa naheen........",
           "e": ""
         }
       ]
@@ -133,7 +124,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

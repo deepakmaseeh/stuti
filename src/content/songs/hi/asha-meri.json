@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु मसीह तू है आशा मेरी",
-    "roman": "",
+    "roman": "yeeshu maseeh too hai aashaa meree",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,22 @@
       "lines": [
         {
           "n": "हम मे वो दूरी थी कितनी गहरी, कितना बड़ा था वो फासला",
-          "r": "",
+          "r": "ham me vo dooree thee kitanee gaharee, kitanaa baraa thaa vo phaasalaa",
           "e": ""
         },
         {
           "n": "मायूस होकर स्वर्ग की ओर देखा, निराशा में तेरा नाम लिया",
-          "r": "",
+          "r": "maayoos hokar svarg kee or dekhaa, niraashaa men teraa naam liyaa",
           "e": ""
         },
         {
-          "n": "अंधकार हटाकर 'तेरी मोहब्बत, से मेरा दिल तूने भर दिया",
-          "r": "",
+          "n": "अंधकार हटाकर तेरी मोहब्बत, से मेरा दिल तूने भर दिया",
+          "r": "andhakaar hataakar 'teree mohabbat, se meraa dil toone bhar diyaa",
           "e": ""
         },
         {
           "n": "पूरा हुआ सब लिखा गया अंत, यीशु मसीह तू है आशा मेरी",
-          "r": "",
+          "r": "pooraa huaa sab likhaa gayaa ant, yeeshu maseeh too hai aashaa meree",
           "e": ""
         }
       ]
@@ -45,22 +45,22 @@
       "lines": [
         {
           "n": "किसने था सोचा, की ऐसी दया, मिलेगी हमको भरपूरी से",
-          "r": "",
+          "r": "kisane thaa sochaa, kee aisee dayaa, milegee hamako bharapooree se",
           "e": ""
         },
         {
           "n": "युगों का राजा महिमा को छोड़कर, अपनाया मेरे शर्म और गुनाह",
-          "r": "",
+          "r": "yugon kaa raajaa mahimaa ko chhorakar, apanaayaa mere sharm aur gunaah",
           "e": ""
         },
         {
           "n": "क्रूस से मैंने पायी है क्षमा, मैं हो गया उस राजा का",
-          "r": "",
+          "r": "kroos se mainne paayee hai kshamaa, main ho gayaa us raajaa kaa",
           "e": ""
         },
         {
           "n": "अद्भुत मसीहा अब मैं हूं तेरा, यीशु मसीह तू है आशा मेरी",
-          "r": "",
+          "r": "adbhut maseehaa ab main hoon teraa, yeeshu maseeh too hai aashaa meree",
           "e": ""
         }
       ]
@@ -71,13 +71,14 @@
       "lines": [
         {
           "n": "हाल्लेलूयाह प्रभु तेरी स्तुति हो, हाल्लेलुयाह तू ने हराया मृत्युं को",
-          "r": "",
+          "r": "haallelooyaah prabhu teree stuti ho, haalleluyaah too ne haraayaa mrityun ko",
           "e": ""
         },
         {
           "n": "तूने तोड़ी हर जंजीर, तेरे नाम में रिहाई, यीशु मसीह तू है आशा मेरी",
-          "r": "",
-          "e": ""
+          "r": "toone toree har janjeer, tere naam men rihaaee, yeeshu maseeh too hai aashaa meree",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -87,18 +88,36 @@
       "lines": [
         {
           "n": "आई वो सुबह वादा पूरा हुआ, बेजान शरीर ने फिर सांसे ली",
-          "r": "",
+          "r": "aaee vo subah vaadaa pooraa huaa, bejaan shareer ne phir saanse lee",
           "e": ""
         },
         {
           "n": "खमोशी में से, तूने पुकारा, कब्र तेरी जीत है कहां",
-          "r": "",
-          "e": ""
+          "r": "khamoshee men se, toone pukaaraa, kabr teree jeet hai kahaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु आ तेरी जय हो सदा,",
-          "r": "",
+          "r": "yeeshu aa teree jay ho sadaa,",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "हाल्लेलूयाह प्रभु तेरी स्तुति हो, हाल्लेलुयाह तू ने हराया मृत्युं को",
+          "r": "haallelooyaah prabhu teree stuti ho, haalleluyaah too ne haraayaa mrityun ko",
+          "e": ""
+        },
+        {
+          "n": "तूने तोड़ी हर जंजीर, तेरे नाम में रिहाई, यीशु मसीह तू है आशा मेरी",
+          "r": "toone toree har janjeer, tere naam men rihaaee, yeeshu maseeh too hai aashaa meree",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -125,7 +144,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

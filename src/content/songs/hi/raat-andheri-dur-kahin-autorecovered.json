@@ -8,34 +8,46 @@
   ],
   "title": {
     "native": "रात अंधेरी दूर कहीं, एक दीप सुहाना जले",
-    "roman": "",
+    "roman": "raat andheree door kaheen, ek deep suhaanaa jale",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "रात अंधेरी दूर कहीं, एक दीप सुहाना जले",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "45396157366000 कोरसः- रात अंधेरी दूर कहीं, एक दीप सुहाना जले, आ आ आ...",
-          "r": "",
+          "n": "रात अंधेरी दूर कहीं, एक दीप सुहाना जले,",
+          "r": "raat andheree door kaheen, ek deep suhaanaa jale,",
           "e": ""
         },
         {
           "n": "देख के तारा, सिज़दा करने, बैतलहम को चलें।",
-          "r": "",
+          "r": "dekh ke taaraa, sidaa karane, baitalaham ko chalen.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": ". सारे जहाँ से प्यारा हमें चरनी में ही मिला",
+          "r": ". saare jahaan se pyaaraa hamen charanee men hee milaa",
+          "e": ""
+        },
+        {
+          "n": "गऊशाले में प्रभु मुक्तिदाता मिला",
+          "r": "gaooshaale men prabhu muktidaataa milaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "नाम उसी का मेरी ज़ुबां पर, चैन उसी से मिले",
+          "r": "naam usee kaa meree zubaan par, chain usee se mile",
           "e": ""
         }
       ]
@@ -45,18 +57,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "सारे जहाँ से प्यारा हमें, चरनी में ही मिला,",
-          "r": "",
+          "n": "आया जहाँ में अपनों की खातिर हमसे प्यार किया",
+          "r": "aayaa jahaan men apanon kee khaatir hamase pyaar kiyaa",
           "e": ""
         },
         {
-          "n": "गौशाले में पैदा हमारा, मुक्तिदाता मिला,",
-          "r": "",
-          "e": ""
+          "n": "हम को बचाने क्या न किया और ख़ुद कुरबान हुआ",
+          "r": "ham ko bachaane kyaa n kiyaa aur khud kurabaan huaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "नाम उसी का, मेरी ज़ुबां पर, चैन उसी से मिले। आ आ आ... देख ...",
-          "r": "",
+          "n": "दिल में हमारे ज्योति उसी की हरदम तेज जले",
+          "r": "dil men hamaare jyoti usee kee haradam tej jale",
           "e": ""
         }
       ]
@@ -66,60 +79,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "आया जहाँ में, अपनों की खातिर, हमसे प्यार किया",
-          "r": "",
+          "n": "फ़ानी जहाँ की खुशियाँ कहीं कर दें न हमें बरबाद",
+          "r": "faanee jahaan kee khushiyaan kaheen kar den n hamen barabaad",
           "e": ""
         },
         {
-          "n": "हमको बचाने को क्या न किया, और वो कुरबान हुआ,",
-          "r": "",
-          "e": ""
+          "n": "ख़ुद को मिटा के होंगे नहीं दोबारा कभी आजाद",
+          "r": "khud ko mitaa ke honge naheen dobaaraa kabhee aajaad",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मन में हमारे, शमा उसी की, हरदम तेज़ जले । आ आ आ... देख ...",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "फानी जहाँ की खुशियाँ कहीं, कर दे न हमें बर्बाद",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "खुद को मिटाके होंगे नहीं, दोबारा कभी आबाद,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ऐसी समा न हरगिज़ हो, जिसमें गुल न खिले। आ आ आ... देख ...",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "भूलें न हम इस बात को हरगिज, गोद हमें है लिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पवित्र आत्मा दे कर हमको, अपना वचन भी दिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अब न बहाना कोई भी हो बस, उस के लिए ही जिएं। आ आ आ... देख ...",
-          "r": "",
+          "n": "ऐसी समां न हरगिज़ हो कि उसमें गुल न खिलें",
+          "r": "aisee samaan n haragiz ho ki usamen gul n khilen",
           "e": ""
         }
       ]
@@ -136,7 +108,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -147,7 +120,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

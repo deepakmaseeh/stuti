@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "भजो मीठा नाम, प्रभु यीशु नाम",
-    "roman": "",
+    "roman": "bhajo meethaa naam, prabhu yeeshu naam",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "भजो मीठा नाम, प्रभु यीशु नाम",
-          "r": "",
+          "r": "bhajo meethaa naam, prabhu yeeshu naam",
           "e": ""
         },
         {
           "n": "प्यारे प्रभु यीशु का, करो आदरमान",
-          "r": "",
+          "r": "pyaare prabhu yeeshu kaa, karo aadaramaan",
           "e": ""
         },
         {
-          "n": "भजो मीठा नाम.....",
-          "r": "",
-          "e": ""
+          "n": "भजो मीठा नाम",
+          "r": "bhajo meethaa naam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,18 +41,19 @@
       "lines": [
         {
           "n": "महिमा अपनी छोड़ के आया जगत में जन्म उसने पाया कुंवारी मरियम से",
-          "r": "",
-          "e": ""
+          "r": "mahimaa apanee chho ke aayaa jagat men janm usane paayaa kunvaaree mariyam se",
+          "e": "",
+          "x": 2
         },
         {
           "n": "गरीब बनकर रहा सारे जीवन में",
-          "r": "",
+          "r": "gareeb banakar rahaa saare jeevan men",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरी जान का प्यारा प्रभु यीशु है। आ.आ.",
-          "r": "",
+          "r": "meree jaan kaa pyaaraa prabhu yeeshu hai. aa.aa.",
           "e": ""
         }
       ]
@@ -62,18 +64,19 @@
       "lines": [
         {
           "n": "पाप और श्राप के सारे घृणित रोगों को, दिल के गन्दे दागों को मिटाने को",
-          "r": "",
-          "e": ""
+          "r": "paap aur shraap ke saare ghrinit rogon ko, dil ke gande daagon ko mitaane ko",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु ने बलिदान किया अपने आपको",
-          "r": "",
+          "r": "yeeshu ne balidaan kiyaa apane aapako",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरी जान का प्यारा प्रभु यीशु है। आ.आ.",
-          "r": "",
+          "r": "meree jaan kaa pyaaraa prabhu yeeshu hai. aa.aa.",
           "e": ""
         }
       ]
@@ -84,18 +87,19 @@
       "lines": [
         {
           "n": "आयेगा फिर से अपने लोगों के लिए, अपने साथ आसमान पर ले जाने के लिए",
-          "r": "",
-          "e": ""
+          "r": "aayegaa phir se apane logon ke lie, apane saath aasamaan par le jaane ke lie",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आनन्द हर्ष पिता को देने के लिए",
-          "r": "",
+          "r": "aanand harsh pitaa ko dene ke lie",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरी जान का प्यारा प्रभु यीशु है। आ.आ.",
-          "r": "",
+          "r": "meree jaan kaa pyaaraa prabhu yeeshu hai. aa.aa.",
           "e": ""
         }
       ]
@@ -106,34 +110,42 @@
       "lines": [
         {
           "n": "पाप और श्राप, और दुष्ट की सारी चालों पर, देता है विजय वो, माँगो उससे वर",
-          "r": "",
-          "e": ""
+          "r": "paap aur shraap, aur dusht kee saaree chaalon par, detaa hai vijay vo, maango usase var",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हृदय में वह शांति देता सरासर",
-          "r": "",
+          "r": "hriday men vah shaanti detaa saraasar",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरी जान का प्यारा प्रभु यीशु है। आ.आ.",
-          "r": "",
+          "r": "meree jaan kaa pyaaraa prabhu yeeshu hai. aa.aa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "जय जय जय जय मिलकर गाओ भाईयों, खुशी का समाचार सबको जा के दो",
-          "r": "",
-          "e": ""
+          "r": "jay jay jay jay milakar gaao bhaaeeyon, khushee kaa samaachaar sabako jaa ke do",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हो जाओ तैयार सब उससे मिलने को,",
-          "r": "",
+          "r": "ho jaao taiyaar sab usase milane ko,",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरी जान का प्यारा प्रभु यीशु है।आ.आ.",
-          "r": "",
+          "r": "meree jaan kaa pyaaraa prabhu yeeshu hai.aa.aa.",
           "e": ""
         }
       ]
@@ -150,7 +162,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -161,7 +174,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

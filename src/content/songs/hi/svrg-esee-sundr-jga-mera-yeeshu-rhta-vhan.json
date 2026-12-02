@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "स्वर्ग एसी सुंदर जगा… मेरा यीशु रहता वहाँ",
-    "roman": "",
+    "roman": "svarg esee sundar jagaa meraa yeeshu rahataa vahaan",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,13 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "स्वर्ग एसी सुंदर जगा… मेरा यीशु रहता वहाँ",
-          "r": "",
+          "n": "स्वर्ग एसी सुंदर जगा मेरा यीशु रहता वहाँ",
+          "r": "svarg esee sundar jagaa meraa yeeshu rahataa vahaan",
           "e": ""
         },
         {
-          "n": "हालेलुयाह… 3 … मेरा",
-          "r": "",
+          "n": "हालेलुयाह मेरा",
+          "r": "haaleluyaah  meraa",
           "e": ""
         }
       ]
@@ -34,8 +34,8 @@
       "label": "Chorus 2",
       "lines": [
         {
-          "n": "पाप नही वहा शाप नही…हालेलुयाह… 3 … मेरा",
-          "r": "",
+          "n": "पाप नही वहा शाप नहीहालेलुयाह मेरा",
+          "r": "paap nahee vahaa shaap naheehaaleluyaah  meraa",
           "e": ""
         }
       ]
@@ -45,8 +45,8 @@
       "label": "Chorus 3",
       "lines": [
         {
-          "n": "भुख नही वहा प्यास नही…हालेलुयाह…3… मेरा",
-          "r": "",
+          "n": "भुख नही वहा प्यास नहीहालेलुयाह मेरा",
+          "r": "bhukh nahee vahaa pyaas naheehaaleluyaah meraa",
           "e": ""
         }
       ]
@@ -56,8 +56,8 @@
       "label": "Chorus 4",
       "lines": [
         {
-          "n": "रोग नही वहा दु:ख नही…हालेलुयाह…3 … मेरा",
-          "r": "",
+          "n": "रोग नही वहा दुख नहीहालेलुयाह मेरा",
+          "r": "rog nahee vahaa dukh naheehaaleluyaah meraa",
           "e": ""
         }
       ]
@@ -90,7 +90,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

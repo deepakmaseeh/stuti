@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे यीशु तेरा प्रेम कैसा महान है",
-    "roman": "he yishu tera prem kaisa mahan hai",
+    "roman": "he yeeshu teraa prem kaisaa mahaan hai",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "हे यीशु तेरा प्रेम कैसा महान है",
-          "r": "",
+          "r": "he yeeshu teraa prem kaisaa mahaan hai",
           "e": ""
         }
       ]
@@ -36,7 +36,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "permission_pending",
@@ -47,7 +48,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

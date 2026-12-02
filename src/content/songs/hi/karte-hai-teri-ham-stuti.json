@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "करते हैं तेरी हम स्तुति",
-    "roman": "",
+    "roman": "karate hain teree ham stuti",
     "en": ""
   },
   "aliases": [],
@@ -18,9 +18,28 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "करते हैं तेरी हम स्तुति",
-          "r": "",
-          "e": ""
+          "n": "करते हैं तेरी हम स्तुति, हृदय की गहराईयों से",
+          "r": "karate hain teree ham stuti, hriday kee gaharaaeeyon se",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु तू ही है, तू ही है हमारा प्रभु",
+          "r": "yeeshu too hee hai, too hee hai hamaaraa prabhu",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "महिमा हो तेरी, महिमा हो तेरी",
+          "r": "mahimaa ho teree, mahimaa ho teree",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ऊँचा और ऊँचा, सबसे ऊँचा, रहे तेरा नाम",
+          "r": "oonchaa aur oonchaa, sabase oonchaa, rahe teraa naam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -29,56 +48,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "करते हैं तेरी हम स्तुति, हृदय की गहराईयों से",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "यीशु तू ही है, तू ही है हमारा प्रभु",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "महिमा हो तेरी, महिमा हो तेरी",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "ऊँचा और ऊँचा, सबसे ऊँचा, रहे तेरा नाम",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "आत्मा और सच्चाईयों से, तेरी आराधना करेंगे",
-          "r": "",
+          "r": "aatmaa aur sachchaaeeyon se, teree aaraadhanaa karenge",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु तू ही है, तू ही है हमारा प्रभु",
-          "r": "",
+          "r": "yeeshu too hee hai, too hee hai hamaaraa prabhu",
           "e": "",
           "x": 2
         },
         {
           "n": "महिमा हो तेरी, महिमा हो तेरी",
-          "r": "",
+          "r": "mahimaa ho teree, mahimaa ho teree",
           "e": "",
           "x": 2
         },
         {
           "n": "ऊँचा और ऊँचा, सबसे ऊँचा रहे, तेरा नाम",
-          "r": "",
+          "r": "oonchaa aur oonchaa, sabase oonchaa rahe, teraa naam",
           "e": "",
           "x": 2
         }
@@ -96,7 +85,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -107,7 +97,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

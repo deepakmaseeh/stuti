@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तुने किया खाली अपने आप को",
-    "roman": "",
+    "roman": "tune kiyaa khaalee apane aap ko",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,23 @@
       "lines": [
         {
           "n": "तुने किया खाली अपने आप को, छोड़ी सारी महिमा",
-          "r": "",
+          "r": "tune kiyaa khaalee apane aap ko, chhoree saaree mahimaa",
           "e": ""
         },
         {
           "n": "होकर खुद़ा किया शून्य अपने आप को, बना मनुष्य समान",
-          "r": "",
-          "e": ""
+          "r": "hokar khud kiyaa shoony apane aap ko, banaa manushy samaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "बन गया दास समान",
-          "r": "",
+          "r": "ban gayaa daas samaan",
           "e": ""
         },
         {
           "n": "मृत्यु सही हा, मृत्यु क्रूस की, और हुआ सबसे महान",
-          "r": "",
+          "r": "mrityu sahee haa, mrityu kroos kee, aur huaa sabase mahaan",
           "e": ""
         }
       ]
@@ -45,7 +46,12 @@
       "lines": [
         {
           "n": "तू राज़ करे, तू राज़ करे, तू राज़ करे, सारे दुनियां पे",
-          "r": "",
+          "r": "too raaz kare, too raaz kare, too raaz kare, saare duniyaan pe",
+          "e": ""
+        },
+        {
+          "n": "घुटने टिके, सारे घुटने टिके घुटने टिके, यीशु नाम के लिये",
+          "r": "ghutane tike, saare ghutane tike ghutane tike, yeeshu naam ke liye",
           "e": ""
         }
       ]
@@ -55,70 +61,49 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "घुटने टिके, सारे घुटने टिके घुटने टिके, यीशु नाम के लिये",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "आसमनों में है, स्थिर तेरा सिंहासन, पराक्रमी खुद़ा",
-          "r": "",
+          "r": "aasamanon men hai, sthir teraa sinhaasan, paraakramee khud",
           "e": ""
         },
         {
           "n": "महिमा से अब फैले तेरा शासन, कदमों पे सारा जहाँ",
-          "r": "",
-          "e": ""
+          "r": "mahimaa se ab phaile teraa shaasan, kadamon pe saaraa jahaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सज़दे मैं हर इंसांन",
-          "r": "",
+          "r": "sazade main har insaann",
           "e": ""
         },
         {
           "n": "वध जो हुआ, निर्दोष मेमना, तेरा है सारा अधिकार",
-          "r": "",
+          "r": "vadh jo huaa, nirdosh memanaa, teraa hai saaraa adhikaar",
           "e": ""
         },
         {
           "n": "तू राज्य करे,................",
-          "r": "",
+          "r": "too raajy kare,................",
           "e": ""
         },
         {
-          "n": "हो हो हो हो हो हो",
-          "r": "",
+          "n": "हो,हो,हो,हो,हो,हो",
+          "r": "ho,ho,ho,ho,ho,ho",
           "e": ""
         },
         {
           "n": "यीशु राजा तू ही है",
-          "r": "",
+          "r": "yeeshu raajaa too hee hai",
           "e": ""
         },
         {
           "n": "कल आज और सर्वदा, यीशु तू ही है खुद़ा",
-          "r": "",
+          "r": "kal aaj aur sarvadaa, yeeshu too hee hai khud",
           "e": ""
         },
         {
           "n": "कल आज और सर्वदा, यीशु तू ही है खुद़ा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "घुटने टिके, सारे घुटने टिके, घुटने टिके, यीशु नाम के लिये",
-          "r": "",
+          "r": "kal aaj aur sarvadaa, yeeshu too hee hai khud",
           "e": ""
         }
       ]
@@ -146,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

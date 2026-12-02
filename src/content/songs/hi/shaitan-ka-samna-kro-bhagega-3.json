@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "शैतान का सामना करो भागेगा… 3",
-    "roman": "",
+    "roman": "shaitaan kaa saamanaa karo bhaagegaa",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,14 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "शैतान का सामना करो भागेगा… 3",
-          "r": "",
-          "e": ""
+          "n": "शैतान का सामना करो भागेगा",
+          "r": "shaitaan kaa saamanaa karo bhaagegaa",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "वो तो पहले से हारा हुआ है…2",
-          "r": "",
+          "n": "वो तो पहले से हारा हुआ है",
+          "r": "vo to pahale se haaraa huaa hai",
           "e": ""
         }
       ]
@@ -34,13 +35,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "येशु की स्तुति करो भागेगा… 3",
-          "r": "",
-          "e": ""
+          "n": "येशु की स्तुति करो भागेगा",
+          "r": "yeshu kee stuti karo bhaagegaa",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "वो तो पहले से हारा हुआ है…2",
-          "r": "",
+          "n": "वो तो पहले से हारा हुआ है",
+          "r": "vo to pahale se haaraa huaa hai",
           "e": ""
         }
       ]
@@ -50,13 +52,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "येशु से प्राार्थना करो भागेगा… 3",
-          "r": "",
-          "e": ""
+          "n": "येशु से प्राार्थना करो भागेगा",
+          "r": "yeshu se praarthanaa karo bhaagegaa",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "वो तो पहले से हारा हुआ है…2",
-          "r": "",
+          "n": "वो तो पहले से हारा हुआ है",
+          "r": "vo to pahale se haaraa huaa hai",
           "e": ""
         }
       ]
@@ -66,13 +69,14 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "येशु की सेवा करो भागेगा… 3",
-          "r": "",
-          "e": ""
+          "n": "येशु की सेवा करो भागेगा",
+          "r": "yeshu kee sevaa karo bhaagegaa",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "वो तो पहले से हारा हुआ है…2",
-          "r": "",
+          "n": "वो तो पहले से हारा हुआ है",
+          "r": "vo to pahale se haaraa huaa hai",
           "e": ""
         }
       ]
@@ -105,7 +109,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

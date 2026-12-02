@@ -8,35 +8,53 @@
   ],
   "title": {
     "native": "प्रभु यीशु का नाम है सारी जमीं पर",
-    "roman": "",
+    "roman": "prabhu yeeshu kaa naam hai saaree jameen par",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "प्रभु यीशु का नाम है सारी जमीं पर",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "ः- प्रभु यीशु का नाम है, सारी जमीं पर",
-          "r": "",
+          "n": "प्रभु यीशु का नाम है, सारी जमीं पर",
+          "r": "prabhu yeeshu kaa naam hai, saaree jameen par",
           "e": ""
         },
         {
           "n": "जिससे हम पाते उद्धार",
-          "r": "",
+          "r": "jisase ham paate uddhaar",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "वो दुनियाँ में आया लहू बहाया,",
+          "r": "vo duniyaan men aayaa lahoo bahaayaa,",
           "e": ""
+        },
+        {
+          "n": "फिदिया जहानं का दिया",
+          "r": "phidiyaa jahaanan kaa diyaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हमको बचाने मुक्ति दिलाने,",
+          "r": "hamako bachaane mukti dilaane,",
+          "e": ""
+        },
+        {
+          "n": "यीशु सलीब पर मुआ।",
+          "r": "yeeshu saleeb par muaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,50 +63,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "वो दुनियाँ में आया लहू बहाया,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "फिदिया जहानं का दिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "32473909548500 हमको बचाने मुक्ति दिलाने,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु सलीब पर मुआ।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "31563518926800 आसमान के नीचे लोगों के बीच में,",
-          "r": "",
+          "n": "आसमान के नीचे लोगों के बीच में,",
+          "r": "aasamaan ke neeche logon ke beech men,",
           "e": ""
         },
         {
           "n": "कोई दूसरा नाम नहीं है",
-          "r": "",
-          "e": ""
+          "r": "koee doosaraa naam naheen hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "31051165060000 सिर्फ-यीशु का नाम है सारी जमीं पर,",
-          "r": "",
+          "n": "सिर्फयीशु का नाम है सारी जमीं पर",
+          "r": "sirph-yeeshu kaa naam hai saaree jameen par",
           "e": ""
         },
         {
           "n": "जिससे हम पाते उद्धार।",
-          "r": "",
-          "e": ""
+          "r": "jisase ham paate uddhaar.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -97,9 +91,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "ना तो बल से, ना शक्ती सेपर तेरी आत्मा के द्वाराना तो बल से, ना शक्ती सेपर तेरी आत्मा के द्वाराये पहाड़ तल जाएगा-3पर तेरी आत्मा के द्वारा",
-          "r": "",
+          "n": "लोगों बाइबल पढ़ो और दुआ करो तुम, यीशु जल्दी आने वाला है,",
+          "r": "logon baaibal parho aur duaa karo tum, yeeshu jaldee aane vaalaa hai,",
           "e": ""
+        },
+        {
+          "n": "जागते रहो और प्रार्थना करो तुम,यीशु जल्दी आने वाला है",
+          "r": "jaagate raho aur praarthanaa karo tum,yeeshu jaldee aane vaalaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -115,7 +115,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -126,7 +127,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

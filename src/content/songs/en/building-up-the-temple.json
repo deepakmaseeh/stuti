@@ -20,47 +20,31 @@
         {
           "n": "Building up the temple",
           "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "Building up the temple of the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "lord",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Boys wont you help us",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Girls wont you help us",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Building up the temple of the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "lord",
-          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "Building up the army",
+          "n": "Building up the temple, building up the temple,Building up the temple of the Lord.Building up the temple, building up the temple,Building up the temple of the Lord.",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "VERSE 2  (verse)Brother, won't you help me? Sister, won't you help me?Building up the temple of the Lord.Brother, won't you help me? Sister, won't you help me?Building up the",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "temple of the Lord.",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "ChorusSo high, you can't get over it,So low, you can't get under it,So wide, you can't get around it,You must go in through the door.",
           "r": "",
           "e": ""
         }

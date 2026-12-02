@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सिंहासन पर विराजमान है जो",
-    "roman": "",
+    "roman": "sinhaasan par viraajamaan hai jo",
     "en": ""
   },
   "aliases": [],
@@ -18,9 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "उस परमेश्वर की, प्रजा हैं हम",
-          "r": "",
+          "n": "सिंहासन पर विराजमान है जो",
+          "r": "sinhaasan par viraajamaan hai jo",
           "e": ""
+        },
+        {
+          "n": "उस परमेश्वर की, प्रजा हैं हम",
+          "r": "us parameshvar kee, prajaa hain ham",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -30,8 +36,14 @@
       "lines": [
         {
           "n": "आओ उसकी स्तुति करें एक साथ",
-          "r": "",
+          "r": "aao usakee stuti karen ek saath",
           "e": ""
+        },
+        {
+          "n": "छोड़ेगा न कभी, हमारा हाथ",
+          "r": "chhogaa n kabhee, hamaaraa haath",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,35 +52,38 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "छोड़ेगा न कभी, हमारा हाथ",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "उसके, लहू से धुलकर के हुए हम पवित्र जाति",
-          "r": "",
+          "r": "usake, lahoo se dhulakar ke hue ham pavitr jaati",
           "e": ""
         },
         {
           "n": "वो ही, आदर के योग्य परमेश्वर हमारा है स्वामी",
-          "r": "",
-          "e": ""
+          "r": "vo hee, aadar ke yogy parameshvar hamaaraa hai svaamee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सनातन से जो, सनातन तक है",
-          "r": "",
-          "e": ""
+          "r": "sanaatan se jo, sanaatan tak hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 3",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "छोड़ेगा न कभी हमारा हाथ",
-          "r": "",
+          "n": "आओ उसकी स्तुति करें एक साथ",
+          "r": "aao usakee stuti karen ek saath",
           "e": ""
+        },
+        {
+          "n": "छोड़ेगा न कभी, हमारा हाथ",
+          "r": "chhogaa n kabhee, hamaaraa haath",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -95,7 +110,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

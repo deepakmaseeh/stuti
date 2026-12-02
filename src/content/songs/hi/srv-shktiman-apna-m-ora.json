@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सर्व शक्तिमान अपना म्,ोरा",
-    "roman": "",
+    "roman": "sarv shaktimaan apanaa m,raa",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "सर्व शक्तिमान अपना म्,ोरा…",
-          "r": "",
+          "n": "सर्व शक्तिमान अपना म्,ोरा",
+          "r": "sarv shaktimaan apanaa m,raa",
           "e": ""
         },
         {
-          "n": "मॄत्युजय महान जीवन मेरा… 2",
-          "r": "",
+          "n": "मॄत्युजय महान जीवन मेरा",
+          "r": "mtyujay mahaan jeevan meraa",
           "e": ""
         },
         {
-          "n": "आ… हा… हा… यह आश्चर्य है",
-          "r": "",
+          "n": "आ हा हा यह आश्चर्य है",
+          "r": "aa haa haa yah aashchary hai",
           "e": ""
         },
         {
-          "n": "ओ… हो… हो… यह सच ही तो है",
-          "r": "",
+          "n": "ओ हो हो यह सच ही तो है",
+          "r": "o ho ho yah sach hee to hai",
           "e": ""
         }
       ]
@@ -44,13 +44,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जानी है एक बडी बात… पाया है एक बड,ा धन",
-          "r": "",
+          "n": "जानी है एक बडी बात पाया है एक बड,ा धन",
+          "r": "jaanee hai ek badee baat paayaa hai ek bad, dhan",
           "e": ""
         },
         {
-          "n": "यीशु ही रक्षक है… यीशु ही राजा है…",
-          "r": "",
+          "n": "यीशु ही रक्षक है यीशु ही राजा है",
+          "r": "yeeshu hee rakshak hai yeeshu hee raajaa hai",
           "e": ""
         }
       ]
@@ -60,13 +60,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "शन्ति और सर्वानन्द… उ,मंड, रहा दिल में मेरा",
-          "r": "",
+          "n": "शन्ति और सर्वानन्द उ,मंड, रहा दिल में मेरा",
+          "r": "shanti aur sarvaanand u,mand, rahaa dil men meraa",
           "e": ""
         },
         {
-          "n": "पापों को धो ड,ाला… मुझको किया निड,र",
-          "r": "",
+          "n": "पापों को धो ड,ाला मुझको किया निड,र",
+          "r": "paapon ko dho d,laa mujhako kiyaa nid,r",
           "e": ""
         }
       ]
@@ -76,13 +76,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "परलोक में नाम मेरा… लिख ड,ाला यीशु ने",
-          "r": "",
+          "n": "परलोक में नाम मेरा लिख ड,ाला यीशु ने",
+          "r": "paralok men naam meraa likh d,laa yeeshu ne",
           "e": ""
         },
         {
-          "n": "यीशु नाम सुबह शाम… हो मेरा ये ही काम",
-          "r": "",
+          "n": "यीशु नाम सुबह शाम हो मेरा ये ही काम",
+          "r": "yeeshu naam subah shaam ho meraa ye hee kaam",
           "e": ""
         }
       ]
@@ -92,13 +92,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "गाव से गाव बोलूँगा… सुनले जहाँ सुनाऊँगा",
-          "r": "",
+          "n": "गाव से गाव बोलूँगा सुनले जहाँ सुनाऊँगा",
+          "r": "gaav se gaav boloongaa sunale jahaan sunaaoongaa",
           "e": ""
         },
         {
-          "n": "यीशु मेरा जीवित है… जल्दी वो आयेगा…",
-          "r": "",
+          "n": "यीशु मेरा जीवित है जल्दी वो आयेगा",
+          "r": "yeeshu meraa jeevit hai jaldee vo aayegaa",
           "e": ""
         }
       ]
@@ -131,7 +131,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

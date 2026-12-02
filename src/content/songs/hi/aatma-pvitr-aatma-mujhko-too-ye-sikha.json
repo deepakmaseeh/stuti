@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आत्मा पवित्र आत्मा मुझको तू ये सिखा",
-    "roman": "Aatma Pavitra Aatma Mujhko Tu Yeh Sikha",
+    "roman": "aatmaa pavitr aatmaa mujhako too ye sikhaa",
     "en": ""
   },
   "aliases": [
@@ -21,13 +21,14 @@
       "lines": [
         {
           "n": "आत्मा पवित्र आत्मा मुझको तू ये सिखा",
-          "r": "",
+          "r": "aatmaa pavitr aatmaa mujhako too ye sikhaa",
           "e": ""
         },
         {
           "n": "मेरा दिल तू बदल मुझे एक नई सृष्टि बना",
-          "r": "",
-          "e": ""
+          "r": "meraa dil too badal mujhe ek naee srishti banaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -37,23 +38,27 @@
       "lines": [
         {
           "n": "मुझको तू सिखा, कैसे घुटनों पे आऊं",
-          "r": "",
-          "e": ""
+          "r": "mujhako too sikhaa, kaise ghutanon pe aaoon",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुझको तू सिखा, कैसे आंसू बहाऊं",
-          "r": "",
-          "e": ""
+          "r": "mujhako too sikhaa, kaise aansoo bahaaoon",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुझको तू सिखा, कैसे हाथ उठाऊं",
-          "r": "",
-          "e": ""
+          "r": "mujhako too sikhaa, kaise haath uthaaoon",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुझको तू सिखा, कैसे स्तुति मै गाऊँ",
-          "r": "",
-          "e": ""
+          "r": "mujhako too sikhaa, kaise stuti mai gaaoon",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -84,7 +89,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

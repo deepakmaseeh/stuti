@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "इंजील को फैलाना यह काम हमारा है",
-    "roman": "",
+    "roman": "injeel ko phailaanaa yah kaam hamaaraa hai",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,15 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "इंजील को फैलाना यह काम हमारा है",
-          "r": "",
+          "n": "इंजील को फैलाना यह काम हमारा है,",
+          "r": "injeel ko phailaanaa- yah kaam hamaaraa hai,",
           "e": ""
         },
         {
-          "n": "42256362505400कोरस:- इंजील को फैलाना- यह काम हमारा है,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मुंजी के ज़माने में- यह नाम पियारा है।",
-          "r": "",
-          "e": ""
+          "n": "मुंजी के ज़माने में यह नाम पियारा है।",
+          "r": "munjee ke maane men- yah naam piyaaraa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,29 +36,29 @@
       "lines": [
         {
           "n": "छेड़ेंगे वही नगमें,",
-          "r": "",
+          "r": "chhenge vahee nagamen,",
           "e": "",
           "x": 2
         },
         {
           "n": "कि जिनके इशारों पर,",
-          "r": "",
+          "r": "ki jinake ishaaron par,",
           "e": ""
         },
         {
           "n": "छेड़ेंगे वही नगमें, कि जिनके इशारों पर,",
-          "r": "",
+          "r": "chhenge vahee nagamen, ki jinake ishaaron par,",
           "e": ""
         },
         {
           "n": "तकलीफों का क्या कहना",
-          "r": "",
+          "r": "takaleephon kaa kyaa kahanaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मरना भी गंवारा है।",
-          "r": "",
+          "r": "maranaa bhee ganvaaraa hai.",
           "e": ""
         }
       ]
@@ -73,29 +69,29 @@
       "lines": [
         {
           "n": "कान्धों पे सलीबें हों,",
-          "r": "",
+          "r": "kaandhon pe saleeben hon,",
           "e": "",
           "x": 2
         },
         {
           "n": "इंजील हों हाथों में,",
-          "r": "",
+          "r": "injeel hon haathon men,",
           "e": ""
         },
         {
           "n": "कान्धों पे सलीबें हों, इंजील हों हाथों में,",
-          "r": "",
+          "r": "kaandhon pe saleeben hon, injeel hon haathon men,",
           "e": ""
         },
         {
           "n": "दुनियाँ को बता देंगे,",
-          "r": "",
+          "r": "duniyaan ko bataa denge,",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु ने छुड़ाया है।",
-          "r": "",
+          "r": "yeeshu ne chhuyaa hai.",
           "e": ""
         }
       ]
@@ -106,29 +102,29 @@
       "lines": [
         {
           "n": "त्रिएक के नारे फिर,",
-          "r": "",
+          "r": "triek ke naare phir,",
           "e": "",
           "x": 2
         },
         {
           "n": "गूंजेंगे आकाशों में,",
-          "r": "",
+          "r": "goonjenge aakaashon men,",
           "e": ""
         },
         {
           "n": "त्रिएक के नारे फिर, गूंजेंगे आकाशों में",
-          "r": "",
+          "r": "triek ke naare phir, goonjenge aakaashon men",
           "e": ""
         },
         {
           "n": "इबलीस हुआ हैरान",
-          "r": "",
+          "r": "ibalees huaa hairaan",
           "e": "",
           "x": 2
         },
         {
           "n": "इस जोश से मारा है।",
-          "r": "",
+          "r": "is josh se maaraa hai.",
           "e": ""
         }
       ]
@@ -139,41 +135,24 @@
       "lines": [
         {
           "n": "हम खून का हर कतरा,",
-          "r": "",
+          "r": "ham khoon kaa har kataraa,",
           "e": "",
           "x": 2
         },
         {
-          "n": "हँस - हँस के बहा देंगे",
-          "r": "",
+          "n": "हँस हँस के बहा देंगे",
+          "r": "hans - hans ke bahaa denge",
           "e": ""
         },
         {
           "n": "त्रिएक के नारे फिर,",
-          "r": "",
+          "r": "triek ke naare phir,",
           "e": "",
           "x": 2
         },
         {
           "n": "गूंजेंगे आकाशों में",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "दिल इससे रौशन है,",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "एहसान ये भारी है।",
-          "r": "",
+          "r": "goonjenge aakaashon men",
           "e": ""
         }
       ]
@@ -190,7 +169,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Gospel"
   ],
   "rights": {
     "status": "licensed",
@@ -201,7 +181,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

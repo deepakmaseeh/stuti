@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जैसे माता सम्भालती है, वैसे यीशु सम्भालेगा (2)",
-    "roman": "",
+    "roman": "jaise maataa sambhaalatee hai, vaise yeeshu sambhaalegaa",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,13 @@
       "lines": [
         {
           "n": "जैसे माता सम्भालती है, वैसे यीशु सम्भालेगा",
-          "r": "",
+          "r": "jaise maataa sambhaalatee hai, vaise yeeshu sambhaalegaa",
           "e": "",
           "x": 2
         },
         {
           "n": "हालेलुयाह, हालेलुयाह, हालेलुयाह, हालेलुयाह",
-          "r": "",
+          "r": "haaleluyaah, haaleluyaah, haaleluyaah, haaleluyaah",
           "e": "",
           "x": 2
         }
@@ -37,13 +37,13 @@
       "lines": [
         {
           "n": "सीने से लगाएगा, चिन्ता सब मिटाएगा",
-          "r": "",
+          "r": "seene se lagaaegaa, chintaa sab mitaaegaa",
           "e": "",
           "x": 2
         },
         {
           "n": "जैसे माता सम्भालती है, वैसे यीशु सम्भालेगा",
-          "r": "",
+          "r": "jaise maataa sambhaalatee hai, vaise yeeshu sambhaalegaa",
           "e": "",
           "x": 2
         }
@@ -55,13 +55,13 @@
       "lines": [
         {
           "n": "हाथ पकड़ के चलाएगा, चट्टान पर चढ़ाएगा",
-          "r": "",
+          "r": "haath pakar ke chalaaegaa, chattaan par charhaaegaa",
           "e": "",
           "x": 2
         },
         {
           "n": "जैसे माता सम्भालती है, वैसे यीशु सम्भालेगा",
-          "r": "",
+          "r": "jaise maataa sambhaalatee hai, vaise yeeshu sambhaalegaa",
           "e": "",
           "x": 2
         }
@@ -73,13 +73,13 @@
       "lines": [
         {
           "n": "मेरे कारण घायल हुआ, मेरे पापों को उठा लिया",
-          "r": "",
+          "r": "mere kaaran ghaayal huaa, mere paapon ko uthaa liyaa",
           "e": "",
           "x": 2
         },
         {
           "n": "जैसे माता सम्भालती है, वैसे यीशु सम्भालेगा",
-          "r": "",
+          "r": "jaise maataa sambhaalatee hai, vaise yeeshu sambhaalegaa",
           "e": "",
           "x": 2
         }
@@ -91,12 +91,12 @@
       "lines": [
         {
           "n": "कभी भी ना छोड़ेगा, कभी भी ना त्यागेगा",
-          "r": "",
+          "r": "kabhee bhee naa chhoregaa, kabhee bhee naa tyaagegaa",
           "e": ""
         },
         {
           "n": "जैसे माता सम्भालती है, वैसे यीशु सम्भालेगा",
-          "r": "",
+          "r": "jaise maataa sambhaalatee hai, vaise yeeshu sambhaalegaa",
           "e": "",
           "x": 2
         }
@@ -129,7 +129,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

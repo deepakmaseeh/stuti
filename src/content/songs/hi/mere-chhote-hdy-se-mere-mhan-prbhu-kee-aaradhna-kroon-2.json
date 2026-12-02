@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरे छोटे हृदय से, मेरे महान प्रभु की आराधना करूँ-2",
-    "roman": "Hosanna Hosanna yahudiyo ki raja ko",
+    "roman": "mere chhote hriday se, mere mahaan prabhu kee aaraadhanaa karoon-",
     "en": ""
   },
   "aliases": [
@@ -20,14 +20,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मेरे छोटे हृदय से, मेरे महान प्रभु की आराधना करूँ-2",
-          "r": "",
-          "e": ""
+          "n": "मेरे छोटे हृदय से, मेरे महान प्रभु की आराधना करूँ",
+          "r": "mere chhote hriday se, mere mahaan prabhu kee aaraadhanaa karoon",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "टूटे हुए कुंड को मेरे कुंभार के पास लाकर ठीक करने की विनती करूँ- 2",
-          "r": "",
-          "e": ""
+          "n": "टूटे हुए कुंड को मेरे कुंभार के पास लाकर ठीक करने की विनती करूँ",
+          "r": "toote hue kund ko mere kunbhaar ke paas laakar theek karane kee vinatee karoon",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -37,12 +39,12 @@
       "lines": [
         {
           "n": "हो सन्ना....... हो सन्ना........ यहूदियों के राजा को",
-          "r": "",
+          "r": "ho sannaa....... ho sannaa........ yahoodiyon ke raajaa ko",
           "e": ""
         },
         {
           "n": "हो सन्ना....... हो सन्ना........ आनेवाले राजा को",
-          "r": "",
+          "r": "ho sannaa....... ho sannaa........ aanevaale raajaa ko",
           "e": ""
         }
       ]
@@ -52,14 +54,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मिट्टी से बनाया गया हूँ, फिर मिट्टी में जा मिलूँ- 2",
-          "r": "",
-          "e": ""
+          "n": "मिट्टी से बनाया गया हूँ, फिर मिट्टी में जा मिलूँ",
+          "r": "mittee se banaayaa gayaa hoon, phir mittee men jaa miloon",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मुझ मिट्टी को, महिमा में बदलने तेरे महिमा को त्याग दिया- 2",
-          "r": "",
-          "e": ""
+          "n": "मुझ मिट्टी को, महिमा में बदलने तेरे महिमा को त्याग दिया",
+          "r": "mujh mittee ko, mahimaa men badalane tere mahimaa ko tyaag diyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -68,14 +72,16 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "कदम लड़खड़ाते समय में, तेरी कृपा संभाला मुझे- 2",
-          "r": "",
-          "e": ""
+          "n": "कदम लड़खड़ाते समय में, तेरी कृपा संभाला मुझे",
+          "r": "kadam lkhte samay men, teree kripaa sanbhaalaa mujhe-",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मेरे कदम सिद्ध करके, तेरी सेवा में कृपा से चलाया मुझे- 2",
-          "r": "",
-          "e": ""
+          "n": "मेरे कदम सिद्ध करके, तेरी सेवा में कृपा से चलाया मुझे",
+          "r": "mere kadam siddh karake, teree sevaa men kripaa se chalaayaa mujhe-",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -84,14 +90,16 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "इस संसार की यात्रा में, मेरे जीवन की सपना है- 2",
-          "r": "",
-          "e": ""
+          "n": "इस संसार की यात्रा में, मेरे जीवन की सपना है",
+          "r": "is sansaar kee yaatraa men, mere jeevan kee sapanaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मेरे अंतिम स्वास, जाने तक, तेरे नाम को प्रकाशित करूँ- 2",
-          "r": "",
-          "e": ""
+          "n": "मेरे अंतिम स्वास, जाने तक, तेरे नाम को प्रकाशित करूँ",
+          "r": "mere antim svaas, jaane tak, tere naam ko prakaashit karoon",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -122,7 +130,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

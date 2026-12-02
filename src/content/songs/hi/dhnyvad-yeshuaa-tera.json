@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "धन्यवाद येशुआ तेरा",
-    "roman": "Dhanyawad yeshuaa",
+    "roman": "dhanyavaad yeshuaa teraa",
     "en": ""
   },
   "aliases": [
@@ -21,7 +21,7 @@
       "lines": [
         {
           "n": "धन्यवाद येशुआ तेरा",
-          "r": "",
+          "r": "dhanyavaad yeshuaa teraa",
           "e": ""
         }
       ]
@@ -32,12 +32,12 @@
       "lines": [
         {
           "n": "मेरी हर चाहत को, पूरा तूने है किया येशुआ",
-          "r": "",
+          "r": "meree har chaahat ko, pooraa toone hai kiyaa yeshuaa",
           "e": ""
         },
         {
           "n": "हर भूख मेरी, तूने है जाना,",
-          "r": "",
+          "r": "har bhookh meree, toone hai jaanaa,",
           "e": ""
         }
       ]
@@ -48,7 +48,7 @@
       "lines": [
         {
           "n": "धन्यवाद येशुआ तेरा, धन्यवाद येशुआ",
-          "r": "",
+          "r": "dhanyavaad yeshuaa teraa, dhanyavaad yeshuaa",
           "e": ""
         }
       ]
@@ -59,12 +59,12 @@
       "lines": [
         {
           "n": "मेरी सोच से परे, आश्चर्य कामो से",
-          "r": "",
+          "r": "meree soch se pare, aashchary kaamo se",
           "e": ""
         },
         {
           "n": "कठिनाइयों में सब, उजडा लगे पर",
-          "r": "",
+          "r": "kathinaaiyon men sab, ujadaa lage par",
           "e": ""
         }
       ]
@@ -96,7 +96,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

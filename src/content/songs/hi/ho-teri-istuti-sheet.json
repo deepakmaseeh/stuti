@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हो तेरी स्तुति और आराधना",
-    "roman": "",
+    "roman": "ho teree stuti aur aaraadhanaa",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हो तेरी स्तुति और आराधना…",
-          "r": "",
+          "n": "हो तेरी स्तुति और आराधना",
+          "r": "ho teree stuti aur aaraadhanaa",
           "e": ""
         },
         {
-          "n": "करता हहूँ मैं तुझ से ये प्राार्थना…",
-          "r": "",
+          "n": "करता हहूँ मैं तुझ से ये प्राार्थना",
+          "r": "karataa hahoon main tujh se ye praarthanaa",
           "e": ""
         },
         {
-          "n": "महिमा से तेरी तू इस जगह को भर…",
-          "r": "",
+          "n": "महिमा से तेरी तू इस जगह को भर",
+          "r": "mahimaa se teree too is jagah ko bhar",
           "e": ""
         },
         {
-          "n": "जो भी तु चाहे तू यहाँ पर कर…",
-          "r": "",
+          "n": "जो भी तु चाहे तू यहाँ पर कर",
+          "r": "jo bhee tu chaahe too yahaan par kar",
           "e": ""
         }
       ]
@@ -45,13 +45,14 @@
       "lines": [
         {
           "n": "हाले हालेलुयाह हालेलुयाह हालेलुयाह",
-          "r": "",
+          "r": "haale haaleluyaah haaleluyaah haaleluyaah",
           "e": ""
         },
         {
           "n": "हाले हालेलुयाह हालेलुयाह हालेलुयाह",
-          "r": "",
-          "e": ""
+          "r": "haale haaleluyaah haaleluyaah haaleluyaah",
+          "e": "",
+          "x": 4
         }
       ]
     },
@@ -61,42 +62,48 @@
       "lines": [
         {
           "n": "करूणा से तेरी नया दिन दिखाता है",
-          "r": "",
+          "r": "karoonaa se teree nayaa din dikhaataa hai",
           "e": ""
         },
         {
           "n": "ढाल बनकर मेरी मुझे बचाता है",
-          "r": "",
+          "r": "dhaal banakar meree mujhe bachaataa hai",
           "e": ""
         },
         {
           "n": "जब मै पुकारू तू दौड आता है",
-          "r": "",
+          "r": "jab mai pukaaroo too daud aataa hai",
           "e": ""
         },
         {
-          "n": "जब मै गिरू मुझे उठाता है… हाले हालेलुयाह",
-          "r": "",
+          "n": "जब मै गिरू मुझे उठाता है हाले हालेलुयाह",
+          "r": "jab mai giroo mujhe uthaataa hai haale haaleluyaah",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "सारे जहाँ मैं तुझ सा कोई नही",
-          "r": "",
+          "r": "saare jahaan main tujh saa koee nahee",
           "e": ""
         },
         {
           "n": "तुझ को छोड कोई प्रभु है ही नही",
-          "r": "",
+          "r": "tujh ko chhod koee prabhu hai hee nahee",
           "e": ""
         },
         {
           "n": "घुटने मैं टेकु बस तेरे सामने",
-          "r": "",
+          "r": "ghutane main teku bas tere saamane",
           "e": ""
         },
         {
-          "n": "तू है मेरा प्रभु तू मेरा पिता… हाले हालेलुयाह",
-          "r": "",
+          "n": "तू है मेरा प्रभु तू मेरा पिता हाले हालेलुयाह",
+          "r": "too hai meraa prabhu too meraa pitaa haale haaleluyaah",
           "e": ""
         }
       ]
@@ -127,7 +134,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

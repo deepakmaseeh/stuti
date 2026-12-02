@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मंै आता हूँ तेरे पास… प्राभूु येशु मेरा मसीह",
-    "roman": "",
+    "roman": "man aataa hoon tere paas praabhoo yeshu meraa maseeh",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मंै आता हूँ तेरे पास… प्राभूु येशु मेरा मसीह…",
-          "r": "",
+          "n": "मंै आता हूँ तेरे पास प्राभूु येशु मेरा मसीह",
+          "r": "man aataa hoon tere paas praabhoo yeshu meraa maseeh",
           "e": ""
         },
         {
-          "n": "मेरे पापों के लिए ही… उद्धार दे दे मसीह…",
-          "r": "",
-          "e": ""
+          "n": "मेरे पापों के लिए ही उद्धार दे, दे मसीह",
+          "r": "mere paapon ke lie hee uddhaar de, de maseeh",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,13 +35,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "स्वर्ग छोडकर जमीन पर आया…उद्धार देने मसीह…",
-          "r": "",
+          "n": "स्वर्ग छोडकर जमीन पर आयाउद्धार देने मसीह",
+          "r": "svarg chhodakar jameen par aayaauddhaar dene maseeh",
           "e": ""
         },
         {
-          "n": "चरणों में तेरे मै आता…तुझको दिल मै देता मसीह",
-          "r": "",
+          "n": "चरणों में तेरे मै आतातुझको दिल मै देता मसीह",
+          "r": "charanon men tere mai aataatujhako dil mai detaa maseeh",
           "e": ""
         }
       ]
@@ -50,18 +51,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मुझे पापों से छुडाने… लहू क्रुसपर बहा दिया…",
-          "r": "",
+          "n": "मुझे पापों से छुडाने लहू क्रुसपर बहा दिया",
+          "r": "mujhe paapon se chhudaane lahoo krusapar bahaa diyaa",
           "e": ""
         },
         {
-          "n": "कितना गहरा प्यार किया है…",
-          "r": "",
+          "n": "कितना गहरा प्यार किया है",
+          "r": "kitanaa gaharaa pyaar kiyaa hai",
           "e": ""
         },
         {
-          "n": "मै भुला न सकूँगा मसीह… मैं आता हूँ",
-          "r": "",
+          "n": "मै भुला न सकूँगा मसीह मैं आता हूँ",
+          "r": "mai bhulaa n sakoongaa maseeh main aataa hoon",
           "e": ""
         }
       ]
@@ -71,18 +72,18 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "स्वीकार कर प्रभु मुझे… अपने राज्य में ले ले…",
-          "r": "",
+          "n": "स्वीकार कर प्रभु मुझे अपने राज्य में ले, ले",
+          "r": "sveekaar kar prabhu mujhe apane raajy men le, le",
           "e": ""
         },
         {
-          "n": "आ जा तू मेरी जीवन में…",
-          "r": "",
+          "n": "आ जा तू मेरी जीवन में",
+          "r": "aa jaa too meree jeevan men",
           "e": ""
         },
         {
-          "n": "मेरी जिंदगी तेरी मसीह… मैं आता हूँ",
-          "r": "",
+          "n": "मेरी जिंदगी तेरी मसीह मैं आता हूँ",
+          "r": "meree jindagee teree maseeh main aataa hoon",
           "e": ""
         }
       ]
@@ -115,7 +116,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

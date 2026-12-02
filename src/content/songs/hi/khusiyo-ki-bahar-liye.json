@@ -8,35 +8,58 @@
   ],
   "title": {
     "native": "खुशियों की बहार लिए, पापी का उद्धार लिए",
-    "roman": "",
+    "roman": "khushiyon kee bahaar lie, paapee kaa uddhaar lie",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "खुशियों की बहार लिए, पापी का उद्धार लिए",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "खुशियों की बहार लिए, पापी का उद्धार लिए",
-          "r": "",
+          "r": "khushiyon kee bahaar lie, paapee kaa uddhaar lie",
           "e": "",
           "x": 2
         },
         {
           "n": "आया है, आया है मेरा मसीहा",
-          "r": "",
+          "r": "aayaa hai, aayaa hai meraa maseehaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "ऐसा प्रेम किया उसने ... हा...हा...",
+          "r": "aisaa prem kiyaa usane ... haa...haa...",
+          "e": ""
+        },
+        {
+          "n": "स्वर्ग सुख छोड़ा उसने",
+          "r": "svarg sukh chhoraa usane",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हा...हा...",
+          "r": "haa...haa...",
+          "e": ""
+        },
+        {
+          "n": "मुझ पापी को बचाने",
+          "r": "mujh paapee ko bachaane",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "आया है, आया है मेरा मसीहा",
+          "r": "aayaa hai, aayaa hai meraa maseehaa",
           "e": "",
           "x": 2
         }
@@ -47,52 +70,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "ऐसा प्रेम किया उसने ... हा...हा...",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "स्वर्ग सुख छोड़ा उसने",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "हा...हा...",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मुझ पापी को बचाने",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "आया है, आया है मेरा मसीहा",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "आओ हम सब मिलकर गाएं...हा...हा...",
-          "r": "",
+          "r": "aao ham sab milakar gaaen...haa...haa...",
           "e": ""
         },
         {
           "n": "तबला, ढफ और झांझ बजाएं...हा...हा...",
-          "r": "",
+          "r": "tabalaa, dhaph aur jhaanjh bajaaen...haa...haa...",
           "e": ""
         },
         {
           "n": "सबको गीत सुनाएं",
-          "r": "",
+          "r": "sabako geet sunaaen",
           "e": "",
           "x": 2
         }
@@ -121,7 +110,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

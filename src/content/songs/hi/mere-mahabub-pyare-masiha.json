@@ -8,46 +8,59 @@
   ],
   "title": {
     "native": "मेरे महबूब प्यारे मसीहा",
-    "roman": "",
+    "roman": "mere mahaboob pyaare maseehaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "मेरे महबूब प्यारे मसीहा",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "किस जगह तेरा जलवा नहीं है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे महबूब प्यारे मसीहा, किस जगह तेरा जलवा नहीं है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "किस जगह तेरी शोहरत नहीं है, किस जगह तेरी चर्चा नहीं है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "मेरे महबूब प्यारे मसीहा",
-          "r": "",
+          "r": "mere mahaboob pyaare maseehaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "किस जगह तेरा जलवा नहीं है",
+          "r": "kis jagah teraa jalavaa naheen hai",
           "e": ""
+        },
+        {
+          "n": "मेरे महबूब प्यारे मसीहा, किस जगह तेरा जलवा नहीं है",
+          "r": "mere mahaboob pyaare maseehaa, kis jagah teraa jalavaa naheen hai",
+          "e": ""
+        },
+        {
+          "n": "किस जगह तेरी शोहरत नहीं है, किस जगह तेरी चर्चा नहीं है",
+          "r": "kis jagah teree shoharat naheen hai, kis jagah teree charchaa naheen hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "लोग पीते हैं तो गिर जाते हैं, मैं तो पीता हूँ गिरता नहीं हूँ",
+          "r": "log peete hain to gir jaate hain, main to peetaa hoon girataa naheen hoon",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं तो पीता हूं दर से मसीह के",
+          "r": "main to peetaa hoon dar se maseeh ke",
+          "e": ""
+        },
+        {
+          "n": "ये अंगूरों का सिरा नहीं है",
+          "r": "ye angooron kaa siraa naheen hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -56,25 +69,21 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "लोग पीते हैं तो गिर जाते हैं, मैं तो पीता हूँ गिरता नहीं हूँ",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं तो पीता हूं दर से मसीह के",
-          "r": "",
+          "n": "मर गई थी वो याईर की बेटी, तुने उस पर निगाहें करम की",
+          "r": "mar gaee thee vo yaaeer kee betee, tune us par nigaahen karam kee",
           "e": "",
           "x": 2
         },
         {
-          "n": "ये अंगूरों का सिरा नहीं है",
-          "r": "",
+          "n": "कर दिया उसको जिन्दा यह कहकर",
+          "r": "kar diyaa usako jindaa yah kahakar",
           "e": ""
         },
         {
-          "n": "मर गई थी वो याईर की बेटी, तुने उस पर निगाहें करम की",
-          "r": "",
-          "e": ""
+          "n": "वह तो सोती है मुर्दा नहीं है",
+          "r": "vah to sotee hai murdaa naheen hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,31 +92,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "कर दिया उसको जिन्दा यह कहकर",
-          "r": "",
+          "n": "आंख वालों ने तुझको है देखा, कान वालों ने तुझको सुना है",
+          "r": "aankh vaalon ne tujhako hai dekhaa, kaan vaalon ne tujhako sunaa hai",
           "e": "",
           "x": 2
-        },
-        {
-          "n": "वह तो सोती है मुर्दा नहीं है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आंख वालों ने तुझको है देखा, कान वालों ने तुझको सुना है",
-          "r": "",
-          "e": ""
         },
         {
           "n": "तुझको पहचानते हैं वो इंसान",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "tujhako pahachaanate hain vo insaan",
+          "e": ""
         },
         {
           "n": "जिनकी आंखों पे पर्दा नहीं है",
-          "r": "",
-          "e": ""
+          "r": "jinakee aankhon pe pardaa naheen hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -116,20 +115,21 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "जिसमें शामिल न हो इश्क तेरा, वह परस्तिश-परस्तिश नहीं जो",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे क़दमों पे रोता नहीं जो",
-          "r": "",
+          "n": "जिसमें शामिल न हो इश्क तेरा, वह परस्तिशपरस्तिश नहीं जो",
+          "r": "jisamen shaamil n ho ishk teraa, vah parastish-parastish naheen jo",
           "e": "",
           "x": 2
         },
         {
-          "n": "कोई सिज़दा वह सिज़दा नहीं है",
-          "r": "",
+          "n": "तेरे क़दमों पे रोता नहीं जो",
+          "r": "tere qadamon pe rotaa naheen jo",
           "e": ""
+        },
+        {
+          "n": "कोई सिज़दा वह सिज़दा नहीं है",
+          "r": "koee sizadaa vah sizadaa naheen hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -156,7 +156,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

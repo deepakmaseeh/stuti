@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "Give thanks with a grateful heart",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "Give thanks with a grateful heart,",
           "r": "",
           "e": ""
@@ -25,7 +36,8 @@
         {
           "n": "Give thanks to the holy one",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "Give thanks because he’s given Jesus",
@@ -35,7 +47,8 @@
         {
           "n": "Christ, his son,",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "And now let the weak say I am strong,",
@@ -45,7 +58,8 @@
         {
           "n": "Let the poor say I am rich",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "Because of what the lord has done for",
@@ -55,7 +69,8 @@
         {
           "n": "us, give thanks",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

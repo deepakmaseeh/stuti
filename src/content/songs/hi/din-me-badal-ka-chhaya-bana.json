@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "दिन में बादल का छाया बना",
-    "roman": "",
+    "roman": "din men baadal kaa chhaayaa banaa",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "दिन में बादल का छाया बना, रात में अग्नि की ज्वाला बना",
-          "r": "",
-          "e": ""
+          "r": "din men baadal kaa chhaayaa banaa, raat men agni kee jvaalaa banaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "रक्षक बना हमारा",
-          "r": "",
+          "r": "rakshak banaa hamaaraa",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रभुजी, सुख शान्ति से संभाला।",
-          "r": "",
+          "r": "prabhujee, sukh shaanti se sanbhaalaa.",
           "e": ""
         }
       ]
@@ -41,17 +42,13 @@
       "lines": [
         {
           "n": "धन्य, धन्य, धन्य प्रभु को, जिसने मुक्ति दी हमको,",
-          "r": "",
-          "e": ""
+          "r": "dhany, dhany, dhany prabhu ko, jisane mukti dee hamako,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "शरण में अपनी लाया (2), प्रभुजी, दिन-रात है संभाला।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "वचन का मन्ना खिलाया हमें, पानी चट्टान से पिलाया हमें",
-          "r": "",
+          "n": "शरण में अपनी लाया , प्रभुजी, दिनरात है संभाला।",
+          "r": "sharan men apanee laayaa , prabhujee, din-raat hai sanbhaalaa.",
           "e": ""
         }
       ]
@@ -61,20 +58,22 @@
       "label": "Verse 2",
       "lines": [
         {
+          "n": "वचन का मन्ना खिलाया हमें, पानी चट्टान से पिलाया हमें",
+          "r": "vachan kaa mannaa khilaayaa hamen, paanee chattaan se pilaayaa hamen",
+          "e": "",
+          "x": 2
+        },
+        {
           "n": "आत्मा को तृप्त है किया,",
-          "r": "",
+          "r": "aatmaa ko tript hai kiyaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रभुजी, दिल में तू शांति लाया।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "इस सुन्दर आत्मिक जीवन में, प्राण, आत्मा, शरीर और हृदय में",
-          "r": "",
-          "e": ""
+          "r": "prabhujee, dil men too shaanti laayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,20 +82,22 @@
       "label": "Verse 3",
       "lines": [
         {
+          "n": "इस सुन्दर आत्मिक जीवन में, प्राण, आत्मा, शरीर और हृदय में",
+          "r": "is sundar aatmik jeevan men, praan, aatmaa, shareer aur hriday men",
+          "e": "",
+          "x": 2
+        },
+        {
           "n": "है स्वर्गीय जीवन डाला,",
-          "r": "",
+          "r": "hai svargeey jeevan daalaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रभुजी, आत्मिक जागृति लाया।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "कनान देश में लाया हमें, सन्तों के साथ मिलाया हमें,",
-          "r": "",
-          "e": ""
+          "r": "prabhujee, aatmik jaagriti laayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -105,15 +106,22 @@
       "label": "Verse 4",
       "lines": [
         {
+          "n": "कनान देश में लाया हमें, सन्तों के साथ मिलाया हमें,",
+          "r": "kanaan desh men laayaa hamen, santon ke saath milaayaa hamen,",
+          "e": "",
+          "x": 2
+        },
+        {
           "n": "दण्डवत तुझे करें हम,",
-          "r": "",
+          "r": "dandavat tujhe karen ham,",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रभुजी, साष्टांग प्रणाम करें हम।",
-          "r": "",
-          "e": ""
+          "r": "prabhujee, saashtaang pranaam karen ham.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -129,7 +137,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -140,7 +149,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

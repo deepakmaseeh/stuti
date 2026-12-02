@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ए दुनियां के लोगों, ऊँची आवाज़ करो,",
-    "roman": "",
+    "roman": "e duniyaan ke logon, oonchee aavaaz karo,",
     "en": ""
   },
   "aliases": [],
@@ -18,40 +18,20 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "ए दुनियां के लोगों, ऊँची आवाज़ करो,",
+          "r": "e duniyaan ke logon, oonchee aavaaz karo,",
+          "e": ""
+        },
+        {
           "n": "गाओ ख़ुशी के गीत, उसका गुणगान करो,",
-          "r": "",
+          "r": "gaao khushee ke geet, usakaa gunagaan karo,",
           "e": ""
         },
         {
           "n": "इबादत करो उसकी, इबादत करो",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "याद रखो कि वही एक ख़ुदा है, हम को ये जीवन उसी ने दिया है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उस चारागाह से हम सब हैं आये, हम्दो सन्ना के हम गीत गाए",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "रब का तुम शुक्र करो, ऊँची आवाज़ करो",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "गाओ ख़ुशी के गीत, उसका गुणगान करो",
-          "r": "",
-          "e": ""
+          "r": "ibaadat karo usakee, ibaadat karo",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,23 +40,28 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "इबादत करो उसकी इबादत करो",
-          "r": "",
+          "n": "याद रखो कि वही एक ख़ुदा है, हम को ये जीवन उसी ने दिया है",
+          "r": "yaad rakho ki vahee ek khudaa hai, ham ko ye jeevan usee ne diyaa hai",
           "e": ""
         },
         {
-          "n": "नामे खुदावंद कितना मुबारक, मेरा खुदावंद कितना भला है",
-          "r": "",
+          "n": "उस चारागाह से हम सब हैं आये, हम्दो सन्ना के हम गीत गाए",
+          "r": "us chaaraagaah se ham sab hain aaye, hamdo sannaa ke ham geet gaae",
           "e": ""
         },
         {
-          "n": "रहमत है उसकी सदियों पुरानी, वफ़ा का असर से यही सिलसिला है",
-          "r": "",
+          "n": "रब का तुम शुक्र करो, ऊँची आवाज़ करो",
+          "r": "rab kaa tum shukr karo, oonchee aavaaz karo",
           "e": ""
         },
         {
-          "n": "उस पर ईमान धरो, उसके घर आओ चलो",
-          "r": "",
+          "n": "गाओ ख़ुशी के गीत, उसका गुणगान करो",
+          "r": "gaao khushee ke geet, usakaa gunagaan karo",
+          "e": ""
+        },
+        {
+          "n": "इबादत करो उसकी इबादत करो.",
+          "r": "ibaadat karo usakee ibaadat karo.",
           "e": ""
         }
       ]
@@ -86,8 +71,28 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "इबादत करो उसकी इबादत करो",
-          "r": "",
+          "n": "नामे खुदावंद कितना मुबारक, मेरा खुदावंद कितना भला है",
+          "r": "naame khudaavand kitanaa mubaarak, meraa khudaavand kitanaa bhalaa hai",
+          "e": ""
+        },
+        {
+          "n": "रहमत है उसकी सदियों पुरानी, वफ़ा का असर से यही सिलसिला है",
+          "r": "rahamat hai usakee sadiyon puraanee, vafaa kaa asar se yahee silasilaa hai",
+          "e": ""
+        },
+        {
+          "n": "उस पर ईमान धरो, उसके घर आओ चलो",
+          "r": "us par eemaan dharo, usake ghar aao chalo",
+          "e": ""
+        },
+        {
+          "n": "गाओ ख़ुशी के गीत, उसका गुणगान करो",
+          "r": "gaao khushee ke geet, usakaa gunagaan karo",
+          "e": ""
+        },
+        {
+          "n": "इबादत करो उसकी इबादत करो.",
+          "r": "ibaadat karo usakee ibaadat karo.",
           "e": ""
         }
       ]
@@ -115,7 +120,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

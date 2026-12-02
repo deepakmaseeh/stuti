@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ईश्वर की जय जयकार हो",
-    "roman": "",
+    "roman": "eeshvar kee jay jayakaar ho",
     "en": ""
   },
   "aliases": [],
@@ -18,30 +18,22 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "ईश्वर की जय जयकार हो,जिसका सारा संसार है-2",
-          "r": "",
-          "e": ""
+          "n": "ईश्वर की जय जयकार हो,जिसका सारा संसार है",
+          "r": "eeshvar kee jay jayakaar ho,jisakaa saaraa sansaar hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "कौन चढेगा उसका पर्वत, जिसका ऊँचा स्थान ह",
-          "r": "",
-          "e": ""
+          "r": "kaun chadhegaa usakaa parvat, jisakaa oonchaa sthaan h",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "ऊँचे हो ऐ फाटकों,अब्दी दरवाजे ऊँचे हो-2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "ईश्वर की जय जयकार हो",
-          "r": "",
-          "e": ""
+          "n": "ऊँचे हो ऐ फाटकों,अब्दी दरवाजे ऊँचे हो",
+          "r": "oonche ho ai phaatakon,abdee daravaaje oonche ho",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,8 +43,9 @@
       "lines": [
         {
           "n": "आता है प्रतापी राजा,कौन है वह प्रतापी राजा",
-          "r": "",
-          "e": ""
+          "r": "aataa hai prataapee raajaa,kaun hai vah prataapee raajaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -68,7 +61,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -79,7 +73,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,34 +8,46 @@
   ],
   "title": {
     "native": "तेरे सन्मुख शीश नवाते हे जग के करतार",
-    "roman": "",
+    "roman": "tere sanmukh sheesh navaate he jag ke karataar",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "तेरे सन्मुख शीश नवाते हे जग के करतार",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "तेरे सन्मुख शीश नवाते हे जग के करतार",
-          "r": "",
+          "r": "tere sanmukh sheesh navaate he jag ke karataar",
           "e": ""
         },
         {
           "n": "डूबे हुओं को दे दो सहारा, कर दो बेड़ा पार।",
-          "r": "",
+          "r": "doobe huon ko de do sahaaraa, kar do be paar.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "पाप के बादल सिर पर छाये, घिरा हुआ तूफान",
+          "r": "paap ke baadal sir par chhaaye, ghiraa huaa toophaan",
+          "e": ""
+        },
+        {
+          "n": "तुम बिन नैय्या कौन संभाले, मेरे प्रभु महान,",
+          "r": "tum bin naiyyaa kaun sanbhaale, mere prabhu mahaan,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "आ के बचा लो प्राण हमारे, जग के खेवनहार। डूबे हुओं को...",
+          "r": "aa ke bachaa lo praan hamaare, jag ke khevanahaar. doobe huon ko...",
           "e": ""
         }
       ]
@@ -45,18 +57,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "पाप के बादल सिर पर छाये, घिरा हुआ तूफान",
-          "r": "",
+          "n": "जन्म के अंधो को दी आँखें, रोगी लिए बचाय",
+          "r": "janm ke andho ko dee aankhen, rogee lie bachaay",
           "e": ""
         },
         {
-          "n": "तुम बिन नैय्या कौन संभाले, मेरे प्रभु महान,",
-          "r": "",
-          "e": ""
+          "n": "पाप क्षमा किए, सब पापिन के, मुर्दे दिए जिलाए,",
+          "r": "paap kshamaa kie, sab paapin ke, murde die jilaae,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आ के बचा लो प्राण हमारे, जग के खेवनहार। डूबे हुओं को...",
-          "r": "",
+          "n": "पापी हृदय हम भी लाए, धो दो तारणहार। डूबे हुओं को...",
+          "r": "paapee hriday ham bhee laae, dho do taaranahaar. doobe huon ko...",
           "e": ""
         }
       ]
@@ -66,39 +79,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जन्म के अंधो को दी आँखें, रोगी लिए बचाय",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पाप क्षमा किए, सब पापिन के, मुर्दे दिए जिलाए,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पापी हृदय हम भी लाए, धो दो तारणहार। डूबे हुओं को...",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "सुन्दर पक्षी पर्वत सागर, सबके सृजनहार",
-          "r": "",
+          "r": "sundar pakshee parvat saagar, sabake srijanahaar",
           "e": ""
         },
         {
-          "n": "आके विराजो मन-मंदिर में, बन्दे करे पुकार,",
-          "r": "",
-          "e": ""
+          "n": "आके विराजो मनमंदिर में, बन्दे करे पुकार,",
+          "r": "aake viraajo man-mandir men, bande kare pukaar,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "व्याकुल हृदय तुमको पुकारे, आजा तारणहार। डूबे हुओं को…",
-          "r": "",
+          "n": "व्याकुल हृदय तुमको पुकारे, आजा तारणहार। डूबे हुओं को",
+          "r": "vyaakul hriday tumako pukaare, aajaa taaranahaar. doobe huon ko",
           "e": ""
         }
       ]
@@ -115,7 +108,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Prayer"
   ],
   "rights": {
     "status": "licensed",
@@ -126,7 +120,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

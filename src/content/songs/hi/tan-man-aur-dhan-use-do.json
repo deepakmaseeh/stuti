@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तन मन और धन उसे दो अपने यीशु को सब कुछ दो",
-    "roman": "",
+    "roman": "tan man aur dhan use do apane yeeshu ko sab kuchh do",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,15 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "तन मन और धन उसे दो अपने यीशु को सब कुछ दो",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "तन मन और धन उसे दो, अपने यीशु को सब कुछ दो",
-          "r": "",
+          "r": "tan man aur dhan use do, apane yeeshu ko sab kuchh do",
           "e": ""
         },
         {
           "n": "क्योंकि उसी के द्वारा उद्धार पाना है, जीती आत्मा का दान उसे दो।",
-          "r": "",
-          "e": ""
+          "r": "kyonki usee ke dvaaraa uddhaar paanaa hai, jeetee aatmaa kaa daan use do.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,18 +36,18 @@
       "lines": [
         {
           "n": "गर यीशु के बनना चाहो, कुछ करके दिखाना होगा",
-          "r": "",
+          "r": "gar yeeshu ke bananaa chaaho, kuchh karake dikhaanaa hogaa",
           "e": "",
           "x": 2
         },
         {
           "n": "खुद बचना काफी नही हैं, औरों को बचाना होगा",
-          "r": "",
+          "r": "khud bachanaa kaaphee nahee hain, auron ko bachaanaa hogaa",
           "e": ""
         },
         {
           "n": "दिल में पहली जगह उसे दो। अपने यीशु को.......",
-          "r": "",
+          "r": "dil men pahalee jagah use do. apane yeeshu ko.......",
           "e": ""
         }
       ]
@@ -62,18 +58,18 @@
       "lines": [
         {
           "n": "तुम यीशु की सेवा करोगे, अपनी आशीषें तुमको देगा",
-          "r": "",
+          "r": "tum yeeshu kee sevaa karoge, apanee aasheeshen tumako degaa",
           "e": "",
           "x": 2
         },
         {
           "n": "और पापों की सेवा करोगे, हरगिज नहीं माफ करेगा",
-          "r": "",
+          "r": "aur paapon kee sevaa karoge, haragij naheen maaph karegaa",
           "e": ""
         },
         {
           "n": "उसके लहू से दिल धो लो । अपने यीशु को......",
-          "r": "",
+          "r": "usake lahoo se dil dho lo . apane yeeshu ko......",
           "e": ""
         }
       ]
@@ -84,18 +80,18 @@
       "lines": [
         {
           "n": "यीशु नाम को अपना कहना, जैसे काँटो की राहों पे चलना",
-          "r": "",
+          "r": "yeeshu naam ko apanaa kahanaa, jaise kaanto kee raahon pe chalanaa",
           "e": "",
           "x": 2
         },
         {
           "n": "और सच्चे मसीही बनना, संग क्रूस पर उसके मरना",
-          "r": "",
+          "r": "aur sachche maseehee bananaa, sang kroos par usake maranaa",
           "e": ""
         },
         {
           "n": "जिन्दा रहने की शक्ति लो। अपने यीशु को.....",
-          "r": "",
+          "r": "jindaa rahane kee shakti lo. apane yeeshu ko.....",
           "e": ""
         }
       ]
@@ -123,7 +119,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

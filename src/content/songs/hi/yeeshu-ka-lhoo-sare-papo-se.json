@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु का लहू … सारे पापो से",
-    "roman": "",
+    "roman": "yeeshu kaa lahoo saare paapo se",
     "en": ""
   },
   "aliases": [],
@@ -18,24 +18,20 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यीशु का लहू … सारे पापो से …",
-          "r": "",
+          "n": "यीशु का लहू सारे पापो से शुद्ध करता हमे",
+          "r": "yeeshu kaa lahoo saare paapo se shuddh karataa hame",
           "e": ""
         },
         {
-          "n": "शुद्ध करता हमे …",
-          "r": "",
+          "n": "उद्धार देता शान्ति दे्ता",
+          "r": "uddhaar detaa shaanti detaa",
           "e": ""
         },
         {
-          "n": "उद्धार देता… शान्ति दे्ता …",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अनंत जीवन भी देता…",
-          "r": "",
-          "e": ""
+          "n": "अनंत जीवन भी देता",
+          "r": "anant jeevan bhee detaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,22 +41,23 @@
       "lines": [
         {
           "n": "ऐसा कभी ना सोचा मन में",
-          "r": "",
+          "r": "aisaa kabhee naa sochaa man men",
           "e": ""
         },
         {
           "n": "बेकार का है जीवन",
-          "r": "",
-          "e": ""
+          "r": "bekaar kaa hai jeevan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खरीदी है हमें उसने",
-          "r": "",
+          "r": "khareedee hai hamen usane",
           "e": ""
         },
         {
-          "n": "अपने लहू का मोल देकर… यीशु का लहू",
-          "r": "",
+          "n": "अपने लहू का मोल देकर यीशु का लहू",
+          "r": "apane lahoo kaa mol dekar yeeshu kaa lahoo",
           "e": ""
         }
       ]
@@ -71,22 +68,23 @@
       "lines": [
         {
           "n": "ना ही हम खुद के ना दुनिया के",
-          "r": "",
+          "r": "naa hee ham khud ke naa duniyaa ke",
           "e": ""
         },
         {
           "n": "हम तो है यीशु मसीह के",
-          "r": "",
-          "e": ""
+          "r": "ham to hai yeeshu maseeh ke",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हम विश्वासी इस जहाँ से",
-          "r": "",
+          "r": "ham vishvaasee is jahaan se",
           "e": ""
         },
         {
-          "n": "गवाह है उसके लहू के … यीशु का लहू",
-          "r": "",
+          "n": "गवाह है उसके लहू के यीशु का लहू",
+          "r": "gavaah hai usake lahoo ke yeeshu kaa lahoo",
           "e": ""
         }
       ]
@@ -97,22 +95,23 @@
       "lines": [
         {
           "n": "पवित्र स्थान में जायेंगे हम",
-          "r": "",
+          "r": "pavitr sthaan men jaayenge ham",
           "e": ""
         },
         {
           "n": "उसके लहू के ही द्वारा",
-          "r": "",
-          "e": ""
+          "r": "usake lahoo ke hee dvaaraa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हमारा यीशु है प्यारा",
-          "r": "",
+          "r": "hamaaraa yeeshu hai pyaaraa",
           "e": ""
         },
         {
-          "n": "वो ही है भोर का तारा … यीशु का लहू",
-          "r": "",
+          "n": "वो ही है भोर का तारा यीशु का लहू",
+          "r": "vo hee hai bhor kaa taaraa yeeshu kaa lahoo",
           "e": ""
         }
       ]
@@ -145,7 +144,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

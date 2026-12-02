@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह;",
-    "roman": "",
+    "roman": "jis naam men hai zindagee, vo naam hai yeeshu maseeh",
     "en": ""
   },
   "aliases": [],
@@ -18,40 +18,41 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह;",
-          "r": "",
+          "n": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह",
+          "r": "jis naam men hai zindagee, vo naam hai yeeshu maseeh",
           "e": ""
         },
         {
-          "n": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह;",
-          "r": "",
+          "n": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह",
+          "r": "jis naam men hai zindagee, vo naam hai yeeshu maseeh",
           "e": ""
         },
         {
           "n": "जिस नाम में है बंदगी, वो नाम है यीशु मसीह ।",
-          "r": "",
-          "e": ""
+          "r": "jis naam men hai bandagee, vo naam hai yeeshu maseeh .",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु नाम यीशु नाम",
-          "r": "",
+          "r": "yeeshu naam yeeshu naam",
           "e": "",
           "x": 3
         },
         {
           "n": "की जय...",
-          "r": "",
+          "r": "kee jay...",
           "e": ""
         },
         {
           "n": "यीशु नाम यीशु नाम",
-          "r": "",
+          "r": "yeeshu naam yeeshu naam",
           "e": "",
           "x": 3
         },
         {
           "n": "की जय...",
-          "r": "",
+          "r": "kee jay...",
           "e": ""
         }
       ]
@@ -62,39 +63,40 @@
       "lines": [
         {
           "n": "यीशु नाम में मिलती है क्षमा, यीशु नाम में मिलती है शिफा",
-          "r": "",
+          "r": "yeeshu naam men milatee hai kshamaa, yeeshu naam men milatee hai shiphaa",
           "e": ""
         },
         {
           "n": "यीशु नाम में मिलती है कृपा, यीशु नाम में करना दुआ।",
-          "r": "",
+          "r": "yeeshu naam men milatee hai kripaa, yeeshu naam men karanaa duaa.",
           "e": ""
         },
         {
           "n": "यीशु नाम यीशु नाम यीशु नाम यीशु नाम",
-          "r": "",
-          "e": ""
+          "r": "yeeshu naam yeeshu naam yeeshu naam yeeshu naam",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु नाम यीशु नाम",
-          "r": "",
+          "r": "yeeshu naam yeeshu naam",
           "e": "",
           "x": 3
         },
         {
           "n": "की जय...",
-          "r": "",
+          "r": "kee jay...",
           "e": ""
         },
         {
           "n": "यीशु नाम यीशु नाम",
-          "r": "",
+          "r": "yeeshu naam yeeshu naam",
           "e": "",
           "x": 3
         },
         {
           "n": "की जय...",
-          "r": "",
+          "r": "kee jay...",
           "e": ""
         }
       ]
@@ -104,35 +106,36 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह;",
-          "r": "",
+          "n": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह",
+          "r": "jis naam men hai zindagee, vo naam hai yeeshu maseeh",
           "e": ""
         },
         {
           "n": "जिस नाम में है बंदगी, वो नाम है यीशु मसीह ।",
-          "r": "",
-          "e": ""
+          "r": "jis naam men hai bandagee, vo naam hai yeeshu maseeh .",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु नाम यीशु नाम",
-          "r": "",
+          "r": "yeeshu naam yeeshu naam",
           "e": "",
           "x": 3
         },
         {
           "n": "की जय...",
-          "r": "",
+          "r": "kee jay...",
           "e": ""
         },
         {
           "n": "यीशु नाम यीशु नाम",
-          "r": "",
+          "r": "yeeshu naam yeeshu naam",
           "e": "",
           "x": 3
         },
         {
           "n": "की जय...",
-          "r": "",
+          "r": "kee jay...",
           "e": ""
         }
       ]
@@ -149,7 +152,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -160,7 +164,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

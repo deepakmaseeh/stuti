@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ह्रदय की गहराइयों से, करते हैं आराधना",
-    "roman": "",
+    "roman": "hraday kee gaharaaiyon se, karate hain aaraadhanaa",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,28 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आशिष की बारिश तू भेज, यीशु तेरी होसन्ना ......(x2)",
-          "r": "",
-          "e": ""
+          "n": "ह्रदय की गहराइयों से, करते हैं आराधना",
+          "r": "hraday kee gaharaaiyon se, karate hain aaraadhanaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यीशु तेरी होसन्ना ......(x3)",
-          "r": "",
-          "e": ""
+          "n": "आशिष की बारिश तू भेज, यीशु तेरी होसन्ना",
+          "r": "aashish kee baarish too bhej, yeeshu teree hosannaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "होसन्ना...होसन्ना...हालेलुयाह होसन्ना...(x4)",
-          "r": "",
-          "e": ""
+          "n": "यीशु तेरी होसन्ना",
+          "r": "yeeshu teree hosannaa",
+          "e": "",
+          "x": 3
+        },
+        {
+          "n": "होसन्ना...होसन्ना...हालेलुयाह होसन्ना",
+          "r": "hosannaa...hosannaa...haaleluyaah hosannaa",
+          "e": "",
+          "x": 3
         }
       ]
     },
@@ -40,23 +49,27 @@
       "lines": [
         {
           "n": "सृष्टि को तेरा सहारा, तुझ पर भरोसा हमारा",
-          "r": "",
-          "e": ""
+          "r": "srishti ko teraa sahaaraa, tujh par bharosaa hamaaraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "सुनता है सबकी दुआ, यीशु तू कितना है प्यारा (x2)",
-          "r": "",
-          "e": ""
+          "n": "सुनता है सबकी दुआ, यीशु तू कितना है प्यारा",
+          "r": "sunataa hai sabakee duaa, yeeshu too kitanaa hai pyaaraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यीशु तेरी होसन्ना ......(x3)",
-          "r": "",
-          "e": ""
+          "n": "यीशु तेरी होसन्ना",
+          "r": "yeeshu teree hosannaa",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "होसन्ना...होसन्ना...हालेलुयाह होसन्ना...(x4)",
-          "r": "",
-          "e": ""
+          "n": "होसन्ना...होसन्ना...हालेलुयाह होसन्ना",
+          "r": "hosannaa...hosannaa...haaleluyaah hosannaa",
+          "e": "",
+          "x": 3
         }
       ]
     },
@@ -66,23 +79,27 @@
       "lines": [
         {
           "n": "जो भी तेरे पास आया, तूने गले से लगाया",
-          "r": "",
-          "e": ""
+          "r": "jo bhee tere paas aayaa, toone gale se lagaayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "इंसान के हर पाप का, तेरा लहू है कफारा (x2)",
-          "r": "",
-          "e": ""
+          "n": "इंसान के हर पाप का, तेरा लहू है कफारा",
+          "r": "insaan ke har paap kaa, teraa lahoo hai kaphaaraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यीशु तेरी होसन्ना ......(x3)",
-          "r": "",
-          "e": ""
+          "n": "यीशु तेरी होसन्ना",
+          "r": "yeeshu teree hosannaa",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "होसन्ना...होसन्ना...हालेलुयाह होसन्ना...(x4)",
-          "r": "",
-          "e": ""
+          "n": "होसन्ना...होसन्ना...हालेलुयाह होसन्ना",
+          "r": "hosannaa...hosannaa...haaleluyaah hosannaa",
+          "e": "",
+          "x": 3
         }
       ]
     }
@@ -109,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

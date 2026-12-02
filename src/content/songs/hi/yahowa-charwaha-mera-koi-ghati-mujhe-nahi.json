@@ -8,35 +8,42 @@
   ],
   "title": {
     "native": "यहोवा चरवाहा मेरा कोई घटी मुझे नहीं है",
-    "roman": "",
+    "roman": "yahovaa charavaahaa meraa koee ghatee mujhe naheen hai",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यहोवा चरवाहा मेरा कोई घटी मुझे नहीं है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "380363012649000कोरस:- यहोवा चरवाहा मेरा, कोई घटी मुझे नहीं है",
-          "r": "",
+          "n": "यहोवा चरवाहा मेरा, कोई घटी मुझे नहीं है",
+          "r": "yahovaa charavaahaa meraa, koee ghatee mujhe naheen hai",
           "e": ""
         },
         {
           "n": "हरी चराईयों में मुझें, स्नेह से चराता वह है।",
-          "r": "",
+          "r": "haree charaaeeyon men mujhen, sneh se charaataa vah hai.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मृत्यु के अन्धकार से मैं जो जाता था,",
+          "r": "mrityu ke andhakaar se main jo jaataa thaa,",
           "e": ""
+        },
+        {
+          "n": "प्रभु यीशु करुणा से, तसल्ली मुझे दी है।",
+          "r": "prabhu yeeshu karunaa se, tasallee mujhe dee hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,14 +52,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "36964088318500मृत्यु के अन्धकार से मैं जो जाता था,",
-          "r": "",
+          "n": "शत्रुओं के सामने, मेज को बिछाता है",
+          "r": "shatruon ke saamane, mej ko bichhaataa hai",
           "e": ""
         },
         {
-          "n": "प्रभु यीशु करुणा से, तसल्ली मुझे दी है।",
-          "r": "",
-          "e": ""
+          "n": "प्रभु ने जो तैयार की, मन मेरा मगन है।",
+          "r": "prabhu ne jo taiyaar kee, man meraa magan hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -61,14 +69,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "369640711049000शत्रुओं के सामने, मेज को बिछाता है",
-          "r": "",
+          "n": "सिर पर वह तेल मला है, अभिषेक मुझे किया है",
+          "r": "sir par vah tel malaa hai, abhishek mujhe kiyaa hai",
           "e": ""
         },
         {
-          "n": "प्रभु ने जो तैयार की, मन मेरा मगन है।",
-          "r": "",
-          "e": ""
+          "n": "दिल मेरा भर गया है, और उमड़ भी रहा है।",
+          "r": "dil meraa bhar gayaa hai, aur um bhee rahaa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -77,30 +86,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "422778212382500सिर पर वह तेल मला है, अभिषेक मुझे किया है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दिल मेरा भर गया है, और उमड़ भी रहा है।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "422708810237500सर्वदा प्रभु के घर में, करूंगा निवास जो मैं",
-          "r": "",
+          "n": "सर्वदा प्रभु के घर में, करूंगा निवास जो मैं",
+          "r": "sarvadaa prabhu ke ghar men, karoongaa nivaas jo main",
           "e": ""
         },
         {
           "n": "करुणा भलाई उसकी, आनन्दित मुझे करती है।",
-          "r": "",
-          "e": ""
+          "r": "karunaa bhalaaee usakee, aanandit mujhe karatee hai.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -119,7 +113,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-41"
+    "ccf-41",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -130,7 +125,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

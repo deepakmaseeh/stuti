@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "बिन तेरे मैं कुछ भी नहीं, बिन तेरे मैं कुछ भी नहीं",
-    "roman": "",
+    "roman": "bin tere main kuchh bhee naheen, bin tere main kuchh bhee naheen",
     "en": ""
   },
   "aliases": [],
@@ -19,28 +19,29 @@
       "lines": [
         {
           "n": "बिन तेरे मैं कुछ भी नहीं, बिन तेरे मैं कुछ भी नहीं",
-          "r": "",
+          "r": "bin tere main kuchh bhee naheen, bin tere main kuchh bhee naheen",
           "e": ""
         },
         {
           "n": "यहोवा.. मुझे तेरी जरुरत है",
-          "r": "",
+          "r": "yahovaa.. mujhe teree jarurat hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "प्यार तू करता इतना (2),",
-          "r": "",
-          "e": ""
+          "n": "प्यार तू करता इतना",
+          "r": "pyaar too karataa itanaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अपने हाथो पे खोदी मेरी सूरत है,",
-          "r": "",
+          "r": "apane haatho pe khodee meree soorat hai,",
           "e": ""
         },
         {
           "n": "यहोवा.. मुझे तेरी जरुरत है",
-          "r": "",
+          "r": "yahovaa.. mujhe teree jarurat hai",
           "e": "",
           "x": 2
         }
@@ -52,19 +53,19 @@
       "lines": [
         {
           "n": "तू मेरे चेहरे की रौनक, और है मेरी कुव्वत",
-          "r": "",
+          "r": "too mere chehare kee raunak, aur hai meree kuvvat",
           "e": "",
           "x": 2
         },
         {
           "n": "हसमत और ज़लाल के बादशाह, तुझसे है मेरी ज़ीनत",
-          "r": "",
+          "r": "hasamat aur zalaal ke baadashaah, tujhase hai meree zeenat",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरे बिना ये ज़िंदगी मेरी (2), बे रौनक बे सूरत है",
-          "r": "",
+          "n": "तेरे बिना ये ज़िंदगी मेरी , बे रौनक बे सूरत है",
+          "r": "tere binaa ye zindagee meree , be raunak be soorat hai",
           "e": ""
         }
       ]
@@ -75,19 +76,19 @@
       "lines": [
         {
           "n": "तेरा कलाम है ऐसे, जैसे हो अनमोल मोती",
-          "r": "",
+          "r": "teraa kalaam hai aise, jaise ho anamol motee",
           "e": "",
           "x": 2
         },
         {
           "n": "चिराग है कदमो के लिए, और मेरी राहो की ज्योति",
-          "r": "",
+          "r": "chiraag hai kadamo ke lie, aur meree raaho kee jyoti",
           "e": "",
           "x": 2
         },
         {
-          "n": "साहेजमा तू ज़िंदा खुदा तू (2), तू ना झूठी मूरत है",
-          "r": "",
+          "n": "साहेजमा तू ज़िंदा खुदा तू , तू ना झूठी मूरत है",
+          "r": "saahejamaa too ndaa khudaa too , too naa jhoothee moorat hai",
           "e": ""
         }
       ]
@@ -98,18 +99,18 @@
       "lines": [
         {
           "n": "आसमा तूने बनाया, समुन्दर की हद ठहराई",
-          "r": "",
+          "r": "aasamaa toone banaayaa, samundar kee had thaharaaee",
           "e": "",
           "x": 2
         },
         {
           "n": "चरिंद परिंद पहाड़ दरिया, और फूलो से धरती सजाई",
-          "r": "",
+          "r": "charind parind pahaa dariyaa, aur phoolo se dharatee sajaaee",
           "e": ""
         },
         {
-          "n": "कायनात इतनी सुंदर बनाई (2), तू कितना खूब सूरत है",
-          "r": "",
+          "n": "कायनात इतनी सुंदर बनाई , तू कितना खूब सूरत है",
+          "r": "kaayanaat itanee sundar banaaee , too kitanaa khoob soorat hai",
           "e": ""
         }
       ]
@@ -137,7 +138,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

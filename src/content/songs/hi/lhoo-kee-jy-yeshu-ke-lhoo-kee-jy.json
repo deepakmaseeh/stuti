@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "लहू की जय॥येशु के लहू की जय",
-    "roman": "",
+    "roman": "lahoo kee jay.yeshu ke lahoo kee jay",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "लहू की जय॥येशु के लहू की जय",
-          "r": "",
+          "r": "lahoo kee jay.yeshu ke lahoo kee jay",
           "e": ""
         },
         {
           "n": "कलवरी येशु के लहू की जय",
-          "r": "",
+          "r": "kalavaree yeshu ke lahoo kee jay",
           "e": ""
         },
         {
           "n": "करूणामय प्रभु की लहू की जय",
-          "r": "",
-          "e": ""
+          "r": "karoonaamay prabhu kee lahoo kee jay",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,22 +41,22 @@
       "lines": [
         {
           "n": "दुष्ट आत्मा भगाने वाले॥लहू की जय",
-          "r": "",
+          "r": "dusht aatmaa bhagaane vaale.lahoo kee jay",
           "e": ""
         },
         {
           "n": "सदा आनंद देनेवले॥लहू की जय",
-          "r": "",
+          "r": "sadaa aanand denevale.lahoo kee jay",
           "e": ""
         },
         {
           "n": "अधिकार देनेवाले॥लहू की जय",
-          "r": "",
+          "r": "adhikaar denevaale.lahoo kee jay",
           "e": ""
         },
         {
           "n": "अद,भुत काम करनेवाले॥लहू की जय",
-          "r": "",
+          "r": "ad,bhut kaam karanevaale.lahoo kee jay",
           "e": ""
         }
       ]
@@ -66,12 +67,12 @@
       "lines": [
         {
           "n": "पापों को दोनेवाला॥लहू की जय",
-          "r": "",
+          "r": "paapon ko donevaalaa.lahoo kee jay",
           "e": ""
         },
         {
           "n": "परिशुद्ध करनेवाला ॥लहू की जय",
-          "r": "",
+          "r": "parishuddh karanevaalaa .lahoo kee jay",
           "e": ""
         }
       ]
@@ -82,12 +83,12 @@
       "lines": [
         {
           "n": "श्रापों को मिटानेवाला ॥लहू की जय",
-          "r": "",
+          "r": "shraapon ko mitaanevaalaa .lahoo kee jay",
           "e": ""
         },
         {
           "n": "समाधान देनेवाला ॥लहू की जय",
-          "r": "",
+          "r": "samaadhaan denevaalaa .lahoo kee jay",
           "e": ""
         }
       ]
@@ -97,23 +98,23 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "छुटकारा देनेवाला |लहू की जय",
-          "r": "",
+          "n": "छुटकारा देनेवाला लहू की जय",
+          "r": "chhutakaaraa denevaalaa lahoo kee jay",
           "e": ""
         },
         {
           "n": "जयवंत करनेवालेा॥लहू की जय",
-          "r": "",
+          "r": "jayavant karanevaale.lahoo kee jay",
           "e": ""
         },
         {
           "n": "निर्बलता को हटानेवाला ॥लहू की जय",
-          "r": "",
+          "r": "nirbalataa ko hataanevaalaa .lahoo kee jay",
           "e": ""
         },
         {
           "n": "सामर्थी बनानेवाला ॥लहू की जय",
-          "r": "",
+          "r": "saamarthee banaanevaalaa .lahoo kee jay",
           "e": ""
         }
       ]
@@ -124,22 +125,22 @@
       "lines": [
         {
           "n": "वकालत करनेवाला ॥लहू की जय",
-          "r": "",
+          "r": "vakaalat karanevaalaa .lahoo kee jay",
           "e": ""
         },
         {
           "n": "प्रातिदिन संभालनेवाला ॥लहू की जय",
-          "r": "",
+          "r": "praatidin sanbhaalanevaalaa .lahoo kee jay",
           "e": ""
         },
         {
           "n": "पाप हरानेवाला ॥लहू की जय",
-          "r": "",
+          "r": "paap haraanevaalaa .lahoo kee jay",
           "e": ""
         },
         {
           "n": "अनंत ज्ीवन देनेवाला ॥लहू की जय",
-          "r": "",
+          "r": "anant jvan denevaalaa .lahoo kee jay",
           "e": ""
         }
       ]
@@ -150,22 +151,22 @@
       "lines": [
         {
           "n": "निर्मल येशु की॥लहू की जय",
-          "r": "",
+          "r": "nirmal yeshu kee.lahoo kee jay",
           "e": ""
         },
         {
           "n": "कम्मिपण को भरनेवाला ॥लहू की जय",
-          "r": "",
+          "r": "kammipan ko bharanevaalaa .lahoo kee jay",
           "e": ""
         },
         {
           "n": "बहुमुल्य येशु की॥लहू की जय",
-          "r": "",
+          "r": "bahumuly yeshu kee.lahoo kee jay",
           "e": ""
         },
         {
           "n": "स्वर्ग ले जानेवाला ॥लहू की जय",
-          "r": "",
+          "r": "svarg le jaanevaalaa .lahoo kee jay",
           "e": ""
         }
       ]
@@ -198,7 +199,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

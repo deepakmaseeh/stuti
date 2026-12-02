@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हाल्लेलुयाह स्तुति गाएं हम",
-    "roman": "",
+    "roman": "haalleluyaah stuti gaaen ham",
     "en": ""
   },
   "aliases": [],
@@ -19,28 +19,29 @@
       "lines": [
         {
           "n": "हाल्लेलुयाह स्तुति करेंगे",
-          "r": "",
+          "r": "haalleluyaah stuti karenge",
           "e": ""
         },
         {
           "n": "येशु की स्तुति करेंगे",
-          "r": "",
+          "r": "yeshu kee stuti karenge",
           "e": ""
         },
         {
-          "n": "हा… हाल्लेलुयाह हाल्लेलुयाह",
-          "r": "",
+          "n": "हा हाल्लेलुयाह हाल्लेलुयाह",
+          "r": "haa haalleluyaah haalleluyaah",
           "e": ""
         },
         {
           "n": "हल्लेलुयाह हल्लेलुयाह",
-          "r": "",
+          "r": "halleluyaah halleluyaah",
           "e": ""
         },
         {
-          "n": "हल्लेलुयाह आमेन",
-          "r": "",
-          "e": ""
+          "n": "हल्लेलुयाह",
+          "r": "halleluyaah",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -49,51 +50,22 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "क्रुसपर जीवन दिया… और रक्त भी बहाया…",
-          "r": "",
-          "e": ""
+          "n": "क्रूस पर बलि द्वारा, अपना लहू बहाया..पाप को हटा कर, साफ़ है किया, हमको बचा लिया",
+          "r": "kroos par bali dvaaraa, apanaa lahoo bahaayaa..paap ko hataa kar, saaf hai kiyaa, hamako bachaa liyaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "पापों का मिटाके पवित्र करके… मुक्ति भी दिया है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "सदा मैं स्तुति करूँगा… और सदा तुझे याद करूँगा",
-          "r": "",
-          "e": ""
+          "n": "इस जीवन भर मैं, सदा तुझको ध्यान करूँगा..तेरी आत्मा पाके, तेरी इच्छा जानके, आगे को बढ़ता रहूँगा",
+          "r": "VERSE  verseis jeevan bhar main, sadaa tujhako dhyaan karoongaa..teree aatmaa paake, teree ichchhaa jaanake, aage ko barhataa rahoongaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "पवित्र आत्मा से भरपूर होकर… तेरे लिए जीऊँगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "येशु के पास आओ… और मुक्ति को अपनाओ",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आशीष वो देगा…साथ अपने लेगा…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "कभी नही छोडेगा",
-          "r": "",
-          "e": ""
+          "n": "यीशु के पास आओ, और मुक्ति को अपनाओ..आशीष वो देगा, साथ अपने लेगा, कभी नहीं छोड़ेगा",
+          "r": "VERSE  verseyeeshu ke paas aao, aur mukti ko apanaao..aasheesh vo degaa, saath apane legaa, kabhee naheen chhoregaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -123,7 +95,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -21,29 +21,25 @@
           "n": "Wake up in the morning and go for a",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "jog",
+          "n": "Wake up in the morning and go for a jog",
           "r": "",
           "e": ""
         },
         {
-          "n": "Brush up on the push-ups or take out a",
+          "n": "Brush up on the push-ups or take out a dog",
           "r": "",
           "e": ""
         },
         {
-          "n": "dog",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "It’s good to sweat a little on the track",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "everyday",
+          "n": "It’s good to sweat a little on the track everyday",
           "r": "",
           "e": ""
         },
@@ -58,12 +54,7 @@
           "e": ""
         },
         {
-          "n": "Good for everything and it keeps up the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "best",
+          "n": "Good for everything and it keeps up the best",
           "r": "",
           "e": ""
         },

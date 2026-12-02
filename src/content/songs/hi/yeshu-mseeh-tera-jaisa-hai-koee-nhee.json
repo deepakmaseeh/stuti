@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु मसीह॥ तेरा जैसा है कोई नही",
-    "roman": "",
+    "roman": "yeshu maseeh. teraa jaisaa hai koee nahee",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,24 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु मसीह देता खुशी… करे महिमा उसकी…",
-          "r": "",
+          "n": "येशु मसीह देता खुशी करे महिमा उसकी",
+          "r": "yeshu maseeh detaa khushee kare mahimaa usakee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "पैदा हुआ बना इनसान देखो भागा शैतान",
+          "r": "paidaa huaa banaa inasaan dekho bhaagaa shaitaan",
           "e": ""
         },
         {
-          "n": "पैदा हुआ… बना इनसान… देखो भागा शैतान",
-          "r": "",
+          "n": "नारे लगाओजय गीत गाओशैतान हुआ परेशान",
+          "r": "naare lagaaojay geet gaaoshaitaan huaa pareshaan",
           "e": ""
         },
         {
-          "n": "गाओ हाल्लेलुयाह… 2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "गाओ हाल्लेलुयाह… आमेन",
-          "r": "",
+          "n": "ताली बजाओ नाचो गाओ देखो भागा शैतान",
+          "r": "taalee bajaao naacho gaao dekho bhaagaa shaitaan",
           "e": ""
         }
       ]
@@ -44,13 +45,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "नारे लगाओ…जय गीत गाओ…शैतान हुआ परेशान",
-          "r": "",
+          "n": "गिरनेवालों उठो चलो येशु बुलाता तुम्हे",
+          "r": "giranevaalon utho chalo yeshu bulaataa tumhe",
           "e": ""
         },
         {
-          "n": "ताली बजाओ… नाचो गाओ… देखो भागा शैतान",
-          "r": "",
+          "n": "छोड दो डरनाअब क्या हैे मरना",
+          "r": "chhod do daranaaab kyaa hai maranaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हुआ है जिंदा येशु मसीह",
+          "r": "huaa hai jindaa yeshu maseeh",
           "e": ""
         }
       ]
@@ -60,44 +67,24 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "गिरनेवालों… उठो चलो… येशु बुलाता तुम्हे…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "छोड दो डरना…अब क्या हैे मरना",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हुआ है जिंदा येशु मसीह",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "झुक जायेगा… आसमान एक दिन",
-          "r": "",
+          "n": "झुक जायेगा आसमान एक दिन",
+          "r": "jhuk jaayegaa aasamaan ek din",
           "e": ""
         },
         {
           "n": "येशु राजा होगा बादलों पर",
-          "r": "",
+          "r": "yeshu raajaa hogaa baadalon par",
           "e": ""
         },
         {
           "n": "देखेगी दुनियाँ शान मसीह की",
-          "r": "",
-          "e": ""
+          "r": "dekhegee duniyaan shaan maseeh kee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जुबान पे होगा ये गीत सभी के",
-          "r": "",
+          "r": "jubaan pe hogaa ye geet sabhee ke",
           "e": ""
         }
       ]
@@ -131,7 +118,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

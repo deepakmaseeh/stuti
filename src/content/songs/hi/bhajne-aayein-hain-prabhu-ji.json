@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "भजने आये हैं प्रभु जी आत्मा सच्चाई से तुझको",
-    "roman": "",
+    "roman": "bhajane aaye hain prabhu jee aatmaa sachchaaee se tujhako",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,13 @@
       "lines": [
         {
           "n": "भजने आये हैं प्रभु जी, आत्मा सच्चाई से तुझको",
-          "r": "",
-          "e": ""
+          "r": "bhajane aaye hain prabhu jee, aatmaa sachchaaee se tujhako",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "झुकते हैं प्रणाम करते, आएं हैं हम भजने-भजने।",
-          "r": "",
+          "n": "झुकते हैं प्रणाम करते, आएं हैं हम भजनेभजने।",
+          "r": "jhukate hain pranaam karate, aaen hain ham bhajane-bhajane.",
           "e": ""
         }
       ]
@@ -35,44 +36,65 @@
       "lines": [
         {
           "n": "पपियों का मित्र तू है, पाप को तू मिटाने आया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू है सच्चा मुक्तिदाता, आएं हैं हम भजने-भजने।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सत्य, जीवन मार्ग तू है, पिता से हमको मिलाने आया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अच्छा चरवाहा तू ही है, आएं हैं हम भजने-भजने",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ज़ख्मी हाथ हैं कैसे सुन्दर, तू ने जय पाई है सब पर",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अपना प्रभु जान तुझ को, आए हैं हम भजने-भजने।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मण्डली का प्रधान तू है-और सिरे का पत्थर भी है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "राजाओं का राजा तू है-आएं हैं हम भजने-भजने।",
-          "r": "",
+          "r": "papiyon kaa mitr too hai, paap ko too mitaane aayaa",
           "e": "",
           "x": 2
+        },
+        {
+          "n": "तू है सच्चा मुक्तिदाता, आएं हैं हम भजनेभजने।",
+          "r": "too hai sachchaa muktidaataa, aaen hain ham bhajane-bhajane.",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "सत्य, जीवन मार्ग तू है, पिता से हमको मिलाने आया",
+          "r": "saty, jeevan maarg too hai, pitaa se hamako milaane aayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अच्छा चरवाहा तू ही है, आएं हैं हम भजनेभजने",
+          "r": "achchhaa charavaahaa too hee hai, aaen hain ham bhajane-bhajane",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "ज़ख्मी हाथ हैं कैसे सुन्दर, तू ने जय पाई है सब पर",
+          "r": "khmee haath hain kaise sundar, too ne jay paaee hai sab par",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अपना प्रभु जान तुझ को, आए हैं हम भजनेभजने।",
+          "r": "apanaa prabhu jaan tujh ko, aae hain ham bhajane-bhajane.",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
+        {
+          "n": "मण्डली का प्रधान तू हैऔर सिरे का पत्थर भी है",
+          "r": "mandalee kaa pradhaan too hai-aur sire kaa patthar bhee hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "राजाओं का राजा तू हैआएं हैं हम भजनेभजने।",
+          "r": "raajaaon kaa raajaa too hai-aaen hain ham bhajane-bhajane.",
+          "e": ""
         }
       ]
     }
@@ -88,7 +110,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -99,7 +122,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

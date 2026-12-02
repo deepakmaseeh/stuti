@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरे दिल में नया गाना… मुझे येशु देता है",
-    "roman": "",
+    "roman": "mere dil men nayaa gaanaa mujhe yeshu detaa hai",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मेरे दिल में नया गाना… मुझे येशु देता है…",
-          "r": "",
+          "n": "मेरे दिल में नया गाना मुझे येशु देता है",
+          "r": "mere dil men nayaa gaanaa mujhe yeshu detaa hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "आ॥हाँ, हाँ आनन्द से गाऊँगा",
+          "r": "aa.haan, haan aanand se gaaoongaa",
           "e": ""
         },
         {
-          "n": "आ॥हाँ हाँ आनन्द से गाऊँगा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जीवन भर अपने… येशु की स्ताुदि करूँगा…",
-          "r": "",
-          "e": ""
+          "n": "जीवन भर अपने येशु की स्ताुदि करूँगा",
+          "r": "jeevan bhar apane yeshu kee staadi karoongaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,13 +41,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "पापों की गन्दगी से… मुझै उठाया…",
-          "r": "",
+          "n": "पापों की गन्दगी से मुझै उठाया",
+          "r": "paapon kee gandagee se mujhai uthaayaa",
           "e": ""
         },
         {
-          "n": "दिया उसने नया गीत… मेरे जीवन में …आनंद से",
-          "r": "",
+          "n": "दिया उसने नया गीत मेरे जीवन में",
+          "r": "diyaa usane nayaa geet mere jeevan men",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "आनंद से..",
+          "r": "aanand se..",
           "e": ""
         }
       ]
@@ -55,14 +63,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "कीच से उसने मेरे प्रााण को… खींच के निकाला…",
-          "r": "",
+          "n": "कीच से उसने मेरे प्रााण को खींच के निकाला",
+          "r": "keech se usane mere praan ko kheench ke nikaalaa",
           "e": ""
         },
         {
-          "n": "खून से उसने बदबू सारी…बिल्कुल दूर किया…",
-          "r": "",
-          "e": ""
+          "n": "खून से उसने बदबू सारीबिल्कुल दूर किया",
+          "r": "khoon se usane badaboo saareebilkul door kiyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -71,14 +80,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "माता पिता भाई बहन… सब कुछ वही है…",
-          "r": "",
+          "n": "माता पिता भाई बहन सब कुछ वही है",
+          "r": "maataa pitaa bhaaee bahan sab kuchh vahee hai",
           "e": ""
         },
         {
-          "n": "निन्दा लेकर उसकी महिमा… करता रहँुगा…",
-          "r": "",
-          "e": ""
+          "n": "निन्दा लेकर उसकी महिमा करता रहँुगा",
+          "r": "nindaa lekar usakee mahimaa karataa rahangaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -87,14 +97,15 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "इस जहाँ की मुसीबतें… क्या॥ करेंेगी",
-          "r": "",
+          "n": "इस जहाँ की मुसीबतें क्या॥ करेंेगी",
+          "r": "is jahaan kee museebaten kyaa. karengee",
           "e": ""
         },
         {
-          "n": "उस जहाँ की जिन्दगी पर…आशा रखता हूँ …",
-          "r": "",
-          "e": ""
+          "n": "उस जहाँ की जिन्दगी परआशा रखता हूँ",
+          "r": "us jahaan kee jindagee paraashaa rakhataa hoon",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -103,14 +114,15 @@
       "label": "Verse 6",
       "lines": [
         {
-          "n": "संकट के समय में … मैंने तुझे पुकारा…",
-          "r": "",
+          "n": "संकट के समय में मैंने तुझे पुकारा",
+          "r": "sankat ke samay men mainne tujhe pukaaraa",
           "e": ""
         },
         {
-          "n": "निकट आकर येशुने मुझको…जल्दी संभाला…",
-          "r": "",
-          "e": ""
+          "n": "निकट आकर येशुने मुझकोजल्दी संभाला",
+          "r": "nikat aakar yeshune mujhakojaldee sanbhaalaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -119,14 +131,15 @@
       "label": "Verse 7",
       "lines": [
         {
-          "n": "मेरे लिए जल्दी वह … आने वाला है…",
-          "r": "",
+          "n": "मेरे लिए जल्दी वह आने वाला है",
+          "r": "mere lie jaldee vah aane vaalaa hai",
           "e": ""
         },
         {
-          "n": "उसके साथ हमेशा मैं … गाता रहँुगा …",
-          "r": "",
-          "e": ""
+          "n": "उसके साथ हमेशा मैं गाता रहँुगा",
+          "r": "usake saath hameshaa main gaataa rahangaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -158,7 +171,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "राजाओं का राजा है, वो प्रभुओं का प्रभु है",
-    "roman": "",
+    "roman": "raajaaon kaa raajaa hai, vo prabhuon kaa prabhu hai",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,19 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "राजाओं का राजा है, वो प्रभुओं का प्रभु है-2",
-          "r": "",
-          "e": ""
+          "n": "राजाओं का राजा है, वो प्रभुओं का प्रभु है",
+          "r": "raajaaon kaa raajaa hai, vo prabhuon kaa prabhu hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "प्रभु यीशु मसीह, धर्मी न्यायी मसीह",
-          "r": "",
+          "r": "prabhu yeeshu maseeh, dharmee nyaayee maseeh",
           "e": ""
         },
         {
           "n": "प्रभु यीशु मसीह, प्रभु यीशु मसीह",
-          "r": "",
+          "r": "prabhu yeeshu maseeh, prabhu yeeshu maseeh",
           "e": ""
         }
       ]
@@ -39,19 +40,21 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "46310551016000शत्रु को हरा दिया, संसार को जीत लिया;",
-          "r": "",
+          "n": "शत्रु को हरा दिया, संसार को जीत लिया",
+          "r": "shatru ko haraa diyaa, sansaar ko jeet liyaa",
           "e": ""
         },
         {
           "n": "मृत्यु से पार होकर, अनन्त जीवन दिया।",
-          "r": "",
-          "e": ""
+          "r": "mrityu se paar hokar, anant jeevan diyaa.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "विधियों का वह लेख जो, विरोध में था मिटा डाला।",
-          "r": "",
-          "e": ""
+          "r": "vidhiyon kaa vah lekh jo, virodh men thaa mitaa daalaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,19 +63,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "बुलाया चुने हुओं को, लेकर उनका नाम;",
-          "r": "",
+          "n": "बुलाया चुने हुओं को, लेकर उनका नाम",
+          "r": "bulaayaa chune huon ko, lekar unakaa naam",
           "e": ""
         },
         {
           "n": "जय पाना ही है, वचन का है आह्वान।",
-          "r": "",
-          "e": ""
+          "r": "jay paanaa hee hai, vachan kaa hai aahvaan.",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "जब तक सांस रहे, करें मसीह का काम-2",
-          "r": "",
-          "e": ""
+          "n": "जब तक सांस रहे, करें मसीह का काम",
+          "r": "jab tak saans rahe, karen maseeh kaa kaam",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -102,7 +107,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "देखे हैं तेरे, आश्चर्य के काम हमने,",
-    "roman": "dekhe hai ascharya",
+    "roman": "dekhe hain tere, aashchary ke kaam hamane,",
     "en": ""
   },
   "aliases": [
@@ -21,63 +21,40 @@
       "lines": [
         {
           "n": "देखे हैं तेरे, आश्चर्य के काम हमने,",
-          "r": "",
+          "r": "dekhe hain tere, aashchary ke kaam hamane,",
           "e": ""
         },
         {
           "n": "देखी है तेरी वफ़ादारी",
-          "r": "",
+          "r": "dekhee hai teree vafaadaaree",
           "e": ""
         },
         {
-          "n": "C दिल है यह कहता, है धन्य तू, येशु मेरे",
-          "r": "",
+          "n": "दिल है यह कहता, है धन्य तू, येशु मेरे",
+          "r": "dil hai yah kahataa, hai dhany too, yeshu mere",
           "e": ""
         },
         {
-          "n": "F Gतुझमें पिता की देखी, महिमा सारी –2",
-          "r": "",
-          "e": ""
+          "n": "तुझमें पिता की देखी, महिमा सारी",
+          "r": "tujhamen pitaa kee dekhee, mahimaa saaree",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हमको चलाया संग तेरे",
-          "r": "",
+          "r": "hamako chalaayaa sang tere",
           "e": ""
         },
         {
-          "n": "Am Gशुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
-          "r": "",
+          "n": "शुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
+          "r": "shukraguzaar hoon main, shaadamaan hoon main,",
           "e": ""
         },
         {
-          "n": "Dm Cहासिल हूँ मैं तेरे प्यार का –2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं क्या और मेरा घराना तेरे सामने",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "G Cजो प्यार करता तू इस कदर –2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "C Fपहचान मेरी, येशु, तेरी पहचान से",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "G Cतू रखता है हमें बेफिक्र –2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे बिना कुछ नहीं, मेरा सब कुछ तू ही",
-          "r": "",
-          "e": ""
+          "n": "हासिल हूँ मैं तेरे प्यार का",
+          "r": "haasil hoon main tere pyaar kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -86,28 +63,41 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "Am Gशुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
-          "r": "",
+          "n": "मैं क्या और मेरा घराना तेरे सामने",
+          "r": "main kyaa aur meraa gharaanaa tere saamane",
           "e": ""
         },
         {
-          "n": "Dm Cहासिल हूँ मैं तेरे प्यार का –2C Fतुझसे ही पाया है, तेरे लिए ही यह सब",
-          "r": "",
+          "n": "जो प्यार करता तू इस कदर",
+          "r": "jo pyaar karataa too is kadar",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "पहचान मेरी, येशु, तेरी पहचान से",
+          "r": "pahachaan meree, yeshu, teree pahachaan se",
           "e": ""
         },
         {
-          "n": "C Fमेरी तो चाहत है, तू ही बस येशु मेरे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "G Cमेरी ज़िंदगी हो तुझे कबूल – x2",
-          "r": "",
-          "e": ""
+          "n": "तू रखता है हमें बेफिक्र",
+          "r": "too rakhataa hai hamen bephikr",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे बिना कुछ नहीं, मेरा सब कुछ तू ही",
-          "r": "",
+          "r": "tere binaa kuchh naheen, meraa sab kuchh too hee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "शुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
+          "r": "shukraguzaar hoon main, shaadamaan hoon main,",
+          "e": ""
+        },
+        {
+          "n": "हासिल हूँ मैं तेरे प्यार का",
+          "r": "haasil hoon main tere pyaar kaa",
           "e": ""
         }
       ]
@@ -117,13 +107,35 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "Am Gशुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
-          "r": "",
+          "n": "तुझसे ही पाया है, तेरे लिए ही यह सब",
+          "r": "tujhase hee paayaa hai, tere lie hee yah sab",
           "e": ""
         },
         {
-          "n": "Dm Cहासिल हूँ मैं तेरे प्यार का –2",
-          "r": "",
+          "n": "मेरी तो चाहत है, तू ही बस येशु मेरे",
+          "r": "meree to chaahat hai, too hee bas yeshu mere",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरी ज़िंदगी हो तुझे कबूल",
+          "r": "meree zindagee ho tujhe kabool",
+          "e": ""
+        },
+        {
+          "n": "तेरे बिना कुछ नहीं, मेरा सब कुछ तू ही",
+          "r": "tere binaa kuchh naheen, meraa sab kuchh too hee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "शुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
+          "r": "shukraguzaar hoon main, shaadamaan hoon main,",
+          "e": ""
+        },
+        {
+          "n": "हासिल हूँ मैं तेरे प्यार का",
+          "r": "haasil hoon main tere pyaar kaa",
           "e": ""
         }
       ]
@@ -134,23 +146,17 @@
       "lines": [
         {
           "n": "तेरी सच्चाई है अबद तक, हा अबद तक",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "Am Gशुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
-          "r": "",
+          "r": "teree sachchaaee hai abad tak, haa abad tak",
           "e": ""
         },
         {
-          "n": "Dm Cहासिल हूँ मैं तेरे प्यार का –2",
-          "r": "",
+          "n": "शुक्रगुज़ार हूँ मैं, शादमान हूँ मैं,",
+          "r": "shukraguzaar hoon main, shaadamaan hoon main,",
+          "e": ""
+        },
+        {
+          "n": "हासिल हूँ मैं तेरे प्यार का",
+          "r": "haasil hoon main tere pyaar kaa",
           "e": ""
         }
       ]
@@ -182,7 +188,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

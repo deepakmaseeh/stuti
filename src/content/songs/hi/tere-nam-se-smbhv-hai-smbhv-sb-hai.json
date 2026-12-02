@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरे नाम से सम्भव है… सम्भव सब है",
-    "roman": "",
+    "roman": "tere naam se sambhav hai sambhav sab hai",
     "en": ""
   },
   "aliases": [],
@@ -18,34 +18,27 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरे नाम से सम्भव है… सम्भव सब है",
-          "r": "",
+          "n": "तेरे नाम से सम्भव है सम्भव सब है",
+          "r": "tere naam se sambhav hai sambhav sab hai",
           "e": ""
         },
         {
           "n": "तेरे सामने सम्भव है सम्भव है",
-          "r": "",
-          "e": ""
+          "r": "tere saamane sambhav hai sambhav hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तुझ से होगा… सब कुछ होगा",
-          "r": "",
-          "e": ""
+          "n": "तुझ से होगा सब कुछ होगा",
+          "r": "tujh se hogaa sab kuchh hogaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "असम्भव कुछ भी है नही …तुझ से",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे वचन से तूफान रूक गया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरी नजर से पतरस लोट आया … तुझ से",
-          "r": "",
-          "e": ""
+          "n": "असम्भव कुछ भी है नही तुझ से",
+          "r": "asambhav kuchh bhee hai nahee tujh se",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -54,13 +47,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तबिता मरी थी… दुआ से जी उठी",
-          "r": "",
-          "e": ""
+          "n": "तेरे वचन से तूफान रूक गया",
+          "r": "tere vachan se toophaan rook gayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "लकवे से एनियास चंगा हो चला… तुझ से",
-          "r": "",
+          "n": "तेरी नजर से पतरस लोट आया",
+          "r": "teree najar se pataras lot aayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तुझ से...",
+          "r": "tujh se...",
           "e": ""
         }
       ]
@@ -70,13 +70,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मछली के मूँह से सिक्का है मिला",
-          "r": "",
-          "e": ""
+          "n": "तबिता मरी थी दुआ से जी उठी",
+          "r": "tabitaa maree thee duaa se jee uthee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "गदही के मुँह से बोली हैनिकला…तुझ से",
-          "r": "",
+          "n": "लकवे से एनियास चंगा हो चला",
+          "r": "lakave se eniyaas changaa ho chalaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तुझ से...",
+          "r": "tujh se...",
           "e": ""
         }
       ]
@@ -86,13 +93,20 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "पैरो हो खडा पौलुस ने जब कहा",
-          "r": "",
-          "e": ""
+          "n": "मछली के मूँह से सिक्का है मिला",
+          "r": "machhalee ke moonh se sikkaa hai milaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "लंगडा चल पडा… लुस्त्रा नगर में",
-          "r": "",
+          "n": "गदही के मुँह से बोली हैनिकला",
+          "r": "gadahee ke munh se bolee hainikalaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तुझ से...",
+          "r": "tujh se...",
           "e": ""
         }
       ]
@@ -102,14 +116,34 @@
       "label": "Verse 5",
       "lines": [
         {
+          "n": "पैरो हो खडा पौलुस ने जब कहा",
+          "r": "pairo ho khadaa paulus ne jab kahaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "लंगडा चल पडा लुस्त्रा नगर में",
+          "r": "langadaa chal padaa lustraa nagar men",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 6",
+      "lines": [
+        {
           "n": "जवान यूतुखुस भी नींद से गिर पडा",
-          "r": "",
-          "e": ""
+          "r": "javaan yootukhus bhee neend se gir padaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पालुस के दुआ से फिर से जी उठा",
-          "r": "",
-          "e": ""
+          "r": "paalus ke duaa se phir se jee uthaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -141,7 +175,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

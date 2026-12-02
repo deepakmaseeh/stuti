@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आखिरी नरसिंग फुका जानेवाला है",
-    "roman": "",
+    "roman": "aakhiree narasing phukaa jaanevaalaa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "आखिरी नरसिंग फुका जानेवाला है",
-          "r": "",
+          "r": "aakhiree narasing phukaa jaanevaalaa hai",
           "e": ""
         },
         {
           "n": "तेरा मेरा सबका यीशु आनेवाला है",
-          "r": "",
+          "r": "teraa meraa sabakaa yeeshu aanevaalaa hai",
           "e": ""
         },
         {
-          "n": "तु कहा होगा … 2",
-          "r": "",
-          "e": ""
+          "n": "तु कहा होगा",
+          "r": "tu kahaa hogaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,23 +41,24 @@
       "lines": [
         {
           "n": "पहले तो मसिह में मुर्दे जी उठेंगे",
-          "r": "",
+          "r": "pahale to masih men murde jee uthenge",
           "e": ""
         },
         {
           "n": "बाकी जो हम जिन्दा है बदल जायेंगे",
-          "r": "",
+          "r": "baakee jo ham jindaa hai badal jaayenge",
           "e": ""
         },
         {
           "n": "पल भर में यह देखो सब कुछ होनेवाला है",
-          "r": "",
+          "r": "pal bhar men yah dekho sab kuchh honevaalaa hai",
           "e": ""
         },
         {
-          "n": "तु कहा होगा … 2",
-          "r": "",
-          "e": ""
+          "n": "तु कहा होगा",
+          "r": "tu kahaa hogaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,23 +68,24 @@
       "lines": [
         {
           "n": "तेरे दिल के सारे गम बढते जायेंगे",
-          "r": "",
+          "r": "tere dil ke saare gam badhate jaayenge",
           "e": ""
         },
         {
           "n": "बित गए जो लम्हें तेरे पास न आयेंगे",
-          "r": "",
+          "r": "bit gae jo lamhen tere paas n aayenge",
           "e": ""
         },
         {
           "n": "दुनिया में तु तन्हा ही रह जानेवाला है",
-          "r": "",
+          "r": "duniyaa men tu tanhaa hee rah jaanevaalaa hai",
           "e": ""
         },
         {
-          "n": "तु कहा होगा … 2",
-          "r": "",
-          "e": ""
+          "n": "तु कहा होगा",
+          "r": "tu kahaa hogaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -92,23 +95,24 @@
       "lines": [
         {
           "n": "तेरी दौलत तेरी शौहरत काम न आएगी",
-          "r": "",
+          "r": "teree daulat teree shauharat kaam n aaegee",
           "e": ""
         },
         {
           "n": "यह सब चीजे प्यारे तेरे साथ न आयेगी",
-          "r": "",
+          "r": "yah sab cheeje pyaare tere saath n aayegee",
           "e": ""
         },
         {
           "n": "सब चीजो का खत्मा जल्दी होनेवाला है",
-          "r": "",
+          "r": "sab cheejo kaa khatmaa jaldee honevaalaa hai",
           "e": ""
         },
         {
-          "n": "तु कहा होगा … 2",
-          "r": "",
-          "e": ""
+          "n": "तु कहा होगा",
+          "r": "tu kahaa hogaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -140,7 +144,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

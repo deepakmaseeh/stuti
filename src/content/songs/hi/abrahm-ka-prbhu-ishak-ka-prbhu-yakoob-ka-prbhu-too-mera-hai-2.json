@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अब्राहम का प्रभु, इसहाक का प्रभु, याकूब का प्रभु, तू मेरा है (2)",
-    "roman": "",
+    "roman": "abraaham kaa prabhu, isahaak kaa prabhu, yaakoob kaa prabhu, too meraa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,29 +19,29 @@
       "lines": [
         {
           "n": "अब्राहम का प्रभु, इसहाक का प्रभु, याकूब का प्रभु, तू मेरा है",
-          "r": "",
+          "r": "abraaham kaa prabhu, isahaak kaa prabhu, yaakoob kaa prabhu, too meraa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "तू कभी न छोड़ेगा, तू कभी ना ठुकरायेगा",
-          "r": "",
+          "r": "too kabhee n chhoregaa, too kabhee naa thukaraayegaa",
           "e": ""
         },
         {
           "n": "तू मेरा है, तू मेरा है",
-          "r": "",
+          "r": "too meraa hai, too meraa hai",
           "e": ""
         },
         {
           "n": "अब्राहम का प्रभु, इसहाक का प्रभु, याकूब का प्रभु, तू मेरा है",
-          "r": "",
+          "r": "abraaham kaa prabhu, isahaak kaa prabhu, yaakoob kaa prabhu, too meraa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "तू कभी न छोड़ेगा, तू कभी ना ठकरायेगा, तू मेरा है, तू मेरा है",
-          "r": "",
+          "r": "too kabhee n chhoregaa, too kabhee naa thakaraayegaa, too meraa hai, too meraa hai",
           "e": "",
           "x": 2
         }
@@ -52,18 +52,18 @@
       "label": "Chorus 2",
       "lines": [
         {
-          "n": "442468015367000जिसके हाथ में मेरा कल, जिसके हाथ में मेरा आज",
-          "r": "",
+          "n": "जिसके हाथ में मेरा कल, जिसके हाथ में मेरा आज",
+          "r": "jisake haath men meraa kal, jisake haath men meraa aaj",
           "e": ""
         },
         {
           "n": "और आने वाला कल, वो मेरा है",
-          "r": "",
+          "r": "aur aane vaalaa kal, vo meraa hai",
           "e": ""
         },
         {
           "n": "तू कभी न छोड़ेगा, तू कभी ना ठकरायेगा, तू मेरा है, तू मेरा है",
-          "r": "",
+          "r": "too kabhee n chhoregaa, too kabhee naa thakaraayegaa, too meraa hai, too meraa hai",
           "e": "",
           "x": 2
         }
@@ -74,18 +74,18 @@
       "label": "Chorus 3",
       "lines": [
         {
-          "n": "410845013906500नदिया मुझे डूबा न सके, अग्नि मुझे ज़ला न सके",
-          "r": "",
+          "n": "नदिया मुझे डूबा न सके, अग्नि मुझे ज़ला न सके",
+          "r": "nadiyaa mujhe doobaa n sake, agni mujhe zalaa n sake",
           "e": ""
         },
         {
           "n": "मेरा हाथ जो तूने थामा है",
-          "r": "",
+          "r": "meraa haath jo toone thaamaa hai",
           "e": ""
         },
         {
           "n": "तू कभी न छोड़ेगा, तू कभी ना ठकरायेगा, तू मेरा है, तू मेरा है",
-          "r": "",
+          "r": "too kabhee n chhoregaa, too kabhee naa thakaraayegaa, too meraa hai, too meraa hai",
           "e": "",
           "x": 3
         }
@@ -97,22 +97,22 @@
       "lines": [
         {
           "n": "जो आदि में था, जो शब्द खुद़ा संग था",
-          "r": "",
+          "r": "jo aadi men thaa, jo shabd khud sang thaa",
           "e": ""
         },
         {
           "n": "वो शब्द, खुदा ही था",
-          "r": "",
+          "r": "vo shabd, khudaa hee thaa",
           "e": ""
         },
         {
           "n": "वो मेरा है, वो मेरा है",
-          "r": "",
+          "r": "vo meraa hai, vo meraa hai",
           "e": ""
         },
         {
           "n": "अब्राहम का प्रभु................",
-          "r": "",
+          "r": "abraaham kaa prabhu................",
           "e": ""
         }
       ]
@@ -144,7 +144,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

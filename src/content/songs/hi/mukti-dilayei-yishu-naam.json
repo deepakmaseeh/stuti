@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मुक्ति दिलाए यीशु नाम",
-    "roman": "",
+    "roman": "mukti dilaae yeeshu naam",
     "en": ""
   },
   "aliases": [],
@@ -19,52 +19,81 @@
       "lines": [
         {
           "n": "मुक्ति दिलाए यीशु नाम, शान्ति दिलाए यीशु नाम",
-          "r": "",
-          "e": ""
-        },
+          "r": "mukti dilaae yeeshu naam, shaanti dilaae yeeshu naam",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "चरनी मे तूने जनम लिया यीशु,",
-          "r": "",
-          "e": ""
+          "r": "charanee me toone janam liyaa yeeshu,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "क्रूस पे हुआ कुरबान, क्रूस पे हुआ कुरबान ।",
-          "r": "",
+          "r": "kroos pe huaa kurabaan, kroos pe huaa kurabaan .",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "क्रूस पर अपना खून बहाया,",
-          "r": "",
-          "e": ""
+          "r": "kroos par apanaa khoon bahaayaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सारा चुकाया दाम, सारा चुकाया दाम।",
-          "r": "",
+          "r": "saaraa chukaayaa daam, saaraa chukaayaa daam.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "यीशु दया का गहरा सागर,",
-          "r": "",
-          "e": ""
+          "r": "yeeshu dayaa kaa gaharaa saagar,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु है दाता महान, यीशु है दाता महान ।",
-          "r": "",
+          "r": "yeeshu hai daataa mahaan, yeeshu hai daataa mahaan .",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "हम सबके पापों को मिटाने,",
-          "r": "",
-          "e": ""
+          "r": "ham sabake paapon ko mitaane,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु हुआ बलिदान, यीशु हुआ बलिदान।",
-          "r": "",
+          "r": "yeeshu huaa balidaan, yeeshu huaa balidaan.",
           "e": ""
         },
         {
           "n": "हम पर भी यीशु कृपा करना,",
-          "r": "",
+          "r": "ham par bhee yeeshu kripaa karanaa,",
           "e": ""
         }
       ]
@@ -81,7 +110,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Gospel"
   ],
   "rights": {
     "status": "licensed",
@@ -92,7 +122,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

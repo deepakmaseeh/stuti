@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आज मेरे दिल में ख़ुशी है, बात कोई ऐसी हुई है। --(2)",
-    "roman": "Aaj Mere Dil Me Khushi Hai Aaya Masih",
+    "roman": "aaj mere dil men shee hai, baat koee aisee huee hai. --",
     "en": ""
   },
   "aliases": [
@@ -20,19 +20,19 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आज मेरे दिल में ख़ुशी है, बात कोई ऐसी हुई है। --",
-          "r": "",
+          "n": "आज मेरे दिल में ख़ुशी है, बात कोई ऐसी हुई है।",
+          "r": "aaj mere dil men shee hai, baat koee aisee huee hai.",
           "e": "",
           "x": 2
         },
         {
           "n": "आया मसीह, आया मसीह,",
-          "r": "",
+          "r": "aayaa maseeh, aayaa maseeh,",
           "e": ""
         },
         {
           "n": "आया मसीह, आया मसीह,",
-          "r": "",
+          "r": "aayaa maseeh, aayaa maseeh,",
           "e": ""
         }
       ]
@@ -42,37 +42,36 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "ख़ुशी मिलने लगी मुस्कुराने लगा, --",
-          "r": "",
+          "n": "ख़ुशी मिलने लगी मुस्कुराने लगा,",
+          "r": "shee milane lagee muskuraane lagaa,",
           "e": "",
           "x": 2
         },
         {
-          "n": "आज दिल से हर एक बोझ जाने लगा --",
-          "r": "",
+          "n": "आज दिल से हर एक बोझ जाने लगा",
+          "r": "aaj dil se har ek bojh jaane lagaa",
+          "e": ""
+        },
+        {
+          "n": "रूह में एक नया गीत गाने लगा,",
+          "r": "rooh men ek nayaa geet gaane lagaa,",
           "e": "",
           "x": 2
         },
         {
-          "n": "रूह में एक नया गीत गाने लगा, --",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "नया आनंद आनंद छाने लगा। --",
-          "r": "",
+          "n": "नया आनंद, आनंद छाने लगा।",
+          "r": "nayaa aanand, aanand chhaane lagaa.",
           "e": "",
           "x": 2
         },
         {
           "n": "यही तो है, यही तो है,",
-          "r": "",
+          "r": "yahee to hai, yahee to hai,",
           "e": ""
         },
         {
           "n": "यही तो है येशु की अब्दी ख़ुशी ।................... आया मसीह..........",
-          "r": "",
+          "r": "yahee to hai yeshu kee abdee shee .................... aayaa maseeh..........",
           "e": ""
         }
       ]
@@ -82,37 +81,36 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "हाथ रुकते नहीं पैर थकते नहीं, --",
-          "r": "",
+          "n": "हाथ रुकते नहीं पैर थकते नहीं,",
+          "r": "haath rukate naheen pair thakate naheen,",
           "e": "",
           "x": 2
         },
         {
-          "n": "चल पड़े है कदम अब ये रुकते नहीं --",
-          "r": "",
+          "n": "चल पड़े है कदम अब ये रुकते नहीं",
+          "r": "chal p hai kadam ab ye rukate naheen",
+          "e": ""
+        },
+        {
+          "n": "साथ में है मसीहा तो डरते नहीं",
+          "r": "saath men hai maseehaa to darate naheen",
           "e": "",
           "x": 2
         },
         {
-          "n": "साथ में है मसीहा तो डरते नहीं --",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "हम अंधेरों की राहों में चलते नहीं। --",
-          "r": "",
+          "n": "हम अंधेरों की राहों में चलते नहीं।",
+          "r": "ham andheron kee raahon men chalate naheen.",
           "e": "",
           "x": 2
         },
         {
           "n": "हमें मिली, हमें मिली,",
-          "r": "",
+          "r": "hamen milee, hamen milee,",
           "e": ""
         },
         {
           "n": "हमें मिली, है आज नई रोशनी। ....................आया मसीह....",
-          "r": "",
+          "r": "hamen milee, hai aaj naee roshanee. ....................aayaa maseeh....",
           "e": ""
         }
       ]
@@ -144,7 +142,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

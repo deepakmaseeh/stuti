@@ -21,6 +21,17 @@
           "n": "Oh’ who can make a butterfly",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Oh’ who can make a butterfly",
+          "r": "",
+          "e": ""
         },
         {
           "n": "I know I cant can you?",
@@ -47,13 +58,7 @@
           "n": "Oh’ who can make a peacock?",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "Oh’ who can make our hearts clean",
           "r": "",

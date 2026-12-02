@@ -21,6 +21,17 @@
           "n": "Father Abraham has many sons",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Father Abraham has many sons",
+          "r": "",
+          "e": ""
         },
         {
           "n": "Many sons has father Abraham,",
@@ -31,15 +42,9 @@
           "n": "I am one of them so are you so,",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
-          "n": "let us praise the lord",
+          "n": "Let,us praise the lord",
           "r": "",
           "e": ""
         },
@@ -47,22 +52,17 @@
           "n": "Right hand, Left hand, Right",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
-          "n": "leg, Left leg, Nod your head,",
+          "n": "Leg,Left leg, Nod your head,",
           "r": "",
           "e": ""
         },
         {
           "n": "Turn around and sit down",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 3
         }
       ]
     }

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रभु महान हे करूणा निधान",
-    "roman": "",
+    "roman": "prabhu mahaan he karoonaa nidhaan",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "प्रभु महान हे करूणा निधान",
-          "r": "",
+          "r": "prabhu mahaan he karoonaa nidhaan",
           "e": ""
         },
         {
-          "n": "हमारे लिए हुए बलिदान -2",
-          "r": "",
-          "e": ""
+          "n": "हमारे लिए हुए बलिदान",
+          "r": "hamaare lie hue balidaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,14 @@
       "lines": [
         {
           "n": "हमारे लिए हुए बलिदान कि हम सब पायें जीवनदान",
-          "r": "",
+          "r": "hamaare lie hue balidaan ki ham sab paayen jeevanadaan",
           "e": ""
         },
         {
-          "n": "और हो जाऐं उसके समान -2",
-          "r": "",
-          "e": ""
+          "n": "और हो जाऐं उसके समान",
+          "r": "aur ho jaaain usake samaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +53,14 @@
       "lines": [
         {
           "n": "वह सृजनहारा, तारनहारा है सारी सृष्टि का आधार",
-          "r": "",
+          "r": "vah srijanahaaraa, taaranahaaraa hai saaree srishti kaa aadhaar",
           "e": ""
         },
         {
-          "n": "और करता हमसे बेहद प्यार -2",
-          "r": "",
-          "e": ""
+          "n": "और करता हमसे बेहद प्यार",
+          "r": "aur karataa hamase behad pyaar",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +70,14 @@
       "lines": [
         {
           "n": "वह मुक्ति देता श्राप से, है देता मुक्ति पापों से",
-          "r": "",
+          "r": "vah mukti detaa shraap se, hai detaa mukti paapon se",
           "e": ""
         },
         {
-          "n": "और भरता जीवन आशा से -2",
-          "r": "",
-          "e": ""
+          "n": "और भरता जीवन आशा से",
+          "r": "aur bharataa jeevan aashaa se",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,13 +87,14 @@
       "lines": [
         {
           "n": "हमें वह पास बुलाता है, निकट में अपने रखता है",
-          "r": "",
+          "r": "hamen vah paas bulaataa hai, nikat men apane rakhataa hai",
           "e": ""
         },
         {
-          "n": "और हम को तृप्त करता है। -2",
-          "r": "",
-          "e": ""
+          "n": "और हम को तृप्त करता है।",
+          "r": "aur ham ko tript karataa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -105,7 +110,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Good Friday"
   ],
   "rights": {
     "status": "licensed",
@@ -116,7 +122,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

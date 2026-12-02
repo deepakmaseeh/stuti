@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रेमी मसीह के प्रेम बराबर प्रेमी है कोई नहीं",
-    "roman": "",
+    "roman": "premee maseeh ke prem baraabar premee hai koee naheen",
     "en": ""
   },
   "aliases": [],
@@ -19,34 +19,23 @@
       "lines": [
         {
           "n": "प्रेमी मसीह के प्रेम बराबर प्रेमी है कोई नहीं,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "प्रेम बना वह मनुष्य, प्रेम से जान दी अपनी,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "प्रेम से दी है तसल्ली,",
-          "r": "",
+          "r": "premee maseeh ke prem baraabar premee hai koee naheen,",
           "e": "",
           "x": 2
         },
         {
-          "n": "प्रेम नगर में बिराजा।",
-          "r": "",
+          "n": "प्रेम बना वह मनुष्य, प्रेम से जान दी अपनी,",
+          "r": "prem banaa vah manushy, prem se jaan dee apanee,",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
+        },
         {
-          "n": "प्रेमी मसीह के प्रेम बराबर प्रेमी है कोई नहीं",
-          "r": "",
+          "n": "प्रेम से दी है तसल्ली,",
+          "r": "prem se dee hai tasallee,",
+          "e": ""
+        },
+        {
+          "n": "प्रेम नगर में बिराजा।",
+          "r": "prem nagar men biraajaa.",
           "e": ""
         }
       ]
@@ -57,23 +46,23 @@
       "lines": [
         {
           "n": "प्रेमी मसीह के प्रेम के लिए, दिल में जगह है नही,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "प्रेम के जो है बैरी, प्रेम से आँख चुरानी,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "कब लग दूर रहेगा,",
-          "r": "",
+          "r": "premee maseeh ke prem ke lie, dil men jagah hai nahee,",
           "e": "",
           "x": 2
         },
         {
+          "n": "प्रेम के जो है बैरी, प्रेम से आँख चुरानी,",
+          "r": "prem ke jo hai bairee, prem se aankh churaanee,",
+          "e": ""
+        },
+        {
+          "n": "कब लग दूर रहेगा,",
+          "r": "kab lag door rahegaa,",
+          "e": ""
+        },
+        {
           "n": "सुन्दर समय खोएगा।",
-          "r": "",
+          "r": "sundar samay khoegaa.",
           "e": ""
         }
       ]
@@ -84,23 +73,23 @@
       "lines": [
         {
           "n": "होवे कैसा पापी ऐ भाई, प्रेम वह करता तुझे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पापों का भार तू लाकर, चरणों में शीश नवा दे,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मुक्तिदाता हे यीशु",
-          "r": "",
+          "r": "hove kaisaa paapee ai bhaaee, prem vah karataa tujhe",
           "e": "",
           "x": 2
         },
         {
+          "n": "पापों का भार तू लाकर, चरणों में शीश नवा दे,",
+          "r": "paapon kaa bhaar too laakar, charanon men sheesh navaa de,",
+          "e": ""
+        },
+        {
+          "n": "मुक्तिदाता हे यीशु",
+          "r": "muktidaataa he yeeshu",
+          "e": ""
+        },
+        {
           "n": "सच है बचाता यीशु।",
-          "r": "",
+          "r": "sach hai bachaataa yeeshu.",
           "e": ""
         }
       ]
@@ -111,23 +100,23 @@
       "lines": [
         {
           "n": "गफलत में क्यों भूला फिरे है, मुक्ति से ऐसी बड़ी,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आज है दिन मुक्ति का, अनुभव कर ले तू उसका।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "देन खुदा की यही है,",
-          "r": "",
+          "r": "gaphalat men kyon bhoolaa phire hai, mukti se aisee b,",
           "e": "",
           "x": 2
         },
         {
+          "n": "आज है दिन मुक्ति का, अनुभव कर ले तू उसका।",
+          "r": "aaj hai din mukti kaa, anubhav kar le too usakaa.",
+          "e": ""
+        },
+        {
+          "n": "देन खुदा की यही है,",
+          "r": "den khudaa kee yahee hai,",
+          "e": ""
+        },
+        {
           "n": "आ इसे तू अपना ले।",
-          "r": "",
+          "r": "aa ise too apanaa le.",
           "e": ""
         }
       ]
@@ -138,23 +127,23 @@
       "lines": [
         {
           "n": "उसके प्रेम का हूँ मैं पूजारी, भक्ति है सच्ची यही,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "क्रूस का प्रेम लुभावे, दुनियाँ मुझे न भावे,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पीछे मैं उसके चलूंगा,",
-          "r": "",
+          "r": "usake prem kaa hoon main poojaaree, bhakti hai sachchee yahee,",
           "e": "",
           "x": 2
         },
         {
+          "n": "क्रूस का प्रेम लुभावे, दुनियाँ मुझे न भावे,",
+          "r": "kroos kaa prem lubhaave, duniyaan mujhe n bhaave,",
+          "e": ""
+        },
+        {
+          "n": "पीछे मैं उसके चलूंगा,",
+          "r": "peechhe main usake chaloongaa,",
+          "e": ""
+        },
+        {
           "n": "बेड़ा पार लगावे।",
-          "r": "",
+          "r": "be paar lagaave.",
           "e": ""
         }
       ]
@@ -171,7 +160,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Gospel"
   ],
   "rights": {
     "status": "licensed",
@@ -182,7 +172,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

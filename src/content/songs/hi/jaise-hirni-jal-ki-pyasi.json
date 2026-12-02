@@ -8,34 +8,57 @@
   ],
   "title": {
     "native": "जैसे हिरणी शीतल जल की प्यासी",
-    "roman": "",
+    "roman": "jaise hiranee sheetal jal kee pyaasee",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "जैसे हिरणी शीतल जल की प्यासी, मेरी आत्मा की प्यास है तू",
+          "r": "jaise hiranee sheetal jal kee pyaasee, meree aatmaa kee pyaas hai too",
+          "e": ""
+        },
+        {
+          "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।",
+          "r": "too hee too tujhe chho, n koee teree stuti main karoon.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
       "type": "verse",
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जैसे हिरणी शीतल जल की प्यासी",
-          "r": "",
+          "n": "यीशु तू मेरी सामर्थ और ढ़ाल, तू ही प्रभु मेरी आत्मा सम्भाल",
+          "r": "yeeshu too meree saamarth aur l, too hee prabhu meree aatmaa sambhaal",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।..",
+          "r": "too hee too tujhe chho, n koee teree stuti main karoon...",
           "e": ""
         }
       ]
     },
     {
       "type": "chorus",
-      "label": "Chorus",
+      "label": ")Chorus",
       "lines": [
         {
-          "n": "60121802667000 कोरस:- जैसे हिरणी शीतल जल की प्यासी, मेरी आत्मा की प्यास है तू",
-          "r": "",
+          "n": "जैसे हिरणी शीतल जल की प्यासी, मेरी आत्मा की प्यास है तू,",
+          "r": "jaise hiranee sheetal jal kee pyaasee, meree aatmaa kee pyaas hai too,",
           "e": ""
         },
         {
           "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।",
-          "r": "",
+          "r": "too hee too tujhe chho, n koee teree stuti main karoon.",
           "e": ""
         }
       ]
@@ -45,45 +68,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "59848758064500 1. यीशु तू मेरी सामर्थ और ढ़ाल, तू ही प्रभु मेरी आत्मा सम्भाल",
-          "r": "",
-          "e": ""
+          "n": "यीशु तू मेरी सामर्थ और ढ़ाल, तू ही प्रभु मेरी आत्मा सम्भाल,",
+          "r": "yeeshu too meree saamarth aur l, too hee prabhu meree aatmaa sambhaal,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "598487510350500 जैसे हिरणी शीतल जल की प्यासी, मेरी आत्मा की प्यास है तू,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "5908675889000 यीशु तू मेरी सामर्थ और ढ़ाल, तू ही प्रभु मेरी आत्मा सम्भाल,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।",
-          "r": "",
+          "r": "too hee too tujhe chho, n koee teree stuti main karoon.",
           "e": ""
         }
       ]
@@ -111,7 +103,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

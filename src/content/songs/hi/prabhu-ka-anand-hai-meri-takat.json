@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रभु का आनन्द है, मेरी ताकत",
-    "roman": "",
+    "roman": "prabhu kaa aanand hai, meree taakat",
     "en": ""
   },
   "aliases": [],
@@ -19,28 +19,17 @@
       "lines": [
         {
           "n": "प्रभु का आनन्द है, मेरी ताकत संसार में यीशु है, मेरी ताकत",
-          "r": "",
+          "r": "prabhu kaa aanand hai, meree taakat sansaar men yeeshu hai, meree taakat",
           "e": ""
         },
         {
           "n": "वो मेरा आनन्द, हर एक दिन में वो मेरा सहारा है।",
-          "r": "",
+          "r": "vo meraa aanand, har ek din men vo meraa sahaaraa hai.",
           "e": ""
         },
         {
           "n": "वो मेरा आनन्द, हर एक दिन में वो मेरा सहारा है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "प्रभु का आनन्द है, मेरी ताकत.....",
-          "r": "",
+          "r": "vo meraa aanand, har ek din men vo meraa sahaaraa hai",
           "e": ""
         }
       ]
@@ -51,17 +40,18 @@
       "lines": [
         {
           "n": "जब मैंने सोचा मैं अकेला हूँ, तब प्रभु यीशु ने मुझसे कहा,",
-          "r": "",
-          "e": ""
+          "r": "jab mainne sochaa main akelaa hoon, tab prabhu yeeshu ne mujhase kahaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "संसार के अंत तक, साथ रहने वाला मैं तेरे साथ हूँ,",
-          "r": "",
+          "r": "sansaar ke ant tak, saath rahane vaalaa main tere saath hoon,",
           "e": ""
         },
         {
           "n": "संसार के अंत तक, साथ रहने वाला मैं तेरे साथ हूँ।",
-          "r": "",
+          "r": "sansaar ke ant tak, saath rahane vaalaa main tere saath hoon.",
           "e": ""
         }
       ]
@@ -72,18 +62,20 @@
       "lines": [
         {
           "n": "जब मैं ने सोचा मैं निर्बल हैं तब प्रभु यीशु ने मझसे कहा,",
-          "r": "",
-          "e": ""
+          "r": "jab main ne sochaa main nirbal hain tab prabhu yeeshu ne majhase kahaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "शक्ति देने वाला सामर्थ देनेवाला मैं तेरे साथ हूँ,",
-          "r": "",
+          "r": "shakti dene vaalaa saamarth denevaalaa main tere saath hoon,",
           "e": ""
         },
         {
           "n": "शक्ति देने वाला सामर्थ देनेवाला मै तेरे साथ हूँ।",
-          "r": "",
-          "e": ""
+          "r": "shakti dene vaalaa saamarth denevaalaa mai tere saath hoon.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -93,18 +85,20 @@
       "lines": [
         {
           "n": "जब मैंने सोचा कि असंभव है तब प्रभु यीशु ने मुझसे कहा,",
-          "r": "",
-          "e": ""
+          "r": "jab mainne sochaa ki asanbhav hai tab prabhu yeeshu ne mujhase kahaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "असंभव को संभव करने वाला यीशु मैं तेरे साथ हूँ,",
-          "r": "",
+          "r": "asanbhav ko sanbhav karane vaalaa yeeshu main tere saath hoon,",
           "e": ""
         },
         {
           "n": "असंभव को संभव करने वाला यीशु मैं तेरे साथ हूँ",
-          "r": "",
-          "e": ""
+          "r": "asanbhav ko sanbhav karane vaalaa yeeshu main tere saath hoon",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -120,7 +114,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -131,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

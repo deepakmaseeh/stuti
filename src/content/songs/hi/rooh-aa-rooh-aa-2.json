@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "रूह आ… रूह आ … …2",
-    "roman": "",
+    "roman": "rooh aa rooh aa",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "रूह आ… रूह आ … …2",
-          "r": "",
+          "n": "रूह आ रूह आ",
+          "r": "rooh aa rooh aa",
           "e": ""
         },
         {
-          "n": "रूहे पाक खुदावन्त आ रूह आ… रूह आ",
-          "r": "",
+          "n": "रूहे पाक खुदावन्त आ रूह आ रूह आ",
+          "r": "roohe paak khudaavant aa rooh aa rooh aa",
           "e": ""
         },
         {
-          "n": "जान जिस्म और रूह मे तु बसजा… 2",
-          "r": "",
+          "n": "जान जिस्म और रूह मे तु बसजा",
+          "r": "jaan jism aur rooh me tu basajaa",
           "e": ""
         },
         {
-          "n": "आ… रूह आ",
-          "r": "",
+          "n": "आ रूह आ",
+          "r": "aa rooh aa",
           "e": ""
         }
       ]
@@ -44,13 +44,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "रूह के शोले लपक लपक जब आते है",
-          "r": "",
+          "n": "रूह के शोले लपक, लपक जब आते है",
+          "r": "rooh ke shole lapak, lapak jab aate hai",
           "e": ""
         },
         {
-          "n": "बंधन सारे टूटक गिरते जाते है… 2",
-          "r": "",
+          "n": "बंधन सारे टूटक गिरते जाते है",
+          "r": "bandhan saare tootak girate jaate hai",
           "e": ""
         }
       ]
@@ -61,12 +61,12 @@
       "lines": [
         {
           "n": "बारीश होगी रूहे पाक के बादल से",
-          "r": "",
+          "r": "baareesh hogee roohe paak ke baadal se",
           "e": ""
         },
         {
-          "n": "धूल जायेंगे मैल ये मन के अम्दर से… 2",
-          "r": "",
+          "n": "धूल जायेंगे मैल ये मन के अम्दर से",
+          "r": "dhool jaayenge mail ye man ke amdar se",
           "e": ""
         }
       ]
@@ -77,12 +77,12 @@
       "lines": [
         {
           "n": "रूह के सूरत में येशु जब आयेगा",
-          "r": "",
+          "r": "rooh ke soorat men yeshu jab aayegaa",
           "e": ""
         },
         {
-          "n": "तहस नहस होगा शैतान हिल जायेगा… 2",
-          "r": "",
+          "n": "तहस नहस होगा शैतान हिल जायेगा",
+          "r": "tahas nahas hogaa shaitaan hil jaayegaa",
           "e": ""
         }
       ]
@@ -115,7 +115,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

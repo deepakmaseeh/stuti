@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु तेरा नाम सबसे ऊँचा है",
-    "roman": "",
+    "roman": "yeeshu teraa naam sabase oonchaa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,29 +19,29 @@
       "lines": [
         {
           "n": "यीशु तेरा नाम सबसे ऊँचा है",
-          "r": "",
+          "r": "yeeshu teraa naam sabase oonchaa hai",
           "e": ""
         },
         {
           "n": "जिस नाम में है मुक्ति, जिस नाम में है शक्तिजिस नाम में है शांति, देता वो नाम चंगाईजिस नाम में है ज़िन्दगी, यीशु है वो नामजिस नाम में है बंदगी, यीशु है वो नाम",
-          "r": "",
+          "r": "jis naam men hai mukti, jis naam men hai shaktijis naam men hai shaanti, detaa vo naam changaaeejis naam men hai zindagee, yeeshu hai vo naamajis naam men hai bandagee, yeeshu hai vo naam",
           "e": ""
         },
         {
           "n": "यीशु तेरा नाम सबसे ऊँचा है",
-          "r": "",
+          "r": "yeeshu teraa naam sabase oonchaa hai",
           "e": "",
           "x": 4
         },
         {
-          "n": "पाप से, अन्धकार से; संसार से, है छुड़ाता।वो नाम है जो भटकों को, राह भी है दिखाता।जिस नाम में रौशनी यीशु है वो नामजिस नाम में है ज़िन्दगी, यीशु है वो नामयीशु तेरा नाम सबसे ऊँचा है",
-          "r": "",
+          "n": "पाप से, अन्धकार से संसार से, है छुड़ाता।वो नाम है जो भटकों को, राह भी है दिखाता।जिस नाम में रौशनी यीशु है वो नामजिस नाम में है ज़िन्दगी, यीशु है वो नामयीशु तेरा नाम सबसे ऊँचा है",
+          "r": "paap se, andhakaar se sansaar se, hai chhuraataa.vo naam hai jo bhatakon ko, raah bhee hai dikhaataa.jis naam men raushanee yeeshu hai vo naamajis naam men hai zindagee, yeeshu hai vo naamayeeshu ter",
           "e": "",
           "x": 4
         },
         {
           "n": "बिमारी से गरीबी से, श्रापों से है छुड़ातावो नाम है जो अन्धो को रौशनी भी है देताजिस नाम में है ज़िन्दगी, यीशु है वो नामजिस नाम में है बंदगी, यीशु है वो नाम",
-          "r": "",
+          "r": "bimaaree se gareebee se, shraapon se hai chhuraataavo naam hai jo andho ko raushanee bhee hai detaajis naam men hai zindagee, yeeshu hai vo naamajis naam men hai bandagee, yeeshu hai vo naam",
           "e": ""
         }
       ]
@@ -51,25 +51,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "393700028003500शालोम शांति और सलाम, लाये हैं आपके नाम। शालोम शांति और सलाम, मेरे यीशु का पैगाम",
-          "r": "",
+          "n": "शालोम शांति और सलाम, लाये हैं आपके नाम। शालोम शांति और सलाम, मेरे यीशु का पैगाम",
+          "r": "shaalom shaanti aur salaam, laaye hain aapake naam. shaalom shaanti aur salaam, mere yeeshu kaa paigaam",
           "e": ""
         },
         {
-          "n": "तो गाओ हल्लेलू-याह",
-          "r": "",
+          "n": "तो गाओ हल्लेलूयाह",
+          "r": "to gaao halleloo-yaah",
           "e": "",
           "x": 2
         },
         {
-          "n": "तो गाओ हल्लेलू-याह",
-          "r": "",
+          "n": "तो गाओ हल्लेलूयाह",
+          "r": "to gaao halleloo-yaah",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु तेरा नाम सबसे ऊँचा है",
-          "r": "",
+          "r": "yeeshu teraa naam sabase oonchaa hai",
           "e": "",
           "x": 8
         }
@@ -102,7 +102,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

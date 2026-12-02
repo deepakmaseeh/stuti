@@ -8,35 +8,49 @@
   ],
   "title": {
     "native": "जब से प्रभु मन आये, मन में आये",
-    "roman": "",
+    "roman": "jab se prabhu man aaye, man men aaye",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जब से प्रभु मन आये, मन में आये",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "339377512182400कोरस: जब से प्रभु मन आये, मन में आये;",
-          "r": "",
+          "n": "जब से प्रभु मन आये, मन में आये",
+          "r": "jab se prabhu man aaye, man men aaye",
           "e": ""
         },
         {
           "n": "तन मन नाचे गाए, नाचे गाए",
-          "r": "",
-          "e": ""
+          "r": "tan man naache gaae, naache gaae",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "भारी बोझ मेरे मन पे धरा था विष पापों का मेरे मन में भरा था।",
+          "r": "bhaaree bojh mere man pe dharaa thaa vish paapon kaa mere man men bharaa thaa.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जीवन मेरा नरक से, बुरा था।",
+          "r": "jeevan meraa narak se, buraa thaa.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अब फूला न समाए, नाचे गाए।",
+          "r": "ab phoolaa n samaae, naache gaae.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,20 +59,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "भारी बोझ मेरे मन पे धरा था; विष पापों का मेरे मन में भरा था।",
-          "r": "",
+          "n": "कोई पापियों का यार न मिलेगा, यीशु जैसा कहीं प्यार न मिलेगा।",
+          "r": "koee paapiyon kaa yaar n milegaa, yeeshu jaisaa kaheen pyaar n milegaa.",
           "e": "",
           "x": 2
         },
         {
-          "n": "जीवन मेरा नरक से, बुरा था।",
-          "r": "",
+          "n": "ऐसा कोई दिलदार न मिलेगा।",
+          "r": "aisaa koee diladaar n milegaa.",
           "e": "",
           "x": 2
         },
         {
-          "n": "अब फूला न समाए, नाचे गाए।",
-          "r": "",
+          "n": "चाहे कोई भी आए जीवन पाए।",
+          "r": "chaahe koee bhee aae jeevan paae.",
           "e": "",
           "x": 2
         }
@@ -69,44 +83,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "कोई पापियों का यार न मिलेगा, यीशु जैसा कहीं प्यार न मिलेगा।",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "ऐसा कोई दिलदार न मिलेगा।",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "चाहे कोई भी आए जीवन पाए।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "यीशु राजा मेरे मन में समाए, मेरी हार हुई उनकी हुई जय।",
-          "r": "",
+          "r": "yeeshu raajaa mere man men samaae, meree haar huee unakee huee jay.",
           "e": "",
           "x": 2
         },
         {
           "n": "सच्चा जीवन यही है यही है।",
-          "r": "",
+          "r": "sachchaa jeevan yahee hai yahee hai.",
           "e": "",
           "x": 2
         },
         {
           "n": "मन कुछ और नहीं चाहे नाचे गाए।",
-          "r": "",
+          "r": "man kuchh aur naheen chaahe naache gaae.",
           "e": "",
           "x": 2
         }
@@ -124,7 +114,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -135,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -21,11 +21,23 @@
           "n": "Peter, Andrew, James and John",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "in the same boat (2)",
+          "n": "Peter, Andrew, James and John",
           "r": "",
           "e": ""
+        },
+        {
+          "n": "In the same boat",
+          "r": "",
+          "e": "",
+          "x": 2
         },
         {
           "n": "Out on a deep blue see",
@@ -44,9 +56,10 @@
           "e": ""
         },
         {
-          "n": "caught no fishes (2)",
+          "n": "Caught no fishes",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,14 +68,10 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "Christ the lord came into the",
+          "n": "Christ the lord came into the same boat",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "same boat (2)",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -71,14 +80,10 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "Cast your nets on the right said",
+          "n": "Cast your nets on the right said Jesus",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "Jesus (2)",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -87,14 +92,10 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "Then their nets were full of",
+          "n": "Then their nets were full of fishes",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "fishes (2)",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -108,14 +109,10 @@
           "e": ""
         },
         {
-          "n": "fishers of men instead of fishes",
+          "n": "Fishers of men instead of fishes",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "(2)",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

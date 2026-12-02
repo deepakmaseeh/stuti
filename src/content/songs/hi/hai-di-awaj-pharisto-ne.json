@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "है दी आवाज़ फ़रिश्तों ने, ज़मीं के लोगों को;",
-    "roman": "",
+    "roman": "hai dee aavaa farishton ne, zameen ke logon ko",
     "en": ""
   },
   "aliases": [],
@@ -22,19 +22,15 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "है दी आवाज़ फ़रिश्तों ने, ज़मीं के लोगों को;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "385000581915कोरस:- है दी आवाज़ फ़रिश्तों ने, ज़मीं के लोगों को;",
-          "r": "",
+          "n": "है दी आवाज़ फ़रिश्तों ने, ज़मीं के लोगों को",
+          "r": "hai dee aavaa farishton ne, zameen ke logon ko",
           "e": ""
         },
         {
           "n": "उतर आया जहाँ में आज, खुदा इंसान बन कर।",
-          "r": "",
-          "e": ""
+          "r": "utar aayaa jahaan men aaj, khudaa insaan ban kar.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -43,23 +39,29 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "3865129118745वह आया है गुनाह की कैद से, आज़ाद करने को;",
-          "r": "",
+          "n": "वह आया है गुनाह की कैद से, आज़ाद करने को",
+          "r": "vah aayaa hai gunaah kee kaid se, aazaad karane ko",
           "e": ""
         },
         {
           "n": "जो उजड़े ज़िन्दगी के बाग उन्हें, आबाद करने को।",
-          "r": "",
-          "e": ""
+          "r": "jo uj zindagee ke baag unhen, aabaad karane ko.",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "न हो मायूस खुदा आया, उम्मीदों का जहाँ बन कर;",
-          "r": "",
+          "n": "न हो मायूस खुदा आया, उम्मीदों का जहाँ बन कर",
+          "r": "n ho maayoos khudaa aayaa, ummeedon kaa jahaan ban kar",
           "e": ""
         },
         {
           "n": "उतर आया जहाँ में आज, खुदा इंसान बन कर।",
-          "r": "",
+          "r": "utar aayaa jahaan men aaj, khudaa insaan ban kar.",
+          "e": ""
+        },
+        {
+          "n": "है दी आवाज़..",
+          "r": "hai dee aavaa..",
           "e": ""
         }
       ]
@@ -69,23 +71,29 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "392037584455जो बैठे हैं अन्धेरो में, वह आयें रोशनी देखे;",
-          "r": "",
+          "n": "जो बैठे हैं अन्धेरो में, वह आयें रोशनी देखे",
+          "r": "jo baithe hain andhero men, vah aayen roshanee dekhe",
           "e": ""
         },
         {
           "n": "गमों में रहने वाले ज़िन्दगी की, हर खुशी ले ले।",
-          "r": "",
-          "e": ""
+          "r": "gamon men rahane vaale zindagee kee, har khushee le le.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वह आया है खुदा इंसान, मेहरबान बन कर।",
-          "r": "",
+          "r": "vah aayaa hai khudaa insaan, meharabaan ban kar.",
           "e": ""
         },
         {
           "n": "उतर आया जहां में आज, खुदा इंसान बन कर।",
-          "r": "",
+          "r": "utar aayaa jahaan men aaj, khudaa insaan ban kar.",
+          "e": ""
+        },
+        {
+          "n": "है दी आवाज़..",
+          "r": "hai dee aavaa..",
           "e": ""
         }
       ]
@@ -95,23 +103,29 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "392303082550हमारे वास्ते वह आसमानी, प्यार लाया है;",
-          "r": "",
+          "n": "हमारे वास्ते वह आसमानी, प्यार लाया है",
+          "r": "hamaare vaaste vah aasamaanee, pyaar laayaa hai",
           "e": ""
         },
         {
           "n": "नया जीवन नयी राहें, नया संसार लाया है।",
-          "r": "",
-          "e": ""
+          "r": "nayaa jeevan nayee raahen, nayaa sansaar laayaa hai.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "कभी जो खत्म ना हो आज, ऐसी दास्तां बन कर।",
-          "r": "",
+          "r": "kabhee jo khatm naa ho aaj, aisee daastaan ban kar.",
           "e": ""
         },
         {
           "n": "उतर आया जहाँ में आज, खुदा इंसान बन कर।",
-          "r": "",
+          "r": "utar aayaa jahaan men aaj, khudaa insaan ban kar.",
+          "e": ""
+        },
+        {
+          "n": "है दी आवाज़...",
+          "r": "hai dee aavaa...",
           "e": ""
         }
       ]
@@ -140,7 +154,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

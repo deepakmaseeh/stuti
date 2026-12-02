@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु है सच्चा गडरिया… हम उसके भेडे है",
-    "roman": "",
+    "roman": "yeshu hai sachchaa gadariyaa ham usake bhede hai",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु है सच्चा गडरिया… हम उसके भेडे है",
-          "r": "",
+          "n": "येशु है सच्चा गडरिया हम उसके भेडे है",
+          "r": "yeshu hai sachchaa gadariyaa ham usake bhede hai",
           "e": ""
         },
         {
-          "n": "हरी चराईयों में… हमे चराता है…",
-          "r": "",
-          "e": ""
+          "n": "हरी चराईयों में हमे चराता है",
+          "r": "haree charaaeeyon men hame charaataa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,14 @@
       "lines": [
         {
           "n": "वादी पहाडी में ले चलता है",
-          "r": "",
+          "r": "vaadee pahaadee men le chalataa hai",
           "e": ""
         },
         {
           "n": "जहाँ पर सुखदायी झरने बहते है",
-          "r": "",
-          "e": ""
+          "r": "jahaan par sukhadaayee jharane bahate hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +53,14 @@
       "lines": [
         {
           "n": "संकट मे मेरी रक्षा वो करता है",
-          "r": "",
+          "r": "sankat me meree rakshaa vo karataa hai",
           "e": ""
         },
         {
           "n": "शैतान के हाथों से हमे छुडाता है",
-          "r": "",
-          "e": ""
+          "r": "shaitaan ke haathon se hame chhudaataa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +70,14 @@
       "lines": [
         {
           "n": "हमको किसी का अब तो डर नही है",
-          "r": "",
+          "r": "hamako kisee kaa ab to dar nahee hai",
           "e": ""
         },
         {
           "n": "क्योंकि ये्रशु जो मेरा साथी है",
-          "r": "",
-          "e": ""
+          "r": "kyonki yerashu jo meraa saathee hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -105,7 +109,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

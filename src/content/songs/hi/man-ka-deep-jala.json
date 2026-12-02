@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मन का दीप जला जीवन दीप जला",
-    "roman": "",
+    "roman": "man kaa deep jalaa jeevan deep jalaa",
     "en": ""
   },
   "aliases": [],
@@ -19,57 +19,76 @@
       "lines": [
         {
           "n": "मन का दीप जला, जीवन दीप जला",
-          "r": "",
+          "r": "man kaa deep jalaa, jeevan deep jalaa",
           "e": ""
         },
         {
           "n": "ख्वाबों में खोया है, जाग ज़रा मतवाले।",
-          "r": "",
-          "e": ""
-        },
+          "r": "khvaabon men khoyaa hai, jaag raa matavaale.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "सच ये बता दे तेरे मन में, रात ये कैसी छाई ?",
-          "r": "",
+          "r": "sach ye bataa de tere man men, raat ye kaisee chhaaee ?",
           "e": ""
         },
         {
           "n": "अच्छा नहीं है देख संभल जा, यीशु से है जुदाई,",
-          "r": "",
+          "r": "achchhaa naheen hai dekh sanbhal jaa, yeeshu se hai judaaee,",
           "e": ""
         },
         {
-          "n": "यीशु को अपना। यीशु को अपना। ख्वाबों में ......",
-          "r": "",
+          "n": "यीशु को अपना। यीशु को अपना। ख्वाबों में ...",
+          "r": "yeeshu ko apanaa. yeeshu ko apanaa. khvaabon men ...",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "यह दुनियाँ है ख्वाब सुनहरा, इस में जो फँस जाए,",
-          "r": "",
+          "r": "yah duniyaan hai khvaab sunaharaa, is men jo phans jaae,",
           "e": ""
         },
         {
-          "n": "रोए तड़पे चैन न पाए, घुट- घुट कर मर जाए,",
-          "r": "",
+          "n": "रोए तड़पे चैन न पाए, घुट घुट कर मर जाए,",
+          "r": "roe tpe chain n paae, ghut- ghut kar mar jaae,",
           "e": ""
         },
         {
-          "n": "मन का मैल धुला। मन का मैल धुला। ख्वाबों में ......",
-          "r": "",
+          "n": "मन का मैल धुला। मन का मैल धुला। ख्वाबों में ...",
+          "r": "man kaa mail dhulaa. man kaa mail dhulaa. khvaabon men ...",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "यीशु को तू अपने जीवन में, अपना मीत बना ले,",
-          "r": "",
+          "r": "yeeshu ko too apane jeevan men, apanaa meet banaa le,",
           "e": ""
         },
         {
           "n": "छोड़ दे अब यह दुनियाँ सुनहरी, दुनियाँ से मन तू फिरा ले,",
-          "r": "",
+          "r": "chho de ab yah duniyaan sunaharee, duniyaan se man too phiraa le,",
           "e": ""
         },
         {
           "n": "होगा तेरा भला। होगा तेरा भला। ख्वाबों में ......",
-          "r": "",
+          "r": "hogaa teraa bhalaa. hogaa teraa bhalaa. khvaabon men ......",
           "e": ""
         }
       ]
@@ -86,7 +105,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Commitment and Calling"
   ],
   "rights": {
     "status": "licensed",
@@ -97,7 +117,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

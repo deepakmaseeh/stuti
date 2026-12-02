@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आराधना हम करते हैं",
-    "roman": "",
+    "roman": "aaraadhanaa ham karate hain",
     "en": ""
   },
   "aliases": [],
@@ -18,25 +18,14 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आराधना हम करते हैं",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
           "n": "आराधना हम करते हैं, पूरे दिल और मन से, तेरी महिमा गाते हैं।",
-          "r": "",
+          "r": "aaraadhanaa ham karate hain, poore dil aur man se, teree mahimaa gaate hain.",
           "e": "",
           "x": 2
         },
         {
-          "n": "और हम कहते हैं, दिल से कहते हैं; और हम कहते हैं।",
-          "r": "",
+          "n": "और हम कहते हैं, दिल से कहते हैं और हम कहते हैं।",
+          "r": "aur ham kahate hain, dil se kahate hain aur ham kahate hain.",
           "e": ""
         }
       ]
@@ -46,48 +35,48 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "आ प्रभु यीशु आ, मुझमें हो तेरी महिमा;",
-          "r": "",
+          "n": "आ प्रभु यीशु आ, मुझमें हो तेरी महिमा",
+          "r": "aa prabhu yeeshu aa, mujhamen ho teree mahimaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मुझ में हो तेरी महिमा।",
-          "r": "",
+          "r": "mujh men ho teree mahimaa.",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "तेरी शरण में, हम आते है; सारा आदर हम, तुझको देते हैं।",
-          "r": "",
+          "n": "तेरी शरण में, हम आते है सारा आदर हम, तुझको देते हैं।",
+          "r": "teree sharan men, ham aate hai saaraa aadar ham, tujhako dete hain.",
           "e": "",
           "x": 2
         },
         {
-          "n": "और हम कहते हैं, दिल से कहते हैं; और हम कहते हैं।",
-          "r": "",
+          "n": "और हम कहते हैं, दिल से कहते हैं और हम कहते हैं।",
+          "r": "aur ham kahate hain, dil se kahate hain aur ham kahate hain.",
           "e": ""
         }
       ]
     },
     {
       "type": "chorus",
-      "label": "Chorus 2",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आ प्रभु यीशु आ, मुझमें हो तेरी महिमा;",
-          "r": "",
+          "n": "आ प्रभु यीशु आ, मुझमें हो तेरी महिमा",
+          "r": "aa prabhu yeeshu aa, mujhamen ho teree mahimaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मुझ में हो तेरी महिमा।",
-          "r": "",
+          "r": "mujh men ho teree mahimaa.",
           "e": ""
         }
       ]
@@ -104,7 +93,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -115,7 +105,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु को मैं सब कुछ देता",
-    "roman": "",
+    "roman": "yeeshu ko main sab kuchh detaa",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "यीशु को मैं सब कुछ देता, सब कुछ करता हूँ कुरबान",
-          "r": "",
+          "r": "yeeshu ko main sab kuchh detaa, sab kuchh karataa hoon kurabaan",
           "e": ""
         },
         {
           "n": "जीऊँगा मैं रोज मसीह में, उस पर रखूँगा ईमान।",
-          "r": "",
+          "r": "jeeoongaa main roj maseeh men, us par rakhoongaa eemaan.",
           "e": ""
         }
       ]
@@ -35,12 +35,13 @@
       "lines": [
         {
           "n": "सब मैं देता हूँ, सब मैं देता हूँ।",
-          "r": "",
-          "e": ""
+          "r": "sab main detaa hoon, sab main detaa hoon.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तुझी को मुबारक मुन्जी, सब कुछ देता हूँ।",
-          "r": "",
+          "r": "tujhee ko mubaarak munjee, sab kuchh detaa hoon.",
           "e": ""
         }
       ]
@@ -51,22 +52,12 @@
       "lines": [
         {
           "n": "यीशु को मैं सब कुछ देता, झुकता तेरे कदमों पर",
-          "r": "",
+          "r": "yeeshu ko main sab kuchh detaa, jhukataa tere kadamon par",
           "e": ""
         },
         {
           "n": "छोड़ता सारी दुनियाँदारी, मुझे बिल्कुल अपना कर।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु को मैं सब कुछ देता, मुझे ले और अपना कर",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दे मकबूलियत की गवाही, हूँ मैं तेरा सरासर।",
-          "r": "",
+          "r": "chhotaa saaree duniyaandaaree, mujhe bilkul apanaa kar.",
           "e": ""
         }
       ]
@@ -76,13 +67,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "यीशु को मैं सब कुछ देता, अभी उसके पाक हुज़ूर",
-          "r": "",
+          "n": "यीशु को मैं सब कुछ देता, मुझे ले और अपना कर",
+          "r": "yeeshu ko main sab kuchh detaa, mujhe le aur apanaa kar",
           "e": ""
         },
         {
-          "n": "मुझ में भर दे प्यार और कुव्वत, बरकतों से कर मामूर।",
-          "r": "",
+          "n": "दे मकबूलियत की गवाही, हूँ मैं तेरा सरासर।",
+          "r": "de makabooliyat kee gavaahee, hoon main teraa saraasar.",
           "e": ""
         }
       ]
@@ -92,13 +83,29 @@
       "label": "Verse 4",
       "lines": [
         {
+          "n": "यीशु को मैं सब कुछ देता, अभी उसके पाक हुज़ूर",
+          "r": "yeeshu ko main sab kuchh detaa, abhee usake paak huzoor",
+          "e": ""
+        },
+        {
+          "n": "मुझ में भर दे प्यार और कुव्वत, बरकतों से कर मामूर।",
+          "r": "mujh men bhar de pyaar aur kuvvat, barakaton se kar maamoor.",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
+        {
           "n": "यीशु को मैं सब कुछ देता, रूह की आग अब दिल में है",
-          "r": "",
+          "r": "yeeshu ko main sab kuchh detaa, rooh kee aag ab dil men hai",
           "e": ""
         },
         {
           "n": "आह! कमाल नजात की खुशी, सन्ना सन्ना उसकी जय।",
-          "r": "",
+          "r": "aah! kamaal najaat kee khushee, sannaa sannaa usakee jay.",
           "e": ""
         }
       ]
@@ -115,7 +122,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Commitment and Calling"
   ],
   "rights": {
     "status": "licensed",
@@ -126,7 +134,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

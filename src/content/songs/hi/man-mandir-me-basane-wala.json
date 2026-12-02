@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मन मन्दिर में बसने वाला",
-    "roman": "",
+    "roman": "man mandir men basane vaalaa",
     "en": ""
   },
   "aliases": [],
@@ -19,77 +19,106 @@
       "lines": [
         {
           "n": "मन मन्दिर में बसने वाला,",
-          "r": "",
+          "r": "man mandir men basane vaalaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु तू है निराला।",
-          "r": "",
-          "e": ""
-        },
+          "r": "yeeshu too hai niraalaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "जिसके मन में तू जनम ले, अविनाशी आनन्द से भर दे;",
-          "r": "",
-          "e": ""
+          "n": "जिसके मन में तू जनम ले, अविनाशी आनन्द से भर दे",
+          "r": "jisake man men too janam le, avinaashee aanand se bhar de",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आदि अनन्त और प्रीति रीत की,",
-          "r": "",
+          "r": "aadi anant aur preeti reet kee,",
           "e": "",
           "x": 2
         },
         {
           "n": "जल जायेगी ज्वाला।",
-          "r": "",
+          "r": "jal jaayegee jvaalaa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
-          "n": "पाप में दुनिया डूब रही थी, परम पिता से दूर रही थी;",
-          "r": "",
-          "e": ""
+          "n": "पाप में दुनिया डूब रही थी, परम पिता से दूर रही थी",
+          "r": "paap men duniyaa doob rahee thee, param pitaa se door rahee thee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "महिमा अपनी आप ही तज कर,",
-          "r": "",
+          "r": "mahimaa apanee aap hee taj kar,",
           "e": "",
           "x": 2
         },
         {
           "n": "रूप मनुष्य ले आया।",
-          "r": "",
+          "r": "roop manushy le aayaa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "प्रेम हमें अनमोल दिखाया, प्रेम के खातिर रक्त बहाया;",
-          "r": "",
-          "e": ""
+          "n": "प्रेम हमें अनमोल दिखाया, प्रेम के खातिर रक्त बहाया",
+          "r": "prem hamen anamol dikhaayaa, prem ke khaatir rakt bahaayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "क्रूस पर अपनी जान को देकर,",
-          "r": "",
+          "r": "kroos par apanee jaan ko dekar,",
           "e": "",
           "x": 2
         },
         {
           "n": "मौत से हमें छुड़ाया।",
-          "r": "",
+          "r": "maut se hamen chhuyaa.",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "हर विश्वासी प्रेम से आये, खुशी से अपनी भेंट चढ़ाए",
+          "r": "har vishvaasee prem se aaye, khushee se apanee bhent che",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हर विश्वासी प्रेम से आये, खुशी से अपनी भेंट चढ़ाए;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अन्धकार अब सब दूर हुआ है,",
-          "r": "",
+          "n": "अन्धकार अब सब दूर हुआ है",
+          "r": "andhakaar ab sab door huaa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "मन में हुआ उजाला।",
-          "r": "",
+          "r": "man men huaa ujaalaa.",
           "e": ""
         }
       ]
@@ -106,7 +135,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christian Faith and Hope"
   ],
   "rights": {
     "status": "licensed",
@@ -117,7 +147,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

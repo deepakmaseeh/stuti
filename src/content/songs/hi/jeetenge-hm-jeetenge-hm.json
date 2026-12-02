@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जीतेंगे हम… जीतेंगे हम",
-    "roman": "",
+    "roman": "jeetenge ham jeetenge ham",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जीतेंगे हम… जीतेंगे हम…",
-          "r": "",
+          "n": "जीतेंगे हम जीतेंगे हम",
+          "r": "jeetenge ham jeetenge ham",
           "e": ""
         },
         {
-          "n": "यीशु में ही जीतेंगे हम… 4",
-          "r": "",
+          "n": "यीशु में ही जीतेंगे हम",
+          "r": "yeeshu men hee jeetenge ham",
           "e": ""
         }
       ]
@@ -35,22 +35,22 @@
       "lines": [
         {
           "n": "विश्वास से मैं चलता रहूँ",
-          "r": "",
+          "r": "vishvaas se main chalataa rahoon",
           "e": ""
         },
         {
-          "n": "तेरी आत्मा की शक्ति से बढू … 2",
-          "r": "",
+          "n": "तेरी आत्मा की शक्ति से बढू",
+          "r": "teree aatmaa kee shakti se badhoo",
           "e": ""
         },
         {
           "n": "तेरे ही वचन दिल में रहे",
-          "r": "",
+          "r": "tere hee vachan dil men rahe",
           "e": ""
         },
         {
           "n": "तेरे जुबा पे रहे॥ जितेंगे हम",
-          "r": "",
+          "r": "tere jubaa pe rahe. jitenge ham",
           "e": ""
         }
       ]
@@ -61,32 +61,32 @@
       "lines": [
         {
           "n": "ऊँचे पहाड हिल जायेंगे",
-          "r": "",
+          "r": "oonche pahaad hil jaayenge",
           "e": ""
         },
         {
           "n": "सरहद वो जो है मिट जायेंगे",
-          "r": "",
+          "r": "sarahad vo jo hai mit jaayenge",
           "e": ""
         },
         {
           "n": "ना मुमकीन मैं मुमकीन करू",
-          "r": "",
+          "r": "naa mumakeen main mumakeen karoo",
           "e": ""
         },
         {
           "n": "तेरे विश्वास से यीशु",
-          "r": "",
+          "r": "tere vishvaas se yeeshu",
           "e": ""
         },
         {
-          "n": "जीतेंगे हम… जीतेंगे हम… 4",
-          "r": "",
+          "n": "जीतेंगे हम जीतेंगे हम",
+          "r": "jeetenge ham jeetenge ham",
           "e": ""
         },
         {
-          "n": "यीशु में ही जीतेंगे हम… 3",
-          "r": "",
+          "n": "यीशु में ही जीतेंगे हम",
+          "r": "yeeshu men hee jeetenge ham",
           "e": ""
         }
       ]
@@ -119,7 +119,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

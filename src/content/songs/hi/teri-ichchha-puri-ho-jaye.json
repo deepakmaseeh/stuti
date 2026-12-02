@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरी इच्छा पूरी हो जाये, हाथों में तेरे जीवन है ये",
-    "roman": "",
+    "roman": "teree ichchhaa pooree ho jaaye, haathon men tere jeevan hai ye",
     "en": ""
   },
   "aliases": [],
@@ -19,32 +19,56 @@
       "lines": [
         {
           "n": "तेरी इच्छा पूरी हो जाये",
-          "r": "",
+          "r": "teree ichchhaa pooree ho jaaye",
           "e": ""
         },
         {
           "n": "हाथों में तेरे जीवन है ये,",
-          "r": "",
-          "e": ""
+          "r": "haathon men tere jeevan hai ye,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मैं मिट्टी हूँ तू है कुम्हार, मुझको उठा मुझको बना",
-          "r": "",
+          "r": "main mittee hoon too hai kumhaar, mujhako uthaa mujhako banaa",
           "e": ""
         },
         {
           "n": "अपनी मर्जी से मैं चलता रहा,",
-          "r": "",
+          "r": "apanee marjee se main chalataa rahaa,",
           "e": ""
         },
         {
           "n": "तुझको कभी भी अपना न कहा,",
-          "r": "",
+          "r": "tujhako kabhee bhee apanaa n kahaa,",
           "e": ""
         },
         {
           "n": "लेकिन प्रभु आज से मैं, अपने क्रूस को ले लेता हूं।",
-          "r": "",
+          "r": "lekin prabhu aaj se main, apane kroos ko le letaa hoon.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "मुश्किलो को सागर मेनैय्या मेरी डूब रहीखेवन हारे यीशू तू हैआता तेरे पास",
+          "r": "mushkilo ko saagar menaiyyaa meree doob raheekhevan haare yeeshoo too haiaataa tere paas",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "जीवन मेरा तुम ही होसाथी मेरा तुम ही बनोमेरा आधार,मेरी चट्टानतुम ही तो थे,तुम ही रहो",
+          "r": "jeevan meraa tum hee hosaathee meraa tum hee banomeraa aadhaar,meree chattaanatum hee to the,tum hee raho",
           "e": ""
         }
       ]
@@ -64,7 +88,8 @@
     "tlbc",
     "bhajan",
     "dedication",
-    "ccf-4"
+    "ccf-4",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -75,7 +100,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

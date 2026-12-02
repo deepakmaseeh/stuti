@@ -21,24 +21,25 @@
           "n": "My father is rich in houses and land",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "he holdeth the wealth of the world",
+          "n": "My father is rich in houses and land",
           "r": "",
           "e": ""
         },
         {
-          "n": "in his hand",
+          "n": "He holdeth the wealth of the world in his hand",
           "r": "",
           "e": ""
         },
         {
-          "n": "Of rubies and diamonds of silver",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "and gold",
+          "n": "Of rubies and diamonds of silver and gold",
           "r": "",
           "e": ""
         },
@@ -54,22 +55,12 @@
           "x": 2
         },
         {
-          "n": "For Jesus my savior I am a child of",
+          "n": "For Jesus my savior I am a child of the king",
           "r": "",
           "e": ""
         },
         {
-          "n": "the king",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "A tent or a cottage O why should I",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "care",
+          "n": "A tent or a cottage O why should I care",
           "r": "",
           "e": ""
         },
@@ -100,12 +91,7 @@
           "x": 2
         },
         {
-          "n": "For Jesus my savior I am a child of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "the king",
+          "n": "For Jesus my savior I am a child of the king",
           "r": "",
           "e": ""
         }

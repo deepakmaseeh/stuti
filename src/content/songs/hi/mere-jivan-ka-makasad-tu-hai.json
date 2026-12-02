@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरे जीवन का मकसद तू है",
-    "roman": "",
+    "roman": "mere jeevan kaa makasad too hai",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "मेरे जीवन का मकसद तू है",
-          "r": "",
+          "r": "mere jeevan kaa makasad too hai",
           "e": ""
         },
         {
           "n": "मेरे जीने का कारण तू है",
-          "r": "",
+          "r": "mere jeene kaa kaaran too hai",
           "e": ""
         },
         {
-          "n": "मैं जीऊ या मरू,…वो तेरे लिए है… तू मेरा प्रभु",
-          "r": "",
-          "e": ""
+          "n": "मैं जीऊ या मरू,वो तेरे लिए है तू मेरा प्रभु",
+          "r": "main jeeoo yaa maroo,vo tere lie hai too meraa prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,28 +40,29 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "पिछला सब भूलकर ॥ मैं आगे दौडा चलूं",
-          "r": "",
+          "n": "पिछला सब भूलकर, मैं आगे दौडा चलूं",
+          "r": "pichhalaa sab bhoolakar, main aage daudaa chaloon",
           "e": ""
         },
         {
           "n": "जो मेरे लिए धन था॥",
-          "r": "",
+          "r": "jo mere lie dhan thaa.",
           "e": ""
         },
         {
-          "n": "उसको मैं त्याग दूँ॥की मैं पाऊं उससे पुरस्कार॥",
-          "r": "",
+          "n": "उसको मैं त्याग दूँ॥",
+          "r": "usako main tyaag doon.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "की मैं पाऊं उससे पुरस्कार, दौडा मै जाऊँ",
+          "r": "kee main paaoon usase puraskaar, daudaa mai jaaoon",
           "e": ""
         },
         {
-          "n": "दौडा मै जाऊँ",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं जीऊ या मरू,…वो तेरे लिए है… तू मेरा प्रभु",
-          "r": "",
+          "n": "मैं जीऊ या मरू,वो तेरे लिए है तू मेरा प्रभु",
+          "r": "main jeeoo yaa maroo,vo tere lie hai too meraa prabhu",
           "e": ""
         }
       ]
@@ -70,28 +72,29 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मुझपर हुई है क्रुपा॥ बेकार न जाने दूँ",
-          "r": "",
+          "n": "मुझपर हुई है क्रुपा, बेकार न जाने दूँ",
+          "r": "mujhapar huee hai krupaa, bekaar n jaane doon",
           "e": ""
         },
         {
           "n": "जिसने मुझे है चुना",
-          "r": "",
+          "r": "jisane mujhe hai chunaa",
           "e": ""
         },
         {
-          "n": "उसकी ओर मैं बढू॥ देखूँ तेरे सलबि पर",
-          "r": "",
+          "n": "उसकी ओर मैं बढू,",
+          "r": "usakee or main badhoo,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "देखूँ तेरे सलबि पर खिंचा मैं जाऊं",
+          "r": "dekhoon tere salabi par khinchaa main jaaoon",
           "e": ""
         },
         {
-          "n": "खिंचा मैं जाऊं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं जीऊ या मरू,…वो तेरे लिए है… तू मेरा प्रभु",
-          "r": "",
+          "n": "मैं जीऊ या मरू,वो तेरे लिए है तू मेरा प्रभु",
+          "r": "main jeeoo yaa maroo,vo tere lie hai too meraa prabhu",
           "e": ""
         }
       ]
@@ -111,7 +114,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-59"
+    "ccf-59",
+    "Commitment and Calling"
   ],
   "rights": {
     "status": "licensed",
@@ -122,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

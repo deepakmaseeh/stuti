@@ -20,6 +20,17 @@
         {
           "n": "Making melody in my heart",
           "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Making melody in my heart",
+          "r": "",
           "e": "",
           "x": 3
         },
@@ -34,17 +45,12 @@
           "e": ""
         },
         {
-          "n": "apart, Bend a little, Bend your head,",
+          "n": "Apart, Bend a little, Bend your head,",
           "r": "",
           "e": ""
         },
         {
-          "n": "tongue out, turn around and sit",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "down",
+          "n": "Tongue out, turn around and sit down",
           "r": "",
           "e": ""
         }

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रभु तेरा नाम है महान",
-    "roman": "",
+    "roman": "prabhu teraa naam hai mahaan",
     "en": ""
   },
   "aliases": [],
@@ -18,59 +18,35 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "प्रभु तेरा नाम है महान",
-          "r": "",
+          "n": "प्रभु तेरा नाम है महान, प्रभु तेरी स्तुति मैं गाऊँ",
+          "r": "prabhu teraa naam hai mahaan, prabhu teree stuti main gaaoon",
           "e": ""
         },
         {
-          "n": "प्रभु तेरी स्तुति मैं गाऊँ",
-          "r": "",
+          "n": "प्रभु तेरा नाम है महान, प्रभु तेरी स्तुति मैं गाऊँ",
+          "r": "prabhu teraa naam hai mahaan, prabhu teree stuti main gaaoon",
           "e": ""
         },
         {
-          "n": "प्रभु तेरा नाम है महान",
-          "r": "",
+          "n": "तु आया स्वर्ग से धरतीपर, मुझको राह दिखाने को",
+          "r": "tu aayaa svarg se dharateepar, mujhako raah dikhaane ko",
           "e": ""
         },
         {
-          "n": "प्रभु तेरी स्तुति मैं गाऊँ",
-          "r": "",
+          "n": "धरती से क्रुस पर, मेरा कर्ज चुकाने को",
+          "r": "dharatee se krus par, meraa karj chukaane ko",
           "e": ""
         },
         {
-          "n": "तु आया स्वर्ग से धरतीपर",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मुझको राह दिखाने को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "धरती से क्रुस पर",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरा कर्ज चुकाने को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "क्रुस से कब्रा मे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "कब्रा से आसमान",
-          "r": "",
+          "n": "क्रुस से कब्रा मे, कब्रा से आसमान",
+          "r": "krus se kabraa me, kabraa se aasamaan",
           "e": ""
         },
         {
           "n": "प्रभु तेरा नाम है महान",
-          "r": "",
-          "e": ""
+          "r": "prabhu teraa naam hai mahaan",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -102,7 +78,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

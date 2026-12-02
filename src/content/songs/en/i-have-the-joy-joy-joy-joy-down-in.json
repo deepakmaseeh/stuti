@@ -21,18 +21,28 @@
           "n": "I have the Joy, Joy, Joy, Joy down in",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "my heart",
+          "n": "I’ve got the joy, joy, joy, joy down in my heartWhere?Down in my heart!Where?Down in my heart!I’ve got the joy, joy, joy, joy down in my heartDown in my heart to stay",
           "r": "",
-          "e": "",
-          "x": 2
-        },
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
-          "n": "Where down in my heart",
+          "n": "And I’m so happy, so very happyI’ve got the love of Jesus in my heartDown in my heart.And I’m so happy, so very happyI’ve got the love of Jesus in my heart.",
           "r": "",
-          "e": "",
-          "x": 2
+          "e": ""
         }
       ]
     },
@@ -41,40 +51,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "I",
+          "n": "I’ve got the love of Jesus, love of Jesus down in my heartWhere?Down in my heart!Where?Down in my heart!I’ve got the love of Jesus, love of Jesus down in my heartWhere?Down in my",
           "r": "",
           "e": ""
         },
         {
-          "n": "have",
+          "n": "heart to stay.",
           "r": "",
           "e": ""
-        },
-        {
-          "n": "the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "peace",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "that",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "passes",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "understanding down in my heart",
-          "r": "",
-          "e": "",
-          "x": 2
         }
       ]
     },
@@ -83,15 +67,9 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "I have the love of Jesus love of Jesus",
+          "n": "And if the Devil doesn’t like it he can sit on a tack!Ouch!Sit on a tack!Ouch!Sit on a tack!And if the Devil doesn’t like it he can sit on a tack!Ouch!Sit on a tack to stay!",
           "r": "",
           "e": ""
-        },
-        {
-          "n": "down in my heart",
-          "r": "",
-          "e": "",
-          "x": 2
         }
       ]
     }

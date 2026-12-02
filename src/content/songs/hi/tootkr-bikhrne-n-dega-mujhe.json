@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "टूटकर बिखरने न देगा मुझे",
-    "roman": "Tootkar bikharne na dega mujhe",
+    "roman": "tootakar bikharane n degaa mujhe",
     "en": ""
   },
   "aliases": [
@@ -20,9 +20,26 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "टूटकर बिखरने न देगा मुझे",
-          "r": "",
+          "n": "टूटकर बिखरने न देगा मुझे यीशु मसीह का प्यार",
+          "r": "tootakar bikharane n degaa mujhe yeeshu maseeh kaa pyaar",
           "e": ""
+        },
+        {
+          "n": "जिसने अकेला न छोड़ा मुझे कैसा अनोखा प्यार",
+          "r": "jisane akelaa n chho mujhe kaisaa anokhaa pyaar",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "माँ की तरह मुझे थामेगा वो गिरने न देगा मुझे",
+          "r": "maan kee tarah mujhe thaamegaa vo girane n degaa mujhe",
+          "e": ""
+        },
+        {
+          "n": "मेरे आँखों के आंसू को पोंछेगा वो बाहों में लेगा मुझे",
+          "r": "mere aankhon ke aansoo ko ponchhegaa vo baahon men legaa mujhe",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,44 +48,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "टूटकर बिखरने न देगा मुझे यीशु मसीह का प्यार",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जिसने अकेला न छोड़ा मुझे कैसा अनोखा प्यार",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "माँ की तरह मुझे थामेगा वो गिरने न देगा मुझे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे आँखों के आंसू को पोंछेगा वो बाहों में लेगा मुझे",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "मेरी निर्बलता में मेरी सामर्थ यीशु मसीह का प्यार",
-          "r": "",
+          "r": "meree nirbalataa men meree saamarth yeeshu maseeh kaa pyaar",
           "e": ""
         },
         {
           "n": "जिसने अकेला न छोड़ा मुझे कैसा अनोखा प्यार",
-          "r": "",
+          "r": "jisane akelaa n chho mujhe kaisaa anokhaa pyaar",
           "e": ""
         },
         {
-          "n": "यीशुआ आ आ यीशुआ आ आ यीशुआ आ आ",
-          "r": "",
+          "n": "यीशुआ आ, आ यीशुआ आ, आ यीशुआ आ, आ",
+          "r": "yeeshuaa aa, aa yeeshuaa aa, aa yeeshuaa aa, aa",
           "e": ""
         }
       ]
@@ -100,7 +91,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

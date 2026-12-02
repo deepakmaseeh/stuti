@@ -20,11 +20,16 @@
         {
           "n": "I have decided to follow Jesus",
           "r": "",
-          "e": "",
-          "x": 3
-        },
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "No turning back, No turning back",
+          "n": "I have decided to follow Jesus;I have decided to follow Jesus;I have decided to follow Jesus;No turning back; no turning back.",
           "r": "",
           "e": ""
         }
@@ -35,12 +40,7 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "The cross before me, the world",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "behind me",
+          "n": "If no one joins me, still I will follow;If no one joins me, still I will follow;If no one joins me, still I will follow;No turning back; no turning back.",
           "r": "",
           "e": ""
         }
@@ -51,50 +51,7 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "Though none go with me, still I will",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "follow",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "Take the whole world but give me",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "jesus",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "The cross I’ll carry, till I see Jesus",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "Will you decide now, to follow Jesus",
+          "n": "The cross before me, the world behind me;The cross before me, the world behind me;The cross before me, the world behind me;No turning back, no turning back.",
           "r": "",
           "e": ""
         }

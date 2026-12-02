@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मैंने ढूंढा ये सारा जहां, तेरे जैसा ना कोई मिला",
-    "roman": "Maine dhunda ye sara jahan",
+    "roman": "mainne dhoondhaa ye saaraa jahaan, tere jaisaa naa koee milaa",
     "en": ""
   },
   "aliases": [
@@ -21,8 +21,15 @@
       "lines": [
         {
           "n": "मैंने ढूंढा ये सारा जहां, तेरे जैसा ना कोई मिला",
-          "r": "",
-          "e": ""
+          "r": "mainne dhoondhaa ye saaraa jahaan, tere jaisaa naa koee milaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैंने ढूंढा ये सारा जहां, तेरे जैसा ना कोई मिला",
+          "r": "mainne dhoondhaa ye saaraa jahaan, tere jaisaa naa koee milaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,83 +38,28 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैंने ढूंढा ये सारा जहां, तेरे जैसा ना कोई मिला – 2",
-          "r": "",
+          "n": "पापों का था कर्ज मुझपे जो भारी, दुखों में ज़िन्दगी गुजारी थी सारीमेरे गुनाहों से मुझको बचाने, तूने खुदा अपनी ज़िन्दगी थी वारी...तूने कर दी है कीमत अदा, तेरे जैसा न कोई मिला",
+          "r": "paapon kaa thaa karj mujhape jo bhaaree, dukhon men zindagee gujaaree thee saareemere gunaahon se mujhako bachaane, toone khudaa apanee zindagee thee vaaree...toone kar dee hai keemat adaa, tere ja",
           "e": ""
         },
         {
-          "n": "मैंने ढूंढा ये सारा जहां, तेरे जैसा ना कोई मिला",
-          "r": "",
+          "n": "दुनिया के आगे दुहाई बहुत दी, आँसू के बिन न मिला मुझको कुछ भीतुझको मिला जब मैं तब तुझको जाना, तब तेरे आगे जो मैंने दुआ की...तूने सुन ली है मेरी दुआ, तेरे",
+          "r": "VERSE  verseduniyaa ke aage duhaaee bahut dee, aansoo ke bin n milaa mujhako kuchh bheetujhako milaa jab main tab tujhako jaanaa, tab tere aage jo mainne duaa kee...toone sun lee hai meree duaa,",
           "e": ""
         },
         {
-          "n": "मेरे गुनाहों से मुझको बचाने, तूने खुदा अपनी जिंदगी थी वारी – 2",
-          "r": "",
+          "n": "जैसा न कोई मिला",
+          "r": "VERSE  verseduniyaa ke aage duhaaee bahut dee, aansoo ke bin n milaa mujhako kuchh bheetujhako milaa jab main tab tujhako jaanaa, tab tere aage jo mainne duaa kee...toone sun lee hai meree duaa,",
           "e": ""
         },
         {
-          "n": "तूने कर दी है कीमत अदा, तेरे जैसा ना कोई मिला",
-          "r": "",
+          "n": "हसरत को पूरी तूने किया है, जो मैंने मांगा वो तूने दिया हैदेके सुकून मेरी ज़िंदगी को तूने, मेरा हर एक बोझ तूने लिया है...मेरी खुशियों की तू है वजह, तेरे जैसा",
+          "r": "VERSE  versehasarat ko pooree toone kiyaa hai, jo mainne maangaa vo toone diyaa haideke sukoon meree zindagee ko toone, meraa har ek bojh toone liyaa hai...meree khushiyon kee too hai vajah, ter",
           "e": ""
         },
         {
-          "n": "दुनिया के आगे दुहाई बहुत दी, आँसू के बिन ना मिला मुझको कुछ भी",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "तुझको मिला जब मै तब तुझको जाना, तब तेरे आगे जो मैंने दुआ की – 2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "तूने सुन ली है मेरी दुआ, तेरे जैसा ना कोई मिला",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "हसरत को पूरी तूने किया है, जो मैंने मांगा वो तूने दिया है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "देके सुकून मेरी ज़िंदगी को तूने, मेरा हर एक बोझ तूने लिया है – 2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 7",
-      "lines": [
-        {
-          "n": "मेरी खुशियों की तू है वजह, तेरे जैसा ना कोई मिला",
-          "r": "",
+          "n": "न कोई मिला",
+          "r": "VERSE  versehasarat ko pooree toone kiyaa hai, jo mainne maangaa vo toone diyaa haideke sukoon meree zindagee ko toone, meraa har ek bojh toone liyaa hai...meree khushiyon kee too hai vajah, ter",
           "e": ""
         }
       ]
@@ -139,7 +91,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

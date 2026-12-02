@@ -21,14 +21,20 @@
           "n": "Clap your hands all ye people, shout",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "unto the God with a voice of",
+          "n": "Clap your hands all ye people, shout",
           "r": "",
           "e": ""
         },
         {
-          "n": "triumph!",
+          "n": "Unto the God with a voice of triumph!",
           "r": "",
           "e": ""
         },
@@ -38,12 +44,7 @@
           "e": ""
         },
         {
-          "n": "shout unto god with a voice of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "praise!",
+          "n": "Shout unto god with a voice of praise!",
           "r": "",
           "e": ""
         },
@@ -53,22 +54,12 @@
           "e": ""
         },
         {
-          "n": "Shout unto god with a voice of",
+          "n": "Shout unto god with a voice of triumph!",
           "r": "",
           "e": ""
         },
         {
-          "n": "triumph!",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Shout unto God with a voice of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "triumph!",
+          "n": "Shout unto God with a voice of triumph!",
           "r": "",
           "e": ""
         },
@@ -78,12 +69,7 @@
           "e": ""
         },
         {
-          "n": "Shout unto the lord with a voice of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "praise",
+          "n": "Shout unto the lord with a voice of praise",
           "r": "",
           "e": ""
         }

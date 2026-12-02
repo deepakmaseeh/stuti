@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु तू है महान… तेरी जय जयकार हो",
-    "roman": "",
+    "roman": "yeshu too hai mahaan teree jay jayakaar ho",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,8 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु तू है महान… तेरी जय जयकार हो…",
-          "r": "",
+          "n": "येशु तू है महान तेरी जय जयकार हो",
+          "r": "yeshu too hai mahaan teree jay jayakaar ho",
           "e": ""
         }
       ]
@@ -29,18 +29,18 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हो तेरी जय जयकार… 2",
-          "r": "",
+          "n": "हो तेरी जय जयकार",
+          "r": "ho teree jay jayakaar",
           "e": ""
         },
         {
-          "n": "हालेलुयाह॥हालेलुयाह॥4",
-          "r": "",
+          "n": "हालेलुयाह॥हालेलुयाह॥",
+          "r": "haaleluyaah.haaleluyaah.",
           "e": ""
         },
         {
-          "n": "हालेलुयाह… गायें हम",
-          "r": "",
+          "n": "हालेलुयाह गायें हम",
+          "r": "haaleluyaah gaayen ham",
           "e": ""
         }
       ]
@@ -50,23 +50,23 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तुने रचाई सारी सॄष्टी… ये कितनी सुंदर है",
-          "r": "",
+          "n": "तुने रचाई सारी सॄष्टी ये कितनी सुंदर है",
+          "r": "tune rachaaee saaree sshtee ye kitanee sundar hai",
           "e": ""
         },
         {
-          "n": "पंछी भी तेरे गुण गाते… गाता मेरा मन…",
-          "r": "",
+          "n": "पंछी भी तेरे गुण गाते गाता मेरा मन",
+          "r": "panchhee bhee tere gun gaate gaataa meraa man",
           "e": ""
         },
         {
           "n": "सॄजनहारा पालनहारा",
-          "r": "",
+          "r": "sjanahaaraa paalanahaaraa",
           "e": ""
         },
         {
-          "n": "तेरी जय जय हो … … येशु तू है महान",
-          "r": "",
+          "n": "तेरी जय, जय हो येशु तू है महान",
+          "r": "teree jay, jay ho yeshu too hai mahaan",
           "e": ""
         }
       ]
@@ -76,28 +76,28 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "येशु हिफाजत करता मेरा… देता जीवन जल…वो",
-          "r": "",
+          "n": "येशु हिफाजत करता मेरा देता जीवन जलवो",
+          "r": "yeshu hiphaajat karataa meraa detaa jeevan jalvo",
           "e": ""
         },
         {
           "n": "क्योंना मैं उसको धन्य कहूँ",
-          "r": "",
+          "r": "kyonnaa main usako dhany kahoon",
           "e": ""
         },
         {
           "n": "वो यहोवा यीरे है",
-          "r": "",
+          "r": "vo yahovaa yeere hai",
           "e": ""
         },
         {
           "n": "यहोवा राफा यहोवा शालोम",
-          "r": "",
+          "r": "yahovaa raaphaa yahovaa shaalom",
           "e": ""
         },
         {
-          "n": "तेरी जय जय हो … … येशु तू है महान",
-          "r": "",
+          "n": "तेरी जय, जय हो येशु तू है महान",
+          "r": "teree jay, jay ho yeshu too hai mahaan",
           "e": ""
         }
       ]
@@ -130,7 +130,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

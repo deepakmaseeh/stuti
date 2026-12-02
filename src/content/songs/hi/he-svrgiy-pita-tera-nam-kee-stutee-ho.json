@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे स्वर्गिय पिता … तेरा नाम की स्तुती हो",
-    "roman": "",
+    "roman": "he svargiy pitaa teraa naam kee stutee ho",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हे स्वर्गिय पिता … तेरा नाम की स्तुती हो…",
-          "r": "",
+          "n": "हे स्वर्गिय पिता तेरा नाम की स्तुती हो",
+          "r": "he svargiy pitaa teraa naam kee stutee ho",
           "e": ""
         },
         {
-          "n": "हे जीवन दात्ता… तेरा सम्मुख आते है…",
-          "r": "",
-          "e": ""
+          "n": "हे जीवन दात्ता तेरा सम्मुख आते है",
+          "r": "he jeevan daattaa teraa sammukh aate hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,8 +35,8 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "आराधना… हो ॥ आराधना…",
-          "r": "",
+          "n": "आराधना हो ॥ आराधना",
+          "r": "aaraadhanaa ho . aaraadhanaa",
           "e": ""
         }
       ]
@@ -45,14 +46,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तेरा सिवा कोई नही… आराधना के योग्य",
-          "r": "",
+          "n": "तेरा सिवा कोई नही आराधना के योग्य",
+          "r": "teraa sivaa koee nahee aaraadhanaa ke yogy",
           "e": ""
         },
         {
-          "n": "तेरे सम्मान कोई नही… स्वर्ग में या पॄथ्वी में",
-          "r": "",
-          "e": ""
+          "n": "तेरे सम्मान कोई नही स्वर्ग में या पॄथ्वी में",
+          "r": "tere sammaan koee nahee svarg men yaa pthvee men",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -84,7 +86,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "नाम लियो रे, नाम लियो रे",
-    "roman": "",
+    "roman": "naam liyo re, naam liyo re",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "नाम लियो रे, नाम लियो रे",
-          "r": "",
+          "r": "naam liyo re, naam liyo re",
           "e": ""
         },
         {
           "n": "यीशु का मंगलकारी नाम लियो रे",
-          "r": "",
-          "e": ""
+          "r": "yeeshu kaa mangalakaaree naam liyo re",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,15 @@
       "lines": [
         {
           "n": "पाप हरेगा, श्राप हरेगा",
-          "r": "",
-          "e": ""
+          "r": "paap haregaa, shraap haregaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पावन पावन सुंदर मेरे यीशु का नाम",
-          "r": "",
-          "e": ""
+          "r": "paavan paavan sundar mere yeeshu kaa naam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +54,15 @@
       "lines": [
         {
           "n": "शांति वो देगा, शक्ति वो देगा",
-          "r": "",
-          "e": ""
+          "r": "shaanti vo degaa, shakti vo degaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पावन पावन सुंदर मेरे यीशु का नाम",
-          "r": "",
-          "e": ""
+          "r": "paavan paavan sundar mere yeeshu kaa naam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +72,15 @@
       "lines": [
         {
           "n": "मुक्ति वो देगा, भक्ति वो देगा",
-          "r": "",
-          "e": ""
+          "r": "mukti vo degaa, bhakti vo degaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पावन पावन सुंदर मेरे यीशु का नाम",
-          "r": "",
-          "e": ""
+          "r": "paavan paavan sundar mere yeeshu kaa naam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,13 +90,15 @@
       "lines": [
         {
           "n": "जीवन वो देगा, पार करेगा",
-          "r": "",
-          "e": ""
+          "r": "jeevan vo degaa, paar karegaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पावन पावन सुंदर मेरे यीशु का नाम",
-          "r": "",
-          "e": ""
+          "r": "paavan paavan sundar mere yeeshu kaa naam",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -108,7 +117,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-91"
+    "ccf-91",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -119,7 +129,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

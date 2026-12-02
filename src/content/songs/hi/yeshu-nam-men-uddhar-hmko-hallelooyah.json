@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु नाम में उद्धार हमको ॥हाल्लेलूयाह",
-    "roman": "",
+    "roman": "yeshu naam men uddhaar hamako .haallelooyaah",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "येशु नाम में उद्धार हमको ॥हाल्लेलूयाह",
-          "r": "",
+          "r": "yeshu naam men uddhaar hamako .haallelooyaah",
           "e": ""
         },
         {
           "n": "प्रभु येशु नाम में अनंत जीवन ॥हाल्लेलूयाह",
-          "r": "",
-          "e": ""
+          "r": "prabhu yeshu naam men anant jeevan .haallelooyaah",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,12 +36,19 @@
       "lines": [
         {
           "n": "राजाओं का राजा येशु॥हाल्लेलूयाह",
-          "r": "",
-          "e": ""
+          "r": "raajaaon kaa raajaa yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "प्रभुओं का प्रभु येशु॥हाल्लेलूयाह …येशु नाम में",
-          "r": "",
+          "n": "प्रभुओं का प्रभु येशु॥हाल्लेलूयाह",
+          "r": "prabhuon kaa prabhu yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशु नाम में",
+          "r": "yeshu naam men",
           "e": ""
         }
       ]
@@ -50,13 +58,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "चंगा करनेवाला येशु॥हाल्लेलूयाह …",
-          "r": "",
-          "e": ""
+          "n": "चंगा करनेवाला येशु॥हाल्लेलूयाह",
+          "r": "changaa karanevaalaa yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "छुटकारा देनेवाला येशु॥हाल्लेलूयाह येशु नाम में",
-          "r": "",
+          "n": "छुटकारा देनेवाला येशु॥हाल्लेलूयाह",
+          "r": "chhutakaaraa denevaalaa yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशु नाम में",
+          "r": "yeshu naam men",
           "e": ""
         }
       ]
@@ -67,12 +82,19 @@
       "lines": [
         {
           "n": "अद,भुत करनेवाला येशु॥हाल्लेलूयाह",
-          "r": "",
-          "e": ""
+          "r": "ad,bhut karanevaalaa yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "शांति देनेवाला येशु॥हाल्लेलूयाह …येशु नाम में",
-          "r": "",
+          "n": "शांति देनेवाला येशु॥हाल्लेलूयाह",
+          "r": "shaanti denevaalaa yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशु नाम में",
+          "r": "yeshu naam men",
           "e": ""
         }
       ]
@@ -83,12 +105,19 @@
       "lines": [
         {
           "n": "मुक्ति का है मार्ग येशु॥हाल्लेलूयाह",
-          "r": "",
-          "e": ""
+          "r": "mukti kaa hai maarg yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "स्वर्ग का है द्वारा येशु॥हाल्लेलूयाह…येशु नाम में",
-          "r": "",
+          "n": "स्वर्ग का है द्वारा येशु॥हाल्लेलूयाह",
+          "r": "svarg kaa hai dvaaraa yeshu.haallelooyaah",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशु नाम में",
+          "r": "yeshu naam men",
           "e": ""
         }
       ]
@@ -121,7 +150,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

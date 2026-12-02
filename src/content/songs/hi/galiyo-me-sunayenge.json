@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "गलियों में सुनाएंगे, घर-घर में बताएंगे",
-    "roman": "",
+    "roman": "galiyon men sunaaenge, ghar-ghar men bataaenge",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "केवल यीशु राजा है, यीशु मुक्तिदाता है।",
-          "r": "",
+          "r": "keval yeeshu raajaa hai, yeeshu muktidaataa hai.",
           "e": ""
         }
       ]
@@ -30,17 +30,17 @@
       "lines": [
         {
           "n": "जयजयकार यीशु है भला",
-          "r": "",
+          "r": "jayajayakaar yeeshu hai bhalaa",
           "e": ""
         },
         {
           "n": "जय जयकार यीशु है महान",
-          "r": "",
+          "r": "jay jayakaar yeeshu hai mahaan",
           "e": ""
         },
         {
           "n": "जय जयकार वह धर्मी और पाक",
-          "r": "",
+          "r": "jay jayakaar vah dharmee aur paak",
           "e": ""
         }
       ]
@@ -51,12 +51,12 @@
       "lines": [
         {
           "n": "जय जयकार वह सर्वशक्तिमान।",
-          "r": "",
+          "r": "jay jayakaar vah sarvashaktimaan.",
           "e": ""
         },
         {
           "n": "कांटो बीच गाते गुलाब, पक्षी करते स्तुति गान",
-          "r": "",
+          "r": "kaanto beech gaate gulaab, pakshee karate stuti gaan",
           "e": ""
         }
       ]
@@ -67,7 +67,7 @@
       "lines": [
         {
           "n": "फिर क्यों ना हम गाए आज, वह हमारा शरणस्थान।",
-          "r": "",
+          "r": "phir kyon naa ham gaae aaj, vah hamaaraa sharanasthaan.",
           "e": ""
         }
       ]
@@ -95,7 +95,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

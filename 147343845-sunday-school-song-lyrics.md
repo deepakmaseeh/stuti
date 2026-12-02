@@ -253,6 +253,7 @@ He will hear you when you call,
 He will keep you best of all 
 Oh the best friend to have is 
 Jesus 
+
 3. The best thing to do is to trust 
 him (2) 
 If you trust him till the end, he 

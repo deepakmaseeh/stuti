@@ -8,31 +8,37 @@
   ],
   "title": {
     "native": "जय जय नाम यीशु नाम गाऊँ मैं सुबह-शाम",
-    "roman": "",
+    "roman": "jay jay naam yeeshu naam gaaoon main subah-shaam",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जय जय नाम यीशु नाम गाऊँ मैं सुबह-शाम",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "जय जय नाम यीशु नाम गाऊँ मैं सुबह-शाम",
-          "r": "",
+          "n": "जय जय नाम यीशु नाम गाऊँ मैं सुबहशाम",
+          "r": "jay jay naam yeeshu naam gaaoon main subah-shaam",
           "e": "",
           "x": 4
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "बलहीन का सहारा, पापियों का दोस्त है तू",
+          "r": "balaheen kaa sahaaraa, paapiyon kaa dost hai too",
+          "e": ""
+        },
+        {
+          "n": "यीशु तू है कितना प्यारा, शब्द न कैसे बताऊँ।",
+          "r": "yeeshu too hai kitanaa pyaaraa, shabd n kaise bataaoon.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -41,14 +47,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "बलहीन का सहारा, पापियों का दोस्त है तू",
-          "r": "",
+          "n": "तुझ में बना रहूँ तो, अमृत फल लाऊँ मैं",
+          "r": "tujh men banaa rahoon to, amrit phal laaoon main",
           "e": ""
         },
         {
-          "n": "यीशु तू है कितना प्यारा, शब्द न कैसे बताऊँ।",
-          "r": "",
-          "e": ""
+          "n": "गाऊँ तेरी जय सदा तो, तुझ सा बन जाऊँ मैं।",
+          "r": "gaaoon teree jay sadaa to, tujh saa ban jaaoon main.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -57,30 +64,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तुझ में बना रहूँ तो, अमृत फल लाऊँ मैं;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "गाऊँ तेरी जय सदा तो, तुझ सा बन जाऊँ मैं।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "तू ही है जो मुझको बुलाता, देता है जीवन जल",
-          "r": "",
+          "r": "too hee hai jo mujhako bulaataa, detaa hai jeevan jal",
           "e": ""
         },
         {
           "n": "तेरी शक्ति पाऊँ सदा, योजना है सफल",
-          "r": "",
-          "e": ""
+          "r": "teree shakti paaoon sadaa, yojanaa hai saphal",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -96,7 +88,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -107,7 +100,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

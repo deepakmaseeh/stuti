@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रभु तेरा प्यार… सागर से भी गहरा",
-    "roman": "",
+    "roman": "prabhu teraa pyaar saagar se bhee gaharaa",
     "en": ""
   },
   "aliases": [],
@@ -18,24 +18,25 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "प्रभु तेरा प्यार… सागर से भी गहरा",
-          "r": "",
+          "n": "प्रभु तेरा प्यार सागर से भी गहरा",
+          "r": "prabhu teraa pyaar saagar se bhee gaharaa",
           "e": ""
         },
         {
-          "n": "तू है महान… आसमानो से भी ऊँचा",
-          "r": "",
+          "n": "तू है महान आसमानो से भी ऊँचा",
+          "r": "too hai mahaan aasamaano se bhee oonchaa",
           "e": ""
         },
         {
-          "n": "तेरे विचार… सागर की रेत से ज्यादा",
-          "r": "",
+          "n": "तेरे विचार सागर की रेत से ज्यादा",
+          "r": "tere vichaar saagar kee ret se jyaadaa",
           "e": ""
         },
         {
-          "n": "प्रभु तेरा दिल… सृष्टि से भी है बडा",
-          "r": "",
-          "e": ""
+          "n": "प्रभु तेरा दिल सृष्टि से भी है बडा",
+          "r": "prabhu teraa dil srishti se bhee hai badaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -44,23 +45,23 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "प्रभु मैं तुझसे प्यार करूँ… 2",
-          "r": "",
+          "n": "प्रभु मैं तुझसे प्यार करूँ",
+          "r": "prabhu main tujhase pyaar karoon",
           "e": ""
         },
         {
           "n": "तेरी आराधना मैं करूँ",
-          "r": "",
+          "r": "teree aaraadhanaa main karoon",
           "e": ""
         },
         {
-          "n": "आ… रा… ध… ना…",
-          "r": "",
+          "n": "आ रा ध ना",
+          "r": "aa raa dh naa",
           "e": ""
         },
         {
-          "n": "प्रभु तू ही है महान… तू है महान…",
-          "r": "",
+          "n": "प्रभु तू ही है महान तू है महान",
+          "r": "prabhu too hee hai mahaan too hai mahaan",
           "e": ""
         }
       ]
@@ -70,8 +71,8 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "सिर्फ तू और कोई नही… 2",
-          "r": "",
+          "n": "सिर्फ तू और कोई नही",
+          "r": "sirph too aur koee nahee",
           "e": ""
         }
       ]
@@ -104,7 +105,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "गीते गाएं सामर्थ के तेरी",
-    "roman": "",
+    "roman": "geete gaaen saamarth ke teree",
     "en": ""
   },
   "aliases": [],
@@ -18,53 +18,53 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "गीते गाएं सामर्थ के तेरी स्तुति करें; मेरा तारणहारा ख्रीष्ट - तेरी स्तुति करें;",
-          "r": "",
+          "n": "गीते गाएं सामर्थ के तेरी स्तुति करें मेरा तारणहारा ख्रीष्ट तेरी स्तुति करें",
+          "r": "geete gaaen saamarth ke teree stuti karen meraa taaranahaaraa khreesht - teree stuti karen",
           "e": ""
         },
         {
           "n": "ख्रीष्ट मेरा प्रभु है देख उसको दिल से भजें।",
-          "r": "",
+          "r": "khreesht meraa prabhu hai dekh usako dil se bhajen.",
           "e": ""
         },
         {
-          "n": "यहोवा के विजय के गाएं गीत, काम अजूबे किए है;",
-          "r": "",
+          "n": "यहोवा के विजय के गाएं गीत, काम अजूबे किए है",
+          "r": "yahovaa ke vijay ke gaaen geet, kaam ajoobe kie hai",
           "e": ""
         },
         {
           "n": "जयवन्त है यहोवा आज, जय जय हाल्लेलूयाह।",
-          "r": "",
+          "r": "jayavant hai yahovaa aaj, jay jay haallelooyaah.",
           "e": ""
         },
         {
-          "n": "घोड़े- सवारों को दुश्मन के फेंक दिया समुद्र में;",
-          "r": "",
+          "n": "घोड़े सवारों को दुश्मन के फेंक दिया समुद्र में",
+          "r": "gho- savaaron ko dushman ke phenk diyaa samudr men",
           "e": ""
         },
         {
           "n": "तेरे नाम की जय जय हो, जय जय हाल्लेलुयाह।",
-          "r": "",
+          "r": "tere naam kee jay jay ho, jay jay haalleluyaah.",
           "e": ""
         },
         {
-          "n": "यहोवा युद्ध करता है, तेरा नाम यहोवा है;",
-          "r": "",
+          "n": "यहोवा युद्ध करता है, तेरा नाम यहोवा है",
+          "r": "yahovaa yuddh karataa hai, teraa naam yahovaa hai",
           "e": ""
         },
         {
           "n": "महान नाम की जय जय हो, जय जय हाल्लेलुयाह।",
-          "r": "",
+          "r": "mahaan naam kee jay jay ho, jay jay haalleluyaah.",
           "e": ""
         },
         {
-          "n": "गीतें गाओ यहोवा के, उसकी उत्तम महिमा के;",
-          "r": "",
+          "n": "गीतें गाओ यहोवा के, उसकी उत्तम महिमा के",
+          "r": "geeten gaao yahovaa ke, usakee uttam mahimaa ke",
           "e": ""
         },
         {
           "n": "जय जय मेरे प्रभु की जय, जय जय हाल्लेलुयाह।",
-          "r": "",
+          "r": "jay jay mere prabhu kee jay, jay jay haalleluyaah.",
           "e": ""
         }
       ]
@@ -92,7 +92,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

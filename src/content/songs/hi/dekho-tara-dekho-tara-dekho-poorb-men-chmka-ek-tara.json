@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "देखो तारा, देखो तारा, देखो पूरब में चमका एक तारा,",
-    "roman": "Dekho tara dekho tara",
+    "roman": "dekho taaraa, dekho taaraa, dekho poorab men chamakaa ek taaraa,",
     "en": ""
   },
   "aliases": [
@@ -21,32 +21,32 @@
       "lines": [
         {
           "n": "देखो तारा, देखो तारा, देखो पूरब में चमका एक तारा,",
-          "r": "",
+          "r": "dekho taaraa, dekho taaraa, dekho poorab men chamakaa ek taaraa,",
           "e": ""
         },
         {
           "n": "जन्म है येशु हमारा, हो देखो जन्म है येशु हमारा।",
-          "r": "",
+          "r": "janm hai yeshu hamaaraa, ho dekho janm hai yeshu hamaaraa.",
           "e": ""
         },
         {
           "n": "पूरब में देखो चमका एक तारा, जन्म है देखो यीशु हमारा।",
-          "r": "",
+          "r": "poorab men dekho chamakaa ek taaraa, janm hai dekho yeeshu hamaaraa.",
           "e": ""
         },
         {
           "n": "पूरब में देखो चमका एक तारा, जन्म है देखो यीशु हमारा",
-          "r": "",
+          "r": "poorab men dekho chamakaa ek taaraa, janm hai dekho yeeshu hamaaraa",
           "e": ""
         },
         {
           "n": "देखो पूरब में, देखो पूरब में, देखो पूरब में, चमका एक तारा,",
-          "r": "",
+          "r": "dekho poorab men, dekho poorab men, dekho poorab men, chamakaa ek taaraa,",
           "e": ""
         },
         {
           "n": "जन्म है येशु हमारा, देखो जन्म है येशु हमारा।",
-          "r": "",
+          "r": "janm hai yeshu hamaaraa, dekho janm hai yeshu hamaaraa.",
           "e": ""
         }
       ]
@@ -57,27 +57,27 @@
       "lines": [
         {
           "n": "वो तारा जिसमें मिलती है शांति, वो तारा जिसमें मिलती है चंगाई।,",
-          "r": "",
+          "r": "vo taaraa jisamen milatee hai shaanti, vo taaraa jisamen milatee hai changaaee.,",
           "e": ""
         },
         {
           "n": "वो तारा देता पापों से मुक्ति, वो तारा जिसे मिलती है शक्ति",
-          "r": "",
+          "r": "vo taaraa detaa paapon se mukti, vo taaraa jise milatee hai shakti",
           "e": ""
         },
         {
           "n": "वो तारा देता पापों से मुक्ति, वो तारा जिसे मिलती है शक्ति",
-          "r": "",
+          "r": "vo taaraa detaa paapon se mukti, vo taaraa jise milatee hai shakti",
           "e": ""
         },
         {
           "n": "वही तारा, वही तारा, वही तारा है येशु हमारा है, सबका वो पालनहारा,",
-          "r": "",
+          "r": "vahee taaraa, vahee taaraa, vahee taaraa hai yeshu hamaaraa hai, sabakaa vo paalanahaaraa,",
           "e": ""
         },
         {
           "n": "हो देखो सबका वो पालनहार,",
-          "r": "",
+          "r": "ho dekho sabakaa vo paalanahaar,",
           "e": ""
         }
       ]
@@ -88,22 +88,22 @@
       "lines": [
         {
           "n": "मिलने को देखो ज्ञानी है आये, साथ वो अपने भेंट भी लाये",
-          "r": "",
+          "r": "milane ko dekho gyaanee hai aaye, saath vo apane bhent bhee laaye",
           "e": ""
         },
         {
           "n": "सोना, लोबान, सोना, लोबान,",
-          "r": "",
+          "r": "sonaa, lobaan, sonaa, lobaan,",
           "e": ""
         },
         {
           "n": "सोना, लोबान गंधरास वो लाये, येशु का दर्शन वो पाये,",
-          "r": "",
+          "r": "sonaa, lobaan gandharaas vo laaye, yeshu kaa darshan vo paaye,",
           "e": ""
         },
         {
           "n": "हो देखो येशु का दर्शन वो पाये।",
-          "r": "",
+          "r": "ho dekho yeshu kaa darshan vo paaye.",
           "e": ""
         }
       ]
@@ -135,7 +135,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

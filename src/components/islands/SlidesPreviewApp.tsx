@@ -158,10 +158,10 @@ export default function SlidesPreviewApp() {
     setDownloading(true);
     try {
       if (mode.kind === 'song') {
-        await downloadPptx([{ id: mode.id, song: mode.song, layers: { n: true, r: true, e: false } }]);
+        await downloadPptx([{ id: mode.id, song: mode.song, layers: { n: true, r: showRoman, e: false } }]);
       } else {
         await downloadSetPptx(mode.set, mode.songsById, {
-          layers: { n: true, r: true, e: false },
+          layers: { n: true, r: showRoman, e: false },
           onProgress: (msg) => showToast(msg),
         });
       }
@@ -171,6 +171,8 @@ export default function SlidesPreviewApp() {
       setDownloading(false);
     }
   };
+
+  const [showRoman, setShowRoman] = useState(false);
 
   return (
     <div class="slides-preview">
@@ -182,6 +184,15 @@ export default function SlidesPreviewApp() {
           <h1>Slides{slides ? ` · ${slides.length}` : ''}</h1>
           <p>Check every slide. Nothing downloads until you tap Download.</p>
         </div>
+        <button
+          type="button"
+          class={`chip${showRoman ? ' is-on' : ''}`}
+          aria-pressed={showRoman}
+          onClick={() => setShowRoman((v) => !v)}
+          style={{ marginLeft: 'auto' }}
+        >
+          Roman
+        </button>
       </div>
 
       {error ? <p class="empty-hint">{error}</p> : null}
@@ -239,7 +250,7 @@ export default function SlidesPreviewApp() {
                       {ln.x > 1 ? ` ×${ln.x}` : ''}
                     </div>
                   ))}
-                  {s.roman?.length ? (
+                  {showRoman && s.roman?.length ? (
                     <small class="slide-thumb__roman">{s.roman.join(' / ')}</small>
                   ) : null}
                 </>
@@ -250,7 +261,10 @@ export default function SlidesPreviewApp() {
       </div>
 
       {slides?.length ? (
-        <div class="slides-preview__bar">
+        <div
+          class="slides-preview__bar"
+          style={{ position: 'sticky', bottom: 0, zIndex: 10, flexWrap: 'wrap' }}
+        >
           <a class="btn btn--ghost" href={presentHref}>
             <MonitorPlay size={18} strokeWidth={1.75} aria-hidden="true" />
             <span>Present</span>

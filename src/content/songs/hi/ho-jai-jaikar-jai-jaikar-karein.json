@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हो जय जयकार जय जयकार करें",
-    "roman": "ho jai jaikar jai jaikar karein",
+    "roman": "ho jay jayakaar jay jayakaar karen",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,8 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हो जय जयकार जय जयकार करे …2",
-          "r": "",
+          "n": "हो जय जयकार जय जयकार करे",
+          "r": "ho jay jayakaar jay jayakaar kare",
           "e": ""
         }
       ]
@@ -29,23 +29,23 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "वो है हमारा राजा…दु:ख संकट से बचाता",
-          "r": "",
+          "n": "वो है हमारा राजादुख संकट से बचाता",
+          "r": "vo hai hamaaraa raajaadukh sankat se bachaataa",
           "e": ""
         },
         {
           "n": "हम पर अपनी करूणा करता",
-          "r": "",
+          "r": "ham par apanee karoonaa karataa",
           "e": ""
         },
         {
-          "n": "और करता उपकार…",
-          "r": "",
+          "n": "और करता उपकार",
+          "r": "aur karataa upakaar",
           "e": ""
         },
         {
           "n": "क्यों न उसपर तन मन हारे दे अपना अधिकार",
-          "r": "",
+          "r": "kyon n usapar tan man haare de apanaa adhikaar",
           "e": ""
         }
       ]
@@ -55,18 +55,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "उसपर जिसका भरोसा…वो तो कभी ना गिरेगा",
-          "r": "",
+          "n": "उसपर जिसका भरोसावो तो कभी ना गिरेगा",
+          "r": "usapar jisakaa bharosaavo to kabhee naa giregaa",
           "e": ""
         },
         {
           "n": "चाहे बीमारी॥चाहे गरीबी॥ चाहे आकाल",
-          "r": "",
+          "r": "chaahe beemaaree.chaahe gareebee. chaahe aakaal",
           "e": ""
         },
         {
           "n": "सब संकट से सब कष्टों से हो जायेगा पार",
-          "r": "",
+          "r": "sab sankat se sab kashton se ho jaayegaa paar",
           "e": ""
         }
       ]
@@ -76,23 +76,23 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "स्वर्ग है उसका सिहासन…पॄथ्वी बनि है आसन",
-          "r": "",
+          "n": "स्वर्ग है उसका सिहासनपॄथ्वी बनि है आसन",
+          "r": "svarg hai usakaa sihaasanpthvee bani hai aasan",
           "e": ""
         },
         {
           "n": "आकाश उसकी महिमा बताये",
-          "r": "",
+          "r": "aakaash usakee mahimaa bataaye",
           "e": ""
         },
         {
           "n": "हस्त कला को दिखाये",
-          "r": "",
+          "r": "hast kalaa ko dikhaaye",
           "e": ""
         },
         {
           "n": "सारी सृष्टि उसकी रचना उसका ही है प्राताप",
-          "r": "",
+          "r": "saaree srishti usakee rachanaa usakaa hee hai praataap",
           "e": ""
         }
       ]
@@ -112,7 +112,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-19"
+    "ccf-19",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "permission_pending",
@@ -123,7 +124,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

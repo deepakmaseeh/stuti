@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "खुद को में देता हूं, पूरे दिल से अर्पण करता हूं",
-    "roman": "",
+    "roman": "khud ko men detaa hoon, poore dil se arpan karataa hoon",
     "en": ""
   },
   "aliases": [],
@@ -19,24 +19,14 @@
       "lines": [
         {
           "n": "खुद को में देता हूं, पूरे दिल से अर्पण करता हूं",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
-          "n": "509016085725खुद को में देता हूं, पूरे दिल से अर्पण करता हूं",
-          "r": "",
+          "r": "khud ko men detaa hoon, poore dil se arpan karataa hoon",
           "e": ""
         },
         {
           "n": "कुम्हार के हाथों में बर्तन समान, मुझको बना दे तू मेरे प्रभु",
-          "r": "",
-          "e": ""
+          "r": "kumhaar ke haathon men bartan samaan, mujhako banaa de too mere prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -46,13 +36,37 @@
       "lines": [
         {
           "n": "मैं थक न जाऊं प्रभु, इस जिन्दगी में कभी",
-          "r": "",
+          "r": "main thak n jaaoon prabhu, is jindagee men kabhee",
           "e": ""
         },
         {
           "n": "जब तक ये जान है प्रभु, संग तेरे रहना है",
-          "r": "",
+          "r": "jab tak ye jaan hai prabhu, sang tere rahanaa hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "अनुग्रह दे तेरी आत्मा से, ताकि बना रहूं मैं सर्वदा",
+          "r": "anugrah de teree aatmaa se, taaki banaa rahoon main sarvadaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अपनी जान दी है तूने, यीशु मैं तेरा हूं",
+          "r": "apanee jaan dee hai toone, yeeshu main teraa hoon",
           "e": ""
+        },
+        {
+          "n": "पीछे न हट जाऊं मैं, ऐसा दे सामर्थ प्रभु",
+          "r": "peechhe n hat jaaoon main, aisaa de saamarth prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -61,41 +75,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "अनुग्रह दे तेरी आत्मा से, ताकि बना रहूं मैं सर्वदा",
-          "r": "",
+          "n": "उद्धार की घोषणा करने, सामर्थ से मुझको भर दे प्रभु",
+          "r": "uddhaar kee ghoshanaa karane, saamarth se mujhako bhar de prabhu",
           "e": "",
           "x": 2
         },
         {
-          "n": "508698553975अपनी जान दी है तूने, यीशु मैं तेरा हूं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पीछे न हट जाऊं मैं, ऐसा दे सामर्थ प्रभु",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "उद्धार की घोषणा करने, सामर्थ से मुझको भर दे प्रभु",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "513588070485वचनों पर स्थिर रहूं मैं, यीशु तेरे आने तक",
-          "r": "",
+          "n": "वचनों पर स्थिर रहूं मैं, यीशु तेरे आने तक",
+          "r": "vachanon par sthir rahoon main, yeeshu tere aane tak",
           "e": ""
         },
         {
           "n": "तुझ से लिपटा रहूं मैं, यीशु तू काफी मुझे",
-          "r": "",
-          "e": ""
+          "r": "tujh se lipataa rahoon main, yeeshu too kaaphee mujhe",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -122,7 +116,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

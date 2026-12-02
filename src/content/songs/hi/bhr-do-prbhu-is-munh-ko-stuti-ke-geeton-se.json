@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "भर दो प्रभु इस मुँह को स्तुति के गीतों से",
-    "roman": "",
+    "roman": "bhar do prabhu is munh ko stuti ke geeton se",
     "en": ""
   },
   "aliases": [],
@@ -19,8 +19,14 @@
       "lines": [
         {
           "n": "भर दो प्रभु इस मुँह को स्तुति के गीतों से",
-          "r": "",
+          "r": "bhar do prabhu is munh ko stuti ke geeton se",
           "e": ""
+        },
+        {
+          "n": "मंदिर हम हैं तेरे लिए महिमा हो इस जीवन से",
+          "r": "mandir ham hain tere lie mahimaa ho is jeevan se",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -29,24 +35,16 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "भर दो प्रभु इस मुँह को स्तुति के गीतों से",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मंदिर हम हैं तेरे लिए महिमा हो इस जीवन से",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "आँखे तेरी है सारे जग में क्या कोई छिप सकता तुझ से",
-          "r": "",
-          "e": ""
+          "r": "aankhe teree hai saare jag men kyaa koee chhip sakataa tujh se",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अग्नि समान अंतर भेदी और ज्ञानी है सबसे -भर दो प्रभु…",
-          "r": "",
-          "e": ""
+          "n": "अग्नि समान अंतर भेदी और ज्ञानी है सबसे भर दो प्रभु",
+          "r": "agni samaan antar bhedee aur gyaanee hai sabase -bhar do prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,14 +53,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "सारे विश्व में तू हाज़िर है कोने कोने को छान लेता है",
-          "r": "",
-          "e": ""
+          "n": "सारे विश्व में तू हाज़िर है कोने, कोने को छान लेता है",
+          "r": "saare vishv men too haar hai kone, kone ko chhaan letaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हर मनुष्य की गति को तू जानता क्योँकि ऊपर है सबसे -भर दो प्रभु…",
-          "r": "",
-          "e": ""
+          "n": "हर मनुष्य की गति को तू जानता क्योँकि ऊपर है सबसे भर दो प्रभु",
+          "r": "har manushy kee gati ko too jaanataa kyonki oopar hai sabase -bhar do prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -72,13 +72,15 @@
       "lines": [
         {
           "n": "तेरा प्रेम अदभुत सनातन का है नहीं चाहता कोई नाश हो जाए",
-          "r": "",
-          "e": ""
+          "r": "teraa prem adabhut sanaatan kaa hai naheen chaahataa koee naash ho jaae",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आया इसलिए तू इस जग में प्राण देकर बचाया दंड से-भर दो प्रभु…",
-          "r": "",
-          "e": ""
+          "n": "आया इसलिए तू इस जग में प्राण देकर बचाया दंड सेभर दो प्रभु",
+          "r": "aayaa isalie too is jag men praan dekar bachaayaa dand se-bhar do prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -109,7 +111,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

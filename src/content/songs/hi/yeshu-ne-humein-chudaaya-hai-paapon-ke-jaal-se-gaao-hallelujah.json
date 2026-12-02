@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु ने हमें छुड़ाया है पापों के जाल से (गाओ हल्लेलूयाह)",
-    "roman": "",
+    "roman": "yeeshu ne hamen chhuyaa hai paapon ke jaal se gaao hallelooyaah",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "यीशु ने हमें छुड़ाया है पापों के जाल से",
-          "r": "",
+          "r": "yeeshu ne hamen chhuyaa hai paapon ke jaal se",
           "e": ""
         },
         {
           "n": "यीशु ने हमें बचाया है शैतान की चाल से",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne hamen bachaayaa hai shaitaan kee chaal se",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,15 +35,15 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "तो गाओ हल्लेलू-याह",
-          "r": "",
-          "e": "",
-          "x": 2
+          "n": "तो गाओ हल्लेलूयाह",
+          "r": "to gaao halleloo-yaah",
+          "e": ""
         },
         {
-          "n": "तो गाओ हल्लेलू-याह",
-          "r": "",
-          "e": ""
+          "n": "तो गाओ हल्लेलूयाह",
+          "r": "to gaao halleloo-yaah",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -52,13 +53,14 @@
       "lines": [
         {
           "n": "हम ने शान्ति पाई है यीशु के नाम से",
-          "r": "",
+          "r": "ham ne shaanti paaee hai yeeshu ke naam se",
           "e": ""
         },
         {
           "n": "हम ने पाई है क्षमा मुक्ति श्रापों से",
-          "r": "",
-          "e": ""
+          "r": "ham ne paaee hai kshamaa mukti shraapon se",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -68,13 +70,14 @@
       "lines": [
         {
           "n": "अब हम न डरेंगे यीशु जो साथ है",
-          "r": "",
+          "r": "ab ham n darenge yeeshu jo saath hai",
           "e": ""
         },
         {
           "n": "शैतान से हम लड़ेंगे यीशु के नाम से",
-          "r": "",
-          "e": ""
+          "r": "shaitaan se ham larenge yeeshu ke naam se",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -84,13 +87,14 @@
       "lines": [
         {
           "n": "शालोम शांति और सलाम, लाये हैं आपके नाम।",
-          "r": "",
+          "r": "shaalom shaanti aur salaam, laaye hain aapake naam.",
           "e": ""
         },
         {
           "n": "शालोम शांति और सलाम, मेरे यीशु का पैगाम",
-          "r": "",
-          "e": ""
+          "r": "shaalom shaanti aur salaam, mere yeeshu kaa paigaam",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -106,7 +110,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -117,7 +122,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "रक्तम् जयम् रक्तम् जयम्",
-    "roman": "",
+    "roman": "raktam jayam raktam jayam",
     "en": ""
   },
   "aliases": [],
@@ -19,67 +19,98 @@
       "lines": [
         {
           "n": "रक्तम् जयम् रक्तम् जयम्",
-          "r": "",
+          "r": "raktam jayam raktam jayam",
           "e": ""
         },
         {
           "n": "रक्तम् जयम् रक्तम् जयम्",
-          "r": "",
+          "r": "raktam jayam raktam jayam",
           "e": ""
         },
         {
           "n": "रक्तम् जयम् रक्तम् जयम रक्तम् जयम्",
-          "r": "",
-          "e": ""
-        },
+          "r": "raktam jayam raktam jayam raktam jayam",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "यीशु मेरा चरवाहा है। यीशु मेरा चरवाहा है",
-          "r": "",
+          "r": "yeeshu meraa charavaahaa hai. yeeshu meraa charavaahaa hai",
           "e": ""
         },
         {
-          "n": "यीशु मेरा चरवाहा है बोलो है न",
-          "r": "",
+          "n": "यीशु मेरा चरवाहा है बोलो है न.",
+          "r": "yeeshu meraa charavaahaa hai bolo hai n.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "मुझको छुटकारा देता मसीह। मुझको छुटकारा देता मसीह।",
-          "r": "",
+          "r": "mujhako chhutakaaraa detaa maseeh. mujhako chhutakaaraa detaa maseeh.",
           "e": ""
         },
         {
-          "n": "मुझको छुटकारा देता मसीह। बोलो है न",
-          "r": "",
+          "n": "मुझको छुटकारा देता मसीह। बोलो है न..",
+          "r": "mujhako chhutakaaraa detaa maseeh. bolo hai n..",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "मार्ग और सच्चाई यीशु ही है। मार्ग और सच्चाई यीशु ही है।",
-          "r": "",
+          "r": "maarg aur sachchaaee yeeshu hee hai. maarg aur sachchaaee yeeshu hee hai.",
           "e": ""
         },
         {
-          "n": "मार्ग और सच्चाई यीशु ही है। बोलो है न",
-          "r": "",
+          "n": "मार्ग और सच्चाई यीशु ही है। बोलो है न.",
+          "r": "maarg aur sachchaaee yeeshu hee hai. bolo hai n.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "जीवन की रोटी यीशु ही है। जीवन की रोटी यीशु ही है।",
-          "r": "",
+          "r": "jeevan kee rotee yeeshu hee hai. jeevan kee rotee yeeshu hee hai.",
           "e": ""
         },
         {
-          "n": "जीवन की रोटी यीशु ही है। बोलो है न",
-          "r": "",
+          "n": "जीवन की रोटी यीशु ही है। बोलो है न.",
+          "r": "jeevan kee rotee yeeshu hee hai. bolo hai n.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "आएगा लेने मुझको मसीह। आएगा लेने मुझको मसीह।",
-          "r": "",
+          "r": "aaegaa lene mujhako maseeh. aaegaa lene mujhako maseeh.",
           "e": ""
         },
         {
-          "n": "आएगा लेने मुझको मसीह। बोलो है न",
-          "r": "",
+          "n": "आएगा लेने मुझको मसीह। बोलो है न..",
+          "r": "aaegaa lene mujhako maseeh. bolo hai n..",
           "e": ""
         }
       ]
@@ -107,7 +138,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

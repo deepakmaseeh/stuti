@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आवाज उठाएँगे, हम साज बजाएँगे",
-    "roman": "",
+    "roman": "aavaaj uthaaenge, ham saaj bajaaenge",
     "en": ""
   },
   "aliases": [],
@@ -19,42 +19,57 @@
       "lines": [
         {
           "n": "आवाज़ उठाएँगे, हम साज बजाएँगें",
-          "r": "",
+          "r": "aavaa uthaaenge, ham saaj bajaaengen",
           "e": ""
         },
         {
           "n": "है यीशु महान अपना, यह गीत सुनाएंगे।",
-          "r": "",
-          "e": ""
-        },
+          "r": "hai yeeshu mahaan apanaa, yah geet sunaaenge.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "संसार की सुन्दरता में, यह रूप तो तेरा ही",
-          "r": "",
+          "r": "sansaar kee sundarataa men, yah roop to teraa hee",
           "e": ""
         },
         {
           "n": "इन चाँद सितारों में, है अक्स तो तेरा ही",
-          "r": "",
-          "e": ""
+          "r": "in chaand sitaaron men, hai aks to teraa hee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "महिमा की तेरी बातें, हम सबको बताएँगे। है यीशु महान…",
-          "r": "",
+          "n": "महिमा की तेरी बातें, हम सबको बताएँगे। है यीशु महान",
+          "r": "mahimaa kee teree baaten, ham sabako bataaenge. hai yeeshu mahaan",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "न देख सका हमको, तू पाप के सागर में",
-          "r": "",
+          "r": "n dekh sakaa hamako, too paap ke saagar men",
           "e": ""
         },
         {
           "n": "और बन के मनुष्य आया, आकाश से सागर में",
-          "r": "",
-          "e": ""
+          "r": "aur ban ke manushy aayaa, aakaash se saagar men",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मुक्ति का तू दाता है, दुनियाँ को बताएँगे। है यीशु महान…",
-          "r": "",
+          "n": "मुक्ति का तू दाता है, दुनियाँ को बताएँगे। है यीशु महान",
+          "r": "mukti kaa too daataa hai, duniyaan ko bataaenge. hai yeeshu mahaan",
           "e": ""
         }
       ]
@@ -71,7 +86,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Gospel"
   ],
   "rights": {
     "status": "licensed",
@@ -82,7 +98,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

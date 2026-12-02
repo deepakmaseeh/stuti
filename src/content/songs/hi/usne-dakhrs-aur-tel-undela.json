@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "उसने दाखरस और तेल उंडेला",
-    "roman": "",
+    "roman": "usane daakharas aur tel undelaa",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,22 @@
       "lines": [
         {
           "n": "उसने दाखरस और तेल उंडेला",
-          "r": "",
+          "r": "usane daakharas aur tel undelaa",
           "e": ""
         },
         {
           "n": "मेरी आत्मा को चंगा किया",
-          "r": "",
+          "r": "meree aatmaa ko changaa kiyaa",
           "e": ""
         },
         {
           "n": "येरीहो के किनारे अधमुआ पडा",
-          "r": "",
+          "r": "yereeho ke kinaare adhamuaa padaa",
           "e": ""
         },
         {
           "n": "उसने दाखरस और तेल उंडेला",
-          "r": "",
+          "r": "usane daakharas aur tel undelaa",
           "e": ""
         }
       ]
@@ -44,13 +44,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "येशु येशु येश… मैंने उसे पा लिया … 2",
-          "r": "",
+          "n": "येशु, येशु येश मैंने उसे पा लिया",
+          "r": "yeshu, yeshu yesh mainne use paa liyaa",
           "e": ""
         },
         {
           "n": "मैंने येशु को पा लिया",
-          "r": "",
+          "r": "mainne yeshu ko paa liyaa",
           "e": ""
         }
       ]
@@ -83,7 +83,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

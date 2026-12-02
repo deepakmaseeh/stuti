@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु का नाम सुखदाई, भजन करो भाई, ये जीवन दो दिन का",
-    "roman": "Yeshu ka naam sukdai",
+    "roman": "yeeshu kaa naam sukhadaaee, bhajan karo bhaaee, ye jeevan do din kaa",
     "en": ""
   },
   "aliases": [
@@ -21,7 +21,7 @@
       "lines": [
         {
           "n": "यीशु का नाम सुखदाई, भजन करो भाई, ये जीवन दो दिन का",
-          "r": "",
+          "r": "yeeshu kaa naam sukhadaaee, bhajan karo bhaaee, ye jeevan do din kaa",
           "e": ""
         }
       ]
@@ -32,12 +32,12 @@
       "lines": [
         {
           "n": "ये जीवन है, माटी का पुतला,",
-          "r": "",
+          "r": "ye jeevan hai, maatee kaa putalaa,",
           "e": ""
         },
         {
           "n": "ये जीवन है, चंदन की लकड़ी,",
-          "r": "",
+          "r": "ye jeevan hai, chandan kee lakaree,",
           "e": ""
         }
       ]
@@ -48,7 +48,7 @@
       "lines": [
         {
           "n": "ये जीवन है, घास का तिनका,",
-          "r": "",
+          "r": "ye jeevan hai, ghaas kaa tinakaa,",
           "e": ""
         }
       ]
@@ -59,7 +59,7 @@
       "lines": [
         {
           "n": "ये जीवन है, कागज की पुड़िया,",
-          "r": "",
+          "r": "ye jeevan hai, kaagaj kee puriyaa,",
           "e": ""
         }
       ]
@@ -91,7 +91,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

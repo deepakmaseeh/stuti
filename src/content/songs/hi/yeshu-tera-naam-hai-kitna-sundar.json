@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु तेरा नाम है कितना सुन्दर",
-    "roman": "",
+    "roman": "yeeshu teraa naam hai kitanaa sundar",
     "en": ""
   },
   "aliases": [],
@@ -19,23 +19,14 @@
       "lines": [
         {
           "n": "यीशु तेरा नाम है कितना सुन्दर,",
-          "r": "",
+          "r": "yeeshu teraa naam hai kitanaa sundar,",
           "e": ""
         },
         {
           "n": "यीशु तेरा नाम है कितना पावन।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तुझमें मिली है हमको क्षमा,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तुझमें मिला है नया जीवन।",
-          "r": "",
-          "e": ""
+          "r": "yeeshu teraa naam hai kitanaa paavan.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -44,14 +35,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तुझमें मिली है हमको कृपा,",
-          "r": "",
+          "n": "तुझमें मिली है हमको क्षमा,",
+          "r": "tujhamen milee hai hamako kshamaa,",
           "e": ""
         },
         {
-          "n": "तुझमें हुए हैं हम पावन।",
-          "r": "",
-          "e": ""
+          "n": "तुझमें मिला है नया जीवन।",
+          "r": "tujhamen milaa hai nayaa jeevan.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,14 +52,58 @@
       "label": "Verse 2",
       "lines": [
         {
+          "n": "तुझमें मिली है हमको कृपा,",
+          "r": "tujhamen milee hai hamako kripaa,",
+          "e": ""
+        },
+        {
+          "n": "तुझमें हुए हैं हम पावन।",
+          "r": "tujhamen hue hain ham paavan.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "यीशु तेरा नाम है कितना सुन्दर,",
+          "r": "yeeshu teraa naam hai kitanaa sundar,",
+          "e": ""
+        },
+        {
+          "n": "यीशु तेरा नाम है कितना पावन।",
+          "r": "yeeshu teraa naam hai kitanaa paavan.",
+          "e": ""
+        },
+        {
+          "n": "तुझमें मिली है हमको क्षमा,",
+          "r": "tujhamen milee hai hamako kshamaa,",
+          "e": ""
+        },
+        {
+          "n": "तुझमें मिला है नया जीवन।",
+          "r": "tujhamen milaa hai nayaa jeevan.",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
           "n": "तुझमें मिली है हमको मुक्ति,",
-          "r": "",
+          "r": "tujhamen milee hai hamako mukti,",
           "e": ""
         },
         {
           "n": "तुझमें मिला है अनंत जीवन।",
-          "r": "",
-          "e": ""
+          "r": "tujhamen milaa hai anant jeevan.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -87,7 +123,8 @@
     "bhajan",
     "praise",
     "ccf-12",
-    "ccf-48"
+    "ccf-48",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -98,7 +135,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

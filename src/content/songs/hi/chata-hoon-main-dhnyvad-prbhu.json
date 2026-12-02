@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "चढ़ाता हूँ मैं धन्यवाद प्रभु।",
-    "roman": "Chadhata Hu Main Dhanyavad Prabhu",
+    "roman": "chtaa hoon main dhanyavaad prabhu.",
     "en": ""
   },
   "aliases": [
@@ -20,9 +20,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "चढ़ाता हूँ मैं धन्यवाद प्रभु।",
-          "r": "",
-          "e": ""
+          "n": "चढ़ाता हूँ मैं धन्यवाद प्रभु क्रूस के उस प्रेम के लिये,",
+          "r": "chtaa hoon main dhanyavaad prabhu kroos ke us prem ke liye,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मारा गया और गाड़ा गया था, जी उठा मेरे लिये।",
+          "r": "maaraa gayaa aur gaa gayaa thaa, jee uthaa mere liye.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,9 +38,16 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "चढ़ाता हूँ मैं धन्यवाद प्रभु क्रूस के उस प्रेम के लिये,मारा गया और गाड़ा गया था, जी उठा मेरे लिये।",
-          "r": "",
-          "e": ""
+          "n": "काँटों का ताज पहना तूने सिर पर, हाथ पाँव ठोंके क्रूस पर तेरे,",
+          "r": "kaanton kaa taaj pahanaa toone sir par, haath paanv thonke kroos par tere,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हुआ था बलि मेमने की नाई, सहा सब मेरे लिये।",
+          "r": "huaa thaa bali memane kee naaee, sahaa sab mere liye.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -42,9 +56,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "काँटों का ताज पहना तूने सिर पर, हाथ पाँव ठोंके क्रूस पर तेरे,हुआ था बलि मेमने की नाई, सहा सब मेरे लिये। - 2",
-          "r": "",
-          "e": ""
+          "n": "दुःख सहा तूने कि शांति मैं पाऊँ, क्रूस पर चढ़ा मेरे लिये,",
+          "r": "duhkh sahaa toone ki shaanti main paaoon, kroos par ch mere liye,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मृत्यु को सहा मैं जीवन पाऊँ, कैसा प्रेम मेरे लिये।",
+          "r": "mrityu ko sahaa main jeevan paaoon, kaisaa prem mere liye.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -53,20 +74,16 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "दुःख सहा तूने कि शांति मैं पाऊँ, क्रूस पर चढ़ा मेरे लिये,मृत्यु को सहा मैं जीवन पाऊँ, कैसा प्रेम मेरे लिये।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+          "n": "देखता हूँ महिमित स्वर्ग मेरा, न पाया गुण से यह मेरे।",
+          "r": "dekhataa hoon mahimit svarg meraa, n paayaa gun se yah mere.",
+          "e": "",
+          "x": 2
+        },
         {
-          "n": "देखता हूँ महिमित स्वर्ग मेरा, न पाया गुण से यह मेरे। ख़ुशी के आसू के साथ भजूं मैं, यह सब दान मेरे लिये।",
-          "r": "",
-          "e": ""
+          "n": "ख़ुशी के आसू के साथ भजूं मैं, यह सब दान मेरे लिये।",
+          "r": "shee ke aasoo ke saath bhajoon main, yah sab daan mere liye.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -97,7 +114,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

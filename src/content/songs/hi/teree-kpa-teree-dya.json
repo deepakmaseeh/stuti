@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरी कॄपा॥ तेरी दया",
-    "roman": "",
+    "roman": "teree kpaa. teree dayaa",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरी कॄपा॥ तेरी दया…",
-          "r": "",
+          "n": "तेरी कॄपा॥ तेरी दया",
+          "r": "teree kpaa. teree dayaa",
           "e": ""
         },
         {
           "n": "तेरा अनुग्रह मुझ पर हुआ",
-          "r": "",
-          "e": ""
+          "r": "teraa anugrah mujh par huaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "येशु मेरे॥येशु मेरे॥येशु मेरे॥येशु मेरे॥",
-          "r": "",
-          "e": ""
+          "n": "येशु मेरे॥येशु मेरे॥येशु मेरे॥येशु मेरे",
+          "r": "yeshu mere.yeshu mere.yeshu mere.yeshu mere",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,7 +42,28 @@
       "lines": [
         {
           "n": "मैं पापी था॥पापों के राहो में",
-          "r": "",
+          "r": "main paapee thaa.paapon ke raaho men",
+          "e": ""
+        },
+        {
+          "n": "मैं भटका करता था",
+          "r": "main bhatakaa karataa thaa",
+          "e": ""
+        },
+        {
+          "n": "मैने वही किया मेरे येशु जो तेरी नजरों में बुरा था",
+          "r": "maine vahee kiyaa mere yeshu jo teree najaron men buraa thaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरी नजर॥मुझ पर हुई",
+          "r": "teree najar.mujh par huee",
+          "e": ""
+        },
+        {
+          "n": "मुझ पापी को तुने किया क्षमा",
+          "r": "mujh paapee ko tune kiyaa kshamaa",
           "e": ""
         }
       ]
@@ -50,54 +73,29 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मैं भटका करता था",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैने वही किया मेरे येशु जो तेरी नजरों में बुरा था",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरी नजर॥मुझ पर हुई",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मुझ पापी को तुने किया क्षमा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "येशु मुझे॥ तेरे मिलने से मुझको",
-          "r": "",
+          "r": "yeshu mujhe. tere milane se mujhako",
           "e": ""
         },
         {
           "n": "जीने की चाहत हुई",
-          "r": "",
+          "r": "jeene kee chaahat huee",
           "e": ""
         },
         {
           "n": "आई खुशियाँ जीवन में मेरे उम्मीद फिर जाग उठी",
-          "r": "",
-          "e": ""
+          "r": "aaee khushiyaan jeevan men mere ummeed phir jaag uthee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब से मसीह॥मुझको मिले॥",
-          "r": "",
+          "r": "jab se maseeh.mujhako mile.",
           "e": ""
         },
         {
           "n": "बदल गई मेरी ये जिन्दगी",
-          "r": "",
+          "r": "badal gaee meree ye jindagee",
           "e": ""
         }
       ]
@@ -130,7 +128,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

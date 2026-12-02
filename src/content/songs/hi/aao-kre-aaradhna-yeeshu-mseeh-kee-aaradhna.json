@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आओ करे आराधना यीशु मसीह की आराधना",
-    "roman": "",
+    "roman": "aao kare aaraadhanaa yeeshu maseeh kee aaraadhanaa",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,18 @@
       "lines": [
         {
           "n": "आओ करे आराधना यीशु मसीह की आराधना",
-          "r": "",
+          "r": "aao kare aaraadhanaa yeeshu maseeh kee aaraadhanaa",
           "e": ""
         },
         {
           "n": "जो है मेरा खुदा वो है सबका खुदा",
-          "r": "",
+          "r": "jo hai meraa khudaa vo hai sabakaa khudaa",
           "e": "",
           "x": 2
         },
         {
           "n": "हालेलुया, हालेलुया हालेलुया, हालेलुया",
-          "r": "",
+          "r": "haaleluyaa, haaleluyaa haaleluyaa, haaleluyaa",
           "e": "",
           "x": 2
         }
@@ -42,19 +42,19 @@
       "lines": [
         {
           "n": "सृष्टि को रचने वाला वोही हम सबका रखवाला वोही",
-          "r": "",
+          "r": "srishti ko rachane vaalaa vohee ham sabakaa rakhavaalaa vohee",
           "e": "",
           "x": 2
         },
         {
           "n": "उसकी महिमा करे, उसकी महिमा करे",
-          "r": "",
+          "r": "usakee mahimaa kare, usakee mahimaa kare",
           "e": "",
           "x": 2
         },
         {
           "n": "हालेलुया, हालेलुया हालेलुया, हालेलुया",
-          "r": "",
+          "r": "haaleluyaa, haaleluyaa haaleluyaa, haaleluyaa",
           "e": "",
           "x": 2
         }
@@ -66,19 +66,19 @@
       "lines": [
         {
           "n": "उसके लहू से मिलती शिफा, पापों से सबको मिलती क्षमा",
-          "r": "",
+          "r": "usake lahoo se milatee shiphaa, paapon se sabako milatee kshamaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मिलता है जीवन नया",
-          "r": "",
+          "r": "milataa hai jeevan nayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "हालेलुया, हालेलुया हालेलुया, हालेलुया",
-          "r": "",
+          "r": "haaleluyaa, haaleluyaa haaleluyaa, haaleluyaa",
           "e": "",
           "x": 2
         }
@@ -90,19 +90,19 @@
       "lines": [
         {
           "n": "चाहे जमीन हो या असमान, कोइ नहीं उसके समान",
-          "r": "",
+          "r": "chaahe jameen ho yaa asamaan, koi naheen usake samaan",
           "e": "",
           "x": 2
         },
         {
           "n": "वो है ज़िंदा ख़ुदा, वो है ज़िंदा ख़ुदा",
-          "r": "",
+          "r": "vo hai zindaa khudaa, vo hai zindaa khudaa",
           "e": "",
           "x": 2
         },
         {
           "n": "हालेलुया, हालेलुया हालेलुया, हालेलुया",
-          "r": "",
+          "r": "haaleluyaa, haaleluyaa haaleluyaa, haaleluyaa",
           "e": "",
           "x": 2
         }
@@ -135,7 +135,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,35 +8,53 @@
   ],
   "title": {
     "native": "आनन्द ही आनन्द है, मेरे यीशु के चरणों में",
-    "roman": "",
+    "roman": "aanand hee aanand hai, mere yeeshu ke charanon men",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "आनन्द ही आनन्द है, मेरे यीशु के चरणों में",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "आनन्द ही आनन्द है, मेरे यीशु के चरणों में",
-          "r": "",
+          "r": "aanand hee aanand hai, mere yeeshu ke charanon men",
           "e": ""
         },
         {
           "n": "आनन्द ही आनन्द है, मेरे यीशु के चरणों में",
-          "r": "",
+          "r": "aanand hee aanand hai, mere yeeshu ke charanon men",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "पाप मेरा क्षमा किया, श्राप मेरा हटा दिया",
+          "r": "paap meraa kshamaa kiyaa, shraap meraa hataa diyaa",
           "e": ""
+        },
+        {
+          "n": "यीशु के रक्त द्वारा।",
+          "r": "yeeshu ke rakt dvaaraa.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "नया जीवन यीशु में, अनन्त जीवन यीशु में",
+          "r": "nayaa jeevan yeeshu men, anant jeevan yeeshu men",
+          "e": ""
+        },
+        {
+          "n": "यीशु मसीह के द्वारा।",
+          "r": "yeeshu maseeh ke dvaaraa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,50 +63,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "415449713462000पाप मेरा क्षमा किया, श्राप मेरा हटा दिया;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु के रक्त द्वारा।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "नया जीवन यीशु में, अनन्त जीवन यीशु में;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु मसीह के द्वारा।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "नयी आशा मिली है, स्वर्ग में हम जाएंगे",
-          "r": "",
+          "r": "nayee aashaa milee hai, svarg men ham jaaenge",
           "e": ""
         },
         {
           "n": "यीशु मसीह के द्वारा",
-          "r": "",
-          "e": ""
+          "r": "yeeshu maseeh ke dvaaraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "40803607889000स्वर्ग में हम रहेंगे महिमा हम करेंगे",
-          "r": "",
+          "n": "स्वर्ग में हम रहेंगे महिमा हम करेंगे",
+          "r": "svarg men ham rahenge mahimaa ham karenge",
           "e": ""
         },
         {
           "n": "आनन्द मनाएंगे",
-          "r": "",
-          "e": ""
+          "r": "aanand manaaenge",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -104,7 +98,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Youth"
   ],
   "rights": {
     "status": "licensed",
@@ -115,7 +110,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

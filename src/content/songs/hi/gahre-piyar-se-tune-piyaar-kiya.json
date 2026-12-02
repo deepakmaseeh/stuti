@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "गहरे प्यार से तूने प्यार किया",
-    "roman": "",
+    "roman": "gahare pyaar se toone pyaar kiyaa",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,13 @@
       "lines": [
         {
           "n": "गहरे प्यार से तूने प्यार किया",
-          "r": "",
-          "e": ""
+          "r": "gahare pyaar se toone pyaar kiyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "माँ से गहरा है प्यार तेरा, माँ से गहरा है प्यार तेरा",
-          "r": "",
+          "r": "maan se gaharaa hai pyaar teraa, maan se gaharaa hai pyaar teraa",
           "e": ""
         }
       ]
@@ -35,17 +36,17 @@
       "lines": [
         {
           "n": "तू धन्य है सर्वश्रेष्ठ है, तेरे जैसा नहीं और कोई",
-          "r": "",
+          "r": "too dhany hai sarvashreshth hai, tere jaisaa naheen aur koee",
           "e": ""
         },
         {
           "n": "तू धन्य है सर्वश्रेष्ठ है, तेरे जैसा नहीं और कोई",
-          "r": "",
+          "r": "too dhany hai sarvashreshth hai, tere jaisaa naheen aur koee",
           "e": ""
         },
         {
           "n": "हालेलुयाह, हालेलुयाह, हालेलुयाह, हालेलुयाह",
-          "r": "",
+          "r": "haaleluyaah, haaleluyaah, haaleluyaah, haaleluyaah",
           "e": ""
         }
       ]
@@ -56,22 +57,23 @@
       "lines": [
         {
           "n": "तेरी मर्जी से, मैं सदा चलूँ",
-          "r": "",
-          "e": ""
+          "r": "teree marjee se, main sadaa chaloon",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे साथ साथ मैं चलूँगा",
-          "r": "",
+          "r": "tere saath saath main chaloongaa",
           "e": ""
         },
         {
           "n": "एक नूर के समान रहूँगा",
-          "r": "",
+          "r": "ek noor ke samaan rahoongaa",
           "e": ""
         },
         {
-          "n": "तू धन्य है……",
-          "r": "",
+          "n": "तू धन्य है..",
+          "r": "too dhany hai..",
           "e": ""
         }
       ]
@@ -82,22 +84,23 @@
       "lines": [
         {
           "n": "तू मुझे कभी, भूलेगा नहीं",
-          "r": "",
-          "e": ""
+          "r": "too mujhe kabhee, bhoolegaa naheen",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे साथ साथ मैं चलूँगा",
-          "r": "",
+          "r": "tere saath saath main chaloongaa",
           "e": ""
         },
         {
           "n": "एक नूर के समान रहूँगा",
-          "r": "",
+          "r": "ek noor ke samaan rahoongaa",
           "e": ""
         },
         {
-          "n": "तू धन्य है….",
-          "r": "",
+          "n": "तू धन्य है..",
+          "r": "too dhany hai..",
           "e": ""
         }
       ]
@@ -117,7 +120,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-96"
+    "ccf-96",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -128,7 +132,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

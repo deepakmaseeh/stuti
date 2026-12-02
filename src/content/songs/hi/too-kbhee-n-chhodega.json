@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तू कभी न छोड़ेगा",
-    "roman": "",
+    "roman": "too kabhee n chhoregaa",
     "en": ""
   },
   "aliases": [],
@@ -18,30 +18,32 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तू कभी न छोड़ेगा, तू कभी ना ठुकरायेगा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू मेरा है, तू मेरा है",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "अब्राहम का प्रभु, इसहाक का प्रभु, याकूब का प्रभु, तू मेरा है",
-          "r": "",
+          "r": "abraaham kaa prabhu, isahaak kaa prabhu, yaakoob kaa prabhu, too meraa hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू कभी न छोड़ेगा, तू कभी ना ठुकरायेगा, तू मेरा है, तू मेरा है",
+          "r": "too kabhee n chhoregaa, too kabhee naa thukaraayegaa, too meraa hai, too meraa hai",
           "e": ""
         }
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "तू कभी न छोड़ेगा, तू कभी ना ठुकरायेगा, तू मेरा है, तू मेरा है",
-          "r": "",
+          "n": "जिसके हाथ में मेरा कल, जिसके हाथ में मेरा आज",
+          "r": "jisake haath men meraa kal, jisake haath men meraa aaj",
           "e": ""
+        },
+        {
+          "n": "और आने वाला कल, वो मेरा है",
+          "r": "aur aane vaalaa kal, vo meraa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,14 +52,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जिसके हाथ में मेरा कल, जिसके हाथ में मेरा आज",
-          "r": "",
+          "n": "नदिया मुझे डूबा न सके, अग्नि मुझे ज़ला न सके",
+          "r": "nadiyaa mujhe doobaa n sake, agni mujhe zalaa n sake",
           "e": ""
         },
         {
-          "n": "और आने वाला कल, वो मेरा है",
-          "r": "",
-          "e": ""
+          "n": "मेरा हाथ जो तूने थामा है",
+          "r": "meraa haath jo toone thaamaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,35 +69,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "नदिया मुझे डूबा न सके, अग्नि मुझे ज़ला न सके",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरा हाथ जो तूने थामा है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "जो आदि में था, जो शब्द खुद़ा संग था",
-          "r": "",
+          "r": "jo aadi men thaa, jo shabd khud sang thaa",
           "e": ""
         },
         {
           "n": "वो शब्द, खुदा ही था",
-          "r": "",
+          "r": "vo shabd, khudaa hee thaa",
           "e": ""
         },
         {
           "n": "वो मेरा है, वो मेरा है",
-          "r": "",
-          "e": ""
+          "r": "vo meraa hai, vo meraa hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -121,7 +109,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

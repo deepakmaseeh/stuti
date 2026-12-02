@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "खुद को चढ़ा दें तो, सेवा कर पाएंगें",
-    "roman": "",
+    "roman": "khud ko ch den to, sevaa kar paaengen",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "खुद को चढ़ा दें तो, सेवा कर पाएंगें",
-          "r": "",
+          "r": "khud ko ch den to, sevaa kar paaengen",
           "e": ""
         },
         {
           "n": "खुद मर जाए तो, खुद से जी पाएंगे।",
-          "r": "",
-          "e": ""
+          "r": "khud mar jaae to, khud se jee paaenge.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,15 @@
       "lines": [
         {
           "n": "क्रुस उठाने से, भावना बदल जाएगी",
-          "r": "",
-          "e": ""
+          "r": "krus uthaane se, bhaavanaa badal jaaegee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "धीरज रखने पर, शान्ति भी मिल जाएगी।",
-          "r": "",
-          "e": ""
+          "r": "dheeraj rakhane par, shaanti bhee mil jaaegee.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +54,15 @@
       "lines": [
         {
           "n": "नाम और आदरमान, यीशु नाम के लिए",
-          "r": "",
-          "e": ""
+          "r": "naam aur aadaramaan, yeeshu naam ke lie",
+          "e": "",
+          "x": 2
         },
         {
           "n": "उसकी महिमा करें, दीन और नम्र बनें।",
-          "r": "",
-          "e": ""
+          "r": "usakee mahimaa karen, deen aur namr banen.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +72,15 @@
       "lines": [
         {
           "n": "कल की चिन्ता मे, व्याकुल न हो बेटी",
-          "r": "",
-          "e": ""
+          "r": "kal kee chintaa me, vyaakul n ho betee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अब तक संभाला है, आगे संभालेगा।",
-          "r": "",
-          "e": ""
+          "r": "ab tak sanbhaalaa hai, aage sanbhaalegaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,12 +90,13 @@
       "lines": [
         {
           "n": "धन संचय न करो, चोरी हो जाएगा,",
-          "r": "",
-          "e": ""
+          "r": "dhan sanchay n karo, choree ho jaaegaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दे दो प्रभु के लिए, पूरा हो जायेगा।",
-          "r": "",
+          "r": "de do prabhu ke lie, pooraa ho jaayegaa.",
           "e": "",
           "x": 2
         }
@@ -117,7 +125,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,29 +8,36 @@
   ],
   "title": {
     "native": "यीशु तू  ने मेरे लिए कुर्बानी चढ़ाई।",
-    "roman": "",
+    "roman": "yeeshu too ne mere lie kurbaanee charhaaee.",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यीशु तू ने मेरे लिए कुर्बानी चढ़ाई।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "यीशु तू ने मेरे लिए कुर्बानी चढ़ाई।",
-          "r": "",
+          "r": "yeeshu too ne mere lie kurbaanee charhaaee.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "क्रूस पर यीशु तू ने, अपनी जान चढ़ाई",
+          "r": "kroos par yeeshu too ne, apanee jaan charhaaee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जान चढ़ाई, जान चढ़ाई।",
+          "r": "jaan charhaaee, jaan charhaaee.",
           "e": "",
           "x": 2
         }
@@ -41,14 +48,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "क्रूस पर यीशु तू ने, अपनी जान चढ़ाई;",
-          "r": "",
+          "n": "अपने लहू से तू ने, मेरी जान कमाई",
+          "r": "apane lahoo se too ne, meree jaan kamaaee",
           "e": "",
           "x": 2
         },
         {
-          "n": "जान चढ़ाई, जान चढ़ाई।",
-          "r": "",
+          "n": "जान कमाई, जान कमाई।",
+          "r": "jaan kamaaee, jaan kamaaee.",
           "e": "",
           "x": 2
         }
@@ -59,14 +66,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "अपने लहू से तू ने, मेरी जान कमाई;",
-          "r": "",
+          "n": "ज्योति अपनी तू ने मुझ में आ चमकाई,",
+          "r": "jyoti apanee too ne mujh men aa chamakaaee,",
           "e": "",
           "x": 2
         },
         {
-          "n": "जान कमाई, जान कमाई।",
-          "r": "",
+          "n": "आ चमकाई, आ चमकाई।",
+          "r": "aa chamakaaee, aa chamakaaee.",
           "e": "",
           "x": 2
         }
@@ -77,14 +84,14 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "ज्योति अपनी तू ने मुझ में आ चमकाई,",
-          "r": "",
+          "n": "सब पापों से तू ने, मुझको दी रिहाई",
+          "r": "sab paapon se too ne, mujhako dee rihaaee",
           "e": "",
           "x": 2
         },
         {
-          "n": "आ चमकाई, आ चमकाई।",
-          "r": "",
+          "n": "दी रिहाई, दी रिहाई।",
+          "r": "dee rihaaee, dee rihaaee.",
           "e": "",
           "x": 2
         }
@@ -95,32 +102,14 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "सब पापों से तू ने, मुझको दी रिहाई;",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "दी रिहाई, दी रिहाई।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "क्यों न गाऊँ यीशु, तेरी नित्य बड़ाई;",
-          "r": "",
+          "n": "क्यों न गाऊँ यीशु, तेरी नित्य बड़ाई",
+          "r": "kyon n gaaoon yeeshu, teree nity baraaee",
           "e": "",
           "x": 2
         },
         {
           "n": "नित्य बड़ाई, नित्य बड़ाई।",
-          "r": "",
+          "r": "nity baraaee, nity baraaee.",
           "e": "",
           "x": 2
         }
@@ -149,7 +138,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

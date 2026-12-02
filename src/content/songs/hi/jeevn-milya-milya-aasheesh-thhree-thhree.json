@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "जीवन मिलया मिलया, आशीष ठहरी ठहरी",
-    "roman": "Jeevan Milya milya",
+    "native": "जीवन मिलया, मिलया, आशीष ठहरी, ठहरी",
+    "roman": "jeevan milayaa, milayaa, aasheesh thaharee, thaharee",
     "en": ""
   },
   "aliases": [
@@ -20,24 +20,26 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जीवन मिलया मिलया, आशीष ठहरी ठहरी",
-          "r": "",
+          "n": "जीवन मिलया, मिलया, आशीष ठहरी, ठहरी",
+          "r": "jeevan milayaa, milayaa, aasheesh thaharee, thaharee",
           "e": ""
         },
         {
-          "n": "बरकत आयी आयी ऐ खुदा",
-          "r": "",
+          "n": "बरकत आयी, आयी ऐ खुदा",
+          "r": "barakat aayee, aayee ai khudaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "बंधन टूटे, टूटे, गम भी छूटे, छूटे",
+          "r": "bandhan toote, toote, gam bhee chhoote, chhoote",
           "e": ""
         },
         {
-          "n": "बंधन टूटे टूटे, गम भी छूटे छूटे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आँसू सूखे सूखे ऐ खुदा",
-          "r": "",
-          "e": ""
+          "n": "आँसू सूखे, सूखे ऐ खुदा",
+          "r": "aansoo sookhe, sookhe ai khudaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -47,23 +49,26 @@
       "lines": [
         {
           "n": "मेरी ढाल वो बन जाता, ख्याल रखता हर पल का",
-          "r": "",
+          "r": "meree dhaal vo ban jaataa, khyaal rakhataa har pal kaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरे दुख सुख का साथी मेरे साथ, साथ चलता",
+          "r": "mere dukh sukh kaa saathee mere saath, saath chalataa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ना मैं रूकना रुकना ना मैं थकना, थकना",
+          "r": "naa main rookanaa rukanaa naa main thakanaa, thakanaa",
           "e": ""
         },
         {
-          "n": "मेरे दुख सुख का साथी मेरे साथ साथ चलता",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ना मैं रूकना रुकना ना मैं थकना थकना",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "करूँगा महिमा महिमा ऐ खुदा",
-          "r": "",
-          "e": ""
+          "n": "करूँगा महिमा, महिमा ऐ खुदा",
+          "r": "karoongaa mahimaa, mahimaa ai khudaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -73,23 +78,26 @@
       "lines": [
         {
           "n": "ईमान जो मैनें किया हाथ तेरा थमा लिया",
-          "r": "",
-          "e": ""
+          "r": "eemaan jo mainen kiyaa haath teraa thamaa liyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तूने मुझ पे तरस किया मुझे चंगा कर दिया",
-          "r": "",
+          "r": "toone mujh pe taras kiyaa mujhe changaa kar diyaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "आनन्द पाया, पाया तू जबसे आया, आया",
+          "r": "aanand paayaa, paayaa too jabase aayaa, aayaa",
           "e": ""
         },
         {
-          "n": "आनन्द पाया पाया तू जबसे आया आया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दुश्मन हारे हारे ऐ खुदा",
-          "r": "",
-          "e": ""
+          "n": "दुश्मन हारे, हारे ऐ खुदा",
+          "r": "dushman haare, haare ai khudaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -99,23 +107,26 @@
       "lines": [
         {
           "n": "यीशु जीवन का सागर भरपूरी देता है",
-          "r": "",
-          "e": ""
+          "r": "yeeshu jeevan kaa saagar bharapooree detaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुझे बेटा बनाकर वो आशीष वो देता है",
-          "r": "",
-          "e": ""
+          "r": "mujhe betaa banaakar vo aasheesh vo detaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "न कोई तुझसा मिलया न कोई तुझसा होगा",
-          "r": "",
+          "r": "n koee tujhasaa milayaa n koee tujhasaa hogaa",
           "e": ""
         },
         {
           "n": "तू सबसे सुन्दर सुन्दर ऐ खुदा",
-          "r": "",
-          "e": ""
+          "r": "too sabase sundar sundar ai khudaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -146,7 +157,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

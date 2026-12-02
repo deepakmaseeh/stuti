@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तू मेरा शरणस्थान, तू मेरा गढ़ है",
-    "roman": "",
+    "roman": "too meraa sharanasthaan, too meraa garh hai",
     "en": ""
   },
   "aliases": [],
@@ -18,49 +18,51 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "संकट में मेरा गढ़ मेरा प्रभु",
-          "r": "",
+          "n": "तू मेरा शरणस्थान, तू मेरा गढ़ है",
+          "r": "too meraa sharanasthaan, too meraa garh hai",
           "e": ""
         },
         {
+          "n": "संकट में मेरा गढ़ मेरा प्रभु",
+          "r": "sankat men meraa garh meraa prabhu",
+          "e": "",
+          "x": 2
+        },
+        {
           "n": "आराधना करूँ मैं पूरे दिल से",
-          "r": "",
+          "r": "aaraadhanaa karoon main poore dil se",
           "e": ""
         },
         {
           "n": "मैं तुझको ढूँढूंगा सम्पूर्ण हृदय से",
-          "r": "",
+          "r": "main tujhako dhoondhoongaa sampoorn hriday se",
           "e": ""
         },
         {
           "n": "तेरी सेवा करूँगा तन मन और धन से",
-          "r": "",
+          "r": "teree sevaa karoongaa tan man aur dhan se",
           "e": ""
         },
         {
           "n": "मैं हूँ यहाँ प्रभु, मैं हूँ यहाँ प्रभु",
-          "r": "",
-          "e": ""
+          "r": "main hoon yahaan prabhu, main hoon yahaan prabhu",
+          "e": "",
+          "x": 2
         },
         {
           "n": "उद्धारक मेरा तूं, मेरी चंगाई है,",
-          "r": "",
+          "r": "uddhaarak meraa toon, meree changaaee hai,",
           "e": ""
         },
         {
           "n": "संकट में सामर्थ है, मेरा प्रभु",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
+          "r": "sankat men saamarth hai, meraa prabhu",
+          "e": "",
+          "x": 2
+        },
         {
-          "n": "आराधना करूँ मैं………",
-          "r": "",
+          "n": "आराधना करूँ मैं",
+          "r": "aaraadhanaa karoon main",
           "e": ""
         }
       ]
@@ -71,13 +73,14 @@
       "lines": [
         {
           "n": "तू मेरा चरवाहा, मुझको चरायेगा,",
-          "r": "",
+          "r": "too meraa charavaahaa, mujhako charaayegaa,",
           "e": ""
         },
         {
           "n": "मुझको संभालेगा, मेरा प्रभु",
-          "r": "",
-          "e": ""
+          "r": "mujhako sanbhaalegaa, meraa prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -93,7 +96,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -104,7 +108,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

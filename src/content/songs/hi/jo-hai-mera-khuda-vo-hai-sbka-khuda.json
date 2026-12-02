@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जो है मेरा खुदा वो है सबका खुदा",
-    "roman": "",
+    "roman": "jo hai meraa khudaa vo hai sabakaa khudaa",
     "en": ""
   },
   "aliases": [],
@@ -19,8 +19,9 @@
       "lines": [
         {
           "n": "जो है मेरा खुदा वो है सबका खुदा",
-          "r": "",
-          "e": ""
+          "r": "jo hai meraa khudaa vo hai sabakaa khudaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -29,9 +30,10 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हालेलुया, हालेलुया हालेलुया, हालेलुया",
-          "r": "",
-          "e": ""
+          "n": "हालेलुया, हालेलुया,हालेलुया, हालेलुया",
+          "r": "haaleluyaa, haaleluyaa,haaleluyaa, haaleluyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -41,13 +43,14 @@
       "lines": [
         {
           "n": "सृष्टि को रचने वाला वोही हम सबका रखवाला वोही",
-          "r": "",
+          "r": "srishti ko rachane vaalaa vohee ham sabakaa rakhavaalaa vohee",
           "e": ""
         },
         {
           "n": "उसकी महिमा करे, उसकी महिमा करे",
-          "r": "",
-          "e": ""
+          "r": "usakee mahimaa kare, usakee mahimaa kare",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -57,13 +60,14 @@
       "lines": [
         {
           "n": "उसके लहू से मिलती शिफा, पापों से सबको मिलती क्षमा",
-          "r": "",
+          "r": "usake lahoo se milatee shiphaa, paapon se sabako milatee kshamaa",
           "e": ""
         },
         {
           "n": "मिलता है जीवन नया",
-          "r": "",
-          "e": ""
+          "r": "milataa hai jeevan nayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -73,13 +77,14 @@
       "lines": [
         {
           "n": "चाहे जमीन हो या असमान, कोइ नहीं उसके समान",
-          "r": "",
+          "r": "chaahe jameen ho yaa asamaan, koi naheen usake samaan",
           "e": ""
         },
         {
           "n": "वो है ज़िंदा ख़ुदा, वो है ज़िंदा ख़ुदा",
-          "r": "",
-          "e": ""
+          "r": "vo hai zindaa khudaa, vo hai zindaa khudaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -106,7 +111,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

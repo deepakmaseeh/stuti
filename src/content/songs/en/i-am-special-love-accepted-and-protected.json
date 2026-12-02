@@ -21,6 +21,17 @@
           "n": "I am special love accepted and protected",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "I am special love accepted and protected",
+          "r": "",
+          "e": ""
         },
         {
           "n": "I am the apple of his eye",
@@ -33,7 +44,7 @@
           "e": ""
         },
         {
-          "n": "love protected",
+          "n": "Love protected",
           "r": "",
           "e": ""
         },
@@ -58,7 +69,7 @@
           "e": ""
         },
         {
-          "n": "His love will never never change",
+          "n": "His love will never, never change",
           "r": "",
           "e": ""
         }

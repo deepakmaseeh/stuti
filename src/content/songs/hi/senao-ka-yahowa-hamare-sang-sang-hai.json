@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सेनाओं का यहोवा हमारे संग-संग है",
-    "roman": "",
+    "roman": "senaaon kaa yahovaa hamaare sang-sang hai",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "सेनाओं का यहोवा मेरे संग संग है",
-          "r": "",
+          "n": "सेनाओं का यहोवा मेरे संग, संग है",
+          "r": "senaaon kaa yahovaa mere sang, sang hai",
           "e": ""
         },
         {
           "n": "याकुब का परमेश्वर हमारा ऊँचा गड है",
-          "r": "",
-          "e": ""
+          "r": "yaakub kaa parameshvar hamaaraa oonchaa gad hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,19 +35,21 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जिसने आकाश बनाया… जिसने पॄथ्वी बनाई…",
-          "r": "",
-          "e": ""
+          "n": "जिसने आकाश बनाया जिसने पॄथ्वी बनाई",
+          "r": "jisane aakaash banaayaa jisane pthvee banaaee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जो सर्व शक्तिमान प्रभु है",
-          "r": "",
+          "r": "jo sarv shaktimaan prabhu hai",
           "e": ""
         },
         {
-          "n": "वो यहोवा हमारे संग संग है",
-          "r": "",
-          "e": ""
+          "n": "वो यहोवा हमारे संग, संग है",
+          "r": "vo yahovaa hamaare sang, sang hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,19 +58,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "समुद्र को जिसने दुभागा…जंगल से मार्ग है निकाला",
-          "r": "",
-          "e": ""
+          "n": "समुद्र को जिसने दुभागाजंगल से मार्ग है निकाला",
+          "r": "samudr ko jisane dubhaagaajangal se maarg hai nikaalaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जो वाईदे को करता है पूरा",
-          "r": "",
+          "r": "jo vaaeede ko karataa hai pooraa",
           "e": ""
         },
         {
-          "n": "वो यहोवा हमारे संग संग है",
-          "r": "",
-          "e": ""
+          "n": "वो यहोवा हमारे संग, संग है",
+          "r": "vo yahovaa hamaare sang, sang hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -77,18 +82,20 @@
       "lines": [
         {
           "n": "लाजर को जिसने जिलाया जकई को जिसने बचाया",
-          "r": "",
-          "e": ""
+          "r": "laajar ko jisane jilaayaa jakaee ko jisane bachaayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जीसके लिए सब कुछ संभव है",
-          "r": "",
+          "r": "jeesake lie sab kuchh sanbhav hai",
           "e": ""
         },
         {
-          "n": "वो यहोवा हमारे संग संग है",
-          "r": "",
-          "e": ""
+          "n": "वो यहोवा हमारे संग, संग है",
+          "r": "vo yahovaa hamaare sang, sang hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -107,7 +114,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-20"
+    "ccf-20",
+    "Christian Faith and Hope"
   ],
   "rights": {
     "status": "licensed",
@@ -118,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

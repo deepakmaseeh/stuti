@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु मिल गया मुझको यीशु मिल गया -2",
-    "roman": "Yeshu Mil Gaya Mujhko",
+    "roman": "yeeshu mil gayaa mujhako yeeshu mil gayaa -",
     "en": ""
   },
   "aliases": [
@@ -20,9 +20,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यीशु मिल गया मुझको यीशु मिल गया -2",
-          "r": "",
-          "e": ""
+          "n": "यीशु मिल गया मुझको यीशु मिल गया",
+          "r": "yeeshu mil gayaa mujhako yeeshu mil gayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तो जीवन में सब कुछ मिला",
+          "r": "to jeevan men sab kuchh milaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,9 +38,27 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तो जीवन में सब कुछ मिला -2",
-          "r": "",
+          "n": "भटक रहा था मैं, अंधेरी राह पर",
+          "r": "bhatak rahaa thaa main, andheree raah par",
           "e": ""
+        },
+        {
+          "n": "तन्हा अकेला, जाता किधर?",
+          "r": "tanhaa akelaa, jaataa kidhar?",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "खोजते मुझको यीशु चला आया",
+          "r": "khojate mujhako yeeshu chalaa aayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "और जीवन में सब कुछ मिला",
+          "r": "aur jeevan men sab kuchh milaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -42,68 +67,27 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "भटक रहा था मैं, अंधेरी राह पर",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "तन्हा अकेला, जाता किधर? -2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "खोजते मुझको यीशु चला आया -2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "और जीवन में सब कुछ मिला -2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 7",
-      "lines": [
-        {
           "n": "सूली पे ले लिया, पापों को मेरे",
-          "r": "",
+          "r": "soolee pe le liyaa, paapon ko mere",
           "e": ""
         },
         {
-          "n": "जान दे दी बदले, जान के मेरे -2",
-          "r": "",
-          "e": ""
+          "n": "जान दे दी बदले, जान के मेरे",
+          "r": "jaan de dee badale, jaan ke mere",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तोड़े सारे बंधन आज़ाद है किया -2",
-          "r": "",
-          "e": ""
+          "n": "तोड़े सारे बंधन आज़ाद है किया",
+          "r": "tore saare bandhan aazaad hai kiyaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "और जीने का मकसद मिला -2",
-          "r": "",
-          "e": ""
+          "n": "और जीने का मकसद मिला",
+          "r": "aur jeene kaa makasad milaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -134,7 +118,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

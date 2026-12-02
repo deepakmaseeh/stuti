@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रभु महान विचारूं कार्य तेरे",
-    "roman": "",
+    "roman": "prabhu mahaan vichaaroon kaary tere",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "प्रभु महान, विचारुं कार्य तेरे, कितने अद्भुद, जो तूने बनाए,",
-          "r": "",
+          "r": "prabhu mahaan, vichaarun kaary tere, kitane adbhud, jo toone banaae,",
           "e": ""
         },
         {
           "n": "देखूँ तारे, सुनूँ गर्जन भंयकर, सामर्थ तेरी, सारे भूमण्डल पर।",
-          "r": "",
+          "r": "dekhoon taare, sunoon garjan bhanyakar, saamarth teree, saare bhoomandal par.",
           "e": ""
         }
       ]
@@ -35,17 +35,17 @@
       "lines": [
         {
           "n": "प्रशंसा होवे प्रभु यीशु की, कितना महान, कितना महान",
-          "r": "",
+          "r": "prashansaa hove prabhu yeeshu kee, kitanaa mahaan, kitanaa mahaan",
           "e": ""
         },
         {
-          "n": "प्रशंसा होवे, प्रभु यीशु की, कितना महान, कितना म-हान।",
-          "r": "",
+          "n": "प्रशंसा होवे, प्रभु यीशु की, कितना महान, कितना महान।",
+          "r": "prashansaa hove, prabhu yeeshu kee, kitanaa mahaan, kitanaa m-haan.",
           "e": ""
         },
         {
           "n": "जब सोचता हूँ, कि पिता अपना पुत्र, मरने भेजा, है वर्णन से अपार।",
-          "r": "",
+          "r": "jab sochataa hoon, ki pitaa apanaa putr, marane bhejaa, hai varnan se apaar.",
           "e": ""
         }
       ]
@@ -55,24 +55,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "कि क्रूस पर उस, ने मेरे पाप सब लेकर, रक्त बहाया, कि मेरा हो उद्धार।",
-          "r": "",
+          "n": "वन के बीच में तराई मध्य विचरूँमधुर संगीत मैं चिड़ियों का सुनूँपहाड़ विशाल से जब मैं नीचे देखूँझरने बहते लगती शीतल वायु",
+          "r": "van ke beech men taraaee madhy vicharoonmadhur sangeet main chiriyon kaa sunoonpahaar vishaal se jab main neeche dekhoonjharane bahate lagatee sheetal vaayu",
           "e": ""
         },
         {
-          "n": "मसीह आएगा, शब्द तुरही का होगा, मुझे लेगा जहाँ आनन्द महान।",
-          "r": "",
+          "n": "जब सोचता हूँ कि पिता अपना पुत्रमरने भेजा है वर्णन से अपारकि क्रूस पर उसने मेरे पाप सब लेकररक्त बहाया कि मेरा हो उद्धार",
+          "r": "VERSE  versejab sochataa hoon ki pitaa apanaa putramarane bhejaa hai varnan se apaaraki kroos par usane mere paap sab lekararakt bahaayaa ki meraa ho uddhaar",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
-          "n": "मैं झूकूँगा, साथ आदर भक्ति दीनता, और गाऊँगा, प्रभु कितना महान।",
-          "r": "",
+          "n": "मसीह आएगा, शब्द तुरही का होगामुझे लेगा जहाँ आनन्द महानमैं झुकूँगा सदादर भक्ति देताऔर गाऊंगा प्रभु कितना महान",
+          "r": "VERSE  versemaseeh aaegaa, shabd turahee kaa hogaamujhe legaa jahaan aanand mahaanamain jhukoongaa sadaadar bhakti detaaaur gaaoongaa prabhu kitanaa mahaan",
           "e": ""
         }
       ]
@@ -89,7 +83,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -100,7 +95,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

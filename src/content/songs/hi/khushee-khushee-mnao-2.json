@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "खुशी खुशी मनाओ – 2",
-    "roman": "Khushi khushi manao",
+    "native": "खुशी, खुशी मनाओ – 2",
+    "roman": "khushee, khushee manaao",
     "en": ""
   },
   "aliases": [
@@ -20,28 +20,28 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "खुशी खुशी मनाओ – 2",
-          "r": "",
+          "n": "खुशी, खुशी मनाओ",
+          "r": "khushee, khushee manaao",
           "e": ""
         },
         {
-          "n": "बोलो बोलो मसीहा की जय जय जय – 2",
-          "r": "",
+          "n": "बोलो, बोलो मसीहा की जय, जय, जय",
+          "r": "bolo, bolo maseehaa kee jay, jay, jay",
           "e": ""
         },
         {
-          "n": "मेरे लिये आया, मेरे लिये जीया – 2, मेरे लिये यीशु ने दुःख उठाया – 2",
-          "r": "",
+          "n": "मेरे लिये आया, मेरे लिये जीया , मेरे लिये यीशु ने दुःख उठाया",
+          "r": "mere liye aayaa, mere liye jeeyaa , mere liye yeeshu ne duhkh uthaayaa",
           "e": ""
         },
         {
-          "n": "मेरे लिये मारा गया, मेरे लिये गाड़ा गया – 2, मेरे लिये फिर जी उठा, मेरा है मसीह – 2",
-          "r": "",
+          "n": "मेरे लिये मारा गया, मेरे लिये गाड़ा गया , मेरे लिये फिर जी उठा, मेरा है मसीह",
+          "r": "mere liye maaraa gayaa, mere liye gaaraa gayaa , mere liye phir jee uthaa, meraa hai maseeh",
           "e": ""
         },
         {
           "n": "मैं मसीह का हूँ, हम मसीह के हैं",
-          "r": "",
+          "r": "main maseeh kaa hoon, ham maseeh ke hain",
           "e": ""
         }
       ]
@@ -73,7 +73,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

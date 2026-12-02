@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "कौन है कौन है राजाओं का राजा",
-    "roman": "",
+    "roman": "kaun hai kaun hai raajaaon kaa raajaa",
     "en": ""
   },
   "aliases": [],
@@ -18,24 +18,25 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "राजाओं का राजा… येशु राजा",
-          "r": "",
+          "n": "राजाओं का राजा येशु राजा",
+          "r": "raajaaon kaa raajaa yeshu raajaa",
           "e": ""
         },
         {
           "n": "जगत में राज्य करेगा",
-          "r": "",
+          "r": "jagat men raajy karegaa",
           "e": ""
         },
         {
-          "n": "हाल्लेलुयाह… हाल्लेलुयाह…",
-          "r": "",
+          "n": "हाल्लेलुयाह हाल्लेलुयाह",
+          "r": "haalleluyaah haalleluyaah",
           "e": ""
         },
         {
           "n": "उसका धन्यवाद करो",
-          "r": "",
-          "e": ""
+          "r": "usakaa dhanyavaad karo",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -44,13 +45,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "यहोवा का धन्यवाद करो… क्योंकि वह भला है…",
-          "r": "",
+          "n": "यहोवा का धन्यवाद करो क्योंकि वह भला है",
+          "r": "yahovaa kaa dhanyavaad karo kyonki vah bhalaa hai",
           "e": ""
         },
         {
-          "n": "उसकी करूणा सदा की है…धन्यवाद करो",
-          "r": "",
+          "n": "उसकी करूणा सदा की हैधन्यवाद करो",
+          "r": "usakee karoonaa sadaa kee haidhanyavaad karo",
           "e": ""
         }
       ]
@@ -60,13 +61,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "उसने अपनी बुद्धि सै… आकाश बनाया…",
-          "r": "",
+          "n": "उसने अपनी बुद्धि सै आकाश बनाया",
+          "r": "usane apanee buddhi sai aakaash banaayaa",
           "e": ""
         },
         {
-          "n": "उसकी करूणा सदा की है…धन्यवाद करो",
-          "r": "",
+          "n": "उसकी करूणा सदा की हैधन्यवाद करो",
+          "r": "usakee karoonaa sadaa kee haidhanyavaad karo",
           "e": ""
         }
       ]
@@ -76,18 +77,18 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "उसको छोडकर कोई बढे बढे…आश्चर्य कर्म नही करता",
-          "r": "",
+          "n": "उसको छोडकर कोई बढे बढेआश्चर्य कर्म नही करता",
+          "r": "usako chhodakar koee badhe badheaashchary karm nahee karataa",
           "e": ""
         },
         {
           "n": "आश्चर्य कर्म नही करता",
-          "r": "",
+          "r": "aashchary karm nahee karataa",
           "e": ""
         },
         {
-          "n": "उसकी करूणा सदा की है…धन्यवाद करो",
-          "r": "",
+          "n": "उसकी करूणा सदा की हैधन्यवाद करो",
+          "r": "usakee karoonaa sadaa kee haidhanyavaad karo",
           "e": ""
         }
       ]
@@ -118,7 +119,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

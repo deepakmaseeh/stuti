@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु कैसा दोस्त प्यारा, पाप और दुख उठाने को,",
-    "roman": "Yeshu Kaisa dost pyar",
+    "roman": "yeeshu kaisaa dost pyaaraa, paap aur dukh uthaane ko,",
     "en": ""
   },
   "aliases": [
@@ -21,22 +21,22 @@
       "lines": [
         {
           "n": "यीशु कैसा दोस्त प्यारा, पाप और दुख उठाने को,",
-          "r": "",
+          "r": "yeeshu kaisaa dost pyaaraa, paap aur dukh uthaane ko,",
           "e": ""
         },
         {
           "n": "उसकी शरण हम ले सकते, हम पर दुख का भार जब हो।",
-          "r": "",
+          "r": "usakee sharan ham le sakate, ham par dukh kaa bhaar jab ho.",
           "e": ""
         },
         {
           "n": "कितना सुख हम उससे पाते, कितने दुख से बचते भी,",
-          "r": "",
+          "r": "kitanaa sukh ham usase paate, kitane dukh se bachate bhee,",
           "e": ""
         },
         {
           "n": "जो हम सभी को ले जाके, प्रभु को बताते ही।",
-          "r": "",
+          "r": "jo ham sabhee ko le jaake, prabhu ko bataate hee.",
           "e": ""
         }
       ]
@@ -47,22 +47,22 @@
       "lines": [
         {
           "n": "क्या परीक्षा में हम पड़े, व्याकुलता भी हो हमें,",
-          "r": "",
+          "r": "kyaa pareekshaa men ham p, vyaakulataa bhee ho hamen,",
           "e": ""
         },
         {
           "n": "आशा प्रभु ही पर रख के, उससे जाके सब कहें।",
-          "r": "",
+          "r": "aashaa prabhu hee par rakh ke, usase jaake sab kahen.",
           "e": ""
         },
         {
           "n": "सच्चा मित्र ऐसा कौन है, जो संभालें दुखों से,",
-          "r": "",
+          "r": "sachchaa mitr aisaa kaun hai, jo sanbhaalen dukhon se,",
           "e": ""
         },
         {
           "n": "सारी निर्बलता वह जानता, उससे जाके सब कहें।",
-          "r": "",
+          "r": "saaree nirbalataa vah jaanataa, usase jaake sab kahen.",
           "e": ""
         }
       ]
@@ -73,22 +73,22 @@
       "lines": [
         {
           "n": "क्या हम दबतें भारी बोझ से, बल भी जाता सब रहा,",
-          "r": "",
+          "r": "kyaa ham dabaten bhaaree bojh se, bal bhee jaataa sab rahaa,",
           "e": ""
         },
         {
           "n": "प्यारा प्रभु है सहारा, उससे जा के सब कहें।",
-          "r": "",
+          "r": "pyaaraa prabhu hai sahaaraa, usase jaa ke sab kahen.",
           "e": ""
         },
         {
-          "n": "क्या अनाथ और मित्र-हीन है, उससे जाके सब कहें,",
-          "r": "",
+          "n": "क्या अनाथ और मित्रहीन है, उससे जाके सब कहें,",
+          "r": "kyaa anaath aur mitr-heen hai, usase jaake sab kahen,",
           "e": ""
         },
         {
           "n": "अपनी गोद में वा उठा के, शांति देगा वह हमें।",
-          "r": "",
+          "r": "apanee god men vaa uthaa ke, shaanti degaa vah hamen.",
           "e": ""
         }
       ]
@@ -120,7 +120,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

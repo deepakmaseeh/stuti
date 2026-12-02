@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "बैतलह के गौशाले में चमका एक तारा",
-    "roman": "",
+    "roman": "baitalah ke gaushaale men chamakaa ek taaraa",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,27 @@
       "lines": [
         {
           "n": "बैतलह के गौशाले में चमका एक तारा",
-          "r": "",
+          "r": "baitalah ke gaushaale men chamakaa ek taaraa",
+          "e": ""
+        },
+        {
+          "n": "कहता है पैदा हुआ यीशु हमारा",
+          "r": "kahataa hai paidaa huaa yeeshu hamaaraa",
+          "e": ""
+        },
+        {
+          "n": "ये सुसमाचार है कि प्रभु है आया",
+          "r": "ye susamaachaar hai ki prabhu hai aayaa",
+          "e": ""
+        },
+        {
+          "n": "मनुष्य के रुप में उद्धार लाया",
+          "r": "manushy ke rup men uddhaar laayaa",
+          "e": ""
+        },
+        {
+          "n": "बैतलह के गौशाले में........",
+          "r": "baitalah ke gaushaale men........",
           "e": ""
         }
       ]
@@ -29,28 +49,38 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "298206510096500बैतलह के गौशाले में चमका एक तारा",
-          "r": "",
+          "n": "प्रेम जगत को आया बचाने",
+          "r": "prem jagat ko aayaa bachaane",
           "e": ""
         },
         {
-          "n": "कहता है पैदा हुआ यीशु हमारा",
-          "r": "",
+          "n": "नवजीवन को हमें दिलाने",
+          "r": "navajeevan ko hamen dilaane",
           "e": ""
         },
         {
-          "n": "ये सुसमाचार है कि प्रभु है आया",
-          "r": "",
+          "n": "नाम है जीसका यीशु मसीह",
+          "r": "naam hai jeesakaa yeeshu maseeh",
           "e": ""
         },
         {
-          "n": "मनुष्य के रुप में उद्धार लाया",
-          "r": "",
+          "n": "देता संदेश ज़हां को",
+          "r": "detaa sandesh zahaan ko",
+          "e": ""
+        },
+        {
+          "n": "पूरब दिशा का तारा, चले गड़रिया",
+          "r": "poorab dishaa kaa taaraa, chale garariyaa",
+          "e": ""
+        },
+        {
+          "n": "दण्डवत करने, अपने मुक्तिदाता को",
+          "r": "dandavat karane, apane muktidaataa ko",
           "e": ""
         },
         {
           "n": "बैतलह के गौशाले में........",
-          "r": "",
+          "r": "baitalah ke gaushaale men........",
           "e": ""
         }
       ]
@@ -60,84 +90,43 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "प्रेम जगत को आया बचाने",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "नवजीवन को हमें दिलाने",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "नाम है जीसका यीशु मसीह",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "देता संदेश ज़हां को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पूरब दिशा का तारा, चले गड़रिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दण्डवत करने, अपने मुक्तिदाता को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "बैतलह के गौशाले में........",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "28765507112000देश – देश के राजा आए",
-          "r": "",
+          "n": "देश देश के राजा आए",
+          "r": "desh desh ke raajaa aae",
           "e": ""
         },
         {
           "n": "सोना मुर्र लोबान चढ़ाएं",
-          "r": "",
+          "r": "sonaa murr lobaan charhaaen",
           "e": ""
         },
         {
           "n": "द्वार खुले हम हृदय लेकर आए",
-          "r": "",
+          "r": "dvaar khule ham hriday lekar aae",
           "e": ""
         },
         {
           "n": "हम भी उसके द्वार पर जाएं",
-          "r": "",
+          "r": "ham bhee usake dvaar par jaaen",
           "e": ""
         },
         {
           "n": "अपना जीवन भेंट चढ़ाए",
-          "r": "",
+          "r": "apanaa jeevan bhent charhaae",
           "e": ""
         },
         {
           "n": "उसकी जय और सन्ना गाएं",
-          "r": "",
+          "r": "usakee jay aur sannaa gaaen",
           "e": ""
         },
         {
           "n": "सारे जगत का पालनहारा",
-          "r": "",
+          "r": "saare jagat kaa paalanahaaraa",
           "e": ""
         },
         {
           "n": "बैतलह के गौशाले में........",
-          "r": "",
+          "r": "baitalah ke gaushaale men........",
           "e": ""
         }
       ]
@@ -169,7 +158,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

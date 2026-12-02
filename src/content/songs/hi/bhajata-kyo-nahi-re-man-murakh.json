@@ -8,46 +8,58 @@
   ],
   "title": {
     "native": "भजता क्यों नहीं रे मन मूरख",
-    "roman": "",
+    "roman": "bhajataa kyon naheen re man moorakh",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "भजता क्यों नहीं रे मन मूरख",
-          "r": "",
+          "n": "कोरस भजता क्यों नहीं रे मन मूरख",
+          "r": "koras bhajataa kyon naheen re man moorakh",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु नाम सच्चा नाम।",
+          "r": "yeeshu naam sachchaa naam.",
+          "e": ""
+        },
+        {
+          "n": "पार करेगा जीवन नैय्या,",
+          "r": "paar karegaa jeevan naiyyaa,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु नाम सच्चा नाम।",
+          "r": "yeeshu naam sachchaa naam.",
           "e": ""
         }
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "406400014224000कोरस: भजता क्यों नहीं रे मन मूरख,",
-          "r": "",
+          "n": "भव सागर से है यदि तरना, दुःख संकट से नहीं कुछ डरना।",
+          "r": "bhav saagar se hai yadi taranaa, duhkh sankat se naheen kuchh daranaa.",
           "e": "",
           "x": 2
-        },
-        {
-          "n": "यीशु नाम सच्चा नाम।",
-          "r": "",
-          "e": ""
         },
         {
           "n": "पार करेगा जीवन नैय्या,",
-          "r": "",
+          "r": "paar karegaa jeevan naiyyaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु नाम सच्चा नाम।",
-          "r": "",
+          "r": "yeeshu naam sachchaa naam.",
           "e": ""
         }
       ]
@@ -57,20 +69,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "भव सागर से है यदि तरना, दुःख संकट से नहीं कुछ डरना।",
-          "r": "",
+          "n": "दुनियाँ में तूने पाप कमाया, पाप में सारा वक्त गंवाया।",
+          "r": "duniyaan men toone paap kamaayaa, paap men saaraa vakt ganvaayaa.",
           "e": "",
           "x": 2
         },
         {
-          "n": "पार करेगा जीवन नैय्या,",
-          "r": "",
+          "n": "यीशु नाम को क्यों नहीं भजता,",
+          "r": "yeeshu naam ko kyon naheen bhajataa,",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु नाम सच्चा नाम।",
-          "r": "",
+          "r": "yeeshu naam sachchaa naam.",
           "e": ""
         }
       ]
@@ -80,43 +92,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "दुनियाँ में तूने पाप कमाया, पाप में सारा वक्त गंवाया।",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "यीशु नाम को क्यों नहीं भजता,",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "यीशु नाम सच्चा नाम।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "टूटे-फूटे हौज़ बनाए, जिनमें पूरी शान्ति न पाये।",
-          "r": "",
+          "n": "टूटेफूटे हौज़ बनाए, जिनमें पूरी शान्ति न पाये।",
+          "r": "toote-phoote hau banaae, jinamen pooree shaanti n paaye.",
           "e": "",
           "x": 2
         },
         {
           "n": "तुझको पूरी शान्ति देगा,",
-          "r": "",
+          "r": "tujhako pooree shaanti degaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु नाम सच्चा नाम।",
-          "r": "",
+          "r": "yeeshu naam sachchaa naam.",
           "e": ""
         }
       ]
@@ -127,19 +116,19 @@
       "lines": [
         {
           "n": "दुनियाँ से तुझे हो कभी जाना, फिर माया में क्यों फंस जाना।",
-          "r": "",
+          "r": "duniyaan se tujhe ho kabhee jaanaa, phir maayaa men kyon phans jaanaa.",
           "e": "",
           "x": 2
         },
         {
           "n": "जीना है तुझे जब लग भज ले,",
-          "r": "",
+          "r": "jeenaa hai tujhe jab lag bhaj le,",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु नाम सच्चा नाम",
-          "r": "",
+          "r": "yeeshu naam sachchaa naam",
           "e": ""
         }
       ]
@@ -156,7 +145,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Bhajan"
   ],
   "rights": {
     "status": "licensed",
@@ -167,7 +157,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

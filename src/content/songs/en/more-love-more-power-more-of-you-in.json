@@ -21,81 +21,68 @@
           "n": "More love, More power, More of you in",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "More love, More power, More of you in my life",
+          "r": "",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "my life",
+          "n": "And I will worship you with all of my heart,",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "I will worship you with all of my mind,",
           "r": "",
           "e": ""
         },
         {
-          "n": "And I will worship you with all of my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "heart,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "I will worship you with all of my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "mind,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "I will worship you with all of my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "strength,",
+          "n": "I will worship you with all of my strength,",
           "r": "",
           "e": ""
         },
         {
           "n": "For you are my Lord, you are my Lord",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "And I will seek your face with all of my heart,",
+          "r": "",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "And I will seek your face with all of",
+          "n": "I will seek your face with all of my mind,",
           "r": "",
           "e": ""
         },
         {
-          "n": "my heart,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "I will seek your face with all of my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "mind,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "I will seek your face with all of my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "strength,",
+          "n": "I will seek your face with all of my strength,",
           "r": "",
           "e": ""
         },
         {
           "n": "For you are my Lord, you are my Lord",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

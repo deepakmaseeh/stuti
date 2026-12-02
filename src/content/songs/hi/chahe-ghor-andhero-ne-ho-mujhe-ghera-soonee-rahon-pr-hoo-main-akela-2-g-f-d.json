@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "चाहे घोर अंधेरो ने हो मुझे घेरा, सूनी राहों पर हू मैं अकेला - 2 G F D",
-    "roman": "Chahe Ghor Andhero Ne Ho",
+    "native": "चाहे घोर अंधेरो ने हो मुझे घेरा, सूनी राहों पर हू मैं अकेला -",
+    "roman": "chaahe ghor andhero ne ho mujhe gheraa, soonee raahon par hoo main akelaa -",
     "en": ""
   },
   "aliases": [
@@ -20,19 +20,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "चाहे घोर अंधेरो ने हो मुझे घेरा, सूनी राहों पर हू मैं अकेला - 2 G F D",
-          "r": "",
+          "n": "चाहे घोर अंधेरो ने हो मुझे घेरा, सूनी राहों पर हू मैं अकेला",
+          "r": "chaahe ghor andhero ne ho mujhe gheraa, soonee raahon par hoo main akelaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं ना डरूँगा, मैं ना डरूँगा",
+          "r": "main naa daroongaa, main naa daroongaa",
           "e": ""
         },
         {
-          "n": "मैं ना डरूँगा, मैं ना डरूँगा……",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू मेरा बल, तू मेरी ढाल....... यीशु तू ही मेरी चट्टान।",
-          "r": "",
-          "e": ""
+          "n": "तू मेरा बल, तू मेरी ढाल....... यीशु तू ही मेरी चट्टान।आँधी हो या, या हो तूफ़ान, यीशु मेरा सर्वशक्तिमान",
+          "r": "too meraa bal, too meree dhaal....... yeeshu too hee meree chattaan.aandhee ho yaa, yaa ho toofaan, yeeshu meraa sarvashaktimaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -41,18 +43,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "निराशाओं ने हो जब घेरा, उलझनों में पड़ा मन मेरा",
-          "r": "",
+          "n": "निराशाओं ने हो जब घेरा, उलझनों में पड़ा मन मेरा...मैं न डरूँगा, मैं न डरूँगा.",
+          "r": "niraashaaon ne ho jab gheraa, ulajhanon men paraa man meraa...main n daroongaa, main n daroongaa.",
           "e": ""
         },
         {
-          "n": "मैं ना डरूँगा, मैं ना डरूँगा……",
-          "r": "",
-          "e": ""
-        },
+          "n": "तू मेरा बल, तू मेरी ढाल....... यीशु तू ही मेरी चट्टान।आँधी हो या, या हो तूफ़ान, यीशु मेरा सर्वशक्तिमान",
+          "r": "too meraa bal, too meree dhaal....... yeeshu too hee meree chattaan.aandhee ho yaa, yaa ho toofaan, yeeshu meraa sarvashaktimaan",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "तू मेरा बल, तू मेरी ढाल....... यीशु तू ही मेरी चट्टान।",
-          "r": "",
+          "n": "असंभव कुछ भी नहींअसंभव कुछ भी नहीं, यीशु नाम मेंयीशु तू जो साथ है",
+          "r": "asanbhav kuchh bhee naheenasanbhav kuchh bhee naheen, yeeshu naam menyeeshu too jo saath hai",
           "e": ""
         }
       ]
@@ -84,7 +93,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

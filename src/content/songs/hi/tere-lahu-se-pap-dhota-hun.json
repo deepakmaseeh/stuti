@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरे लहू से पाप धोता हूँ तू बढ़ता जा मैं कम होता हूँ",
-    "roman": "",
+    "roman": "tere lahoo se paap dhotaa hoon too btaa jaa main kam hotaa hoon",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,18 @@
       "lines": [
         {
           "n": "तेरे लहू से पाप धोता हूँ",
-          "r": "",
+          "r": "tere lahoo se paap dhotaa hoon",
+          "e": ""
+        },
+        {
+          "n": "तू बढ़ता जा मैं कम होता हूँ",
+          "r": "too btaa jaa main kam hotaa hoon",
           "e": "",
           "x": 2
         },
         {
-          "n": "तू बढ़ता जा मैं कम होता हूँ",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "तू बढ़ता जा, तू बढ़ता जा, तू बढ़ता जा मैं कम होता हूँ",
-          "r": "",
+          "r": "too btaa jaa, too btaa jaa, too btaa jaa main kam hotaa hoon",
           "e": ""
         }
       ]
@@ -41,34 +41,35 @@
       "lines": [
         {
           "n": "तेरे कलाम दिल में रखा है, तेरा वादा सच्चा है",
-          "r": "",
-          "e": ""
+          "r": "tere kalaam dil men rakhaa hai, teraa vaadaa sachchaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरा ही नाम सबसे अच्छा है",
-          "r": "",
+          "r": "teraa hee naam sabase achchhaa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "अपनी खुदी से हाथ धोता हूँ,",
-          "r": "",
+          "r": "apanee khudee se haath dhotaa hoon,",
           "e": ""
         },
         {
           "n": "तू बढ़ता जा मैं कम होता हूँ",
-          "r": "",
+          "r": "too btaa jaa main kam hotaa hoon",
           "e": "",
           "x": 2
         },
         {
           "n": "तू बढ़ता जा, तू बढ़ता जा,",
-          "r": "",
+          "r": "too btaa jaa, too btaa jaa,",
           "e": ""
         },
         {
           "n": "तू बढ़ता जा मैं कम होता हू",
-          "r": "",
+          "r": "too btaa jaa main kam hotaa hoo",
           "e": ""
         }
       ]
@@ -79,34 +80,35 @@
       "lines": [
         {
           "n": "तेरा कलाम जीवन की रोटी, तेरा कलाम राहों की ज्योति",
-          "r": "",
-          "e": ""
+          "r": "teraa kalaam jeevan kee rotee, teraa kalaam raahon kee jyoti",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरा कलाम है हंसी मोती",
-          "r": "",
+          "r": "teraa kalaam hai hansee motee",
           "e": "",
           "x": 2
         },
         {
           "n": "दिल की माला में पिरोता हूँ,",
-          "r": "",
+          "r": "dil kee maalaa men pirotaa hoon,",
           "e": ""
         },
         {
           "n": "तू बढ़ता जा मैं कम होता हूँ",
-          "r": "",
+          "r": "too btaa jaa main kam hotaa hoon",
           "e": "",
           "x": 2
         },
         {
           "n": "तू बढ़ता जा, तू बढ़ता जा,",
-          "r": "",
+          "r": "too btaa jaa, too btaa jaa,",
           "e": ""
         },
         {
           "n": "तू बढ़ता जा मैं कम होता हूँ",
-          "r": "",
+          "r": "too btaa jaa main kam hotaa hoon",
           "e": ""
         }
       ]
@@ -134,7 +136,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "कामयाब होंगे हम…येशु जो साथ है",
-    "roman": "",
+    "roman": "kaamayaab honge hamyeshu jo saath hai",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "कामयाब होंगे हम…येशु जो साथ है",
-          "r": "",
+          "n": "कामयाब होंगे हमयेशु जो साथ है",
+          "r": "kaamayaab honge hamyeshu jo saath hai",
           "e": ""
         },
         {
-          "n": "जीतेंगे हम हर बाझी…सर पर जो उसका हाथ है",
-          "r": "",
+          "n": "जीतेंगे हम हर बाझीसर पर जो उसका हाथ है",
+          "r": "jeetenge ham har baajheesar par jo usakaa haath hai",
           "e": ""
         },
         {
-          "n": "राजा हमारा है…येशू मसीहा",
-          "r": "",
+          "n": "राजा हमारा हैयेशू मसीहा",
+          "r": "raajaa hamaaraa haiyeshoo maseehaa",
           "e": ""
         },
         {
-          "n": "हा…ले…लु…याह 2",
-          "r": "",
+          "n": "हालेलुयाह",
+          "r": "haaleluyaah",
           "e": ""
         }
       ]
@@ -44,13 +44,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दोडेंगे ऐसी दौड का… पुरसकार हम पायेंगे…",
-          "r": "",
+          "n": "दोडेंगे ऐसी दौड का पुरसकार हम पायेंगे",
+          "r": "dodenge aisee daud kaa purasakaar ham paayenge",
           "e": ""
         },
         {
-          "n": "भारत के हर कोने में… होसन्ना गाये",
-          "r": "",
+          "n": "भारत के हर कोने में होसन्ना गाये",
+          "r": "bhaarat ke har kone men hosannaa gaaye",
           "e": ""
         }
       ]
@@ -60,13 +60,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "क्रीया हम येशु का… जायेंगे लेके दूर…",
-          "r": "",
+          "n": "क्रीया हम येशु का जायेंगे लेके दूर",
+          "r": "kreeyaa ham yeshu kaa jaayenge leke door",
           "e": ""
         },
         {
-          "n": "भारत हो जायेंगा… येशु मशभुर…",
-          "r": "",
+          "n": "भारत हो जायेंगा येशु मशभुर",
+          "r": "bhaarat ho jaayengaa yeshu mashabhur",
           "e": ""
         }
       ]
@@ -99,7 +99,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

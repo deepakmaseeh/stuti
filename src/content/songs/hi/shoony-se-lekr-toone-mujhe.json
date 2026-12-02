@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "शून्य से लेकर॥तूने मुझे",
-    "roman": "",
+    "roman": "shoony se lekar.toone mujhe",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,23 @@
       "lines": [
         {
           "n": "शून्य से लेकर॥तूने मुझे",
-          "r": "",
+          "r": "shoony se lekar.toone mujhe",
           "e": ""
         },
         {
           "n": "रच लिया अपने ही रूप में",
-          "r": "",
-          "e": ""
+          "r": "rach liyaa apane hee roop men",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "प्रेम किया है… अनंत प्रेम से मुझे",
-          "r": "",
+          "n": "प्रेम किया है अनंत प्रेम से मुझे",
+          "r": "prem kiyaa hai anant prem se mujhe",
           "e": ""
         },
         {
           "n": "दिया पुत्र मेरे मुक्ति के लिए",
-          "r": "",
+          "r": "diyaa putr mere mukti ke lie",
           "e": ""
         }
       ]
@@ -45,12 +46,12 @@
       "lines": [
         {
           "n": "अनोखा प्यार है तेरा",
-          "r": "",
+          "r": "anokhaa pyaar hai teraa",
           "e": ""
         },
         {
           "n": "करूँगा स्तुति मैं सर्वदा",
-          "r": "",
+          "r": "karoongaa stuti main sarvadaa",
           "e": ""
         }
       ]
@@ -61,22 +62,22 @@
       "lines": [
         {
           "n": "जग मे आया येशु स्वर्ग छोडके",
-          "r": "",
+          "r": "jag me aayaa yeshu svarg chhodake",
           "e": ""
         },
         {
           "n": "मेरा सारा दर्द सह लिय उसने",
-          "r": "",
+          "r": "meraa saaraa dard sah liy usane",
           "e": ""
         },
         {
           "n": "कोडे खाके क्रुस उठाय येशुने",
-          "r": "",
+          "r": "kode khaake krus uthaay yeshune",
           "e": ""
         },
         {
           "n": "मुझे मुक्ति और चंगाई देदी है",
-          "r": "",
+          "r": "mujhe mukti aur changaaee dedee hai",
           "e": ""
         }
       ]
@@ -87,28 +88,22 @@
       "lines": [
         {
           "n": "अन्न वस्त्र और सभी आशिषे",
-          "r": "",
+          "r": "ann vastr aur sabhee aashishe",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+        },
         {
           "n": "दी तूने मुझे भरपूरी से",
-          "r": "",
+          "r": "dee toone mujhe bharapooree se",
           "e": ""
         },
         {
           "n": "खतरों और सब मुसीबतों में",
-          "r": "",
+          "r": "khataron aur sab museebaton men",
           "e": ""
         },
         {
           "n": "आँख की पुतली जैसे सँभाला मुझे",
-          "r": "",
+          "r": "aankh kee putalee jaise sanbhaalaa mujhe",
           "e": ""
         }
       ]
@@ -141,7 +136,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

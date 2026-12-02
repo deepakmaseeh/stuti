@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु प्रभु है…वो प्रभु है",
-    "roman": "",
+    "roman": "yeshu prabhu haivo prabhu hai",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु प्रभु है…वो प्रभु है",
-          "r": "",
+          "n": "येशु प्रभु हैवो प्रभु है",
+          "r": "yeshu prabhu haivo prabhu hai",
           "e": ""
         },
         {
-          "n": "वो मुर्दो से जी उठा है… और वो प्रभु है",
-          "r": "",
+          "n": "वो मुर्दो से जी उठा है और वो प्रभु है",
+          "r": "vo murdo se jee uthaa hai aur vo prabhu hai",
           "e": ""
         },
         {
-          "n": "हर एक घुटना टिकेगा… हर एक जबान कहेगी",
-          "r": "",
+          "n": "हर एक घुटना टिकेगा हर एक जबान कहेगी",
+          "r": "har ek ghutanaa tikegaa har ek jabaan kahegee",
           "e": ""
         },
         {
           "n": "कि येशु ख्रीस्त प्रभु है",
-          "r": "",
+          "r": "ki yeshu khreest prabhu hai",
           "e": ""
         }
       ]
@@ -67,7 +67,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

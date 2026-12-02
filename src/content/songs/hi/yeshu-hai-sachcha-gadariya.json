@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु है सच्चा गड़रिया, उसकी हम भेडे़ं हैं",
-    "roman": "",
+    "roman": "yeeshu hai sachchaa griyaa, usakee ham bheden hain",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,14 @@
       "lines": [
         {
           "n": "यीशु है सच्चा गड़रिया, उसकी हम भेडे़ं हैं",
-          "r": "",
+          "r": "yeeshu hai sachchaa griyaa, usakee ham bheden hain",
           "e": ""
         },
         {
           "n": "हरी चराइयों में, हमें चराता है,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हल्लेलूयाह आमीन (4)...",
-          "r": "",
-          "e": ""
+          "r": "haree charaaiyon men, hamen charaataa hai,",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,14 +35,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मार्गों में मेरी रक्षा वह करता है, हो हो ओ",
-          "r": "",
+          "n": "मार्गों में मेरी रक्षा वह करता है, हो, हो ओ",
+          "r": "maargon men meree rakshaa vah karataa hai, ho, ho o",
           "e": ""
         },
         {
-          "n": "शैतान के डर से हमें बचाता है हो हो ओ",
-          "r": "",
-          "e": ""
+          "n": "शैतान के डर से हमें बचाता है हो,हो ओ",
+          "r": "shaitaan ke dar se hamen bachaataa hai ho,ho o",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,14 +52,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हमें किसी का डर अब नहीं है, हो हो ओ",
-          "r": "",
+          "n": "हमें किसी का डर अब नहीं है, हो,हो ओ",
+          "r": "hamen kisee kaa dar ab naheen hai, ho,ho o",
           "e": ""
         },
         {
-          "n": "क्योंकि हमारे साथ यीशु जो है, हो हो ओ",
-          "r": "",
-          "e": ""
+          "n": "क्योंकि हमारे साथ यीशु जो है, हो,हो ओ",
+          "r": "kyonki hamaare saath yeeshu jo hai, ho,ho o",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -71,14 +69,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मेरे लिए ही खून बहाया है, हो हो ओ",
-          "r": "",
+          "n": "मेरे लिए ही खून बहाया है, हो, हो ओ",
+          "r": "mere lie hee khoon bahaayaa hai, ho, ho o",
           "e": ""
         },
         {
-          "n": "पापों से मेरे मुझको छुड़ाया है हो हो ओ",
-          "r": "",
-          "e": ""
+          "n": "पापों से मेरे मुझको छुड़ाया है हो, हो ओ",
+          "r": "paapon se mere mujhako chhuyaa hai ho, ho o",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -87,14 +86,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "घाटी पहाड़ियों से ले चलता है हो हो ओ",
-          "r": "",
+          "n": "घाटी पहाड़ियों से ले चलता है हो, हो ओ",
+          "r": "ghaatee pahaayon se le chalataa hai ho, ho o",
           "e": ""
         },
         {
-          "n": "जहां पे सुखदाई जल के झरने है हो हो ओ",
-          "r": "",
-          "e": ""
+          "n": "जहां पे सुखदाई जल के झरने है हो, हो ओ",
+          "r": "jahaan pe sukhadaaee jal ke jharane hai ho, ho o",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -121,7 +121,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "महिमा तेरी धरती पर फ़ैल जाए- तेरा राज्य आये",
-    "roman": "",
+    "roman": "mahimaa teree dharatee par l jaae- teraa raajy aaye",
     "en": ""
   },
   "aliases": [],
@@ -18,32 +18,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "-552450133350महिमा तेरी धरती पर फ़ैल जाए",
-          "r": "",
-          "e": ""
+          "n": "महिमा तेरी धरती पर फ़ैल जाए तेरा राज्य आये",
+          "r": "mahimaa teree dharatee par l jaae- teraa raajy aaye",
+          "e": "",
+          "x": 3
         },
         {
-          "n": "0महिमा तेरी धरती पर फ़ैल जाए",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
-          "n": "महिमा तेरी धरती पर फ़ैल जाए- तेरा राज्य आये",
-          "r": "",
+          "n": "घटते रहे जीवन में हम, तू बढ़ता जाए तू बढ़ता जाए",
+          "r": "ghatate rahe jeevan men ham, too btaa jaae- too btaa jaae",
           "e": "",
-          "x": 4
-        },
-        {
-          "n": "घटते रहे जीवन में हम, तू बढ़ता जाए- तू बढ़ता जाए",
-          "r": "",
-          "e": "",
-          "x": 4
+          "x": 3
         }
       ]
     },
@@ -53,7 +37,54 @@
       "lines": [
         {
           "n": "यीशु तू है सबका बादशाह, धरती तेरी तेरा आसमा",
-          "r": "",
+          "r": "yeeshu too hai sabakaa baadashaah, dharatee teree teraa aasamaa",
+          "e": "",
+          "x": 3
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "तू नहीं चाहता कोई इंसान पाप में मरे",
+          "r": "too naheen chaahataa koee insaan paap men mare",
+          "e": ""
+        },
+        {
+          "n": "नाश हो जाए, और सदा की आग में जले",
+          "r": "naash ho jaae, aur sadaa kee aag men jale",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "पर तेरे खून से हम सबके पाप हैं धुले",
+          "r": "par tere khoon se ham sabake paap hain dhule",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु तेरे ही नाम से सब जीवन पाए",
+          "r": "yeeshu tere hee naam se sab jeevan paae",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "सब जीवन पाए",
+          "r": "sab jeevan paae",
+          "e": "",
+          "x": 3
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "यीशु तू है सबका बादशाह, धरती तेरी तेरा आसमा",
+          "r": "yeeshu too hai sabakaa baadashaah, dharatee teree teraa aasamaa",
           "e": "",
           "x": 2
         }
@@ -64,84 +95,37 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तू नहीं चाहता कोई इंसान पाप में मरे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "नाश हो जाए, और सदा की आग में जले",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "पर तेरे खून से हम सबके पाप हैं धुले",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "यीशु तेरे ही नाम से सब जीवन पाए",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "सब जीवन पाए",
-          "r": "",
-          "e": "",
-          "x": 4
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus 2",
-      "lines": [
-        {
-          "n": "यीशु तू है सबका बादशाह, धरती तेरी तेरा आसमा",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus 3",
-      "lines": [
-        {
           "n": "इस जमीन पर नहीं, न कोई आसमा तले",
-          "r": "",
+          "r": "is jameen par naheen, n koee aasamaa tale",
           "e": ""
         },
         {
           "n": "रास्ता है तूही, जिसपर ये कारवां चलें",
-          "r": "",
+          "r": "raastaa hai toohee, jisapar ye kaaravaan chalen",
           "e": "",
           "x": 2
         },
         {
           "n": "हैं नयी ज़िन्दगी तेरे सलीब के तले",
-          "r": "",
+          "r": "hain nayee ndagee tere saleeb ke tale",
           "e": "",
           "x": 2
         },
         {
           "n": "इस ज़िन्दगी की राह पर हम चलते जाएँ",
-          "r": "",
+          "r": "is ndagee kee raah par ham chalate jaaen",
           "e": "",
           "x": 2
         },
         {
           "n": "हम चलते जाएँ",
-          "r": "",
+          "r": "ham chalate jaaen",
           "e": "",
-          "x": 4
+          "x": 3
         },
         {
           "n": "यीशु तू है सबका बादशाह, धरती तेरी तेरा आसमा",
-          "r": "",
+          "r": "yeeshu too hai sabakaa baadashaah, dharatee teree teraa aasamaa",
           "e": "",
           "x": 2
         }
@@ -170,7 +154,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

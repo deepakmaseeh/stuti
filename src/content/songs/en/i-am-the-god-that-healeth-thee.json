@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "I am the God that healeth thee",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "I am the God that healeth thee,",
           "r": "",
           "e": ""
@@ -28,7 +39,7 @@
           "e": ""
         },
         {
-          "n": "word and healed your disease,",
+          "n": "Word and healed your disease,",
           "r": "",
           "e": ""
         },
@@ -48,12 +59,7 @@
           "e": ""
         },
         {
-          "n": "sent your word and healed my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "disease,",
+          "n": "Sent your word and healed my disease,",
           "r": "",
           "e": ""
         },

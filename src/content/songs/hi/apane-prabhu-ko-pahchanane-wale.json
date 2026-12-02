@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अपने प्रभु को पहचानने वाले शक्ति पा के काम करेंगे",
-    "roman": "",
+    "roman": "apane prabhu ko pahachaanane vaale shakti paa ke kaam karenge",
     "en": ""
   },
   "aliases": [],
@@ -19,39 +19,39 @@
       "lines": [
         {
           "n": "अपने प्रभु को पहचानने वाले शक्ति पा के काम करेंगे",
-          "r": "",
+          "r": "apane prabhu ko pahachaanane vaale shakti paa ke kaam karenge",
           "e": ""
         },
         {
           "n": "कोई उन्हें न भरमायेगा",
-          "r": "",
+          "r": "koee unhen n bharamaayegaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "प्रभु से न हटायेगा …..हां हां हां हां",
-          "r": "",
+          "n": "प्रभु से न हटायेगा ..हां हां हां हां",
+          "r": "prabhu se n hataayegaa ..haan haan haan haan",
           "e": ""
         },
         {
           "n": "कोई उन्हें झूठी शिक्षा से न भटकाएगा",
-          "r": "",
+          "r": "koee unhen jhoothee shikshaa se n bhatakaaegaa",
           "e": ""
         },
         {
           "n": "मनुष्य से न डरेंगे",
-          "r": "",
+          "r": "manushy se n darenge",
           "e": "",
           "x": 2
         },
         {
-          "n": "अटल बने रहेगें …..हां हां हां हां",
-          "r": "",
+          "n": "अटल बने रहेगें ..हां हां हां हां",
+          "r": "atal bane rahegen ..haan haan haan haan",
           "e": ""
         },
         {
           "n": "अपने दृढ़ विश्वास से न वे कभी हटेंगे",
-          "r": "",
+          "r": "apane dri vishvaas se n ve kabhee hatenge",
           "e": ""
         }
       ]
@@ -62,34 +62,34 @@
       "lines": [
         {
           "n": "दूसरों को न पूजेंगे",
-          "r": "",
+          "r": "doosaron ko n poojenge",
           "e": "",
           "x": 2
         },
         {
           "n": "प्राण अपने वे दे देंगे .....हां हां हां हां",
-          "r": "",
+          "r": "praan apane ve de denge .....haan haan haan haan",
           "e": ""
         },
         {
           "n": "कठिनाई से न वे कभी डरेंगे",
-          "r": "",
+          "r": "kathinaaee se n ve kabhee darenge",
           "e": ""
         },
         {
           "n": "परीक्षा पर जय पाएंगे",
-          "r": "",
+          "r": "pareekshaa par jay paaenge",
           "e": "",
           "x": 2
         },
         {
           "n": "संकट सभी सह लेंगे .....हां हां हां हां",
-          "r": "",
+          "r": "sankat sabhee sah lenge .....haan haan haan haan",
           "e": ""
         },
         {
           "n": "अपने प्रभु के ज्ञान से जयवन्त होवेगें",
-          "r": "",
+          "r": "apane prabhu ke gyaan se jayavant hovegen",
           "e": ""
         }
       ]
@@ -106,7 +106,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christian Faith and Hope"
   ],
   "rights": {
     "status": "licensed",
@@ -117,7 +118,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

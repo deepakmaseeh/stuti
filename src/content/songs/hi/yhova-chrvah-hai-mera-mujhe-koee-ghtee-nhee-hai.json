@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यहोवा चरवाह है मेरा… मुझे कोई घटी नही है",
-    "roman": "",
+    "roman": "yahovaa charavaah hai meraa mujhe koee ghatee nahee hai",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यहोवा चरवाह है मेरा… मुझे कोई घटी नही है",
-          "r": "",
+          "n": "यहोवा चरवाह है मेरा मुझे कोई घटी नही है",
+          "r": "yahovaa charavaah hai meraa mujhe koee ghatee nahee hai",
           "e": ""
         },
         {
-          "n": "हरी चराईयों में मुझे… स्नेह से चराता वो है",
-          "r": "",
-          "e": ""
+          "n": "हरी चराईयों में मुझे स्नेह से चराता वो है",
+          "r": "haree charaaeeyon men mujhe sneh se charaataa vo hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,14 +35,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मॄत्यु के अंधकार से… मैं जो जाता था…",
-          "r": "",
+          "n": "मॄत्यु के अंधकार से मैं जो जाता था",
+          "r": "mtyu ke andhakaar se main jo jaataa thaa",
           "e": ""
         },
         {
-          "n": "प्रभु येशु करूणा से… तसल्ली मुझे दी है",
-          "r": "",
-          "e": ""
+          "n": "प्रभु येशु करूणा से तसल्ली मुझे दी है",
+          "r": "prabhu yeshu karoonaa se tasallee mujhe dee hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,14 +52,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "शत्रुओं के सामने… मेज को बिछाता है…",
-          "r": "",
+          "n": "शत्रुओं के सामने मेज को बिछाता है",
+          "r": "shatruon ke saamane mej ko bichhaataa hai",
           "e": ""
         },
         {
-          "n": "प्रभु ने जो तैयार की…मन मेरा मगन रहा है…",
-          "r": "",
-          "e": ""
+          "n": "प्रभु ने जो तैयार कीमन मेरा मगन रहा है",
+          "r": "prabhu ne jo taiyaar keeman meraa magan rahaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,14 +69,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "सिरपर वह तेल मला है…अभिषेक मुझे किया है…",
-          "r": "",
+          "n": "सिरपर वह तेल मला हैअभिषेक मुझे किया है",
+          "r": "sirapar vah tel malaa haiabhishek mujhe kiyaa hai",
           "e": ""
         },
         {
-          "n": "दिल मेरा भर गया है… और उमड भी रहा है…",
-          "r": "",
-          "e": ""
+          "n": "दिल मेरा भर गया है और उमड भी रहा है",
+          "r": "dil meraa bhar gayaa hai aur umad bhee rahaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -82,14 +86,15 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "सर्वदा प्रभु के घर में… करूणा निवास जो मैं…",
-          "r": "",
+          "n": "सर्वदा प्रभु के घर में करूणा निवास जो मैं",
+          "r": "sarvadaa prabhu ke ghar men karoonaa nivaas jo main",
           "e": ""
         },
         {
-          "n": "करूणा भलाई उसकी… आनंदित मुझे करती है…",
-          "r": "",
-          "e": ""
+          "n": "करूणा भलाई उसकी आनंदित मुझे करती है",
+          "r": "karoonaa bhalaaee usakee aanandit mujhe karatee hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -121,7 +126,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

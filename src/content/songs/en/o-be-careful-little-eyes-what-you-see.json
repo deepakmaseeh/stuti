@@ -20,16 +20,16 @@
         {
           "n": "O’ be careful little eyes what you see",
           "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "For the father up above, he is looking",
-          "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "down in love",
+          "n": "Oh, be careful, little eyes, what you seeOh, be careful, little eyes, what you seeFor the Father up aboveIs looking down in loveSo, be careful, little eyes, what you see",
           "r": "",
           "e": ""
         }
@@ -40,7 +40,7 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "O’ be careful little eyes what you see",
+          "n": "Oh, be careful, little ears, what you hearOh, be careful, little ears, what you hearFor the Father up aboveIs looking down in loveSo, be careful, little ears, what you hear",
           "r": "",
           "e": ""
         }
@@ -51,7 +51,7 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "O’ be careful little ears what you hear",
+          "n": "Oh, be careful, little tongue, what you sayOh, be careful, little tongue, what you sayFor the Father up aboveIs looking down in loveSo, be careful, little tongue, what you say",
           "r": "",
           "e": ""
         }
@@ -62,7 +62,7 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "O’ be careful little mouth what you say",
+          "n": "Oh, be careful, little hands, what you doOh, be careful, little hands, what you doFor the Father up aboveIs looking down in loveSo, be careful, little hands, what you do",
           "r": "",
           "e": ""
         }
@@ -73,34 +73,7 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "O’ be careful little hands what you do",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "O’ be careful little feet where you go",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 7",
-      "lines": [
-        {
-          "n": "O’ be careful little heart what you",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "think",
+          "n": "Oh, be careful, little feet, where you goOh, be careful, little feet, where you goFor the Father up aboveIs looking down in loveSo, be careful, little feet, where you go",
           "r": "",
           "e": ""
         }

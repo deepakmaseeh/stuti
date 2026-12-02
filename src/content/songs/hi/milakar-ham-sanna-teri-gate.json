@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मिलकर हम सन्ना तेरी गाते, सारे जहाँ को सुनाते",
-    "roman": "",
+    "roman": "milakar ham sannaa teree gaate, saare jahaan ko sunaate",
     "en": ""
   },
   "aliases": [],
@@ -19,78 +19,101 @@
       "lines": [
         {
           "n": "मिलकर हम सन्ना तेरी गाते, सारे जहाँ को सुनाते",
-          "r": "",
-          "e": ""
+          "r": "milakar ham sannaa teree gaate, saare jahaan ko sunaate",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "जय-जय हो तेरी, महिमा हो तेरी प्रभु,",
-          "r": "",
+          "n": "जयजय हो तेरी, महिमा हो तेरी प्रभु,",
+          "r": "jay-jay ho teree, mahimaa ho teree prabhu,",
           "e": ""
         },
         {
           "n": "सबको हम यह गीत सुनाते।",
-          "r": "",
-          "e": ""
-        },
+          "r": "sabako ham yah geet sunaate.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "सारे जहां का सहारा, डूबे हुओं का किनारा",
-          "r": "",
+          "r": "saare jahaan kaa sahaaraa, doobe huon kaa kinaaraa",
           "e": ""
         },
         {
           "n": "नैया हमारी डोले, मौजों में खाये हिलोरे",
-          "r": "",
+          "r": "naiyaa hamaaree dole, maujon men khaaye hilore",
           "e": ""
         },
         {
           "n": "ले चल किनारे ले जा, बन कर तू माँझी ले जा",
-          "r": "",
+          "r": "le chal kinaare le jaa, ban kar too maanjhee le jaa",
           "e": ""
         },
         {
           "n": "हम सबको पार लगा दे, हल्लेलूयाह",
-          "r": "",
-          "e": ""
-        },
+          "r": "ham sabako paar lagaa de, hallelooyaah",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "चारों तरफ है घटायें, घनघोर बादल हैं छाये",
-          "r": "",
+          "r": "chaaron taraph hai ghataayen, ghanaghor baadal hain chhaaye",
           "e": ""
         },
         {
           "n": "सूझे नही अब किनारा, तू ही हमारा सहारा",
-          "r": "",
+          "r": "soojhe nahee ab kinaaraa, too hee hamaaraa sahaaraa",
           "e": ""
         },
         {
           "n": "ले चल किनारे ले जा, बन कर तू माँझी ले जा",
-          "r": "",
+          "r": "le chal kinaare le jaa, ban kar too maanjhee le jaa",
           "e": ""
         },
         {
           "n": "हम सब को पार लगा दे, हल्लेलूयाह",
-          "r": "",
-          "e": ""
-        },
+          "r": "ham sab ko paar lagaa de, hallelooyaah",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "पापों में जीवन हमारा, कष्टों को झेल रहा है",
-          "r": "",
+          "r": "paapon men jeevan hamaaraa, kashton ko jhel rahaa hai",
           "e": ""
         },
         {
           "n": "कैसे बचेंगे सारे, पापी हैं जीवन हमारे",
-          "r": "",
+          "r": "kaise bachenge saare, paapee hain jeevan hamaare",
           "e": ""
         },
         {
           "n": "तू ही हमारी आशा, तू ही हमारा राजा",
-          "r": "",
+          "r": "too hee hamaaree aashaa, too hee hamaaraa raajaa",
           "e": ""
         },
         {
           "n": "हम सब को पार लगा दे, हल्लेलूयाह",
-          "r": "",
-          "e": ""
+          "r": "ham sab ko paar lagaa de, hallelooyaah",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -106,7 +129,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -117,7 +141,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

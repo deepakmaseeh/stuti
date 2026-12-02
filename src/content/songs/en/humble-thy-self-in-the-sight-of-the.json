@@ -21,29 +21,25 @@
           "n": "Humble thy self in the sight of the",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "lord",
+          "n": "Humble thy self in the sight of the lord",
           "r": "",
           "e": ""
         },
         {
-          "n": "Humble thy self in the sight of the",
+          "n": "Humble thy self in the sight of the lord",
           "r": "",
           "e": ""
         },
         {
-          "n": "lord",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "And he shall lift you up higher and",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "higher",
+          "n": "And he shall lift you up higher and higher",
           "r": "",
           "e": ""
         },
@@ -53,14 +49,10 @@
           "e": ""
         },
         {
-          "n": "Up in to heaven and he shall lift you",
+          "n": "Up in to heaven and he shall lift you up",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "up",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

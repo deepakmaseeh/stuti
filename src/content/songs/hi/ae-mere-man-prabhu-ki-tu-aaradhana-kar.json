@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ऐ मेरे मन, प्रभु की तू आराधना कर",
-    "roman": "",
+    "roman": "ai mere man, prabhu kee too aaraadhanaa kar",
     "en": ""
   },
   "aliases": [],
@@ -19,24 +19,14 @@
       "lines": [
         {
           "n": "ऐ मेरे मन, प्रभु की तू आराधना कर",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "ऐ मेरे मन, प्रभु की तू आराधना कर",
-          "r": "",
+          "r": "ai mere man, prabhu kee too aaraadhanaa kar",
           "e": ""
         },
         {
           "n": "क्योंकि वो भला है",
-          "r": "",
-          "e": ""
+          "r": "kyonki vo bhalaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -46,13 +36,14 @@
       "lines": [
         {
           "n": "उपकार किये हैं तुझ पर, जब तुने नहीं जाना",
-          "r": "",
+          "r": "upakaar kiye hain tujh par, jab tune naheen jaanaa",
           "e": ""
         },
         {
           "n": "फिर भी गले लगाया, क्योंकि यीशु भला है",
-          "r": "",
-          "e": ""
+          "r": "phir bhee gale lagaayaa, kyonki yeeshu bhalaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -62,13 +53,14 @@
       "lines": [
         {
           "n": "जब जा रहा अंधकार से, हाथ पकड़कर चलाया",
-          "r": "",
+          "r": "jab jaa rahaa andhakaar se, haath pakarakar chalaayaa",
           "e": ""
         },
         {
           "n": "ले आया उजियाले में, क्योंकि यीशु भला है",
-          "r": "",
-          "e": ""
+          "r": "le aayaa ujiyaale men, kyonki yeeshu bhalaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -78,13 +70,14 @@
       "lines": [
         {
           "n": "विश्वास हीन था तू, विश्वास तुझे दिलाया",
-          "r": "",
+          "r": "vishvaas heen thaa too, vishvaas tujhe dilaayaa",
           "e": ""
         },
         {
           "n": "अपना प्यार जताया क्योंकि यीशु भला है",
-          "r": "",
-          "e": ""
+          "r": "apanaa pyaar jataayaa kyonki yeeshu bhalaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -111,7 +104,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

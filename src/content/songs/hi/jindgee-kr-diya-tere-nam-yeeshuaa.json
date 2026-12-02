@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ज़िंदगी कर दिया तेरे नाम यीशुआ।",
-    "roman": "Zindagi Kar Diya Tere Naam Yeshua",
+    "roman": "zindagee kar diyaa tere naam yeeshuaa.",
     "en": ""
   },
   "aliases": [
@@ -20,9 +20,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "ज़िंदगी कर दिया तेरे नाम यीशुआ।",
-          "r": "",
+          "n": "ज़िंदगी ये मेरी है तेरी ही अमानत, जब तलक साँस है, मैं करू तेरी इबादत,",
+          "r": "zindagee ye meree hai teree hee amaanat, jab talak saans hai, main karoo teree ibaadat,",
           "e": ""
+        },
+        {
+          "n": "ज़िंदगी कर दिया तेरे नाम यीशुआ, ज़िंदगी कर दिया तेरे नाम",
+          "r": "zindagee kar diyaa tere naam yeeshuaa, zindagee kar diyaa tere naam",
+          "e": "",
+          "x": 4
         }
       ]
     },
@@ -31,14 +37,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "ज़िंदगी ये मेरी है तेरी ही अमानत, जब तलक साँस है, मैं करू तेरी इबादत,",
-          "r": "",
+          "n": "चला जा रहा था, गुमनामियों में, ना थी कोई ज़िंदगी, ये मेरी,",
+          "r": "chalaa jaa rahaa thaa, gumanaamiyon men, naa thee koee zindagee, ye meree,",
           "e": ""
         },
         {
-          "n": "ज़िंदगी कर दिया तेरे नाम यीशुआ, ज़िंदगी कर दिया तेरे नाम। - 4",
-          "r": "",
+          "n": "वीरानियाँ थी तन्हाईयां थी, मुश्किल मे थी ज़िंदगी ये मेरी,",
+          "r": "veeraaniyaan thee tanhaaeeyaan thee, mushkil me thee zindagee ye meree,",
           "e": ""
+        },
+        {
+          "n": "तू जो मिला है ऐसे मसीहा, जैसे मिली रोशनी",
+          "r": "too jo milaa hai aise maseehaa, jaise milee roshanee",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -47,34 +59,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "चला जा रहा था, गुमनामियों में, ना थी कोई ज़िंदगी, ये मेरी,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "वीरानियाँ थी तन्हाईयां थी, मुश्किल मे थी ज़िंदगी ये मेरी,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू जो मिला है ऐसे मसीहा, जैसे मिली रोशनी -- 2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पाने से तुझको पा लिया सबकुछ, अब है ना कोई कमी - कमी,",
-          "r": "",
+          "n": "पाने से तुझको पा लिया सबकुछ, अब है ना कोई कमी कमी,",
+          "r": "paane se tujhako paa liyaa sabakuchh, ab hai naa koee kamee - kamee,",
           "e": ""
         },
         {
           "n": "दिल भी है तेरा, धड़कन भी तेरी, सांसें भी है अब तेरी, बस तेरी,",
-          "r": "",
+          "r": "dil bhee hai teraa, dharakan bhee teree, saansen bhee hai ab teree, bas teree,",
           "e": ""
         },
         {
-          "n": "अब जो चल रहा हूँ, तेरी दया है, तेरा अनुग्रह महान। -- 2",
-          "r": "",
-          "e": ""
+          "n": "अब जो चल रहा हूँ, तेरी दया है, तेरा अनुग्रह महान।",
+          "r": "ab jo chal rahaa hoon, teree dayaa hai, teraa anugrah mahaan.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -84,17 +82,17 @@
       "lines": [
         {
           "n": "मेरा आग़ाज़ तू है, मेरा अंजाम तू है, तू मेरा रहनुमा, मेरा रहबर भी तू है,",
-          "r": "",
+          "r": "meraa aaghaaz too hai, meraa anjaam too hai, too meraa rahanumaa, meraa rahabar bhee too hai,",
           "e": ""
         },
         {
           "n": "मेरा जीना भी तू है, और मरना भी तू है, मेरे सांसो का चलना भी, बस तू ही तू है,",
-          "r": "",
+          "r": "meraa jeenaa bhee too hai, aur maranaa bhee too hai, mere saanso kaa chalanaa bhee, bas too hee too hai,",
           "e": ""
         },
         {
           "n": "हां बस तू ही तू है।",
-          "r": "",
+          "r": "haan bas too hee too hai.",
           "e": ""
         }
       ]
@@ -126,7 +124,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

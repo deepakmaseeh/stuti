@@ -8,35 +8,48 @@
   ],
   "title": {
     "native": "मैं यहोवा का गीत गाऊँगा",
-    "roman": "",
+    "roman": "main yahovaa kaa geet gaaoongaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "मैं यहोवा का गीत गाऊँगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "मैं यहोवा का गीत गाऊँगा, क्योंकि वह महाप्रतापी है।",
-          "r": "",
+          "r": "main yahovaa kaa geet gaaoongaa, kyonki vah mahaaprataapee hai.",
           "e": "",
           "x": 2
         },
         {
           "n": "घोड़ों समेत सवारों को उसने, समुन्द्र में डाल दिया है।",
-          "r": "",
+          "r": "ghon samet savaaron ko usane, samundr men daal diyaa hai.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "यहोवा परमेश्वर मेरा, बल और भजन का विषय है",
+          "r": "yahovaa parameshvar meraa, bal aur bhajan kaa vishay hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरा ईश्वर वो ही है, वो मेरा उद्धार भी है",
+          "r": "meraa eeshvar vo hee hai, vo meraa uddhaar bhee hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं उसकी स्तुति करूँगा, मैं उसको सराहूँगा",
+          "r": "main usakee stuti karoongaa, main usako saraahoongaa",
           "e": "",
           "x": 2
         }
@@ -47,20 +60,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "यहोवा परमेश्वर मेरा, बल और भजन का विषय है",
-          "r": "",
+          "n": "फिरौन के रथों और सेना को, उसने समुन्द्र में डाल दिया",
+          "r": "phiraun ke rathon aur senaa ko, usane samundr men daal diyaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरा ईश्वर वो ही है, वो मेरा उद्धार भी है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "n": "गहरे जल ने उन्हें ढाँप लिया, वे पत्थर की नाई डूब गये",
+          "r": "gahare jal ne unhen dhaanp liyaa, ve patthar kee naaee doob gaye",
+          "e": ""
         },
         {
-          "n": "मैं उसकी स्तुति करूँगा, मैं उसको सराहूँगा",
-          "r": "",
+          "n": "यहोवा योद्धा है, उसका नाम यहोवा है",
+          "r": "yahovaa yoddhaa hai, usakaa naam yahovaa hai",
           "e": "",
           "x": 2
         }
@@ -71,44 +83,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "फिरौन के रथों और सेना को, उसने समुन्द्र में डाल दिया",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "गहरे जल ने उन्हें ढाँप लिया, वे पत्थर की नाई डूब गये",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "यहोवा योद्धा है, उसका नाम यहोवा है",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "हे यहोवा देवताओं में, तेरे तुल्य कौन है",
-          "r": "",
+          "r": "he yahovaa devataaon men, tere tuly kaun hai",
           "e": "",
           "x": 2
         },
         {
           "n": "महाप्रतापी भय के योग्य, आश्चर्यकर्म का कर्ता है",
-          "r": "",
+          "r": "mahaaprataapee bhay ke yogy, aashcharyakarm kaa kartaa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "अपनी करूणा से तूने, प्रजा की अगुवाई की है",
-          "r": "",
+          "r": "apanee karoonaa se toone, prajaa kee aguvaaee kee hai",
           "e": "",
           "x": 2
         }
@@ -126,7 +114,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -137,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

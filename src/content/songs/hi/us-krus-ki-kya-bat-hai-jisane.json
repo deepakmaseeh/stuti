@@ -8,35 +8,25 @@
   ],
   "title": {
     "native": "उस क्रूस की क्या बात है",
-    "roman": "",
+    "roman": "us kroos kee kyaa baat hai",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "उस क्रूस की क्या बात है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "उस क्रूस की क्या बात है जिसने है हम को बचाया",
-          "r": "",
+          "r": "us kroos kee kyaa baat hai jisane hai ham ko bachaayaa",
           "e": ""
         },
         {
           "n": "यीशु मसीह ने तेरे लिए, मेरे लिए लहू बहाया",
-          "r": "",
-          "e": ""
+          "r": "yeeshu maseeh ne tere lie, mere lie lahoo bahaayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -46,23 +36,24 @@
       "lines": [
         {
           "n": "जब मैं गुनाहों में डूबा हुआ था, उस क्रूस पर मेरा नाम लिखा था",
-          "r": "",
+          "r": "jab main gunaahon men doobaa huaa thaa, us kroos par meraa naam likhaa thaa",
           "e": "",
           "x": 2
         },
         {
           "n": "उस क्रूस पर मेरा नाम लिखा था",
-          "r": "",
-          "e": ""
+          "r": "us kroos par meraa naam likhaa thaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु ने अपना खून बहा कर, उस नाम को है मिटाया",
-          "r": "",
+          "r": "yeeshu ne apanaa khoon bahaa kar, us naam ko hai mitaayaa",
           "e": ""
         },
         {
           "n": "यीशु मसीह ने तेरे लिए, मेरे लिए लहू बहाया",
-          "r": "",
+          "r": "yeeshu maseeh ne tere lie, mere lie lahoo bahaayaa",
           "e": ""
         }
       ]
@@ -73,23 +64,24 @@
       "lines": [
         {
           "n": "जब वो चढ़ाया था उस क्रूस पर, मसीह ने कहा ए पिता माफ़ कर",
-          "r": "",
+          "r": "jab vo charhaayaa thaa us kroos par, maseeh ne kahaa e pitaa maaf kar",
           "e": "",
           "x": 2
         },
         {
           "n": "मसीह ने कहा ए पिता माफ़ कर",
-          "r": "",
-          "e": ""
+          "r": "maseeh ne kahaa e pitaa maaf kar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "माफ़ कर दे उन लोगों को, जिसने मुझे ठुकराया",
-          "r": "",
+          "r": "maaf kar de un logon ko, jisane mujhe thukaraayaa",
           "e": ""
         },
         {
           "n": "यीशु मसीह ने तेरे लिए, मेरे लिए लहू बहाया",
-          "r": "",
+          "r": "yeeshu maseeh ne tere lie, mere lie lahoo bahaayaa",
           "e": ""
         }
       ]
@@ -100,22 +92,24 @@
       "lines": [
         {
           "n": "अब है गुनाहों से क्या वासता, मसीह संग रहूँ मैं रहूँ मैं सदा",
-          "r": "",
-          "e": ""
+          "r": "ab hai gunaahon se kyaa vaasataa, maseeh sang rahoon main rahoon main sadaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मसीह संग रहूँ, मैं रहूँ मैं सदा",
-          "r": "",
-          "e": ""
+          "r": "maseeh sang rahoon, main rahoon main sadaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पिता के ही चरणों में गाता रहूँ मैं, अब ये गीत दोबारा",
-          "r": "",
+          "r": "pitaa ke hee charanon men gaataa rahoon main, ab ye geet dobaaraa",
           "e": ""
         },
         {
           "n": "यीशु मसीह ने तेरे लिए, मेरे लिए लहू बहाया",
-          "r": "",
+          "r": "yeeshu maseeh ne tere lie, mere lie lahoo bahaayaa",
           "e": ""
         }
       ]
@@ -143,7 +137,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

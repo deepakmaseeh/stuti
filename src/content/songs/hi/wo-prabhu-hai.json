@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "वो प्रभु है वो प्रभु है",
-    "roman": "",
+    "roman": "vo prabhu hai vo prabhu hai",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,17 @@
       "lines": [
         {
           "n": "वो प्रभु है वो प्रभु है, मुर्दों में से जी उठा, वो प्रभु है",
-          "r": "",
+          "r": "vo prabhu hai vo prabhu hai, murdon men se jee uthaa, vo prabhu hai",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
+        },
         {
           "n": "हर एक घुटना झुकेगा, हर एक जीभ मानेगी",
-          "r": "",
+          "r": "har ek ghutanaa jhukegaa, har ek jeebh maanegee",
+          "e": ""
+        },
+        {
+          "n": "कि यीशु ही प्रभु है",
+          "r": "ki yeeshu hee prabhu hai",
           "e": ""
         }
       ]
@@ -40,29 +39,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "कि यीशु ही प्रभु है",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "वो जीवित है वो जीवित है",
-          "r": "",
+          "r": "vo jeevit hai vo jeevit hai",
           "e": ""
         },
         {
           "n": "मुर्दों में से जी उठा, वो जीवित है",
-          "r": "",
+          "r": "murdon men se jee uthaa, vo jeevit hai",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "कि यीशु ही प्रभु है",
-          "r": "",
+          "r": "ki yeeshu hee prabhu hai",
           "e": ""
         }
       ]
@@ -79,7 +67,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -90,7 +79,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

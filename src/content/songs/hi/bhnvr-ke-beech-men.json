@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "भंवर के बीच में",
-    "roman": "Chattan Song",
+    "roman": "bhanvar ke beech men",
     "en": ""
   },
   "aliases": [
@@ -17,27 +17,17 @@
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "भंवर के बीच में",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
       "label": "Verse 2",
       "lines": [
         {
           "n": "भंवर के बीच में तू कहता है थम जा, तू मेरी ताकत है तू ही मेरा ईमान।",
-          "r": "",
-          "e": ""
+          "r": "bhanvar ke beech men too kahataa hai tham jaa, too meree taakat hai too hee meraa eemaan.",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "​बीते कल में तू साथ मेरे था, आज भी मेरे साथ है खड़ा।",
-          "r": "",
+          "n": "बीते कल में तू साथ मेरे था, आज भी मेरे साथ है खड़ा।",
+          "r": "beete kal men too saath mere thaa, aaj bhee mere saath hai kh.",
           "e": ""
         }
       ]
@@ -48,7 +38,7 @@
       "lines": [
         {
           "n": "उठते हुए उफ्फानो में, तू ही मेरी चट्टान,",
-          "r": "",
+          "r": "uthate hue uphphaano men, too hee meree chattaan,",
           "e": ""
         }
       ]
@@ -59,12 +49,12 @@
       "lines": [
         {
           "n": "बीमारियों में तू कहता है उठ जा, यहोवा राफा तू ही मेरी शिफा।",
-          "r": "",
+          "r": "beemaariyon men too kahataa hai uth jaa, yahovaa raaphaa too hee meree shiphaa.",
           "e": ""
         },
         {
-          "n": "​बीते कल में तू साथ मेरे था, आज भी मेरे साथ है खड़ा।",
-          "r": "",
+          "n": "बीते कल में तू साथ मेरे था, आज भी मेरे साथ है खड़ा।",
+          "r": "beete kal men too saath mere thaa, aaj bhee mere saath hai kh.",
           "e": ""
         }
       ]
@@ -96,7 +86,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

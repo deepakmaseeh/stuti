@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "होके कुर्बान हर गुनाह से तूने मुझको है बचाया",
-    "roman": "",
+    "roman": "hoke kurbaan har gunaah se toone mujhako hai bachaayaa",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "होके कुर्बान हर गुनाह से तूने मुझको है बचाया",
-          "r": "",
+          "r": "hoke kurbaan har gunaah se toone mujhako hai bachaayaa",
           "e": ""
         },
         {
           "n": "हर खुशी मिली, तुझ में मसीह, जब से दिल में, तू है आया।",
-          "r": "",
-          "e": ""
+          "r": "har khushee milee, tujh men maseeh, jab se dil men, too hai aayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,15 @@
       "lines": [
         {
           "n": "इस जहाँ की, कोई दौलत, लगती नहीं प्यारी मुझे",
-          "r": "",
-          "e": ""
+          "r": "is jahaan kee, koee daulat, lagatee naheen pyaaree mujhe",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब से प्यारा, प्यारा तेरा नाम, मेरे होठों पे है आया",
-          "r": "",
-          "e": ""
+          "r": "jab se pyaaraa, pyaaraa teraa naam, mere hothon pe hai aayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +54,15 @@
       "lines": [
         {
           "n": "क्या कोई रोक, सकेगा, मुझको आने से तेरे करीब",
-          "r": "",
-          "e": ""
+          "r": "kyaa koee rok, sakegaa, mujhako aane se tere kareeb",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब भी चलती, आंधी कोई, साथ अपने तुझे पाया",
-          "r": "",
-          "e": ""
+          "r": "jab bhee chalatee, aandhee koee, saath apane tujhe paayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +72,15 @@
       "lines": [
         {
           "n": "ज़िन्दगी मेरी, मेरे खुदा, तेरे आने की राह ताके",
-          "r": "",
-          "e": ""
+          "r": "ndagee meree, mere khudaa, tere aane kee raah taake",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जल्दी आना, संग मैं चलूँ, तूने जो घर है बनाया",
-          "r": "",
-          "e": ""
+          "r": "jaldee aanaa, sang main chaloon, toone jo ghar hai banaayaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -89,7 +96,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christian Faith and Hope"
   ],
   "rights": {
     "status": "licensed",
@@ -100,7 +108,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

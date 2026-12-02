@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आदर के योग्य है… महिमा के योग्य है",
-    "roman": "",
+    "roman": "aadar ke yogy hai mahimaa ke yogy hai",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आदर के योग्य है… महिमा के योग्य है…",
-          "r": "",
+          "n": "आदर के योग्य है महिमा के योग्य है",
+          "r": "aadar ke yogy hai mahimaa ke yogy hai",
           "e": ""
         },
         {
-          "n": "स्तुति के योग्य है वो… … 2",
-          "r": "",
+          "n": "स्तुति के योग्य है वो",
+          "r": "stuti ke yogy hai vo",
           "e": ""
         }
       ]
@@ -34,13 +34,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मेमने के खून से… छुडाया मुझे…",
-          "r": "",
+          "n": "मेमने के खून से छुडाया मुझे",
+          "r": "memane ke khoon se chhudaayaa mujhe",
           "e": ""
         },
         {
           "n": "आत्मा को आजादी दी",
-          "r": "",
+          "r": "aatmaa ko aajaadee dee",
           "e": ""
         }
       ]
@@ -50,13 +50,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "आदर के योग्य है… महिमा के योग्य है…",
-          "r": "",
+          "n": "आदर के योग्य है महिमा के योग्य है",
+          "r": "aadar ke yogy hai mahimaa ke yogy hai",
           "e": ""
         },
         {
-          "n": "स्तुति के योग्य है वो… … 2",
-          "r": "",
+          "n": "स्तुति के योग्य है वो",
+          "r": "stuti ke yogy hai vo",
           "e": ""
         }
       ]
@@ -89,7 +89,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

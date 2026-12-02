@@ -21,9 +21,15 @@
           "n": "Cast your burdens, onto Jesus, for he",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "cares for you",
+          "n": "Cast your burdens, onto Jesus, for he cares for you",
           "r": "",
           "e": "",
           "x": 2
@@ -31,13 +37,13 @@
         {
           "n": "Higher, Higher, Higher, Higher, Higher",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "Higher, Higher, lift Jesus Higher",
           "r": "",
-          "e": "",
-          "x": 2
+          "e": ""
         },
         {
           "n": "Lower, Lower, Lower, Lower, Lower",
@@ -47,7 +53,8 @@
         {
           "n": "Lower, Lower, stamp satan lower",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

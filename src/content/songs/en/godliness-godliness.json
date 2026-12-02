@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "Godliness, Godliness",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "Godliness, Godliness,",
           "r": "",
           "e": ""
@@ -25,8 +36,7 @@
         {
           "n": "Godliness, Godliness",
           "r": "",
-          "e": "",
-          "x": 2
+          "e": ""
         }
       ]
     },
@@ -42,8 +52,7 @@
         {
           "n": "And also promise for life to come",
           "r": "",
-          "e": "",
-          "x": 2
+          "e": ""
         }
       ]
     },
@@ -75,8 +84,7 @@
         {
           "n": "Godliness",
           "r": "",
-          "e": "",
-          "x": 2
+          "e": ""
         }
       ]
     }

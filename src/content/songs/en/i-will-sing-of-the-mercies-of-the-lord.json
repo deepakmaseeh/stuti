@@ -21,9 +21,20 @@
           "n": "I will sing of the mercies of the lord",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "I will sing of the mercies of the lord",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "forever, I will sing, I will sing",
+          "n": "Forever, I will sing, I will sing",
           "r": "",
           "e": ""
         },
@@ -33,15 +44,16 @@
           "e": ""
         },
         {
-          "n": "Forever, I will sing of the mercies of the",
+          "n": "Forever, I will sing of the mercies of the lord.",
           "r": "",
           "e": ""
-        },
-        {
-          "n": "lord.",
-          "r": "",
-          "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "With my mouth will I make know",
           "r": "",
@@ -59,6 +71,32 @@
         },
         {
           "n": "Thy faithfulness, to all generations",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "I will sing of the mercies of the lord",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Forever, I will sing, I will sing",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "I will sing of the mercies of the lord",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Forever, I will sing of the mercies of the lord.",
           "r": "",
           "e": ""
         }

@@ -21,40 +21,21 @@
           "n": "King of kings and lord of lords",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "glory hallelujah",
+          "n": "King of kings and lord of lords glory hallelujah",
           "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "Jesus",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "prince",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "peace",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "glory",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "hallelujah",
+          "n": "Jesus prince of peace glory hallelujah",
           "r": "",
           "e": "",
           "x": 2

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रेमी… यीशु है प्रेम्ी… कालवरी क्रूस पर ही",
-    "roman": "",
+    "roman": "premee yeeshu hai prem kaalavaree kroos par hee",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "प्रेमी… यीशु है प्रेम्ी… कालवरी क्रूस पर ही",
-          "r": "",
+          "n": "प्रेमी यीशु है प्रेम्ी कालवरी क्रूस पर ही",
+          "r": "premee yeeshu hai prem kaalavaree kroos par hee",
           "e": ""
         },
         {
           "n": "सबको चुकाया दाम",
-          "r": "",
-          "e": ""
+          "r": "sabako chukaayaa daam",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,14 +35,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "प्यासा प्यासा कहा… तेरा दु:ख को सहलीया",
-          "r": "",
+          "n": "प्यासा प्यासा कहा तेरा दुख को सहलीया",
+          "r": "pyaasaa pyaasaa kahaa teraa dukh ko sahaleeyaa",
           "e": ""
         },
         {
-          "n": "पापों को उठाया… छुटकारा मुझको दिया…",
-          "r": "",
-          "e": ""
+          "n": "पापों को उठाया छुटकारा मुझको दिया",
+          "r": "paapon ko uthaayaa chhutakaaraa mujhako diyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,14 +52,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तेरी घायल को देखता हू… आँसु बहता हूँ",
-          "r": "",
+          "n": "तेरी घायल को देखता हू आँसु बहता हूँ",
+          "r": "teree ghaayal ko dekhataa hoo aansu bahataa hoon",
           "e": ""
         },
         {
-          "n": "तेरा पवित्र लहु से … चंगाई पाता हूँ…",
-          "r": "",
-          "e": ""
+          "n": "तेरा पवित्र लहु से चंगाई पाता हूँ",
+          "r": "teraa pavitr lahu se changaaee paataa hoon",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,14 +69,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "प्यार की हाथों में… कांटों के घायल है",
-          "r": "",
+          "n": "प्यार की हाथों में कांटों के घायल है",
+          "r": "pyaar kee haathon men kaanton ke ghaayal hai",
           "e": ""
         },
         {
-          "n": "शरण में आता हूँ… संपूर्ण जीवन पाने",
-          "r": "",
-          "e": ""
+          "n": "शरण में आता हूँ संपूर्ण जीवन पाने",
+          "r": "sharan men aataa hoon sanpoorn jeevan paane",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -82,14 +86,15 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "सीने से बहती नदी… उसमें नहा ले सभी",
-          "r": "",
+          "n": "सीने से बहती नदी उसमें नहा ले सभी",
+          "r": "seene se bahatee nadee usamen nahaa le sabhee",
           "e": ""
         },
         {
-          "n": "मानव पावे प्यार … मुFत में पावे उद्धार",
-          "r": "",
-          "e": ""
+          "n": "मानव पावे प्यार मुत में पावे उद्धार",
+          "r": "maanav paave pyaar muFt men paave uddhaar",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -121,7 +126,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

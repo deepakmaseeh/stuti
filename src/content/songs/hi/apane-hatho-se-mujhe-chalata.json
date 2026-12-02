@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता;",
-    "roman": "",
+    "roman": "apane haathon se mujhe chalaataa, apanee sharan men mujhe letaa",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,8 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता;",
-          "r": "",
+          "n": "अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता",
+          "r": "apane haathon se mujhe chalaataa, apanee sharan men mujhe letaa",
           "e": ""
         }
       ]
@@ -29,28 +29,28 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "58183909242100 1. अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता;",
-          "r": "",
+          "n": "अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता",
+          "r": "apane haathon se mujhe chalaataa, apanee sharan men mujhe letaa",
           "e": ""
         },
         {
           "n": "अपने अनुग्रह से भरपूर करता, अपने वायदों को पूरा तू करता।",
-          "r": "",
+          "r": "apane anugrah se bharapoor karataa, apane vaayadon ko pooraa too karataa.",
           "e": ""
         },
         {
-          "n": "अनुग्रह का दाता है तू, पापों से छुड़ाता है तू;",
-          "r": "",
+          "n": "अनुग्रह का दाता है तू, पापों से छुड़ाता है तू",
+          "r": "anugrah kaa daataa hai too, paapon se chhutaa hai too",
           "e": ""
         },
         {
           "n": "दया का सोता है तू, शान्ति का राजकुमार है... तू।",
-          "r": "",
+          "r": "dayaa kaa sotaa hai too, shaanti kaa raajakumaar hai... too.",
           "e": ""
         },
         {
-          "n": "यीशु तेरा प्यार कितना महान, बेश-कीमती तेरा बलिदान",
-          "r": "",
+          "n": "यीशु तेरा प्यार कितना महान, बेशकीमती तेरा बलिदान",
+          "r": "yeeshu teraa pyaar kitanaa mahaan, besh-keematee teraa balidaan",
           "e": "",
           "x": 3
         }
@@ -61,28 +61,28 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "582549011430000 2. हमें अब तक बचाए रखा, प्रभु अन्त तक बनाये रखना;",
-          "r": "",
+          "n": "हमें अब तक बचाए रखा, प्रभु अन्त तक बनाये रखना",
+          "r": "hamen ab tak bachaae rakhaa, prabhu ant tak banaaye rakhanaa",
           "e": ""
         },
         {
-          "n": "तेरी महिमा करें जीवन से; संसार पर विजय दिलाना।",
-          "r": "",
+          "n": "तेरी महिमा करें जीवन से संसार पर विजय दिलाना।",
+          "r": "teree mahimaa karen jeevan se sansaar par vijay dilaanaa.",
           "e": ""
         },
         {
           "n": "पृथ्वी पर तेरा राज्य हो, सारा आदर मिले तुझको",
-          "r": "",
+          "r": "prithvee par teraa raajy ho, saaraa aadar mile tujhako",
           "e": ""
         },
         {
           "n": "तुझ सा न कोई यीशु, हमारे जीवन का राजा है तू।",
-          "r": "",
+          "r": "tujh saa n koee yeeshu, hamaare jeevan kaa raajaa hai too.",
           "e": ""
         },
         {
-          "n": "यीशु तेरा प्यार कितना महान, बेश-कीमती तेरा बलिदान",
-          "r": "",
+          "n": "यीशु तेरा प्यार कितना महान, बेशकीमती तेरा बलिदान",
+          "r": "yeeshu teraa pyaar kitanaa mahaan, besh-keematee teraa balidaan",
           "e": "",
           "x": 3
         }
@@ -111,7 +111,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

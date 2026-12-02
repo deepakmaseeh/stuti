@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जब किसी ने यह मुझसे कहा, चलो प्रभु के घर को चले",
-    "roman": "",
+    "roman": "jab kisee ne yah mujhase kahaa, chalo prabhu ke ghar ko chale",
     "en": ""
   },
   "aliases": [],
@@ -19,23 +19,25 @@
       "lines": [
         {
           "n": "जब किसी ने यह मुझसे कहा,",
-          "r": "",
+          "r": "jab kisee ne yah mujhase kahaa,",
           "e": ""
         },
         {
           "n": "चलो प्रभु के घर को चले।",
-          "r": "",
-          "e": ""
+          "r": "chalo prabhu ke ghar ko chale.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरा मन आनन्दित हुआ",
-          "r": "",
+          "r": "meraa man aanandit huaa",
           "e": ""
         },
         {
           "n": "मेरा मन झुमने लगा,",
-          "r": "",
-          "e": ""
+          "r": "meraa man jhumane lagaa,",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,13 +47,14 @@
       "lines": [
         {
           "n": "मैं तो प्रभु के घर को चला।",
-          "r": "",
+          "r": "main to prabhu ke ghar ko chalaa.",
           "e": ""
         },
         {
           "n": "मैं तो प्रभु के घर को चला",
-          "r": "",
-          "e": ""
+          "r": "main to prabhu ke ghar ko chalaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,23 +63,30 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "1 झूम-झूमकर नाचते हुए,",
-          "r": "",
+          "n": "झूमझूमकर नाचते हुए,",
+          "r": "jhoom-jhoomakar naachate hue,",
           "e": ""
         },
         {
           "n": "नाचते हुए हम, हम आनन्द से,",
-          "r": "",
-          "e": ""
+          "r": "naachate hue ham, ham aanand se,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे यीशु से मिलने चला,",
-          "r": "",
+          "r": "mere yeeshu se milane chalaa,",
           "e": ""
         },
         {
-          "n": "मेरे यीशु से मिलने चला... (मैं तो प्रभु।)",
-          "r": "",
+          "n": "मेरे यीशु से मिलने चला",
+          "r": "mere yeeshu se milane chalaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं तो प्रभु।",
+          "r": "main to prabhu.",
           "e": ""
         }
       ]
@@ -86,23 +96,30 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "2 हे भोर के तारों अब जाग उठो,",
-          "r": "",
+          "n": "हे भोर के तारों अब जाग उठो,",
+          "r": "he bhor ke taaron ab jaag utho,",
           "e": ""
         },
         {
           "n": "हे वीणा के तारों अब बोलने लगो,",
-          "r": "",
-          "e": ""
+          "r": "he veenaa ke taaron ab bolane lago,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे यीशु की प्रशंसा करो,",
-          "r": "",
+          "r": "mere yeeshu kee prashansaa karo,",
           "e": ""
         },
         {
-          "n": "मेरे यीशु की प्रशंसा करो... (मैं तो प्रभु।)",
-          "r": "",
+          "n": "मेरे यीशु की प्रशंसा करो",
+          "r": "mere yeeshu kee prashansaa karo",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं तो प्रभु।",
+          "r": "main to prabhu.",
           "e": ""
         }
       ]
@@ -112,23 +129,30 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "3 कब जाकर मैं देखुँ उसे,",
-          "r": "",
+          "n": "कब जाकर मैं देखुँ उसे,",
+          "r": "kab jaakar main dekhun use,",
           "e": ""
         },
         {
           "n": "कब जाकर मैं पूजूँ उसे,",
-          "r": "",
-          "e": ""
+          "r": "kab jaakar main poojoon use,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरा मन पूछने लगा,",
-          "r": "",
+          "r": "meraa man poochhane lagaa,",
           "e": ""
         },
         {
-          "n": "मेरा मन सोचने लगा,, (मैं तो प्रभु।)",
-          "r": "",
+          "n": "मेरा मन सोचने लगा,,",
+          "r": "meraa man sochane lagaa,,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं तो प्रभु।",
+          "r": "main to prabhu.",
           "e": ""
         }
       ]
@@ -156,7 +180,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

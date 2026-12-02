@@ -8,98 +8,63 @@
   ],
   "title": {
     "native": "आज का दिन यहोवा ने बनाया है",
-    "roman": "",
+    "roman": "aaj kaa din yahovaa ne banaayaa hai",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "आज का दिन यहोवा ने बनाया है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "42894252540000 कोरस:- आज का दिन यहोवा ने बनाया है,",
-          "r": "",
+          "n": "कोरस आज का दिन यहोवा ने बनाया है,",
+          "r": "koras- aaj kaa din yahovaa ne banaayaa hai,",
           "e": ""
         },
         {
           "n": "हम उस में आनन्दित हो, आनन्दित हों।",
-          "r": "",
+          "r": "ham us men aanandit ho, aanandit hon.",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
-          "n": "431482535906400 C F C 1. आता हूँ तेरे पास, मुझको है तुझसे आस",
-          "r": "",
+          "n": "आता हूँ तेरे पास, मुझको है तुझसे आस",
+          "r": "aataa hoon tere paas, mujhako hai tujhase aas",
           "e": ""
         },
         {
           "n": "मुझको कबूल कर ले, पापों से शुद्ध कर दे।",
-          "r": "",
+          "r": "mujhako kabool kar le, paapon se shuddh kar de.",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "प्रभु को महिमा मिले, चाहे हो मेरा अपमान,",
-          "r": "",
+          "r": "prabhu ko mahimaa mile, chaahe ho meraa apamaan,",
           "e": ""
         },
         {
           "n": "वह बढ़े मैं घटूँ, रहे इसी का ध्यान।",
-          "r": "",
+          "r": "vah b main ghatoon, rahe isee kaa dhyaan.",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
+        },
         {
           "n": "जीवन से ज्योति जले, जीवन यह ऐसा बने,",
-          "r": "",
+          "r": "jeevan se jyoti jale, jeevan yah aisaa bane,",
           "e": ""
         },
         {
           "n": "ज्योति में चल हम सकें, दुआ है तुझसे यही।",
-          "r": "",
+          "r": "jyoti men chal ham saken, duaa hai tujhase yahee.",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+        },
         {
           "n": "स्तुति प्रसंशा करें, क्यों न कुछ होता रहे,",
-          "r": "",
+          "r": "stuti prasanshaa karen, kyon n kuchh hotaa rahe,",
           "e": ""
         },
         {
           "n": "उस को हम भाते रहें, चाहे जहां भी रहें।",
-          "r": "",
+          "r": "us ko ham bhaate rahen, chaahe jahaan bhee rahen.",
           "e": ""
         }
       ]
@@ -119,7 +84,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-22"
+    "ccf-22",
+    "Christian Faith and Hope"
   ],
   "rights": {
     "status": "licensed",
@@ -130,7 +96,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

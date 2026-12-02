@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु अपने पास है तो… गायेंगे",
-    "roman": "",
+    "roman": "yeshu apane paas hai to gaayenge",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु अपने पास है तो… गायेंगे…",
-          "r": "",
+          "n": "येशु अपने पास है तो गायेंगे",
+          "r": "yeshu apane paas hai to gaayenge",
           "e": ""
         },
         {
-          "n": "येशु के जय के नारे॥ लगायेंगे॥",
-          "r": "",
-          "e": ""
+          "n": "येशु के जय के नारे॥ लगायेंगे",
+          "r": "yeshu ke jay ke naare. lagaayenge",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,13 +35,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "गायेंगे ॥गायेंगे ॥गायेंगे॥ 2",
-          "r": "",
-          "e": ""
+          "n": "गायेंगे, गायेंगे, गायेंगे",
+          "r": "gaayenge, gaayenge, gaayenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जय के नारे हम॥ लगायेंगे",
-          "r": "",
+          "r": "jay ke naare ham. lagaayenge",
           "e": ""
         }
       ]
@@ -51,17 +53,17 @@
       "lines": [
         {
           "n": "येशु का है सहारा॥ अब दूर नही किनारा",
-          "r": "",
+          "r": "yeshu kaa hai sahaaraa. ab door nahee kinaaraa",
           "e": ""
         },
         {
-          "n": "डरते ना लहरो से हम… आगे खडी बाहारे",
-          "r": "",
+          "n": "डरते ना लहरो से हम आगे खडी बाहारे",
+          "r": "darate naa laharo se ham aage khadee baahaare",
           "e": ""
         },
         {
-          "n": "स्वागत करे उजीयारे… जो नीकले अंधेरो से हम",
-          "r": "",
+          "n": "स्वागत करे उजीयारे जो नीकले अंधेरो से हम",
+          "r": "svaagat kare ujeeyaare jo neekale andhero se ham",
           "e": ""
         }
       ]
@@ -71,18 +73,18 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "ये चंद्रमा वो तारे… ये जीव जन्तु न्यारे…",
-          "r": "",
+          "n": "ये चंद्रमा वो तारे ये जीव जन्तु न्यारे",
+          "r": "ye chandramaa vo taare ye jeev jantu nyaare",
           "e": ""
         },
         {
-          "n": "वो रंग जिंदगी के सारे…येशु ने इन्हे बनाया… और",
-          "r": "",
+          "n": "वो रंग जिंदगी के सारेयेशु ने इन्हे बनाया और",
+          "r": "vo rang jindagee ke saareyeshu ne inhe banaayaa aur",
           "e": ""
         },
         {
-          "n": "प्रेम से सजाया… वो देखो नजारे प्यारे",
-          "r": "",
+          "n": "प्रेम से सजाया वो देखो नजारे प्यारे",
+          "r": "prem se sajaayaa vo dekho najaare pyaare",
           "e": ""
         }
       ]
@@ -115,7 +117,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

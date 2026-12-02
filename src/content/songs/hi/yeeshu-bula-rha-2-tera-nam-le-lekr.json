@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु बुला रहा… 2 तेरा नाम ले लेकर",
-    "roman": "",
+    "roman": "yeeshu bulaa rahaa  teraa naam le lekar",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यीशु बुला रहा… 2 तेरा नाम ले लेकर",
-          "r": "",
+          "n": "यीशु बुला रहा तेरा नाम ले लेकर",
+          "r": "yeeshu bulaa rahaa  teraa naam le lekar",
           "e": ""
         },
         {
-          "n": "तुझे यीशु बुला रहा… 2",
-          "r": "",
-          "e": ""
+          "n": "तुझे यीशु बुला रहा",
+          "r": "tujhe yeeshu bulaa rahaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,23 +35,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "क्या पायेगा तू … जीत कर ईस दुनिया को",
-          "r": "",
-          "e": ""
+          "n": "क्या पायेगा तू जीत कर ईस दुनिया को",
+          "r": "kyaa paayegaa too jeet kar ees duniyaa ko",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "क्या लाभ होगा… खो कर आत्मा को",
-          "r": "",
-          "e": ""
+          "n": "क्या लाभ होगा खो कर आत्मा को",
+          "r": "kyaa laabh hogaa kho kar aatmaa ko",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू आजा यीशु के पास",
-          "r": "",
+          "r": "too aajaa yeeshu ke paas",
           "e": ""
         },
         {
-          "n": "तुझे यीशु बुला रहा… 2 … यीशु बुला रहा",
-          "r": "",
+          "n": "तुझे यीशु बुला रहा यीशु बुला रहा",
+          "r": "tujhe yeeshu bulaa rahaa  yeeshu bulaa rahaa",
           "e": ""
         }
       ]
@@ -60,23 +63,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "चोर आया चोरी करने… घात हत्या करने",
-          "r": "",
-          "e": ""
+          "n": "चोर आया चोरी करने घात हत्या करने",
+          "r": "chor aayaa choree karane ghaat hatyaa karane",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यीशु आया जीवन देने… बहुतायत का जीवन देने… 2",
-          "r": "",
-          "e": ""
+          "n": "यीशु आया जीवन देने बहुतायत का जीवन देने",
+          "r": "yeeshu aayaa jeevan dene bahutaayat kaa jeevan dene",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू आजा यीशु के पास",
-          "r": "",
+          "r": "too aajaa yeeshu ke paas",
           "e": ""
         },
         {
-          "n": "तुझे यीशु बुला रहा… 2 … यीशु बुला रहा",
-          "r": "",
+          "n": "तुझे यीशु बुला रहा यीशु बुला रहा",
+          "r": "tujhe yeeshu bulaa rahaa  yeeshu bulaa rahaa",
           "e": ""
         }
       ]
@@ -109,7 +114,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

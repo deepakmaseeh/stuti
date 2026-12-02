@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "कैसे मै तेरी महिमा गाऊं",
-    "roman": "",
+    "roman": "kaise mai teree mahimaa gaaoon",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "कैसे मै तेरी महिमा गाऊं, शब्द भी कम पड़ जाएं",
-          "r": "",
+          "r": "kaise mai teree mahimaa gaaoon, shabd bhee kam par jaaen",
           "e": ""
         },
         {
           "n": "लिखने बैठू तेरी बातें, कागज में ना समाएं।",
-          "r": "",
-          "e": ""
+          "r": "likhane baithoo teree baaten, kaagaj men naa samaaen.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,17 +36,18 @@
       "lines": [
         {
           "n": "आश्चर्य तेरे जग में इतने, कैसे मै इनको बयान करू",
-          "r": "",
-          "e": ""
+          "r": "aashchary tere jag men itane, kaise mai inako bayaan karoo",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरी प्रशंसा करू। ...............",
-          "r": "",
+          "r": "teree prashansaa karoo. ...............",
           "e": ""
         },
         {
           "n": "धन्यवाद कहूं। ....................",
-          "r": "",
+          "r": "dhanyavaad kahoon. ....................",
           "e": ""
         }
       ]
@@ -56,12 +58,18 @@
       "lines": [
         {
           "n": "किससे करू मै तेरी तुलना, कौन है तेरे समान",
-          "r": "",
+          "r": "kisase karoo mai teree tulanaa, kaun hai tere samaan",
           "e": ""
         },
         {
           "n": "तूफ़ान भी सुनकर तेरी माने, सागर भी हट जाएं।",
-          "r": "",
+          "r": "toofaan bhee sunakar teree maane, saagar bhee hat jaaen.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "आश्चर्य तेरे जग में इतने........",
+          "r": "aashchary tere jag men itane........",
           "e": ""
         }
       ]
@@ -71,40 +79,24 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "आश्चर्य तेरे जग में इतने...........",
-          "r": "",
+          "n": "मै लायक नहीं, अर्पण मेरे, कुबूल कर ले,",
+          "r": "mai laayak naheen, arpan mere, kubool kar le,",
           "e": ""
         },
-        {
-          "n": "मै लायक नहीं, अर्पण मेरे, कुबूल कर ले,",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
         {
           "n": "अनुग्रह से मुझको सम्पूर्ण कर दे।",
-          "r": "",
+          "r": "anugrah se mujhako sampoorn kar de.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु आ ...........",
+          "r": "yeeshu aa ...........",
           "e": ""
         },
         {
-          "n": "यीशु आ ........... ( 4 )",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "आश्चर्य तेरे जग में इतने...........",
-          "r": "",
+          "r": "aashchary tere jag men itane...........",
           "e": ""
         }
       ]
@@ -132,7 +124,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

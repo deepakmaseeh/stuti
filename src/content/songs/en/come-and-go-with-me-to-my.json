@@ -21,34 +21,15 @@
           "n": "Come and go with me to my",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "fathers house",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "To my fathers house, to my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "fathers house",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Come and go with me to my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "fathers house",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "There is Joy, Joy, Joy",
+          "n": "Oh, come and go with me to my Father's house,to my Father's house,to my Father's house.Oh, come and go with me to my Father's house,where there's joy, joy, joy.",
           "r": "",
           "e": ""
         }
@@ -59,12 +40,7 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "Every things all right in my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "fathers house",
+          "n": "King Jesus will be there in my Father's house,in my Father's house,in my Father's house.King Jesus will be there in my Father's house,where there's joy, joy, joy.",
           "r": "",
           "e": ""
         }
@@ -75,12 +51,7 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "There is room for all in my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "fathers house",
+          "n": "There'll be no sorrow there in my Father's house,in my Father's house,in my Father's house.There'll be no sorrow there in my Father's house,where there's joy, joy, joy.",
           "r": "",
           "e": ""
         }
@@ -91,60 +62,7 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "There is no more pain in my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "fathers house",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "There is no more death in my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "fathers house",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "Jesus is the way to my fathers",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "house",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 7",
-      "lines": [
-        {
-          "n": "Accept Jesus Christ you will be",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "going there",
+          "n": "I'm on my way up there to my Father's house,to my Father's house,to my Father's house.I'm on my way up there to my Father's house,where there's joy, joy, joy.",
           "r": "",
           "e": ""
         }

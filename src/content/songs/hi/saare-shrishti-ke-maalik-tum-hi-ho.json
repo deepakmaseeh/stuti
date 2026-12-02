@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सारी सृष्टि के मालिक तुम ही हो",
-    "roman": "",
+    "roman": "saaree srishti ke maalik tum hee ho",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "सारी सृष्टि के मालिक तुम ही हो, सारी सृष्टि के रक्षक तुम ही हो",
-          "r": "",
+          "r": "saaree srishti ke maalik tum hee ho, saaree srishti ke rakshak tum hee ho",
           "e": ""
         },
         {
           "n": "करते हैं तुमको सादर प्रणाम, गाते हैं तेरे ही गुणगान।",
-          "r": "",
-          "e": ""
+          "r": "karate hain tumako saadar pranaam, gaate hain tere hee gunagaan.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,7 +36,12 @@
       "lines": [
         {
           "n": "हा, हा, हा, हाल्लेलूयाह, हा, हा, हा, हाल्लेलूयाह",
-          "r": "",
+          "r": "haa, haa, haa, haallelooyaah, haa, haa, haa, haallelooyaah",
+          "e": ""
+        },
+        {
+          "n": "हा, हा, हा, हाल्लेलूयाह, हा, हा, हा, आमीन..",
+          "r": "haa, haa, haa, haallelooyaah, haa, haa, haa, aameen..",
           "e": ""
         }
       ]
@@ -45,39 +51,49 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हा, हा, हा, हाल्लेलूयाह, हा, हा, हा, आमीन..",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "सारी सृष्टि को तेरा सहारा, सारे संकट से हमको बचाना",
-          "r": "",
+          "r": "saaree srishti ko teraa sahaaraa, saare sankat se hamako bachaanaa",
           "e": ""
         },
         {
           "n": "तेरे हाथों में जीवन हमारा है, अपनी राह पर हमको चलाना।",
-          "r": "",
-          "e": ""
-        },
+          "r": "tere haathon men jeevan hamaaraa hai, apanee raah par hamako chalaanaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "हम हैं तेरे हाथों की रचना, हम पर रहे तेरी करुणा",
-          "r": "",
+          "r": "ham hain tere haathon kee rachanaa, ham par rahe teree karunaa",
           "e": ""
         },
         {
-          "n": "तन-मन-धन हमारा तेरा है, इन्हें शैतान को छूने न देना।",
-          "r": "",
-          "e": ""
-        },
+          "n": "तनमनधन हमारा तेरा है, इन्हें शैतान को छूने न देना।",
+          "r": "tan-man-dhan hamaaraa teraa hai, inhen shaitaan ko chhoone n denaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "अब दूर नहीं है किनारा, धीरज को हमारे बढ़ाना",
-          "r": "",
+          "r": "ab door naheen hai kinaaraa, dheeraj ko hamaare bnaa",
           "e": ""
         },
         {
           "n": "जीवन की हमारी इस नैय्या को, भव सागर में खोने न देना।",
-          "r": "",
-          "e": ""
+          "r": "jeevan kee hamaaree is naiyyaa ko, bhav saagar men khone n denaa.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -104,7 +120,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

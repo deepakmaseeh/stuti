@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सुन लो मेरे भाईयों मसीह जी मेरा दुनियाँ में आया",
-    "roman": "",
+    "roman": "sun lo mere bhaaeeyon maseeh jee meraa duniyaan men aayaa",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,21 @@
       "lines": [
         {
           "n": "सुन लो मेरे भाईयों, मसीह जी मेरा दुनियाँ में आया",
-          "r": "",
-          "e": ""
+          "r": "sun lo mere bhaaeeyon, maseeh jee meraa duniyaan men aayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दुनियाँ में आया, मुक्ति को लाया",
-          "r": "",
-          "e": ""
+          "r": "duniyaan men aayaa, mukti ko laayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पापी को आन बचाया, बचाने यीशु दुनियाँ में आया।",
-          "r": "",
-          "e": ""
+          "r": "paapee ko aan bachaayaa, bachaane yeeshu duniyaan men aayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,13 +43,15 @@
       "lines": [
         {
           "n": "स्वर्गीय पिता का एकलौता बेटा,",
-          "r": "",
-          "e": ""
+          "r": "svargeey pitaa kaa ekalautaa betaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मनुष्य का पुत्र कहलाया, कहलाने यीशु दुनियाँ में आया",
-          "r": "",
-          "e": ""
+          "r": "manushy kaa putr kahalaayaa, kahalaane yeeshu duniyaan men aayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -56,13 +61,15 @@
       "lines": [
         {
           "n": "हम सब गुनाहों में पडे़ हुए थे,",
-          "r": "",
-          "e": ""
+          "r": "ham sab gunaahon men pade hue the,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अद्भुत प्रेम दिखाया, दिखाने यीशु दुनियाँ में आया।",
-          "r": "",
-          "e": ""
+          "r": "adbhut prem dikhaayaa, dikhaane yeeshu duniyaan men aayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -72,13 +79,15 @@
       "lines": [
         {
           "n": "दुनियाँ की खातिर क्रूस पर चढ़कर",
-          "r": "",
-          "e": ""
+          "r": "duniyaan kee khaatir kroos par chkar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अपना रक्त बहाया, बहाने यीशु दुनियाँ में आया।",
-          "r": "",
-          "e": ""
+          "r": "apanaa rakt bahaayaa, bahaane yeeshu duniyaan men aayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -88,13 +97,15 @@
       "lines": [
         {
           "n": "जो कोई उस पर विश्वास लाया,",
-          "r": "",
-          "e": ""
+          "r": "jo koee us par vishvaas laayaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "उसको मसीह ने बचाया, बचाने यीशु दुनियाँ में आया।",
-          "r": "",
-          "e": ""
+          "r": "usako maseeh ne bachaayaa, bachaane yeeshu duniyaan men aayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -104,13 +115,15 @@
       "lines": [
         {
           "n": "धन्य धन्य यीशु स्वामी हमारे,",
-          "r": "",
-          "e": ""
+          "r": "dhany dhany yeeshu svaamee hamaare,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हमको पिता से मिलाया, मिलाने यीशु दुनियाँ में आया।",
-          "r": "",
-          "e": ""
+          "r": "hamako pitaa se milaayaa, milaane yeeshu duniyaan men aayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -126,7 +139,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -137,7 +151,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

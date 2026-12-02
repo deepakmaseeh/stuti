@@ -7,19 +7,24 @@
     }
   ],
   "title": {
-    "native": "ः-\tक्रूस उठा के तुझे चलना होगा",
-    "roman": "",
+    "native": "ः-क्रूस उठा के तुझे चलना होगा",
+    "roman": "h-kroos uthaa ke tujhe chalanaa hogaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आज प्रभु को दिल देना होगा -2",
-          "r": "",
+          "n": "क्रूस उठा के तुझे चलना होगा",
+          "r": "kroos uthaa ke tujhe chalanaa hogaa",
+          "e": ""
+        },
+        {
+          "n": "क्रूस उठा के तुझे चलना होगा",
+          "r": "kroos uthaa ke tujhe chalanaa hogaa",
           "e": ""
         }
       ]
@@ -30,17 +35,17 @@
       "lines": [
         {
           "n": "राह तू अपनी छोड़ के आजा,",
-          "r": "",
+          "r": "raah too apanee chho ke aajaa,",
           "e": ""
         },
         {
-          "n": "नव-जीवन उपहार में ले जा",
-          "r": "",
+          "n": "नवजीवन उपहार में ले जा",
+          "r": "nav-jeevan upahaar men le jaa",
           "e": ""
         },
         {
           "n": "आज प्रभु के लिये क्रूस उठा जा।",
-          "r": "",
+          "r": "aaj prabhu ke liye kroos uthaa jaa.",
           "e": ""
         }
       ]
@@ -51,17 +56,17 @@
       "lines": [
         {
           "n": "दीप तेरा कभी बुझने न पाए,",
-          "r": "",
+          "r": "deep teraa kabhee bujhane n paae,",
           "e": ""
         },
         {
           "n": "ज्योत मसीह से नेह लगाए",
-          "r": "",
+          "r": "jyot maseeh se neh lagaae",
           "e": ""
         },
         {
           "n": "आज प्रभु की ज्योति पार लगाए।",
-          "r": "",
+          "r": "aaj prabhu kee jyoti paar lagaae.",
           "e": ""
         }
       ]
@@ -72,17 +77,17 @@
       "lines": [
         {
           "n": "दूर करेगा गम तेरे दिल का,",
-          "r": "",
+          "r": "door karegaa gam tere dil kaa,",
           "e": ""
         },
         {
-          "n": "पाप मिटाके नव-जीवन देगा",
-          "r": "",
+          "n": "पाप मिटाके नवजीवन देगा",
+          "r": "paap mitaake nav-jeevan degaa",
           "e": ""
         },
         {
           "n": "आज प्रभु के लिए आना होगा।",
-          "r": "",
+          "r": "aaj prabhu ke lie aanaa hogaa.",
           "e": ""
         }
       ]
@@ -110,7 +115,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

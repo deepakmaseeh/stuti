@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु तु अच्छा है॥येशु तु अच्छा है॥",
-    "roman": "",
+    "roman": "yeshu tu achchhaa hai.yeshu tu achchhaa hai.",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,17 @@
       "lines": [
         {
           "n": "येशु तु अच्छा है॥येशु तु अच्छा है॥",
-          "r": "",
+          "r": "yeshu tu achchhaa hai.yeshu tu achchhaa hai.",
           "e": ""
         },
         {
           "n": "येशु तु अच्छा है॥",
-          "r": "",
+          "r": "yeshu tu achchhaa hai.",
           "e": ""
         },
         {
           "n": "तु बहूत अच्छा है॥",
-          "r": "",
+          "r": "tu bahoot achchhaa hai.",
           "e": ""
         }
       ]
@@ -40,22 +40,22 @@
       "lines": [
         {
           "n": "येशु मेरे लिए आया॥येशु मेरे लिएा जिया",
-          "r": "",
+          "r": "yeshu mere lie aayaa.yeshu mere lie jiyaa",
           "e": ""
         },
         {
           "n": "तु बहूत अच्छा है॥",
-          "r": "",
+          "r": "tu bahoot achchhaa hai.",
           "e": ""
         },
         {
           "n": "येशु मेरे लिए मरा॥येशु मेरे लिएा जी उठा",
-          "r": "",
+          "r": "yeshu mere lie maraa.yeshu mere lie jee uthaa",
           "e": ""
         },
         {
           "n": "तु बहूत अच्छा है॥",
-          "r": "",
+          "r": "tu bahoot achchhaa hai.",
           "e": ""
         }
       ]
@@ -66,22 +66,22 @@
       "lines": [
         {
           "n": "मेरे पापों को तुने क्षमा किया",
-          "r": "",
+          "r": "mere paapon ko tune kshamaa kiyaa",
           "e": ""
         },
         {
           "n": "तु बहूत अच्छा है॥",
-          "r": "",
+          "r": "tu bahoot achchhaa hai.",
           "e": ""
         },
         {
           "n": "मुझे मुक्ति दिलाया॥मुझे शान्ति दिलाया॥",
-          "r": "",
+          "r": "mujhe mukti dilaayaa.mujhe shaanti dilaayaa.",
           "e": ""
         },
         {
           "n": "तु बहूत अच्छा है॥",
-          "r": "",
+          "r": "tu bahoot achchhaa hai.",
           "e": ""
         }
       ]
@@ -92,22 +92,22 @@
       "lines": [
         {
           "n": "मुझे चंगा किया॥मुझे शक्ति दिया",
-          "r": "",
+          "r": "mujhe changaa kiyaa.mujhe shakti diyaa",
           "e": ""
         },
         {
           "n": "तु बहूत अच्छा है॥",
-          "r": "",
+          "r": "tu bahoot achchhaa hai.",
           "e": ""
         },
         {
-          "n": "मुझे जीवन दिलाया॥मुझे खुशीयं^ा दिलाया",
-          "r": "",
+          "n": "मुझे जीवन दिलाया॥मुझे खुशीयंा दिलाया",
+          "r": "mujhe jeevan dilaayaa.mujhe khusheeyan dilaayaa",
           "e": ""
         },
         {
           "n": "तु बहूत अच्छा है॥",
-          "r": "",
+          "r": "tu bahoot achchhaa hai.",
           "e": ""
         }
       ]
@@ -140,7 +140,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

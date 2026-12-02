@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "उठाते है तेरा नाम॥तेरी स्तुति करते हुए",
-    "roman": "",
+    "roman": "uthaate hai teraa naam.teree stuti karate hue",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "उठाते है तेरा नाम॥तेरी स्तुति करते हुए",
-          "r": "",
+          "r": "uthaate hai teraa naam.teree stuti karate hue",
           "e": ""
         },
         {
-          "n": "घुटनों पर हम आकर …करते है तुझसे प्राार्थना…",
-          "r": "",
-          "e": ""
+          "n": "घुटनों पर हम आकर करते है तुझसे प्राार्थना",
+          "r": "ghutanon par ham aakar karate hai tujhase praarthanaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,18 +35,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मिलकर हम गाये… प्रभु की स्तुति हो…",
-          "r": "",
+          "n": "मिलकर हम गाये प्रभु की स्तुति हो",
+          "r": "milakar ham gaaye prabhu kee stuti ho",
           "e": ""
         },
         {
-          "n": "मिलकर हम गाये॥हाल्लेलुयाह…",
-          "r": "",
+          "n": "मिलकर हम गाये॥हाल्लेलुयाह",
+          "r": "milakar ham gaaye.haalleluyaah",
           "e": ""
         },
         {
-          "n": "हाल्लेलुयाह… हाल्लेलुयाह…",
-          "r": "",
+          "n": "हाल्लेलुयाह हाल्लेलुयाह",
+          "r": "haalleluyaah haalleluyaah",
           "e": ""
         }
       ]
@@ -55,18 +56,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "आयेगा मेरा येशु… हमे लेने एक दिन…",
-          "r": "",
+          "n": "आयेगा मेरा येशु हमे लेने एक दिन",
+          "r": "aayegaa meraa yeshu hame lene ek din",
           "e": ""
         },
         {
-          "n": "जायेंगे हम उसके संग…जहाँ पर होगा अनंत जीवन",
-          "r": "",
+          "n": "जायेंगे हम उसके संगजहाँ पर होगा अनंत जीवन",
+          "r": "jaayenge ham usake sangjahaan par hogaa anant jeevan",
           "e": ""
         },
         {
           "n": "मिलकर हम गाये॥",
-          "r": "",
+          "r": "milakar ham gaaye.",
           "e": ""
         }
       ]
@@ -99,7 +100,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

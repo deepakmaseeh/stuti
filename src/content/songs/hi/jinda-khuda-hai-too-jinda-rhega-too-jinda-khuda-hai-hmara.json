@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जिंदा खुदा है तू, जिंदा रहेगा तू, जिंदा खुदा है हमारा",
-    "roman": "Zinda Khuda hai hamara",
+    "roman": "jindaa khudaa hai too, jindaa rahegaa too, jindaa khudaa hai hamaaraa",
     "en": ""
   },
   "aliases": [
@@ -20,134 +20,130 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जिंदा खुदा है तू, जिंदा रहेगा तू, जिंदा खुदा है हमारा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "क्योंकि जिंदा खुदा है हमारा, जिंदा खुदा है हमारा,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जिंदा खुदा है हमारा, क्योंकि जिंदा खुदा है हमारा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "चाँद सूरज की परस्तिश, हम नहीं करते-2",
-          "r": "",
-          "e": ""
+          "n": "चाँद सूरज की परस्तिश, हम नहीं करते",
+          "r": "chaand sooraj kee parastish, ham naheen karate",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दुनिया के माबूदों के, आगे नहीं झुकते",
-          "r": "",
+          "r": "duniyaa ke maaboodon ke, aage naheen jhukate",
           "e": ""
         },
         {
-          "n": "क्योंकि जिंदा खुदा है हमारा..................",
-          "r": "",
+          "n": "क्योंकि जिंदा खुदा है हमारा...............",
+          "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
         },
         {
-          "n": "खुशखबरी फेलाएंगे, रूह से बढ़ते जाएंगे-2",
-          "r": "",
-          "e": ""
+          "n": "खुशखबरी फेलाएंगे, रूह से बढ़ते जाएंगे",
+          "r": "khushakhabaree phelaaenge, rooh se bte jaaenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खोये सब इंसानों को पास यीशु के लाएंगे",
-          "r": "",
-          "e": ""
+          "r": "khoye sab insaanon ko paas yeeshu ke laaenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पास यीशु के लाएंगे",
-          "r": "",
+          "r": "paas yeeshu ke laaenge",
           "e": ""
         },
         {
-          "n": "शैतानों के तूफ़ानों से, हम नहीं डरते-2",
-          "r": "",
-          "e": ""
+          "n": "शैतानों के तूफ़ानों से, हम नहीं डरते",
+          "r": "shaitaanon ke toonon se, ham naheen darate",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "क्योंकि जिंदा खुदा है हमारा..................",
-          "r": "",
+          "n": "क्योंकि जिंदा खुदा है हमारा...............",
+          "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
         },
         {
           "n": "तेरे गम को बढ़ा देंगे, वो तुझे न शिफा देंगे",
-          "r": "",
+          "r": "tere gam ko b denge, vo tujhe n shiphaa denge",
           "e": ""
         },
         {
           "n": "वो किसी को क्या देंगे",
-          "r": "",
+          "r": "vo kisee ko kyaa denge",
           "e": ""
         },
         {
-          "n": "इसलिए दर गैरों के, हम नहीं जाते-2",
-          "r": "",
+          "n": "इसलिए दर गैरों के, हम नहीं जाते",
+          "r": "isalie dar gairon ke, ham naheen jaate",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "क्योंकि जिंदा खुदा है हमारा...............",
+          "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
         },
         {
-          "n": "क्योंकि जिंदा खुदा है हमारा..................",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जब सिताइश होती है, रूह कि बारिश होती है-2",
-          "r": "",
-          "e": ""
+          "n": "जब सिताइश होती है, रूह कि बारिश होती है",
+          "r": "jab sitaaish hotee hai, rooh ki baarish hotee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु तेरी हज़ूरी में, रूह की जुम्बिश होती है",
-          "r": "",
-          "e": ""
+          "r": "yeeshu teree hree men, rooh kee jumbish hotee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "रूह की जुम्बिश होती है",
-          "r": "",
+          "r": "rooh kee jumbish hotee hai",
           "e": ""
         },
         {
-          "n": "तेरी कुव्वत से खाली, हम नहीं रहते-2",
-          "r": "",
-          "e": ""
+          "n": "तेरी कुव्वत से खाली, हम नहीं रहते",
+          "r": "teree kuvvat se khaalee, ham naheen rahate",
+          "e": "",
+          "x": 2
         },
         {
           "n": "क्योंकि जिंदा खुदा है हमारा..................",
-          "r": "",
+          "r": "kyonki jindaa khudaa hai hamaaraa..................",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "परम प्रधान शरण में तेरी, मैं सदा रहूँगा",
-          "r": "",
-          "e": ""
+          "r": "param pradhaan sharan men teree, main sadaa rahoongaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सर्वशक्तिमान छाया में तेरी, मैं बना रहूँगा",
-          "r": "",
+          "r": "sarvashaktimaan chhaayaa men teree, main banaa rahoongaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ऐ मेरे खुदा हुज़ूरी में तेरी",
+          "r": "ai mere khudaa- huree men teree",
           "e": ""
         },
         {
-          "n": "ऐ मेरे खुदा- हुज़ूरी में तेरी",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पाऊँ मैं पनाह- हर पल हर दिन",
-          "r": "",
-          "e": ""
+          "n": "पाऊँ मैं पनाह हर पल हर दिन",
+          "r": "paaoon main panaah- har pal har din",
+          "e": "",
+          "x": 2
         },
         {
           "n": "येशुआ.............येशुआ............",
-          "r": "",
+          "r": "yeshuaa.............yeshuaa............",
           "e": ""
         }
       ]
@@ -179,7 +175,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

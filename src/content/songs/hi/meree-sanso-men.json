@@ -8,44 +8,34 @@
   ],
   "title": {
     "native": "मेरी सांसो में",
-    "roman": "",
+    "roman": "meree saanso men",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "मेरी सांसो में, तेरा नाम रहे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "है प्रभु, तू ही तू",
-          "r": "",
+          "n": "तेरी स्तुति में करू आराधना करू,दिल से दिल सेमेरी साँसों तेरा नाम रहे,मेरी साँसों तेरा नाम रहे,आए प्रभु तू ही तू",
+          "r": "teree stuti men karoo aaraadhanaa karoo,dil se dil semeree saanson teraa naam rahe,meree saanson teraa naam rahe,aae prabhu too hee too",
           "e": ""
         }
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से",
-          "r": "",
+          "n": "जहाँ मेरी नज़र जाए वाहा तेरी स्तुति होसारी दुनिया का रखवाला तू,..सारी दुनिया का रखवाला तू,ये येशू तू ही तू प्रभु",
+          "r": "jahaan meree nazar jaae vaahaa teree stuti hosaaree duniyaa kaa rakhavaalaa too,..saaree duniyaa kaa rakhavaalaa too,ye yeshoo too hee too prabhu",
           "e": ""
         },
         {
-          "n": "जहां मेरी नज़र जाये, वहा तेरी स्तुति हो",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सारी दूनियाँ का रखवाला तू",
-          "r": "",
+          "n": "तेरी स्तुति में करू",
+          "r": "teree stuti men karoo",
           "e": ""
         }
       ]
@@ -55,45 +45,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "है यीशु तू ही तू",
-          "r": "",
+          "n": "खुशी और गम में साथ हो तेराप्रारंभ और अंत में नाम हो तेरा..मेरे जीवन का सहारा तूमेरे जीवन का सहारा तूआए प्रभु तू ही तू प्रभु",
+          "r": "khushee aur gam men saath ho teraapraaranbh aur ant men naam ho teraa..mere jeevan kaa sahaaraa toomere jeevan kaa sahaaraa tooaae prabhu too hee too prabhu",
           "e": ""
         },
         {
-          "n": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "खुशी और गम में साथ हो तेरा, प्रारम्भ और अन्त में नाम हो तेरा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे जीवन का सहारा तू",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "है प्रभु तू ही तू",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से",
-          "r": "",
+          "n": "तेरी स्तुति में करू",
+          "r": "teree stuti men karoo",
           "e": ""
         }
       ]
@@ -121,7 +79,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

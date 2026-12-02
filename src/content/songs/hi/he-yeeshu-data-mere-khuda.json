@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे यीशु दाता, मेरे खुदा",
-    "roman": "hey yeshu data",
+    "roman": "he yeeshu daataa, mere khudaa",
     "en": ""
   },
   "aliases": [
@@ -21,23 +21,25 @@
       "lines": [
         {
           "n": "हे यीशु दाता, मेरे खुदा",
-          "r": "",
+          "r": "he yeeshu daataa, mere khudaa",
           "e": ""
         },
         {
           "n": "करता हूँ स्तुति, आराधना",
-          "r": "",
-          "e": ""
+          "r": "karataa hoon stuti, aaraadhanaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "घुटनों से ऊँचा, कमर से भी ज़्यादा",
-          "r": "",
+          "r": "ghutanon se oonchaa, kamar se bhee zyaadaa",
           "e": ""
         },
         {
           "n": "तुझमें डूबूं यही, ख्वाहिश मेरी",
-          "r": "",
-          "e": ""
+          "r": "tujhamen dooboon yahee, khvaahish meree",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -47,18 +49,19 @@
       "lines": [
         {
           "n": "तेरे प्रेम की, ऊँचाई को",
-          "r": "",
+          "r": "tere prem kee, oonchaaee ko",
           "e": ""
         },
         {
           "n": "चौड़ाई और गहराई को",
-          "r": "",
+          "r": "chauraaee aur gaharaaee ko",
           "e": ""
         },
         {
           "n": "जानू प्रभु बस यही, ख्वाहिश मेरी",
-          "r": "",
-          "e": ""
+          "r": "jaanoo prabhu bas yahee, khvaahish meree",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -68,23 +71,24 @@
       "lines": [
         {
           "n": "अपनी आग से, भर मुझे",
-          "r": "",
+          "r": "apanee aag se, bhar mujhe",
           "e": ""
         },
         {
           "n": "अपनी शक्ति से, भर मुझे",
-          "r": "",
+          "r": "apanee shakti se, bhar mujhe",
           "e": ""
         },
         {
           "n": "अपने जीवन से, भर मुझे",
-          "r": "",
+          "r": "apane jeevan se, bhar mujhe",
           "e": ""
         },
         {
           "n": "तेरे काम के लिए",
-          "r": "",
-          "e": ""
+          "r": "tere kaam ke lie",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -94,18 +98,19 @@
       "lines": [
         {
           "n": "प्रभु तेरा प्रेम, तेरे समान",
-          "r": "",
+          "r": "prabhu teraa prem, tere samaan",
           "e": ""
         },
         {
           "n": "रहता सदा, एक समान",
-          "r": "",
+          "r": "rahataa sadaa, ek samaan",
           "e": ""
         },
         {
           "n": "हर हाल में, वो कभी,बदलता नहीं",
-          "r": "",
-          "e": ""
+          "r": "har haal men, vo kabhee,badalataa naheen",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -136,7 +141,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

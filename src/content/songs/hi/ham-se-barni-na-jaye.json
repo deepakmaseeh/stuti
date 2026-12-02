@@ -8,29 +8,41 @@
   ],
   "title": {
     "native": "हमसे बरनी न जाए मसीह तुम्हारी महिमा",
-    "roman": "",
+    "roman": "hamase baranee n jaae maseeh tumhaaree mahimaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "हमसे बरनी न जाए मसीह तुम्हारी महिमा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "हमसे बरनी न जाए मसीह तुम्हारी महिमा",
-          "r": "",
+          "r": "hamase baranee n jaae maseeh tumhaaree mahimaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "तुम स्वर्ग छोड़कर आए,",
+          "r": "tum svarg chhokar aae,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तुम मुक्ति और जीवन लाए,",
+          "r": "tum mukti aur jeevan laae,",
+          "e": ""
+        },
+        {
+          "n": "कि पापी लिए बचाए, मसीह तुम्हारी महिमा।",
+          "r": "ki paapee lie bachaae, maseeh tumhaaree mahimaa.",
           "e": "",
           "x": 2
         }
@@ -41,19 +53,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तुम स्वर्ग छोड़कर आए,",
-          "r": "",
+          "n": "अन्धों को आँखें दीना,",
+          "r": "andhon ko aankhen deenaa,",
           "e": "",
           "x": 2
         },
         {
-          "n": "तुम मुक्ति और जीवन लाए,",
-          "r": "",
+          "n": "कोढ़िन को चंगा कीना,",
+          "r": "kon ko changaa keenaa,",
           "e": ""
         },
         {
-          "n": "कि पापी लिए बचाए, मसीह तुम्हारी महिमा।",
-          "r": "",
+          "n": "कि मुर्दे दिए जिलाए, मसीह तुम्हारी महिमा।",
+          "r": "ki murde die jilaae, maseeh tumhaaree mahimaa.",
           "e": "",
           "x": 2
         }
@@ -64,19 +76,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "अन्धों को आँखें दीना,",
-          "r": "",
+          "n": "पानी पर चल दिखलाया,",
+          "r": "paanee par chal dikhalaayaa,",
           "e": "",
           "x": 2
         },
         {
-          "n": "कोढ़िन को चंगा कीना,",
-          "r": "",
+          "n": "तू ने हवा को डांट थमाया,",
+          "r": "too ne havaa ko daant thamaayaa,",
           "e": ""
         },
         {
-          "n": "कि मुर्दे दिए जिलाए, मसीह तुम्हारी महिमा।",
-          "r": "",
+          "n": "कि चेले लिए बचाए, मसीह तुम्हारी महिमा।",
+          "r": "ki chele lie bachaae, maseeh tumhaaree mahimaa.",
           "e": "",
           "x": 2
         }
@@ -87,19 +99,19 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "पानी पर चल दिखलाया,",
-          "r": "",
+          "n": "मेरे पाप क्षमा सब कीना",
+          "r": "mere paap kshamaa sab keenaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "तू ने हवा को डांट थमाया,",
-          "r": "",
+          "n": "मेरे दिल में दर्शन दीना,",
+          "r": "mere dil men darshan deenaa,",
           "e": ""
         },
         {
-          "n": "कि चेले लिए बचाए, मसीह तुम्हारी महिमा।",
-          "r": "",
+          "n": "कि प्रभु से दियो मिलाए, मसीह तुम्हारी महिमा।",
+          "r": "ki prabhu se diyo milaae, maseeh tumhaaree mahimaa.",
           "e": "",
           "x": 2
         }
@@ -110,42 +122,19 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "मेरे पाप क्षमा सब कीना",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "मेरे दिल में दर्शन दीना,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "कि प्रभु से दियो मिलाए, मसीह तुम्हारी महिमा।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
           "n": "सूली पर बरछी खाई,",
-          "r": "",
+          "r": "soolee par barachhee khaaee,",
           "e": "",
           "x": 2
         },
         {
           "n": "तूने अमृत धार बहाई,",
-          "r": "",
+          "r": "toone amrit dhaar bahaaee,",
           "e": ""
         },
         {
           "n": "कि दास सदा गुण गाए, मसीह तुम्हारी महिमा।",
-          "r": "",
+          "r": "ki daas sadaa gun gaae, maseeh tumhaaree mahimaa.",
           "e": "",
           "x": 2
         }
@@ -163,7 +152,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Gospel"
   ],
   "rights": {
     "status": "licensed",
@@ -174,7 +164,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

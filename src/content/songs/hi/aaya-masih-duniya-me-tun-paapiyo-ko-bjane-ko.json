@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "आया मसीह दुनियाँ में तू पपियों को बचाने को",
-    "roman": "",
+    "roman": "aayaa maseeh duniyaan men too papiyon ko bachaane ko",
     "en": ""
   },
   "aliases": [],
@@ -23,13 +23,14 @@
       "lines": [
         {
           "n": "आया मसीह दुनियाँ में तू पापियों को बचाने को,",
-          "r": "",
+          "r": "aayaa maseeh duniyaan men too paapiyon ko bachaane ko,",
           "e": ""
         },
         {
           "n": "करे विश्वास जो यीशु पर, करेगा पार इस दुनियाँ को।",
-          "r": "",
-          "e": ""
+          "r": "kare vishvaas jo yeeshu par, karegaa paar is duniyaan ko.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,19 +40,20 @@
       "lines": [
         {
           "n": "दुनियाँ पापों में डूब रही थी, सारे गुमराह हो रहे थे,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "छोड़ा आसमान बना इंसान,",
-          "r": "",
+          "r": "duniyaan paapon men doob rahee thee, saare gumaraah ho rahe the,",
           "e": "",
           "x": 2
         },
         {
-          "n": "मिली नजात इस दुनियाँ को।",
-          "r": "",
+          "n": "छोड़ा आसमान बना इंसान,",
+          "r": "chho aasamaan banaa insaan,",
           "e": ""
+        },
+        {
+          "n": "मिली नजात इस दुनियाँ को।",
+          "r": "milee najaat is duniyaan ko.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,20 +62,21 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "बैतलहम के मैदानों में, गड़रिये रात सो रहे थे,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सुनी फ़रिश्तों की ज़ुबान,",
-          "r": "",
+          "n": "बैतलहम के मैदानों में, गड़रिये रात सो रहे थे",
+          "r": "baitalaham ke maidaanon men, griye raat so rahe the",
           "e": "",
           "x": 2
         },
         {
-          "n": "पैदा हुआ ख्रीष्ट निधान।",
-          "r": "",
+          "n": "सुनी फ़रिश्तों की ज़ुबान,",
+          "r": "sunee rishton kee baan,",
           "e": ""
+        },
+        {
+          "n": "पैदा हुआ ख्रीष्ट निधान।",
+          "r": "paidaa huaa khreesht nidhaan.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -82,20 +85,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "ज्ञानियों ने किताबों में, पाया जनम का एक वर्णन,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "चल दिए वो भी ऊँटों पर,",
-          "r": "",
+          "n": "ज्ञानियों ने किताबों में, पाया जनम का एक वर्णन",
+          "r": "gyaaniyon ne kitaabon men, paayaa janam kaa ek varnan",
           "e": "",
           "x": 2
         },
         {
-          "n": "अद्भुत तारे का पीछा कर।",
-          "r": "",
+          "n": "चल दिए वो भी ऊँटों पर",
+          "r": "chal die vo bhee oonton par",
           "e": ""
+        },
+        {
+          "n": "अद्भुत तारे का पीछा कर।",
+          "r": "adbhut taare kaa peechhaa kar.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -104,20 +108,21 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "समुंदर की सब लहरों पर, दुनियाँ की हर ज़ुबानों पर,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "है उसका नाम, है उसका काम,",
-          "r": "",
+          "n": "समुंदर की सब लहरों पर, दुनियाँ की हर ज़ुबानों पर",
+          "r": "samundar kee sab laharon par, duniyaan kee har baanon par",
           "e": "",
           "x": 2
         },
         {
-          "n": "सारा जहाँ लाए ईमान।",
-          "r": "",
+          "n": "है उसका नाम, है उसका काम",
+          "r": "hai usakaa naam, hai usakaa kaam",
           "e": ""
+        },
+        {
+          "n": "सारा जहाँ लाए ईमान।",
+          "r": "saaraa jahaan laae eemaan.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -145,7 +150,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

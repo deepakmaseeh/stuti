@@ -21,14 +21,20 @@
           "n": "When the spirit of the lord is with",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "in me",
+          "n": "When the Spirit of the Lord is within my heartI will sing as David sang.When the Spirit of the Lord is within my heartI will sing as David sang.I will sing, I will sing,I will",
           "r": "",
           "e": ""
         },
         {
-          "n": "like David the shepherd I’ll sing",
+          "n": "sing as David sang.I will sing, I will sing,I will sing as David sang.",
           "r": "",
           "e": ""
         }
@@ -39,17 +45,12 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "When the spirit of the lord is with",
+          "n": "When the Spirit of the Lord is within my heartI will clap as David clapped.When the Spirit of the Lord is within my heartI will clap as David clapped.I will clap, I will clap,I",
           "r": "",
           "e": ""
         },
         {
-          "n": "in me",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "like david the shepherd I’ll dance",
+          "n": "will clap as David clapped.I will clap, I will clap,I will clap as David clapped.",
           "r": "",
           "e": ""
         }
@@ -60,17 +61,28 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "When the spirit of the lord is with",
+          "n": "When the Spirit of the Lord is within my heartI will dance as David danced.When the Spirit of the Lord is within my heartI will dance as David danced.I will dance, I will dance,I",
           "r": "",
           "e": ""
         },
         {
-          "n": "in me",
+          "n": "will dance as David danced.I will dance, I will dance,I will dance as David danced.",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "When the Spirit of the Lord is within my heartI will praise as David praised.When the Spirit of the Lord is within my heartI will praise as David praised.I will praise, I will",
           "r": "",
           "e": ""
         },
         {
-          "n": "like David the sinner I’ll pray",
+          "n": "praise,I will praise as David praised.I will praise, I will praise,I will praise as David praised.",
           "r": "",
           "e": ""
         }

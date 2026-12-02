@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "उतर आ…उतर आ…उतर आ",
-    "roman": "",
+    "roman": "utar aautar aautar aa",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,18 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "उतर आ…उतर आ…उतर आ…",
-          "r": "",
+          "n": "उतर आउतर आउतर आ",
+          "r": "utar aautar aautar aa",
           "e": ""
         },
         {
           "n": "ऐ रूहे पाक उतर आ॥",
-          "r": "",
+          "r": "ai roohe paak utar aa.",
           "e": ""
         },
         {
-          "n": "उतर आ…उतर आ…",
-          "r": "",
+          "n": "उतर आउतर आ",
+          "r": "utar aautar aa",
           "e": ""
         }
       ]
@@ -40,12 +40,19 @@
       "lines": [
         {
           "n": "आसमानी खुशी से भर दे मुझको",
-          "r": "",
-          "e": ""
+          "r": "aasamaanee khushee se bhar de mujhako",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "गीत नया दिल में ला… 2… उतार आ…",
-          "r": "",
+          "n": "गीत नया दिल में ला...",
+          "r": "geet nayaa dil men laa... utaar aa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "उतार आ",
+          "r": "a",
           "e": ""
         }
       ]
@@ -56,17 +63,17 @@
       "lines": [
         {
           "n": "अमॄत जल प्रभु मुझको पिला दे",
-          "r": "",
+          "r": "amt jal prabhu mujhako pilaa de",
           "e": ""
         },
         {
           "n": "दिल मेरे की प्यास बुझा दे",
-          "r": "",
+          "r": "dil mere kee pyaas bujhaa de",
           "e": ""
         },
         {
-          "n": "चश्मा बनके उतर आ… … उतार आ…",
-          "r": "",
+          "n": "चश्मा बनके उतर आ ...उतार आ",
+          "r": "chashmaa banake utar aa ...utaar aa",
           "e": ""
         }
       ]
@@ -76,18 +83,18 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "आसमानी रोटी॥| मुझको खिला दे",
-          "r": "",
+          "n": "आसमानी रोटी॥ मुझको खिला दे",
+          "r": "aasamaanee rotee. mujhako khilaa de",
           "e": ""
         },
         {
           "n": "कमजेर दिल को तगडा बना दे",
-          "r": "",
+          "r": "kamajer dil ko tagadaa banaa de",
           "e": ""
         },
         {
-          "n": "भरपूर जीवन दिला… … उतार आ…",
-          "r": "",
+          "n": "भरपूर जीवन दिला ...उतार आ",
+          "r": "bharapoor jeevan dilaa ...utaar aa",
           "e": ""
         }
       ]
@@ -98,17 +105,23 @@
       "lines": [
         {
           "n": "पाक रूह आ मेरे दिल के अंदर",
-          "r": "",
+          "r": "paak rooh aa mere dil ke andar",
           "e": ""
         },
         {
           "n": "बन जाऊ मैं तेरा मंदिर",
-          "r": "",
+          "r": "ban jaaoo main teraa mandir",
           "e": ""
         },
         {
-          "n": "अपनी राह दिखा… … उतार आ…",
-          "r": "",
+          "n": "अपनी राह दिखा ...",
+          "r": "apanee raah dikhaa ... utaar aa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "उतार आ",
+          "r": "a",
           "e": ""
         }
       ]
@@ -141,7 +154,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

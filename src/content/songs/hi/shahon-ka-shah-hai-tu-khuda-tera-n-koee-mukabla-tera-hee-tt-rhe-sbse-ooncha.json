@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "शाहों का शाह है तु खुदा तेरा न कोई मुकाबला तेरा ही तख़्त रहे, सबसे ऊँचा",
-    "roman": "Hazaro zubane gaye",
+    "roman": "shaahon kaa shaah hai tu khudaa teraa n koee mukaabalaa teraa hee tt rahe, sabase oonchaa",
     "en": ""
   },
   "aliases": [
@@ -20,9 +20,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "सारी सृष्टि पर, तेरा अधिकार, तू राजाधिराज है प्रभु तुझसे हैं ज़मीं, तुझसे आसमां, जग का तू मालिक प्रभु करते हैं सजदा, इबादत हो तेरी सदा -2हज़ारों जुबानें गाएं, तेरा ही नाम दोहराएं यीशु तू पवित्र है…2",
-          "r": "",
+          "n": "सारी सृष्टि पर, तेरा अधिकार, तू राजाधिराज है प्रभु तुझसे हैं ज़मीं,",
+          "r": "saaree srishti par, teraa adhikaar, too raajaadhiraaj hai prabhu tujhase hain zameen,",
           "e": ""
+        },
+        {
+          "n": "तुझसे आसमां, जग का तू मालिक प्रभु करते हैं सजदा, इबादत हो तेरी सदा",
+          "r": "tujhase aasamaan, jag kaa too maalik prabhu karate hain sajadaa, ibaadat ho teree sadaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हज़ारों जुबानें गाएं, तेरा ही नाम दोहराएं यीशु तू पवित्र है",
+          "r": "hazaaron jubaanen gaaen, teraa hee naam doharaaen yeeshu too pavitr hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,14 +43,27 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "ऊँच-नीच का, न कोई वजूद, तेरे राज्य में, तेरे राज्य में हर किसी का है, स्वागत यहां, तेरे राज्य में, तेरे राज्य में तेरी रहमत में ही, तू लेता है सबको करीब हज़ारों जुबानें गाएं,",
-          "r": "",
+          "n": "ऊँचनीच का, न कोई वजूद, तेरे राज्य में, तेरे राज्य में हर किसी का है,",
+          "r": "oonch-neech kaa, n koee vajood, tere raajy men, tere raajy men har kisee kaa hai,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "स्वागत यहां, तेरे राज्य में, तेरे राज्य में तेरी रहमत में ही,",
+          "r": "svaagat yahaan, tere raajy men, tere raajy men teree rahamat men hee,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू लेता है सबको करीब हज़ारों जुबानें गाएं,",
+          "r": "too letaa hai sabako kareeb hazaaron jubaanen gaaen,",
           "e": ""
         },
         {
-          "n": "तेरा ही नाम दोहराएं यीशु तू पवित्र है…2",
-          "r": "",
-          "e": ""
+          "n": "तेरा ही नाम दोहराएं यीशु तू पवित्र है",
+          "r": "teraa hee naam doharaaen yeeshu too pavitr hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -48,12 +73,12 @@
       "lines": [
         {
           "n": "शाहों का शाह है तु खुदा तेरा न कोई मुकाबला तेरा ही तख़्त रहे, सबसे ऊँचा",
-          "r": "",
+          "r": "shaahon kaa shaah hai tu khudaa teraa n koee mukaabalaa teraa hee tt rahe, sabase oonchaa",
           "e": ""
         },
         {
-          "n": "हज़ारों जुबानें गाएं, तेरा ही नाम दोहराएं यीशु तू पवित्र है ….. 2",
-          "r": "",
+          "n": "हज़ारों जुबानें गाएं, तेरा ही नाम दोहराएं यीशु तू पवित्र है ..",
+          "r": "hazaaron jubaanen gaaen, teraa hee naam doharaaen yeeshu too pavitr hai ..",
           "e": ""
         }
       ]
@@ -85,7 +110,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

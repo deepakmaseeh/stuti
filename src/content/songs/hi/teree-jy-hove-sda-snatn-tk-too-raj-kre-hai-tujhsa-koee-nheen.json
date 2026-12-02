@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरी जय होवे सदा, सनातन तक तू राज करे, है तुझसा कोई नहीं।",
-    "roman": "Teri Jay Hove Sada",
+    "roman": "teree jay hove sadaa, sanaatan tak too raaj kare, hai tujhasaa koee naheen.",
     "en": ""
   },
   "aliases": [
@@ -20,46 +20,32 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरी जय होवे सदा, सनातन तक तू राज करे, है तुझसा कोई नहीं।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
           "n": "तेरी जय होवे सदा, सनातन तक तू राज करे, है तुझसा कोई नहीं,",
-          "r": "",
+          "r": "teree jay hove sadaa, sanaatan tak too raaj kare, hai tujhasaa koee naheen,",
           "e": ""
         },
         {
           "n": "सिंहासन पे विराजमान, धरती गाये तेरी गुणगान, है तुझसा कोई नहीं।",
-          "r": "",
+          "r": "sinhaasan pe viraajamaan, dharatee gaaye teree gunagaan, hai tujhasaa koee naheen.",
           "e": ""
         },
         {
-          "n": "घुटनो पे,…. आते है, जय तेरी गाते है।-2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+          "n": "घुटनो पे,. आते है, जय तेरी गाते है।",
+          "r": "ghutano pe,. aate hai, jay teree gaate hai.",
+          "e": "",
+          "x": 2
+        },
         {
-          "n": "तू महान ...महान ...महान ...है -2",
-          "r": "",
-          "e": ""
+          "n": "तू महान ...महान ...महान ...है",
+          "r": "too mahaan ...mahaan ...mahaan ...hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "है तुझसा कोई नहीं।",
-          "r": "",
-          "e": ""
+          "r": "hai tujhasaa koee naheen.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -68,14 +54,16 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "परमेश्वर है तू, जग उद्धार है तू, सृष्टि का रचियता खुदा मेरा तू -2",
-          "r": "",
-          "e": ""
+          "n": "परमेश्वर है तू, जग उद्धार है तू, सृष्टि का रचियता खुदा मेरा तू",
+          "r": "parameshvar hai too, jag uddhaar hai too, srishti kaa rachiyataa khudaa meraa too",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अल्फा है तू, ओमेगा भी तू, सारे मंडल का बादशाह है तू।",
-          "r": "",
-          "e": ""
+          "r": "alphaa hai too, omegaa bhee too, saare mandal kaa baadashaah hai too.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -85,13 +73,15 @@
       "lines": [
         {
           "n": "जिसने देखा, यीशु तेरी ओर, पायेगा शिफा, तुझसे वो",
-          "r": "",
-          "e": ""
+          "r": "jisane dekhaa, yeeshu teree or, paayegaa shiphaa, tujhase vo",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यहोवा राफा, एलोहीम है तू, संग रहनेवाला खुदा है तू।",
-          "r": "",
-          "e": ""
+          "r": "yahovaa raaphaa, eloheem hai too, sang rahanevaalaa khudaa hai too.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -100,14 +90,16 @@
       "label": "Verse 6",
       "lines": [
         {
-          "n": "तू महान ...महान ...महान ...है -2",
-          "r": "",
-          "e": ""
+          "n": "तू महान ...महान ...महान ...है",
+          "r": "too mahaan ...mahaan ...mahaan ...hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "है तुझसा कोई नहीं।",
-          "r": "",
-          "e": ""
+          "r": "hai tujhasaa koee naheen.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -138,7 +130,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

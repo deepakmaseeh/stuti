@@ -8,40 +8,52 @@
   ],
   "title": {
     "native": "जय-जय यीशु, जय-जय यीशु,",
-    "roman": "",
+    "roman": "jay-jay yeeshu, jay-jay yeeshu,",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जय-जय यीशु, जय-जय यीशु,",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "367882721409 कोरस:- जय-जय यीशु, जय-जय यीशु,",
-          "r": "",
+          "n": "जयजय यीशु, जयजय यीशु",
+          "r": "jay-jay yeeshu, jay-jay yeeshu",
           "e": "",
           "x": 2
         },
         {
           "n": "जय मृत्यु जय, जय जयकार",
-          "r": "",
+          "r": "jay mrityu jay, jay jayakaar",
           "e": ""
         },
         {
           "n": "सृजनहार,पालनहार, तारणहार",
-          "r": "",
+          "r": "srijanahaar,paalanahaar, taaranahaar",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "दीनों का दुःख हरने वाला, ह्रदय में शान्ति भरने वाला",
+          "r": "deenon kaa duhkh harane vaalaa, hraday men shaanti bharane vaalaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जय जन रंजन, जय दुःख भंजन",
+          "r": "jay jan ranjan, jay duhkh bhanjan",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जय जयकार सृजनहार, पालनहार, तारणहार",
+          "r": "jay jayakaar srijanahaar, paalanahaar, taaranahaar",
           "e": ""
         }
       ]
@@ -51,71 +63,66 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दीनों का दुःख हरने वाला, ह्रदय में शान्ति भरने वाला",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "जय जन रंजन, जय दुःख भंजन",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "जय जयकार सृजनहार, पालनहार, तारणहार",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "नरतन धार लिओ देहधारा, दे निज प्राण कियो छुटकारा,",
-          "r": "",
+          "r": "naratan dhaar lio dehadhaaraa, de nij praan kiyo chhutakaaraa,",
           "e": "",
           "x": 2
         },
         {
           "n": "जय जग त्राता, जय सुखदाता",
-          "r": "",
+          "r": "jay jag traataa, jay sukhadaataa",
           "e": "",
           "x": 2
         },
         {
           "n": "जय जयकार सृजनहार, पालनहार, तारणहार",
-          "r": "",
+          "r": "jay jayakaar srijanahaar, paalanahaar, taaranahaar",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "मृत्यु बन्धन भंजन हरा, अक्षय जीवन देवन हारा",
-          "r": "",
+          "r": "mrityu bandhan bhanjan haraa, akshay jeevan devan haaraa",
           "e": "",
           "x": 2
         },
         {
           "n": "रोगिन शोकिन एक अधारा",
-          "r": "",
+          "r": "rogin shokin ek adhaaraa",
           "e": "",
           "x": 2
         },
         {
           "n": "जय जयकार सृजनहार, पालनहार,तारणहार",
-          "r": "",
+          "r": "jay jayakaar srijanahaar, paalanahaar,taaranahaar",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
-          "n": "जय-जयकार करो सब प्यारो, नर नारी एक संग पुकारो",
-          "r": "",
+          "n": "जयजयकार करो सब प्यारो, नर नारी एक संग पुकारो",
+          "r": "jay-jayakaar karo sab pyaaro, nar naaree ek sang pukaaro",
           "e": "",
           "x": 2
         },
         {
           "n": "नारे मारो जय ललकारो",
-          "r": "",
+          "r": "naare maaro jay lalakaaro",
           "e": "",
           "x": 2
         },
         {
           "n": "जय जयकार सृजनहार, पालनहार, तारणहार",
-          "r": "",
+          "r": "jay jayakaar srijanahaar, paalanahaar, taaranahaar",
           "e": ""
         }
       ]
@@ -132,7 +139,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Easter"
   ],
   "rights": {
     "status": "licensed",
@@ -143,7 +151,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

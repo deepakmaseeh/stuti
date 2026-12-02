@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "नीले आसमान के पार जायेंगे मेरा यीशु रहता वहाँ",
-    "roman": "",
+    "roman": "neele aasamaan ke paar jaayenge meraa yeeshu rahataa vahaan",
     "en": ""
   },
   "aliases": [],
@@ -19,85 +19,97 @@
       "lines": [
         {
           "n": "नीले आसमान के पार जायेंगे मेरा यीशु रहता वहाँ",
-          "r": "",
-          "e": ""
+          "r": "neele aasamaan ke paar jaayenge meraa yeeshu rahataa vahaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हम मिलेंगे बादलों पर",
-          "r": "",
+          "r": "ham milenge baadalon par",
           "e": "",
           "x": 2
         },
         {
           "n": "देखेगा सारा जहाँ",
-          "r": "",
+          "r": "dekhegaa saaraa jahaan",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "उसका कोई भी वादा ना होता अधूरा",
-          "r": "",
+          "r": "usakaa koee bhee vaadaa naa hotaa adhooraa",
           "e": ""
         },
         {
           "n": "हर एक वादा उसका होता है पूरा",
-          "r": "",
+          "r": "har ek vaadaa usakaa hotaa hai pooraa",
           "e": ""
         },
         {
           "n": "उसका कोई भी वादा",
-          "r": "",
-          "e": ""
+          "r": "usakaa koee bhee vaadaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "उसके आने का वादा भी पूरा होगा, देखेगा सारा जहाँ।",
-          "r": "",
-          "e": ""
+          "r": "usake aane kaa vaadaa bhee pooraa hogaa, dekhegaa saaraa jahaan.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हम मिलेंगे बादलों पर",
-          "r": "",
+          "r": "ham milenge baadalon par",
           "e": "",
           "x": 2
         },
         {
           "n": "देखेगा सारा जहाँ",
-          "r": "",
+          "r": "dekhegaa saaraa jahaan",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "यह विश्वास है मेरा जो होगा पूरा",
-          "r": "",
+          "r": "yah vishvaas hai meraa jo hogaa pooraa",
           "e": ""
         },
         {
           "n": "सपना यह मेरा न रहेगा अधूरा,",
-          "r": "",
+          "r": "sapanaa yah meraa n rahegaa adhooraa,",
           "e": ""
         },
         {
           "n": "यह विश्वास है मेरा",
-          "r": "",
-          "e": ""
+          "r": "yah vishvaas hai meraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "उसके संग हम रहेंगे अपने यीशु के,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "देखेगा सारा जहाँ।",
-          "r": "",
-          "e": ""
+          "n": "उसके संग हम रहेंगे अपने यीशु के, देखेगा सारा जहाँ।",
+          "r": "usake sang ham rahenge apane yeeshu ke, dekhegaa saaraa jahaan.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हम मिलेंगे बादलों पर",
-          "r": "",
+          "r": "ham milenge baadalon par",
           "e": "",
           "x": 2
         },
         {
           "n": "देखेगा सारा जहाँ",
-          "r": "",
+          "r": "dekhegaa saaraa jahaan",
           "e": ""
         }
       ]
@@ -117,7 +129,8 @@
     "tlbc",
     "bhajan",
     "worship",
-    "ccf-20"
+    "ccf-20",
+    "Second Coming"
   ],
   "rights": {
     "status": "licensed",
@@ -128,7 +141,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

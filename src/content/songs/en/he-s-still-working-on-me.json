@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "He’s still working on me",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "He’s still working on me,",
           "r": "",
           "e": ""
@@ -33,17 +44,12 @@
           "e": ""
         },
         {
-          "n": "moon and the stars",
+          "n": "Woon and the stars",
           "r": "",
           "e": ""
         },
         {
-          "n": "The sun and the earth and Jupiter and",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "mars",
+          "n": "The sun and the earth and Jupiter and mars",
           "r": "",
           "e": ""
         },
@@ -63,47 +69,12 @@
           "e": ""
         },
         {
-          "n": "my heart",
+          "n": "my heart Don’t judge him yet there’s unfinished part",
           "r": "",
           "e": ""
         },
         {
-          "n": "Don’t",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "judge",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "him",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "yet",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "there’s",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "unfinished part",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "(but) I’ll be perfect just according to",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "his plan",
+          "n": "(but) I’ll be perfect just according to his plan",
           "r": "",
           "e": ""
         },
@@ -113,42 +84,22 @@
           "e": ""
         },
         {
-          "n": "The mirror of his word, reflections",
+          "n": "The mirror of his word, reflections that I see",
           "r": "",
           "e": ""
         },
         {
-          "n": "that I see",
+          "n": "Makes me wonder why he never gave up on me",
           "r": "",
           "e": ""
         },
         {
-          "n": "Makes me wonder why he never gave",
+          "n": "He loves me as I am and helps me when I pray",
           "r": "",
           "e": ""
         },
         {
-          "n": "up on me",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "He loves me as I am and helps me",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "when I pray",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Remember he’s the potter I am the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "clay",
+          "n": "Remember he’s the potter I am the clay",
           "r": "",
           "e": ""
         }

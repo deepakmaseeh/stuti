@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे यीशु महान, हे यीशु महान",
-    "roman": "",
+    "roman": "he yeeshu mahaan, he yeeshu mahaan",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "हे यीशु महान, हे यीशु महान,",
-          "r": "",
+          "r": "he yeeshu mahaan, he yeeshu mahaan,",
           "e": ""
         },
         {
           "n": "तेरी जय, तेरी जय, तेरी जय।",
-          "r": "",
-          "e": ""
+          "r": "teree jay, teree jay, teree jay.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,20 +35,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तू कितना दयालु है प्रेमी पिता,  तेरे प्रेम की गहराई है अथाह,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दी तूने गुनाहगारों को जान,",
-          "r": "",
+          "n": "तू कितना दयालु है प्रेमी पिता, तेरे प्रेम की गहराई है अथाह,",
+          "r": "too kitanaa dayaalu hai premee pitaa, tere prem kee gaharaaee hai athaah,",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरी जय तेरी जय तेरी जय",
-          "r": "",
+          "n": "दी तूने गुनाहगारों को जान",
+          "r": "dee toone gunaahagaaron ko jaan",
           "e": ""
+        },
+        {
+          "n": "तेरी जय तेरी जय तेरी जय",
+          "r": "teree jay teree jay teree jay",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -57,19 +59,20 @@
       "lines": [
         {
           "n": "जब तेरी प्रशंसा करने चले, जब तेरे गुणों को गिनने चले",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरा हो ना सका कभी हमसे बयान,",
-          "r": "",
+          "r": "jab teree prashansaa karane chale, jab tere gunon ko ginane chale",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरी जय तेरी जय तेरी जय",
-          "r": "",
+          "n": "तेरा हो ना सका कभी हमसे बयान",
+          "r": "teraa ho naa sakaa kabhee hamase bayaan",
           "e": ""
+        },
+        {
+          "n": "तेरी जय तेरी जय तेरी जय",
+          "r": "teree jay teree jay teree jay",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -79,19 +82,20 @@
       "lines": [
         {
           "n": "हर दिल में तेरा है मान बड़ा, पाने का तुझे अरमान बड़ा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हे यीशु महान तू कितना महान,",
-          "r": "",
+          "r": "har dil men teraa hai maan b, paane kaa tujhe aramaan b",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरी जय तेरी जय तेरी जय",
-          "r": "",
+          "n": "हे यीशु महान तू कितना महान,",
+          "r": "he yeeshu mahaan too kitanaa mahaan,",
           "e": ""
+        },
+        {
+          "n": "तेरी जय तेरी जय तेरी जय",
+          "r": "teree jay teree jay teree jay",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -107,7 +111,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -118,7 +123,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

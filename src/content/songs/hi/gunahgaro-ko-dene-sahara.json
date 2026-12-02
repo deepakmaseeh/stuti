@@ -12,95 +12,40 @@
   ],
   "title": {
     "native": "गुनहगारों को देने सहारा, आया चरनी में तारणहारा;",
-    "roman": "",
+    "roman": "gunahagaaron ko dene sahaaraa, aayaa charanee men taaranahaaraa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "गुनहगारों को देने सहारा, आया चरनी में तारणहारा;",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "489131412718100कोरस:- गुनहगारों को देने सहारा, आया चरनी में तारणहारा;",
-          "r": "",
+          "n": "गुनहगारों को देने सहारा,आया चरनी में तारणहारा।",
+          "r": "gunahagaaron ko dene sahaaraa,aayaa charanee men taaranahaaraa.",
+          "e": "",
+          "x": 3
+        },
+        {
+          "n": "मैदानों में दूतों ने गाया,पैग़ाम ख़ुशी का सुनाया,मरियम की आँखों का तारा,आया चरनी में राजदुलारा।",
+          "r": "VERSE  versemaidaanon men dooton ne gaayaa,paighaam khushee kaa sunaayaa,mariyam kee aankhon kaa taaraa,aayaa charanee men raajadulaaraa.",
           "e": ""
         },
         {
-          "n": "मुँजी प्यारा मसीह हमारा, आया चरनी में तारणहारा ।",
-          "r": "",
+          "n": "मैदानों में करते रखवाली,चमकी रोशनी ख़ूब निराली,पैदा हुआ है यीशु जलाली,मरियम की आँखों का तारा।",
+          "r": "VERSE  versemaidaanon men karate rakhavaalee,chamakee roshanee khoob niraalee,paidaa huaa hai yeeshu jalaalee,mariyam kee aankhon kaa taaraa.",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
-          "n": "मैदानों में करते रखवाली, चमकी रोशनी खूब निराली ।",
-          "r": "",
-          "e": "",
-          "x": 2
         },
         {
-          "n": "पैदा हुआ है यीशु जलाली, मरियम की आँखों का तारा ।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "तीन बादशाह पूरब से आए, सोना मुर्र लोबान वे लाए ।",
-          "r": "",
-          "e": "",
-          "x": 2
+          "n": "सोना, मुर्र, लोबान चढ़ाने,प्यारे मुंजी को शीश नवाने,राजाओं का रहबर तारा,आया चरनी में तारणहारा।",
+          "r": "VERSE  versesonaa, murr, lobaan charhaane,pyaare munjee ko sheesh navaane,raajaaon kaa rahabar taaraa,aayaa charanee men taaranahaaraa.",
+          "e": ""
         },
         {
-          "n": "अपनी भेंटें उसको चढ़ाएं, बादशाहों का पालनहारा ।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "हम भी उसके द्वार पे जाएं, अपना जीवन भेंट चढ़ाएं ।",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "उसकी जय और सन्ना गाएं, हमें अपनी जान से प्यारा ।",
-          "r": "",
-          "e": "",
-          "x": 2
+          "n": "हम भी आकर नज़रें चढ़ाएँ,दिल के दाग़ मसीह को दिखाएँ,भूखेप्यासों का वो ही सहारा,आया चरनी में तारणहारा।",
+          "r": "VERSE  verseham bhee aakar nazaren charhaaen,dil ke daagh maseeh ko dikhaaen,bhookhe-pyaason kaa vo hee sahaaraa,aayaa charanee men taaranahaaraa.",
+          "e": ""
         }
       ]
     }
@@ -117,7 +62,8 @@
   "bibleRefs": [],
   "tags": [
     "tlbc",
-    "christmas"
+    "christmas",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -128,7 +74,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

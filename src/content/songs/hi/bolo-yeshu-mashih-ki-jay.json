@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "बोलो यीशु मसीह की जय",
-    "roman": "",
+    "roman": "bolo yeeshu maseeh kee jay",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "बोलो यीशु मसीह की जय",
-          "r": "",
+          "r": "bolo yeeshu maseeh kee jay",
           "e": "",
           "x": 4
         }
@@ -31,18 +31,18 @@
       "lines": [
         {
           "n": "बोलो बोलो बोलो सारे बोलो",
-          "r": "",
+          "r": "bolo bolo bolo saare bolo",
           "e": ""
         },
         {
           "n": "बोलो बोलो बोलो मिलकर बोलो",
-          "r": "",
+          "r": "bolo bolo bolo milakar bolo",
           "e": "",
           "x": 2
         },
         {
           "n": "बोलो यीशु मसीह की जय",
-          "r": "",
+          "r": "bolo yeeshu maseeh kee jay",
           "e": "",
           "x": 2
         }
@@ -54,13 +54,27 @@
       "lines": [
         {
           "n": "यीशु का प्यार लै भारी लै भारी",
-          "r": "",
-          "e": ""
+          "r": "yeeshu kaa pyaar lai bhaaree lai bhaaree",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु की सामर्थ लै भारी लै भारी",
-          "r": "",
-          "e": ""
+          "r": "yeeshu kee saamarth lai bhaaree lai bhaaree",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "बोलो यीशु मसीह की जय",
+          "r": "bolo yeeshu maseeh kee jay",
+          "e": "",
+          "x": 4
         }
       ]
     },
@@ -69,36 +83,26 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "बोलो यीशु मसीह की जय",
-          "r": "",
+          "n": "यीशु का प्रेम लै भारी लै भारी",
+          "r": "yeeshu kaa prem lai bhaaree lai bhaaree",
           "e": "",
-          "x": 4
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "32912058266800यीशु का प्रेम लै भारी लै भारी",
-          "r": "",
-          "e": ""
+          "x": 2
         },
         {
           "n": "यीशु का ज्योति लै भारी लै भारी",
-          "r": "",
-          "e": ""
+          "r": "yeeshu kaa jyoti lai bhaaree lai bhaaree",
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 5",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "बोलो यीशु मसीह की जय",
-          "r": "",
+          "r": "bolo yeeshu maseeh kee jay",
           "e": "",
           "x": 4
         }
@@ -127,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

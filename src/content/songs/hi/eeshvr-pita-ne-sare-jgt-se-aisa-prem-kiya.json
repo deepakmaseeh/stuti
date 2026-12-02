@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ईश्वर पिता ने सारे जगत से, ऐसा प्रेम किया",
-    "roman": "Ishwar pita ne sare jagat se",
+    "roman": "eeshvar pitaa ne saare jagat se, aisaa prem kiyaa",
     "en": ""
   },
   "aliases": [
@@ -21,8 +21,14 @@
       "lines": [
         {
           "n": "ईश्वर पिता ने सारे जगत से, ऐसा प्रेम किया",
-          "r": "",
+          "r": "eeshvar pitaa ne saare jagat se, aisaa prem kiyaa",
           "e": ""
+        },
+        {
+          "n": "पापों से हमको मुक्ति दिलाने, यीशु मसीह को दिया",
+          "r": "paapon se hamako mukti dilaane, yeeshu maseeh ko diyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,24 +37,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "ईश्वर पिता ने सारे जगत से, ऐसा प्रेम किया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पापों से हमको मुक्ति दिलाने, यीशु मसीह को दिया-2",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "सारे जगत में, एक अजब सा छाया था अँधियारा",
-          "r": "",
+          "r": "saare jagat men, ek ajab saa chhaayaa thaa andhiyaaraa",
           "e": ""
         },
         {
-          "n": "राहें नहीं थी मंज़िल नहीं थी, इंसान था बेसहारा...2",
-          "r": "",
-          "e": ""
+          "n": "राहें नहीं थी मंज़िल नहीं थी, इंसान था बेसहारा",
+          "r": "raahen naheen thee manl naheen thee, insaan thaa besahaaraa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -58,8 +55,14 @@
       "lines": [
         {
           "n": "सत्य वही है रास्ता वही है, सब की शरण है वही",
-          "r": "",
+          "r": "saty vahee hai raastaa vahee hai, sab kee sharan hai vahee",
           "e": ""
+        },
+        {
+          "n": "आओं थके और बेचैन लोगों, आराम देगा वही",
+          "r": "aaon thake aur bechain logon, aaraam degaa vahee",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -68,31 +71,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "आओं थके और बेचैन लोगों, आराम देगा वही...2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "लाएगा जो भी ईमान उस पर, बर्बाद होगा नहीं",
-          "r": "",
+          "r": "laaegaa jo bhee eemaan us par, barbaad hogaa naheen",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
+        },
         {
-          "n": "जीवन मिलेगा उसको सदा का, दिल में रहेगा मसीह...2",
-          "r": "",
-          "e": ""
+          "n": "जीवन मिलेगा उसको सदा का, दिल में रहेगा मसीह",
+          "r": "jeevan milegaa usako sadaa kaa, dil men rahegaa maseeh",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -123,7 +110,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

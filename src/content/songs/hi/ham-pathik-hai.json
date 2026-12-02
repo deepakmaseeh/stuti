@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हम पथिक हैं कटिले पथ के, दुःख से हो के जाना है",
-    "roman": "",
+    "roman": "ham pathik hain katile path ke, duhkh se ho ke jaanaa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,48 +19,92 @@
       "lines": [
         {
           "n": "हम पथिक हैं कटिले पथ के, दुःख से हो के जाना है",
-          "r": "",
-          "e": ""
+          "r": "ham pathik hain katile path ke, duhkh se ho ke jaanaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आशा है उस पर जीवन पथ के, उस पार हमको जाना है",
-          "r": "",
-          "e": ""
+          "r": "aashaa hai us par jeevan path ke, us paar hamako jaanaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हम पथिक हैं कटिले पथ के, दुःख से हो के जाना है",
-          "r": "",
+          "n": "हम पथिक हैं कटिले पथ के, दुःख से हो के जाना है..",
+          "r": "ham pathik hain katile path ke, duhkh se ho ke jaanaa hai..",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "लक्ष्य हमारा इतना है प्यारों, जीवन मुकुट को पाना है",
-          "r": "",
-          "e": ""
+          "r": "lakshy hamaaraa itanaa hai pyaaron, jeevan mukut ko paanaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जीवन मुकुट को पाने के लिए, उस पार हमको जाना है",
-          "r": "",
-          "e": ""
+          "r": "jeevan mukut ko paane ke lie, us paar hamako jaanaa hai",
+          "e": "",
+          "x": 2
         },
         {
+          "n": "हम पथिक हैं कटिले पथ के, दुःख से हो के जाना है",
+          "r": "ham pathik hain katile path ke, duhkh se ho ke jaanaa hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
           "n": "कोई नहीं है अपना जहाँ में, सबको अकेले चलना है",
-          "r": "",
-          "e": ""
+          "r": "koee naheen hai apanaa jahaan men, sabako akele chalanaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु मसीह को अपना बना के, आगे ही आगे बढ़ना है",
-          "r": "",
-          "e": ""
+          "r": "yeeshu maseeh ko apanaa banaa ke, aage hee aage bnaa hai",
+          "e": "",
+          "x": 2
         },
         {
+          "n": "हम पथिक हैं कटिले पथ के, दुःख से हो के जाना है",
+          "r": "ham pathik hain katile path ke, duhkh se ho ke jaanaa hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
           "n": "पग पग पे दुःख है सहना, फिर भी नहीं कुछ हमको कहना",
-          "r": "",
-          "e": ""
+          "r": "pag pag pe duhkh hai sahanaa, phir bhee naheen kuchh hamako kahanaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सहते हुऐ शत्रु के वारों को, उस पार हमको जाना है",
-          "r": "",
-          "e": ""
+          "r": "sahate huai shatru ke vaaron ko, us paar hamako jaanaa hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हम पथिक हैं कटिले पथ के, दुःख से हो के जाना है",
+          "r": "ham pathik hain katile path ke, duhkh se ho ke jaanaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -87,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

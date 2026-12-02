@@ -21,9 +21,15 @@
           "n": "Every single cell in my body is",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "happy,",
+          "n": "Every single cell in my body is happy,",
           "r": "",
           "e": ""
         },
@@ -38,9 +44,10 @@
           "e": ""
         },
         {
-          "n": "single cell in my body is well",
+          "n": "Single cell in my body is well",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 3
         }
       ]
     }

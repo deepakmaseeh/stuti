@@ -21,6 +21,17 @@
           "n": "Blessed be the name of the lord",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Blessed be the name of the lord",
+          "r": "",
+          "e": ""
         },
         {
           "n": "Blessed be the name of the lord",
@@ -28,12 +39,7 @@
           "e": ""
         },
         {
-          "n": "Blessed be the name of the lord most",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "high!",
+          "n": "Blessed be the name of the lord most high!",
           "r": "",
           "e": ""
         },
@@ -43,12 +49,7 @@
           "e": ""
         },
         {
-          "n": "The righteous run into it and they are",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "saved!",
+          "n": "The righteous run into it and they are saved!",
           "r": "",
           "e": ""
         }

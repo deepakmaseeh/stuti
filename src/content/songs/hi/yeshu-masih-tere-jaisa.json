@@ -8,43 +8,18 @@
   ],
   "title": {
     "native": "यीशु मसीह तेरे जैसा है कोई नहीं",
-    "roman": "",
+    "roman": "yeeshu maseeh tere jaisaa hai koee naheen",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "यीशु मसीह तेरे जैसा है कोई नहीं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "446649254619800 A F#m D 1. यीशु मसीह तेरे जैसा है कोई नहीं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "E तेरे चरणों मे झुके आसमान",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हम गायें होसन्ना, तू राजाओं का है राजा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "455213354864000 A F#m D 2. प्यारे पिता तूने हमसे इतना प्यार किया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "E हमें पापों से छुड़ाने को",
-          "r": "",
+          "n": "येशु मसीह तेरे जैसा है कोई नहींतेरे चरणों मे झुके आसमांऔर महिमा गए सभीहम गए होसंनातू राजाओं का है राजातेरी महिमा होवे सदातू है प्रभु हमारा खुदा",
+          "r": "CHORUS chorusyeshu maseeh tere jaisaa hai koee naheentere charanon me jhuke aasamaanaur mahimaa ge sabheeham ge hosannaatoo raajaaon kaa hai raajaateree mahimaa hove sadaatoo hai prabhu hamaaraa k",
           "e": ""
         }
       ]
@@ -54,18 +29,14 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "45664669779000 3. प्यारे मसीह तेरा वादा है हमसे यही",
-          "r": "",
-          "e": ""
+          "n": "प्यारे पिता तुने हमसेकितना प्यार कियाहमे पापों से छुडाने कोअपने बेटे को कुर्बान किया",
+          "r": "pyaare pitaa tune hamasekitanaa pyaar kiyaahame paapon se chhudaane koapane bete ko kurbaan kiyaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अपने वादे को निभाने को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अब तू आएगा फिर से जमीं",
-          "r": "",
+          "n": "हम गए होसंनातू राजाओं का है राजातेरी महिमा होवे सदातू है प्रभु हमारा खुदाहम गए होसंना",
+          "r": "ham ge hosannaatoo raajaaon kaa hai raajaateree mahimaa hove sadaatoo hai prabhu hamaaraa khudaaham ge hosannaa",
           "e": ""
         }
       ]
@@ -82,7 +53,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -93,7 +65,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

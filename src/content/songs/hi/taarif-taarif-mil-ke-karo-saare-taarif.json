@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तारीफ, तारीफ, तारीफ, मिल के करो सारे तारीफ",
-    "roman": "",
+    "roman": "taareeph, taareeph, taareeph, mil ke karo saare taareeph",
     "en": ""
   },
   "aliases": [],
@@ -19,53 +19,87 @@
       "lines": [
         {
           "n": "तारीफ, तारीफ, तारीफ, मिल के करो सारे तारीफ",
-          "r": "",
-          "e": ""
+          "r": "taareeph, taareeph, taareeph, mil ke karo saare taareeph",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु की जो है प्यारा मुंजी",
-          "r": "",
-          "e": ""
-        },
+          "r": "yeeshu kee jo hai pyaaraa munjee",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "उसने ही हम सबको बनाया, जो कुछ दिखता उसने रचाया",
-          "r": "",
-          "e": ""
+          "r": "usane hee ham sabako banaayaa, jo kuchh dikhataa usane rachaayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सारे जहाँ का वह शाहंशाह",
-          "r": "",
-          "e": ""
-        },
+          "r": "saare jahaan kaa vah shaahanshaah",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "पापों से है पाक वह करता, सारी खताएं माफ वह करता",
-          "r": "",
-          "e": ""
+          "r": "paapon se hai paak vah karataa, saaree khataaen maaph vah karataa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सारे रोगों को करता चंगा",
-          "r": "",
-          "e": ""
-        },
+          "r": "saare rogon ko karataa changaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "उसकी मौत से ज़िन्दगी है पाई, आशा नई एक उसने दिलाई",
-          "r": "",
-          "e": ""
+          "r": "usakee maut se ndagee hai paaee, aashaa naee ek usane dilaaee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "बैठेंगे तख्त पर फतहमन्द ही",
-          "r": "",
-          "e": ""
-        },
+          "r": "baithenge takht par phatahamand hee",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "हम्द ओ सन्ना हम मिलके करेंगे, सदा वहाँ पर उसी को ताकेंगे",
-          "r": "",
-          "e": ""
+          "r": "hamd o sannaa ham milake karenge, sadaa vahaan par usee ko taakenge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "गीत नया वहां गाएंगे",
-          "r": "",
-          "e": ""
+          "r": "geet nayaa vahaan gaaenge",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -81,7 +115,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -92,7 +127,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

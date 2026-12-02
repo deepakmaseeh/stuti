@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "भजन करूँ मैं भजन करूँ",
-    "roman": "",
+    "roman": "bhajan karoon main bhajan karoon",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "भजन करूँ मैं भजन करूँ,",
-          "r": "",
+          "r": "bhajan karoon main bhajan karoon,",
           "e": ""
         },
         {
           "n": "नाम मसीह का मैं लेता रहूँ",
-          "r": "",
-          "e": ""
+          "r": "naam maseeh kaa main letaa rahoon",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +36,15 @@
       "lines": [
         {
           "n": "दुश्मन मुझको मेरे सताएं, दोष वह मुझ पर झूठे लगाएं",
-          "r": "",
-          "e": ""
+          "r": "dushman mujhako mere sataaen, dosh vah mujh par jhoothe lagaaen",
+          "e": "",
+          "x": 2
         },
         {
           "n": "उनके लिए मैं दुआ करूँ",
-          "r": "",
-          "e": ""
+          "r": "unake lie main duaa karoon",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +54,15 @@
       "lines": [
         {
           "n": "लोग जो झूठी बातें गढें, चारों तरफ बदनाम करें,",
-          "r": "",
-          "e": ""
+          "r": "log jo jhoothee baaten gadhen, chaaron taraph badanaam karen,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "फिर भी मैं उनको क्षमा करूं",
-          "r": "",
-          "e": ""
+          "r": "phir bhee main unako kshamaa karoon",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +72,15 @@
       "lines": [
         {
           "n": "हाथ पकड़ ले प्यारे मसीह, राह दिखा दे जो है सही",
-          "r": "",
-          "e": ""
+          "r": "haath pak le pyaare maseeh, raah dikhaa de jo hai sahee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरे मैं पीछे-पीछे चलूं।",
-          "r": "",
-          "e": ""
+          "n": "तेरे मैं पीछेपीछे चलूं।",
+          "r": "tere main peechhe-peechhe chaloon.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,12 +90,13 @@
       "lines": [
         {
           "n": "रंज दुःख मेरे मिटेगें तमाम, लेता रहूंगा सदा तेरा नाम",
-          "r": "",
-          "e": ""
+          "r": "ranj duhkh mere mitegen tamaam, letaa rahoongaa sadaa teraa naam",
+          "e": "",
+          "x": 2
         },
         {
           "n": "चरणों में तेरे सदा रहूं",
-          "r": "",
+          "r": "charanon men tere sadaa rahoon",
           "e": "",
           "x": 2
         }
@@ -106,7 +114,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -117,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

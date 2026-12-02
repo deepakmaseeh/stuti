@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "My life is in you lord",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "My life is in you lord,",
           "r": "",
           "e": ""
@@ -43,22 +54,12 @@
           "e": ""
         },
         {
-          "n": "I will praise you with all of my",
+          "n": "I will praise you with all of my heart,",
           "r": "",
           "e": ""
         },
         {
-          "n": "heart,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "With all of my life, with all of my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "strength",
+          "n": "With all of my life, with all of my strength",
           "r": "",
           "e": ""
         },

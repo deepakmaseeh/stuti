@@ -8,75 +8,92 @@
   ],
   "title": {
     "native": "खुशी खुशी मनाओ, खुशी खुशी मनाओ",
-    "roman": "",
+    "roman": "khushee khushee manaao, khushee khushee manaao",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 1",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "खुशी खुशी मनाओ, खुशी खुशी मनाओ",
-          "r": "",
+          "r": "khushee khushee manaao, khushee khushee manaao",
           "e": ""
+        },
+        {
+          "n": "खुशी खुशी मनाओ, खुशी खुशी मनाओ",
+          "r": "khushee khushee manaao, khushee khushee manaao",
+          "e": ""
+        },
+        {
+          "n": "बोलो बोलो मसीहा की जय जय जय",
+          "r": "bolo bolo maseehaa kee jay jay jay",
+          "e": ""
+        },
+        {
+          "n": "बोलो बोलो मसीहा की जय जय जय",
+          "r": "bolo bolo maseehaa kee jay jay jay",
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "खुशी खुशी मनाओ, खुशी खुशी मनाओ",
-          "r": "",
+          "n": "मेरे लिए आया, मेरे लिए जीया,",
+          "r": "mere lie aayaa, mere lie jeeyaa,",
           "e": ""
         },
         {
-          "n": "खुशी खुशी मनाओ, खुशी खुशी मनाओ",
-          "r": "",
+          "n": "मेरे लिए आया, मेरे लिए जीया",
+          "r": "mere lie aayaa, mere lie jeeyaa",
           "e": ""
         },
         {
-          "n": "बोलो बोलो मसीहा की जय जय जय",
-          "r": "",
+          "n": "मेरे लिये यीशु ने दुख उठाया।",
+          "r": "mere liye yeeshu ne dukh uthaayaa.",
           "e": ""
         },
         {
-          "n": "बोलो बोलो मसीहा की जय जय जय",
-          "r": "",
+          "n": "मेरे लिये यीशु ने दुख उठाया।",
+          "r": "mere liye yeeshu ne dukh uthaayaa.",
           "e": ""
         },
         {
-          "n": "मेरे लिए आया, मेरे लिए जीया, मेरे लिए आया, मेरे लिए जीया",
-          "r": "",
+          "n": "मेरे लिये मारा गया, मेरे लिये गाड़ा गया,",
+          "r": "mere liye maaraa gayaa, mere liye gaaraa gayaa,",
           "e": ""
         },
         {
-          "n": "मेरे लिये यीशु ने दुख उठाया। मेरे लिये यीशु ने दुख उठाया।",
-          "r": "",
+          "n": "मेरे लिये मारा गया, मेरे लिये गाड़ा गया",
+          "r": "mere liye maaraa gayaa, mere liye gaaraa gayaa",
           "e": ""
         },
         {
-          "n": "मेरे लिये मारा गया, मेरे लिये गाड़ा गया, मेरे लिये मारा गया, मेरे लिये गाड़ा गया",
-          "r": "",
+          "n": "मेरे लिये फिर जी उठा, मेरा है मसीह।",
+          "r": "mere liye phir jee uthaa, meraa hai maseeh.",
           "e": ""
         },
         {
-          "n": "मेरे लिये फिर जी उठा, मेरा है मसीह। मेरे लिये फिर जी उठा, मेरा है मसीहा।",
-          "r": "",
+          "n": "मेरे लिये फिर जी उठा, मेरा है मसीहा।",
+          "r": "mere liye phir jee uthaa, meraa hai maseehaa.",
           "e": ""
         },
         {
           "n": "मैं मसीह का हूँ, हम मसीह के हैं",
-          "r": "",
+          "r": "main maseeh kaa hoon, ham maseeh ke hain",
           "e": ""
         },
         {
-          "n": "खुशी खुशी मनाओ........",
-          "r": "",
-          "e": ""
+          "n": "खुशी खुशी मनाओ",
+          "r": "khushee khushee manaao",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -106,7 +123,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

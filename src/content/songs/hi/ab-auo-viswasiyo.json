@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अब आओ विश्वासियों, जय जय करते आओ",
-    "roman": "",
+    "roman": "ab aao vishvaasiyon, jay jay karate aao",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "अब आओ हम चलें, बैतलहम को",
-          "r": "",
+          "r": "ab aao ham chalen, baitalaham ko",
           "e": ""
         },
         {
           "n": "चरनी में देखा महिमा का राजा",
-          "r": "",
+          "r": "charanee men dekhaa mahimaa kaa raajaa",
           "e": ""
         }
       ]
@@ -35,13 +35,13 @@
       "lines": [
         {
           "n": "अब आओ हम सराहें",
-          "r": "",
+          "r": "ab aao ham saraahen",
           "e": "",
           "x": 3
         },
         {
           "n": "ख्रीस्त प्रभु को",
-          "r": "",
+          "r": "khreest prabhu ko",
           "e": ""
         }
       ]
@@ -52,17 +52,17 @@
       "lines": [
         {
           "n": "वह ईश्वर से ईश्वर, ज्योति सनातन",
-          "r": "",
+          "r": "vah eeshvar se eeshvar, jyoti sanaatan",
           "e": ""
         },
         {
           "n": "घिन उसने न किया गर्भ कुँवारी से",
-          "r": "",
+          "r": "ghin usane n kiyaa garbh kunvaaree se",
           "e": ""
         },
         {
           "n": "सच्चा परमेश्वर, न सृजा पर जन्मा",
-          "r": "",
+          "r": "sachchaa parameshvar, n srijaa par janmaa",
           "e": ""
         }
       ]
@@ -73,17 +73,17 @@
       "lines": [
         {
           "n": "हे सारे दूत गणों, जय जयकार तुम गाओ",
-          "r": "",
+          "r": "he saare doot ganon, jay jayakaar tum gaao",
           "e": ""
         },
         {
           "n": "हाँ स्वर्गों के स्वर्ग में, तुम गाते रहो",
-          "r": "",
+          "r": "haan svargon ke svarg men, tum gaate raho",
           "e": ""
         },
         {
           "n": "महिमा और स्तुति, ईश्वर सर्व प्रधान को",
-          "r": "",
+          "r": "mahimaa aur stuti, eeshvar sarv pradhaan ko",
           "e": ""
         }
       ]
@@ -94,17 +94,17 @@
       "lines": [
         {
           "n": "आमीन प्रभु धन्य हो, तारण के लिए जन्मा",
-          "r": "",
+          "r": "aameen prabhu dhany ho, taaran ke lie janmaa",
           "e": ""
         },
         {
           "n": "हे यीशु हो तेरी अनन्त महिमा",
-          "r": "",
+          "r": "he yeeshu ho teree anant mahimaa",
           "e": ""
         },
         {
           "n": "पिता का वचन अब देहधारी हुआ",
-          "r": "",
+          "r": "pitaa kaa vachan ab dehadhaaree huaa",
           "e": ""
         }
       ]
@@ -132,7 +132,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

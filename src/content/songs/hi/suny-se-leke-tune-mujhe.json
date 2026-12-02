@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अनोखा प्यार है तेरा",
-    "roman": "",
+    "roman": "anokhaa pyaar hai teraa",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "शून्य से ले के तू ने मुझे, रच लिया अपने ही रूप में,",
-          "r": "",
+          "r": "shoony se le ke too ne mujhe, rach liyaa apane hee roop men,",
           "e": ""
         },
         {
           "n": "प्रेम किया है अनंत प्रेम से,",
-          "r": "",
+          "r": "prem kiyaa hai anant prem se,",
           "e": ""
         },
         {
           "n": "दिया पुत्र मेरी मुक्ति के लिए।",
-          "r": "",
-          "e": ""
+          "r": "diyaa putr meree mukti ke lie.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,18 +41,19 @@
       "lines": [
         {
           "n": "अनोखा प्यार है तेरा, करूँगा स्तुति तेरी मैं सर्वदा .....",
-          "r": "",
+          "r": "anokhaa pyaar hai teraa, karoongaa stuti teree main sarvadaa .....",
           "e": ""
         },
         {
           "n": "अनोखा प्यार है तेरा,",
-          "r": "",
+          "r": "anokhaa pyaar hai teraa,",
           "e": ""
         },
         {
-          "n": "करूँगा स्तुति तेरी मैं सर्वदा .....",
-          "r": "",
-          "e": ""
+          "n": "करूँगा स्तुति तेरी मैं सर्वदा",
+          "r": "karoongaa stuti teree main sarvadaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -61,12 +63,12 @@
       "lines": [
         {
           "n": "जग में आया यीशु स्वर्ग छोड़ के, मेरा सारा दण्ड सह लिया उसने,",
-          "r": "",
+          "r": "jag men aayaa yeeshu svarg chho ke, meraa saaraa dand sah liyaa usane,",
           "e": ""
         },
         {
           "n": "कोड़े खा के क्रूस उठाकर यीशु ने, मुझे मुक्ति और चंगाई दी है",
-          "r": "",
+          "r": "ko khaa ke kroos uthaakar yeeshu ne, mujhe mukti aur changaaee dee hai",
           "e": ""
         }
       ]
@@ -77,12 +79,12 @@
       "lines": [
         {
           "n": "अन्न वस्त्र और सभी आशीषें, दी मुझे उसने भरपूरी से",
-          "r": "",
+          "r": "ann vastr aur sabhee aasheeshen, dee mujhe usane bharapooree se",
           "e": ""
         },
         {
           "n": "खतरों और मुसीबतों से आँख की, पुतली जैसे संभाला मुझे",
-          "r": "",
+          "r": "khataron aur museebaton se aankh kee, putalee jaise sanbhaalaa mujhe",
           "e": ""
         }
       ]
@@ -110,7 +112,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

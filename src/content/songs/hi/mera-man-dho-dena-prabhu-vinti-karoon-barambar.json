@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरा मन धो देना प्रभु बिनती करूँ बारम्बार",
-    "roman": "",
+    "roman": "meraa man dho denaa prabhu binatee karoon baarambaar",
     "en": ""
   },
   "aliases": [],
@@ -19,62 +19,92 @@
       "lines": [
         {
           "n": "मेरा मन धो देना प्रभु बिनती करूँ बारम्बार",
-          "r": "",
-          "e": ""
-        },
+          "r": "meraa man dho denaa prabhu binatee karoon baarambaar",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "मन मेरा हो गया पापों से मैला,",
-          "r": "",
+          "r": "man meraa ho gayaa paapon se mailaa,",
           "e": ""
         },
         {
-          "n": "मैं धोते-धोते हुआ लाचार प्रभु, मैं धोते-धोते हुआ लाचार",
-          "r": "",
+          "n": "मैं धोतेधोते हुआ लाचार प्रभु, मैं धोतेधोते हुआ लाचार",
+          "r": "main dhote-dhote huaa laachaar prabhu, main dhote-dhote huaa laachaar",
           "e": ""
         },
         {
           "n": "प्रभु बिनती करूँ बारम्बार।",
-          "r": "",
+          "r": "prabhu binatee karoon baarambaar.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "मैंने भूल करी बड़ी भारी,",
-          "r": "",
+          "r": "mainne bhool karee b bhaaree,",
           "e": ""
         },
         {
           "n": "आया नहीं मैं तुम्हारे द्वार प्रभु, आया नहीं मैं तुम्हारे द्वार",
-          "r": "",
+          "r": "aayaa naheen main tumhaare dvaar prabhu, aayaa naheen main tumhaare dvaar",
           "e": ""
         },
         {
           "n": "प्रभु बिनती करूँ बारम्बार।",
-          "r": "",
+          "r": "prabhu binatee karoon baarambaar.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "बाइबल भीतर मैंने पाया,",
-          "r": "",
+          "r": "baaibal bheetar mainne paayaa,",
           "e": ""
         },
         {
           "n": "तुम ही हो दिल के धोवनहार प्रभु, तुम ही हो दिल के धोवनहार",
-          "r": "",
+          "r": "tum hee ho dil ke dhovanahaar prabhu, tum hee ho dil ke dhovanahaar",
           "e": ""
         },
         {
           "n": "प्रभु बिनती करूँ बारम्बार।",
-          "r": "",
+          "r": "prabhu binatee karoon baarambaar.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "दास कहे इस पापी मन को,",
-          "r": "",
+          "r": "daas kahe is paapee man ko,",
           "e": ""
         },
         {
           "n": "कृपा कर तुम दीजो निस्तार प्रभु, कृपा कर तुम दीजो निस्तार",
-          "r": "",
+          "r": "kripaa kar tum deejo nistaar prabhu, kripaa kar tum deejo nistaar",
+          "e": ""
+        },
+        {
+          "n": "प्रभु बिनती करूँ बारम्बार।",
+          "r": "prabhu binatee karoon baarambaar.",
           "e": ""
         }
       ]
@@ -102,7 +132,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

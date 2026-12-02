@@ -8,40 +8,48 @@
   ],
   "title": {
     "native": "ख्रीष्ट है सर्वाधिकारी ख्रीष्ट है अल्फा ओमेगा",
-    "roman": "",
+    "roman": "khreesht hai sarvaadhikaaree khreesht hai alphaa omegaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "ख्रीष्ट है सर्वाधिकारी ख्रीष्ट है अल्फा ओमेगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "ख्रीष्ट है सर्वाधिकारी ख्रीष्ट है अल्फा ओमेगा,",
-          "r": "",
+          "r": "khreesht hai sarvaadhikaaree khreesht hai alphaa omegaa,",
           "e": ""
         },
         {
-          "n": "आदि और अन्त भी ख्रीष्ट है - युगानुयुग भी ख्रीष्ट है।",
-          "r": "",
+          "n": "आदि और अन्त भी ख्रीष्ट है युगानुयुग भी ख्रीष्ट है।",
+          "r": "aadi aur ant bhee khreesht hai - yugaanuyug bhee khreesht hai.",
           "e": ""
         },
         {
           "n": "ख्रीष्ट है सर्वाधिकारी।",
-          "r": "",
-          "e": ""
+          "r": "khreesht hai sarvaadhikaaree.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "वास्ते हमें बचाने प्राण क्रूस पर उसने दिए",
+          "r": "vaaste hamen bachaane - praan kroos par usane die",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "नम्र और दीन बनकर पापी उसने बचाया",
+          "r": "namr aur deen banakar - paapee usane bachaayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,14 +58,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "वास्ते हमें बचाने - प्राण क्रूस पर उसने दिए",
-          "r": "",
+          "n": "तारण तुम्हारा करने समय वह दे रहा है",
+          "r": "taaran tumhaaraa karane samay vah de rahaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "नम्र और दीन बनकर - पापी उसने बचाया",
-          "r": "",
+          "n": "दिन आज है अनुग्रह का अभी उसे अपना लो",
+          "r": "din aaj hai anugrah kaa abhee use apanaa lo",
           "e": "",
           "x": 2
         }
@@ -68,30 +76,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तारण तुम्हारा करने – समय वह दे रहा है -2",
-          "r": "",
-          "e": ""
+          "n": "अपनी महिमा के साथ प्रभु फिर आ रहा है",
+          "r": "apanee mahimaa ke saath prabhu phir aa rahaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "दिन आज है अनुग्रह का अभी उसे अपना लो -2",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "अपनी महिमा के साथ – प्रभु फिर आ रहा है -2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जो उसकी बाट जोहे - उन्ही को वो ले जाए-2",
-          "r": "",
-          "e": ""
+          "n": "जो उसकी बाट जोहे उन्ही को वो ले जाए",
+          "r": "jo usakee baat johe - unhee ko vo le jaae",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -107,7 +101,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -118,7 +113,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

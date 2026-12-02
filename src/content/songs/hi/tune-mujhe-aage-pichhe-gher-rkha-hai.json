@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तुने मुझे आगे पिछे घेर रखा है",
-    "roman": "",
+    "roman": "tune mujhe aage pichhe gher rakhaa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,20 @@
       "lines": [
         {
           "n": "तुने मुझे आगे पिछे घेर रखा है",
-          "r": "",
+          "r": "tune mujhe aage pichhe gher rakhaa hai",
           "e": ""
         },
         {
           "n": "अपने हाथ मुझ पर रखे रखा है",
-          "r": "",
-          "e": ""
+          "r": "apane haath mujh par rakhe rakhaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ … 2",
-          "r": "",
-          "e": ""
+          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ",
+          "r": "teree aatmaa se bhaagakar main kahaan jaaoo",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,19 +41,21 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "आकाश में जाऊँ तो… वहाँ तू है",
-          "r": "",
+          "n": "आकाश में जाऊँ तो वहाँ तू है",
+          "r": "aakaash men jaaoon to vahaan too hai",
           "e": ""
         },
         {
-          "n": "आधोलो में बिचाऊं तो… वहाँ भी तू है",
-          "r": "",
-          "e": ""
+          "n": "आधोलो में बिचाऊं तो वहाँ भी तू है",
+          "r": "aadholo men bichaaoon to vahaan bhee too hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ … 2",
-          "r": "",
-          "e": ""
+          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ",
+          "r": "teree aatmaa se bhaagakar main kahaan jaaoo",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,19 +64,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "लहरें पर चलू तो… वहाँ तू है",
-          "r": "",
+          "n": "लहरें पर चलू तो वहाँ तू है",
+          "r": "laharen par chaloo to vahaan too hai",
           "e": ""
         },
         {
-          "n": "तूफान में जाऊ तो… वहाँ भी तू है",
-          "r": "",
-          "e": ""
+          "n": "तूफान में जाऊ तो वहाँ भी तू है",
+          "r": "toophaan men jaaoo to vahaan bhee too hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ … 2",
-          "r": "",
-          "e": ""
+          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ",
+          "r": "teree aatmaa se bhaagakar main kahaan jaaoo",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -81,19 +87,21 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "समुद्र के पार करू तो… वहाँ भी तू है",
-          "r": "",
+          "n": "समुद्र के पार करू तो वहाँ भी तू है",
+          "r": "samudr ke paar karoo to vahaan bhee too hai",
           "e": ""
         },
         {
-          "n": "अंधकार में छिपाऊ तो… वहाँ भी तू है",
-          "r": "",
-          "e": ""
+          "n": "अंधकार में छिपाऊ तो वहाँ भी तू है",
+          "r": "andhakaar men chhipaaoo to vahaan bhee too hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ … 2",
-          "r": "",
-          "e": ""
+          "n": "तेरी आत्मा से भागकर मैं कहाँ जाऊ",
+          "r": "teree aatmaa se bhaagakar main kahaan jaaoo",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -125,7 +133,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

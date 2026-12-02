@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रभु का धन्यवाद करूँगा",
-    "roman": "",
+    "roman": "prabhu kaa dhanyavaad karoongaa",
     "en": ""
   },
   "aliases": [],
@@ -18,24 +18,25 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "प्रभु का धन्यवाद करूँगा॥|",
-          "r": "",
+          "n": "प्रभु का धन्यवाद करूँगा",
+          "r": "prabhu kaa dhanyavaad karoongaa",
           "e": ""
         },
         {
-          "n": "उसके संगती में सदा रहूँगा॥|",
-          "r": "",
+          "n": "उसके संगती में सदा रहूँगा",
+          "r": "usake sangatee men sadaa rahoongaa",
           "e": ""
         },
         {
-          "n": "साथ चलूँगा मैं जय ॥जरूर पाऊँगा॥|",
-          "r": "",
+          "n": "साथ चलूँगा मैं जय जरूर पाऊँगा",
+          "r": "saath chaloongaa main jay jaroor paaoongaa",
           "e": ""
         },
         {
-          "n": "प्रभु का धन्यवाद करूँगा॥|",
-          "r": "",
-          "e": ""
+          "n": "प्रभु का धन्यवाद करूँगा",
+          "r": "prabhu kaa dhanyavaad karoongaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,23 +46,25 @@
       "lines": [
         {
           "n": "न देगी मुझे दुनिया कभी भी",
-          "r": "",
+          "r": "n degee mujhe duniyaa kabhee bhee",
           "e": ""
         },
         {
           "n": "कोई सुख और शांति आराम",
-          "r": "",
-          "e": ""
+          "r": "koee sukh aur shaanti aaraam",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे येशु के साथ धन्य संगती में",
-          "r": "",
+          "r": "mere yeshu ke saath dhany sangatee men",
           "e": ""
         },
         {
           "n": "सदा मिलती खुशी मुझको",
-          "r": "",
-          "e": ""
+          "r": "sadaa milatee khushee mujhako",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -71,23 +74,25 @@
       "lines": [
         {
           "n": "मेरे जिंदगी की हर परेशानी में",
-          "r": "",
+          "r": "mere jindagee kee har pareshaanee men",
           "e": ""
         },
         {
           "n": "खुल जाता है आशा का द्वार",
-          "r": "",
-          "e": ""
+          "r": "khul jaataa hai aashaa kaa dvaar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "कभी न डरूँगा कभी न हटूँगा",
-          "r": "",
+          "r": "kabhee n daroongaa kabhee n hatoongaa",
           "e": ""
         },
         {
           "n": "चाहे जान भी देना पडे",
-          "r": "",
-          "e": ""
+          "r": "chaahe jaan bhee denaa pade",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -97,23 +102,25 @@
       "lines": [
         {
           "n": "कितना अच्छा है वो॥कितना धन्य है वो",
-          "r": "",
+          "r": "kitanaa achchhaa hai vo.kitanaa dhany hai vo",
           "e": ""
         },
         {
           "n": "येशु ही मेरे जिवन का साथी",
-          "r": "",
-          "e": ""
+          "r": "yeshu hee mere jivan kaa saathee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरी जरूरतों को पूरा करता है वो",
-          "r": "",
+          "r": "meree jarooraton ko pooraa karataa hai vo",
           "e": ""
         },
         {
           "n": "कोई घटी नही मुझको",
-          "r": "",
-          "e": ""
+          "r": "koee ghatee nahee mujhako",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -122,30 +129,26 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "मेरे आयु के दिन पग पग में सदा",
-          "r": "",
+          "n": "मेरे आयु के दिन पग, पग में सदा",
+          "r": "mere aayu ke din pag, pag men sadaa",
           "e": ""
         },
         {
           "n": "तेरी सेवा को पूरी करूँगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
+          "r": "teree sevaa ko pooree karoongaa",
+          "e": "",
+          "x": 2
+        },
         {
           "n": "एक बत्ती समान जलता रहहूँगा",
-          "r": "",
+          "r": "ek battee samaan jalataa rahahoongaa",
           "e": ""
         },
         {
           "n": "तेरी महिमा मेरी कामना",
-          "r": "",
-          "e": ""
+          "r": "teree mahimaa meree kaamanaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -164,7 +167,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-62"
+    "ccf-62",
+    "Christian Faith and Hope"
   ],
   "rights": {
     "status": "licensed",
@@ -175,7 +179,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

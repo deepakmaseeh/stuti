@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु जैसा कोई नही",
-    "roman": "",
+    "roman": "yeeshu jaisaa koee nahee",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,22 @@
       "lines": [
         {
           "n": "यीशु जैसा कोई नही, कोई नही",
-          "r": "",
+          "r": "yeeshu jaisaa koee nahee, koee nahee",
           "e": ""
         },
         {
-          "n": "मैं चलता चलता रहा यहां वहा",
-          "r": "",
+          "n": "मैं चलता, चलता रहा यहां वहा",
+          "r": "main chalataa, chalataa rahaa yahaan vahaa",
           "e": ""
         },
         {
           "n": "मैंचलता चलता रहा यहां वहां",
-          "r": "",
+          "r": "mainchalataa chalataa rahaa yahaan vahaan",
           "e": ""
         },
         {
-          "n": "मैं चलता चलता रहा यहां वहां, कोई नही",
-          "r": "",
+          "n": "मैं चलता, चलता रहा यहां वहां, कोई नही",
+          "r": "main chalataa, chalataa rahaa yahaan vahaan, koee nahee",
           "e": ""
         }
       ]
@@ -44,8 +44,8 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "मैं देखता देखता रहा यहां वहां",
-          "r": "",
+          "n": "मैं देखता, देखता रहा यहां वहां",
+          "r": "main dekhataa, dekhataa rahaa yahaan vahaan",
           "e": ""
         }
       ]
@@ -55,38 +55,38 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैं देखता देखता रहा यहां वहां, कोई नही",
-          "r": "",
+          "n": "मैं देखता, देखता रहा यहां वहां, कोई नही",
+          "r": "main dekhataa, dekhataa rahaa yahaan vahaan, koee nahee",
           "e": ""
         },
         {
-          "n": "मैं घूमता घूमता रहा यहां वहां",
-          "r": "",
+          "n": "मैं घूमता, घूमता रहा यहां वहां",
+          "r": "main ghoomataa, ghoomataa rahaa yahaan vahaan",
           "e": ""
         },
         {
-          "n": "मैं घूमता घूमता रहा यहां वहां",
-          "r": "",
+          "n": "मैं घूमता,घूमता रहा यहां वहां",
+          "r": "main ghoomataa,ghoomataa rahaa yahaan vahaan",
           "e": ""
         },
         {
-          "n": "मैं घूमता घूमता रहा यहां वहां, कोई नही",
-          "r": "",
+          "n": "मैं घूमता, घूमता रहा यहां वहां, कोई नही",
+          "r": "main ghoomataa, ghoomataa rahaa yahaan vahaan, koee nahee",
           "e": ""
         },
         {
-          "n": "मैं पूछता पूछता रहा यहां वहां",
-          "r": "",
+          "n": "मैं पूछता, पूछता रहा यहां वहां",
+          "r": "main poochhataa, poochhataa rahaa yahaan vahaan",
           "e": ""
         },
         {
-          "n": "मैं पूछता पूछता रहा यहां वहां",
-          "r": "",
+          "n": "मैं पूछता, पूछता रहा यहां वहां",
+          "r": "main poochhataa, poochhataa rahaa yahaan vahaan",
           "e": ""
         },
         {
-          "n": "मैं पूछता पूछता रहा यहां वहां, कोई नही",
-          "r": "",
+          "n": "मैं पूछता, पूछता रहा यहां वहां, कोई नही",
+          "r": "main poochhataa, poochhataa rahaa yahaan vahaan, koee nahee",
           "e": ""
         }
       ]
@@ -114,7 +114,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

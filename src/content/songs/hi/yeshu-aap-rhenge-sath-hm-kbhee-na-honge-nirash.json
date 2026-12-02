@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु आप रहेंगे साथ… हम कभी ना होंगे निराश",
-    "roman": "",
+    "roman": "yeshu aap rahenge saath ham kabhee naa honge niraash",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु आप रहेंगे साथ… हम कभी ना होंगे निराश",
-          "r": "",
-          "e": ""
+          "n": "येशु आप रहेंगे साथ हम कभी ना होंगे निराश",
+          "r": "yeshu aap rahenge saath ham kabhee naa honge niraash",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आप सब कुछ संभालेंगे…येशु सब कुछ संभालेंगे",
-          "r": "",
-          "e": ""
+          "n": "आप सब कुछ संभालेंगेयेशु सब कुछ संभालेंगे",
+          "r": "aap sab kuchh sanbhaalengeyeshu sab kuchh sanbhaalenge",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,14 +36,16 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "शांति दाता आप ही तो है…",
-          "r": "",
-          "e": ""
+          "n": "शांति दाता आप ही तो है",
+          "r": "shaanti daataa aap hee to hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "सर्व शक्तिमान आप ही तो है …येशु आप रहेंगे",
-          "r": "",
-          "e": ""
+          "n": "सर्व शक्तिमान आप ही तो है येशु आप रहेंगे",
+          "r": "sarv shaktimaan aap hee to hai yeshu aap rahenge",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,14 +54,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "चमत्कार करते आप ही तो है…",
-          "r": "",
-          "e": ""
+          "n": "चमत्कार करते आप ही तो है",
+          "r": "chamatkaar karate aap hee to hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "सम्मती देते आप ही तो है … येशु आप रहेंगे",
-          "r": "",
-          "e": ""
+          "n": "सम्मती देते आप ही तो है येशु आप रहेंगे",
+          "r": "sammatee dete aap hee to hai yeshu aap rahenge",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,14 +72,16 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "माता पिता आप ही तो है…",
-          "r": "",
-          "e": ""
+          "n": "माता पिता आप ही तो है",
+          "r": "maataa pitaa aap hee to hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "देता सहारा आप ही तो है … येशु आप रहेंगे",
-          "r": "",
-          "e": ""
+          "n": "देता सहारा आप ही तो है येशु आप रहेंगे",
+          "r": "detaa sahaaraa aap hee to hai yeshu aap rahenge",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -82,14 +90,16 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "गम में उजाला आप ही तो है…",
-          "r": "",
-          "e": ""
+          "n": "गम में उजाला आप ही तो है",
+          "r": "gam men ujaalaa aap hee to hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मुक्ति के दाता आप ही तो है …येशु आप रहेंगे",
-          "r": "",
-          "e": ""
+          "n": "मुक्ति के दाता आप ही तो है येशु आप रहेंगे",
+          "r": "mukti ke daataa aap hee to hai yeshu aap rahenge",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -121,7 +131,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

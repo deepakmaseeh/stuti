@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हर मुसीबत में मुझको संभाला …2",
-    "roman": "",
+    "roman": "har museebat men mujhako sanbhaalaa",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हर मुसीबत में मुझको संभाला …2",
-          "r": "",
+          "n": "हर मुसीबत में मुझको संभाला",
+          "r": "har museebat men mujhako sanbhaalaa",
           "e": ""
         },
         {
-          "n": "रखवाला येशु है रखवाला …2",
-          "r": "",
+          "n": "रखवाला येशु है रखवाला",
+          "r": "rakhavaalaa yeshu hai rakhavaalaa",
           "e": ""
         }
       ]
@@ -34,13 +34,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हर मुसीबत में वो काम आया मुझे …2",
-          "r": "",
+          "n": "हर मुसीबत में वो काम आया मुझे",
+          "r": "har museebat men vo kaam aayaa mujhe",
           "e": ""
         },
         {
-          "n": "मरते मरते येशु ने बचाया मुझे …2 रखवाला",
-          "r": "",
+          "n": "मरते, मरते येशु ने बचाया मुझे रखवाला",
+          "r": "marate, marate yeshu ne bachaayaa mujhe  rakhavaalaa",
           "e": ""
         }
       ]
@@ -50,13 +50,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जब मसीहा का दीदार हो जायगा …2",
-          "r": "",
+          "n": "जब मसीहा का दीदार हो जायगा",
+          "r": "jab maseehaa kaa deedaar ho jaayagaa",
           "e": ""
         },
         {
-          "n": "तेरा बिगडा हुआ काम बन जायेगा…2 रखवाला",
-          "r": "",
+          "n": "तेरा बिगडा हुआ काम बन जायेगा रखवाला",
+          "r": "teraa bigadaa huaa kaam ban jaayegaa rakhavaalaa",
           "e": ""
         }
       ]
@@ -66,13 +66,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "वो धरती का राजा वो सरकार है …2",
-          "r": "",
+          "n": "वो धरती का राजा वो सरकार है",
+          "r": "vo dharatee kaa raajaa vo sarakaar hai",
           "e": ""
         },
         {
-          "n": "निराला मसीहा का दरबार है …2 रखवाला",
-          "r": "",
+          "n": "निराला मसीहा का दरबार है रखवाला",
+          "r": "niraalaa maseehaa kaa darabaar hai  rakhavaalaa",
           "e": ""
         }
       ]
@@ -82,13 +82,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "मेरी कश्ती को फिर से किनारा मिला…2",
-          "r": "",
+          "n": "मेरी कश्ती को फिर से किनारा मिला",
+          "r": "meree kashtee ko phir se kinaaraa milaa",
           "e": ""
         },
         {
-          "n": "उसके नजरे काम का सहारा मिला…2 रखवाला",
-          "r": "",
+          "n": "उसके नजरे काम का सहारा मिला रखवाला",
+          "r": "usake najare kaam kaa sahaaraa milaa rakhavaalaa",
           "e": ""
         }
       ]
@@ -121,7 +121,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

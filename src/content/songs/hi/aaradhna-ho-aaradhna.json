@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आराधना हो आराधना प्रभु यीशु की आराधना",
-    "roman": "",
+    "roman": "aaraadhanaa ho aaraadhanaa prabhu yeeshu kee aaraadhanaa",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,18 @@
       "lines": [
         {
           "n": "आराधना हो आराधना प्रभु यीशु की आराधना।",
-          "r": "",
-          "e": ""
+          "r": "aaraadhanaa ho aaraadhanaa prabhu yeeshu kee aaraadhanaa.",
+          "e": "",
+          "x": 3
         },
         {
           "n": "शान्ति दाता की आराधना, मुक्तिदाता की आराधना।",
-          "r": "",
+          "r": "shaanti daataa kee aaraadhanaa, muktidaataa kee aaraadhanaa.",
           "e": ""
         },
         {
           "n": "मुक्तिदाता की आराधना, तारणहारा की आराधना।",
-          "r": "",
+          "r": "muktidaataa kee aaraadhanaa, taaranahaaraa kee aaraadhanaa.",
           "e": ""
         }
       ]
@@ -40,7 +41,7 @@
       "lines": [
         {
           "n": "आराधना हो आराधना प्रभु यीशु की आराधना",
-          "r": "",
+          "r": "aaraadhanaa ho aaraadhanaa prabhu yeeshu kee aaraadhanaa",
           "e": ""
         }
       ]
@@ -51,12 +52,12 @@
       "lines": [
         {
           "n": "मेरे मसीहा की आराधना, जीवनदाता की आराधना।",
-          "r": "",
+          "r": "mere maseehaa kee aaraadhanaa, jeevanadaataa kee aaraadhanaa.",
           "e": ""
         },
         {
           "n": "जीवित प्रभु की आराधना, सच्चे प्रभु की आराधना।",
-          "r": "",
+          "r": "jeevit prabhu kee aaraadhanaa, sachche prabhu kee aaraadhanaa.",
           "e": ""
         }
       ]
@@ -87,7 +88,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

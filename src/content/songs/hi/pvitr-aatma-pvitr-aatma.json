@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "पवित्र आत्मा, पवित्र आत्मा",
-    "roman": "Pavitr atma mujhe le jao",
+    "roman": "pavitr aatmaa, pavitr aatmaa",
     "en": ""
   },
   "aliases": [
@@ -21,37 +21,42 @@
       "lines": [
         {
           "n": "पवित्र आत्मा, पवित्र आत्मा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "G Cसिर्फ तेरे लिये, यीशु तेरे लिये",
-          "r": "",
+          "r": "pavitr aatmaa, pavitr aatmaa",
           "e": ""
         },
         {
           "n": "सिर्फ तेरे लिये, यीशु तेरे लिये",
-          "r": "",
+          "r": "sirph tere liye, yeeshu tere liye",
           "e": ""
         },
         {
           "n": "सिर्फ तेरे लिये, यीशु तेरे लिये",
-          "r": "",
+          "r": "sirph tere liye, yeeshu tere liye",
+          "e": ""
+        },
+        {
+          "n": "सिर्फ तेरे लिये, यीशु तेरे लिये",
+          "r": "sirph tere liye, yeeshu tere liye",
           "e": ""
         },
         {
           "n": "मैं हाथ उठाता हूँ",
-          "r": "",
+          "r": "main haath uthaataa hoon",
           "e": ""
         },
         {
-          "n": "घुटने टिका कर, सर झुका कर, हाथ उठाता तेरे लियेसिर्फ तेरे लिये, यीशु तेरे लिये-3मैं सर झुकाता हूँ",
-          "r": "",
+          "n": "घुटने टिका कर, सर झुका कर, हाथ उठाता तेरे लियेसिर्फ तेरे लिये,",
+          "r": "ghutane tikaa kar, sar jhukaa kar, haath uthaataa tere liyesirph tere liye,",
+          "e": ""
+        },
+        {
+          "n": "यीशु तेरे लियेमैं सर झुकाता हूँ",
+          "r": "yeeshu tere liye-main sar jhukaataa hoon",
           "e": ""
         },
         {
           "n": "यीशु ही मार्ग है, यीशु ही सत्य है",
-          "r": "",
+          "r": "yeeshu hee maarg hai, yeeshu hee saty hai",
           "e": ""
         }
       ]
@@ -83,7 +88,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

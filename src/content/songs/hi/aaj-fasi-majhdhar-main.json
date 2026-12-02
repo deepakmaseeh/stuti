@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आज फँसी मजधार में नैय्या",
-    "roman": "",
+    "roman": "aaj phansee majadhaar men naiyyaa",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,18 @@
       "lines": [
         {
           "n": "आज फँसी मजधार में नैय्या, ढूढ़ रही है किनारा",
-          "r": "",
+          "r": "aaj phansee majadhaar men naiyyaa, dhoo rahee hai kinaaraa",
           "e": ""
         },
         {
-          "n": "आज फँसी मजधार में नैय्या- माझी रे... हे... ऐ... माझी रे... -2",
-          "r": "",
-          "e": ""
+          "n": "आज फँसी मजधार में नैय्या माझी रे... हे... ऐ... माझी रे",
+          "r": "aaj phansee majadhaar men naiyyaa- maajhee re... he... ai... maajhee re",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "माझी रे...4 माझी रे...4 माझी रे...4 माझी रे...4",
-          "r": "",
+          "n": "माझी रे... माझी रे... माझी रे... माझी रे...",
+          "r": "maajhee re... maajhee re... maajhee re... maajhee re...",
           "e": ""
         }
       ]
@@ -40,23 +41,23 @@
       "lines": [
         {
           "n": "पाप करेगा जो इस जग मे वह हर दम पछताएगा",
-          "r": "",
+          "r": "paap karegaa jo is jag me vah har dam pachhataaegaa",
           "e": ""
         },
         {
           "n": "जो माने ना बात प्रभु की, मौत से ना बच पायेगा",
-          "r": "",
+          "r": "jo maane naa baat prabhu kee, maut se naa bach paayegaa",
           "e": ""
         },
         {
           "n": "तेरा मानव कौन खेवईय्या",
-          "r": "",
+          "r": "teraa maanav kaun khevaeeyyaa",
           "e": "",
           "x": 2
         },
         {
           "n": "कोई ना तेरा सहारा",
-          "r": "",
+          "r": "koee naa teraa sahaaraa",
           "e": ""
         }
       ]
@@ -67,23 +68,23 @@
       "lines": [
         {
           "n": "क्रूस चढ़ा प्रभु तेरे कारण दुःख के काँटें सर पे सहकर",
-          "r": "",
+          "r": "kroos ch prabhu tere kaaran duhkh ke kaanten sar pe sahakar",
           "e": ""
         },
         {
           "n": "हो गये अपने आज पराए सोचा नहीं पापों में फँसकर",
-          "r": "",
+          "r": "ho gaye apane aaj paraae sochaa naheen paapon men phansakar",
           "e": ""
         },
         {
           "n": "सोच समझ ले अब तू बन्दे",
-          "r": "",
+          "r": "soch samajh le ab too bande",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु है तेरा सहारा",
-          "r": "",
+          "r": "yeeshu hai teraa sahaaraa",
           "e": ""
         }
       ]
@@ -111,7 +112,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

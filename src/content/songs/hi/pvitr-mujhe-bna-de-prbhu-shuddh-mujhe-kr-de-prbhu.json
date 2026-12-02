@@ -8,39 +8,28 @@
   ],
   "title": {
     "native": "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
-    "roman": "",
+    "roman": "pavitr mujhe banaa de prabhu, shuddh mujhe kar de prabhu",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
       "label": "Verse 2",
       "lines": [
         {
-          "n": "40175238238800पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
-          "r": "",
+          "n": "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
+          "r": "pavitr mujhe banaa de prabhu, shuddh mujhe kar de prabhu",
           "e": ""
         },
         {
           "n": "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
-          "r": "",
+          "r": "pavitr mujhe banaa de prabhu, shuddh mujhe kar de prabhu",
           "e": ""
         },
         {
           "n": "ताकि तेरे जैसा दिखूं, ताकि तेरे जैसा दिखूं",
-          "r": "",
+          "r": "taaki tere jaisaa dikhoon, taaki tere jaisaa dikhoon",
           "e": ""
         }
       ]
@@ -51,18 +40,18 @@
       "lines": [
         {
           "n": "शरीर की अभिलाषाओं पर, शैतान की सारी ताकत पर",
-          "r": "",
+          "r": "shareer kee abhilaashaaon par, shaitaan kee saaree taakat par",
           "e": "",
           "x": 2
         },
         {
           "n": "विजय मैं पाऊं, जय मैं पाऊं, विजय मैं पाऊं, जय मैं पाऊं",
-          "r": "",
+          "r": "vijay main paaoon, jay main paaoon, vijay main paaoon, jay main paaoon",
           "e": ""
         },
         {
           "n": "ताकि तेरे जैसा दिखूं, ताकि तेरे जैसा दिखूं",
-          "r": "",
+          "r": "taaki tere jaisaa dikhoon, taaki tere jaisaa dikhoon",
           "e": ""
         }
       ]
@@ -73,17 +62,17 @@
       "lines": [
         {
           "n": "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
-          "r": "",
+          "r": "pavitr mujhe banaa de prabhu, shuddh mujhe kar de prabhu",
           "e": ""
         },
         {
           "n": "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
-          "r": "",
+          "r": "pavitr mujhe banaa de prabhu, shuddh mujhe kar de prabhu",
           "e": ""
         },
         {
           "n": "ताकि तेरे जैसा दिखूं, ताकि तेरे जैसा दिखूं",
-          "r": "",
+          "r": "taaki tere jaisaa dikhoon, taaki tere jaisaa dikhoon",
           "e": ""
         }
       ]
@@ -94,18 +83,18 @@
       "lines": [
         {
           "n": "तेरा वचन मेरे दिल में रखूं, प्यार मैं तुझसे ही करूँ",
-          "r": "",
+          "r": "teraa vachan mere dil men rakhoon, pyaar main tujhase hee karoon",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रार्थना में बल मैं पाऊं, प्रार्थना में बल मैं पाऊं",
-          "r": "",
+          "r": "praarthanaa men bal main paaoon, praarthanaa men bal main paaoon",
           "e": ""
         },
         {
           "n": "ताकि तेरे जैसा दिखूं, ताकि तेरे जैसा दिखूं",
-          "r": "",
+          "r": "taaki tere jaisaa dikhoon, taaki tere jaisaa dikhoon",
           "e": ""
         }
       ]
@@ -116,19 +105,19 @@
       "lines": [
         {
           "n": "तेरा हाथ सदा मुझ पर रहे, तेरी अगुवाई में नित्य मैं चलूं",
-          "r": "",
+          "r": "teraa haath sadaa mujh par rahe, teree aguvaaee men nity main chaloon",
           "e": "",
           "x": 2
         },
         {
           "n": "संगति में तेरी, पवित्र आत्मा में बढूं",
-          "r": "",
+          "r": "sangati men teree, pavitr aatmaa men badhoon",
           "e": "",
           "x": 2
         },
         {
           "n": "ताकि तेरे जैसा दिखूं, ताकि तेरे जैसा दिखूं",
-          "r": "",
+          "r": "taaki tere jaisaa dikhoon, taaki tere jaisaa dikhoon",
           "e": ""
         }
       ]
@@ -160,7 +149,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

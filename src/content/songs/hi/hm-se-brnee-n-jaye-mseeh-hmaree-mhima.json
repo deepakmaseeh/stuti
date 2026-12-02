@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हम से बरनी न जाये मसीह हमारी महिमा",
-    "roman": "",
+    "roman": "ham se baranee n jaaye maseeh hamaaree mahimaa",
     "en": ""
   },
   "aliases": [],
@@ -18,68 +18,68 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हम से बरनी न जाये मसीह हमारी महिमा |",
-          "r": "",
+          "n": "हम से बरनी न जाये मसीह हमारी महिमा",
+          "r": "ham se baranee n jaaye maseeh hamaaree mahimaa",
           "e": ""
         },
         {
           "n": "तुम स्वर्ग छोड़कर आये,",
-          "r": "",
+          "r": "tum svarg chhorakar aaye,",
           "e": ""
         },
         {
           "n": "तुम मुक्ति पदारथ लाये,",
-          "r": "",
+          "r": "tum mukti padaarath laaye,",
           "e": ""
         },
         {
-          "n": "पापी लिए बचाये |",
-          "r": "",
+          "n": "पापी लिए बचाये",
+          "r": "paapee lie bachaaye",
           "e": ""
         },
         {
           "n": "अन्धो को आँखें दिना,",
-          "r": "",
+          "r": "andho ko aankhen dinaa,",
           "e": ""
         },
         {
           "n": "कोढ़िन को चंगा कीना,",
-          "r": "",
+          "r": "korhin ko changaa keenaa,",
           "e": ""
         },
         {
-          "n": "मुर्दे दिए जिलाये |",
-          "r": "",
+          "n": "मुर्दे दिए जिलाये",
+          "r": "murde die jilaaye",
           "e": ""
         },
         {
           "n": "पानी पर चल दिखलाया,",
-          "r": "",
+          "r": "paanee par chal dikhalaayaa,",
           "e": ""
         },
         {
           "n": "तू ने हवा को डांट थमाया,",
-          "r": "",
+          "r": "too ne havaa ko daant thamaayaa,",
           "e": ""
         },
         {
-          "n": "चेले लिए बचाये |",
-          "r": "",
+          "n": "चेले लिए बचाये",
+          "r": "chele lie bachaaye",
           "e": ""
         },
         {
           "n": "मेरे पाप क्षमा सब कीना,",
-          "r": "",
+          "r": "mere paap kshamaa sab keenaa,",
           "e": ""
         },
         {
           "n": "मेरे दिल में दर्शन दीना,",
-          "r": "",
+          "r": "mere dil men darshan deenaa,",
           "e": ""
         },
         {
-          "n": "प्रभु से दिया मिलाये |",
-          "r": "",
+          "n": "प्रभु से दिया मिलाये",
+          "r": "prabhu se diyaa milaaye",
           "e": ""
         }
       ]
@@ -90,17 +90,17 @@
       "lines": [
         {
           "n": "तू ने क्रूस पर बर्छी खाई,",
-          "r": "",
+          "r": "too ne kroos par barchhee khaaee,",
           "e": ""
         },
         {
           "n": "तू ने अमृत धार बहाई,",
-          "r": "",
+          "r": "too ne amrit dhaar bahaaee,",
           "e": ""
         },
         {
-          "n": "दास सदा गुड गाये |",
-          "r": "",
+          "n": "दास सदा गुड गाये",
+          "r": "daas sadaa gud gaaye",
           "e": ""
         }
       ]
@@ -132,7 +132,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

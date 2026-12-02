@@ -18,12 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "Monday to saturday  study and play, I",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "Monday to saturday study and play, I",
           "r": "",
           "e": ""
         },
         {
-          "n": "do my homework everyday,",
+          "n": "Do my homework everyday,",
           "r": "",
           "e": ""
         },
@@ -33,7 +44,7 @@
           "e": ""
         },
         {
-          "n": "to church I’ll sing and worship CHRIST",
+          "n": "To church I’ll sing and worship CHRIST",
           "r": "",
           "e": ""
         }

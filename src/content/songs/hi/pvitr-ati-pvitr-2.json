@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "पवित्र अति पवित्र॥| 2",
-    "roman": "",
+    "roman": "pavitr ati pavitr.",
     "en": ""
   },
   "aliases": [],
@@ -18,24 +18,28 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "पवित्र अति पवित्र॥| 2",
-          "r": "",
-          "e": ""
+          "n": "पवित्र अति पवित्र",
+          "r": "pavitr ati pavitr",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "है सेनाओं का प्रभु॥|2",
-          "r": "",
-          "e": ""
+          "n": "है सेनाओं का प्रभु",
+          "r": "hai senaaon kaa prabhu",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "पवित्र अति पवित्र॥| 2",
-          "r": "",
-          "e": ""
+          "n": "पवित्र अति पवित्र",
+          "r": "pavitr ati pavitr",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "है सेनाओं का प्रभु॥|2",
-          "r": "",
-          "e": ""
+          "n": "है सेनाओं का प्रभु",
+          "r": "hai senaaon kaa prabhu",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,22 +49,22 @@
       "lines": [
         {
           "n": "यशाया ने देखा प्रभु को ऊँचाई पर",
-          "r": "",
+          "r": "yashaayaa ne dekhaa prabhu ko oonchaaee par",
           "e": ""
         },
         {
           "n": "बैठा सिंहासन पर राजाओं का राजा",
-          "r": "",
+          "r": "baithaa sinhaasan par raajaaon kaa raajaa",
           "e": ""
         },
         {
           "n": "उसकी महिमा से मंदिर भर गया",
-          "r": "",
+          "r": "usakee mahimaa se mandir bhar gayaa",
           "e": ""
         },
         {
-          "n": "दूतों ने कहा ॥॥॥॥॥॥| पवित्र॥",
-          "r": "",
+          "n": "दूतों ने कहा पवित्र॥",
+          "r": "dooton ne kahaa  pavitr.",
           "e": ""
         }
       ]
@@ -71,22 +75,22 @@
       "lines": [
         {
           "n": "यूहन्ना ने देखा प्रभु को टापू पर",
-          "r": "",
+          "r": "yoohannaa ne dekhaa prabhu ko taapoo par",
           "e": ""
         },
         {
           "n": "मुर्दा सा गिर पडा उसके चरणों पर",
-          "r": "",
+          "r": "murdaa saa gir padaa usake charanon par",
           "e": ""
         },
         {
           "n": "दीपों में दिखा मानव पुत्र के समान",
-          "r": "",
+          "r": "deepon men dikhaa maanav putr ke samaan",
           "e": ""
         },
         {
-          "n": "और ऊँचा ऊँचा रहे तेरा नाम",
-          "r": "",
+          "n": "और ऊँचा, ऊँचा रहे तेरा नाम",
+          "r": "aur oonchaa, oonchaa rahe teraa naam",
           "e": ""
         }
       ]
@@ -120,7 +124,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

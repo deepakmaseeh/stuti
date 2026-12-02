@@ -18,33 +18,27 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "Hosanna, Hosanna, Hosanna in the",
+          "n": "Hosanna, Hosanna, Hosanna in the highest",
           "r": "",
           "e": ""
         },
         {
-          "n": "highest!",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "Lord we lift up your name!",
+          "n": "Hosanna, Hosanna, Hosanna in the highest",
           "r": "",
           "e": ""
         },
         {
-          "n": "With our hearts full of praise!",
+          "n": "Lord we lift up Your name, with our hearts full of praise",
           "r": "",
           "e": ""
         },
         {
-          "n": "Be exalted, O lord our God! Hosanna",
+          "n": "Be exalted, O Lord, our God",
           "r": "",
           "e": ""
         },
         {
-          "n": "in the highest!",
+          "n": "Hosanna in the highest",
           "r": "",
           "e": ""
         }
@@ -52,15 +46,30 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "Glory, Glory, Glory to the kings of",
+          "n": "Jesus, Jesus, Jesus is the King of kings.",
           "r": "",
           "e": ""
         },
         {
-          "n": "kings!",
+          "n": "Jesus, Jesus, Jesus is the King of kings.",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Lord, we lift up Your name, with hearts full of praise,",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Be exalted, O Lord, our God,",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Jesus is the King of kings",
           "r": "",
           "e": ""
         }
@@ -68,15 +77,30 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "Jesus, Jesus, Jesus is the prince of",
+          "n": "Glory, glory, glory to the King of Kings",
           "r": "",
           "e": ""
         },
         {
-          "n": "peace!",
+          "n": "Glory, glory, glory to the King of Kings",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Lord we lift up Your name, with our hearts full of praise",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Be exalted, O Lord, our God",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Glory to the King of Kings",
           "r": "",
           "e": ""
         }

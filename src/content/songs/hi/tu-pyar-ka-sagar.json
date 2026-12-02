@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तू प्यार का सागर, सागर दया का तू है",
-    "roman": "",
+    "roman": "too pyaar kaa saagar, saagar dayaa kaa too hai",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तू प्यार का सागर… सागर दया का तू है",
-          "r": "",
-          "e": ""
+          "n": "तू प्यार का सागर सागर दया का तू है",
+          "r": "too pyaar kaa saagar saagar dayaa kaa too hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरे प्यार के सागर में … हम तैरना चाहते है…",
-          "r": "",
-          "e": ""
+          "n": "तेरे प्यार के सागर में हम तैरना चाहते है",
+          "r": "tere pyaar ke saagar men ham tairanaa chaahate hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,23 +37,25 @@
       "lines": [
         {
           "n": "गहराई मिले सागर की",
-          "r": "",
+          "r": "gaharaaee mile saagar kee",
           "e": ""
         },
         {
           "n": "ऊँचाई मिले आसमान की",
-          "r": "",
-          "e": ""
+          "r": "oonchaaee mile aasamaan kee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पर कोई न नापना पायेगा",
-          "r": "",
+          "r": "par koee n naapanaa paayegaa",
           "e": ""
         },
         {
           "n": "गहराई तेरे प्यार की",
-          "r": "",
-          "e": ""
+          "r": "gaharaaee tere pyaar kee",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -61,23 +65,25 @@
       "lines": [
         {
           "n": "परमेश्वर होने पर भी तू",
-          "r": "",
+          "r": "parameshvar hone par bhee too",
           "e": ""
         },
         {
-          "n": "मानव रूप धारण किया … 2",
-          "r": "",
-          "e": ""
+          "n": "मानव रूप धारण किया",
+          "r": "maanav roop dhaaran kiyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "प्रभु तेरे इसी प्यार ने",
-          "r": "",
+          "r": "prabhu tere isee pyaar ne",
           "e": ""
         },
         {
           "n": "हमको दिवाना बनाया",
-          "r": "",
-          "e": ""
+          "r": "hamako divaanaa banaayaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -107,7 +113,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

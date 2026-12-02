@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आदि और अन्त तू ही है अल्फा और ओमेगा तू ही है",
-    "roman": "",
+    "roman": "aadi aur ant too hee hai alphaa aur omegaa too hee hai",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,22 @@
       "lines": [
         {
           "n": "आदि और अन्त तू ही है",
-          "r": "",
+          "r": "aadi aur ant too hee hai",
           "e": ""
         },
         {
           "n": "अल्फा और ओमेगा तू ही है",
-          "r": "",
+          "r": "alphaa aur omegaa too hee hai",
           "e": ""
         },
         {
           "n": "दूतों की स्तुति तुही है",
-          "r": "",
+          "r": "dooton kee stuti tuhee hai",
           "e": ""
         },
         {
           "n": "बुद्धि और ज्ञान तु ही है",
-          "r": "",
+          "r": "buddhi aur gyaan tu hee hai",
           "e": ""
         }
       ]
@@ -44,28 +44,28 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "येशु तू महान है… येशु तू सच्चा है",
-          "r": "",
+          "n": "येशु तू महान है येशु तू सच्चा है",
+          "r": "yeshu too mahaan hai yeshu too sachchaa hai",
           "e": ""
         },
         {
-          "n": "येशु तू जिन्दा है… येशु तू धन्य है",
-          "r": "",
+          "n": "येशु तू जिन्दा है येशु तू धन्य है",
+          "r": "yeshu too jindaa hai yeshu too dhany hai",
           "e": ""
         },
         {
           "n": "दूतों की स्तुति तुही है",
-          "r": "",
+          "r": "dooton kee stuti tuhee hai",
           "e": ""
         },
         {
           "n": "राजावों का राजा तु ही है",
-          "r": "",
+          "r": "raajaavon kaa raajaa tu hee hai",
           "e": ""
         },
         {
           "n": "प्रभुओं का प्रभु तु ही है",
-          "r": "",
+          "r": "prabhuon kaa prabhu tu hee hai",
           "e": ""
         }
       ]
@@ -76,22 +76,22 @@
       "lines": [
         {
           "n": "जीवन मेरा पापों से भरा",
-          "r": "",
+          "r": "jeevan meraa paapon se bharaa",
           "e": ""
         },
         {
           "n": "जग अन्धेरा और असुद्ध सारा",
-          "r": "",
+          "r": "jag andheraa aur asuddh saaraa",
           "e": ""
         },
         {
           "n": "मेरे पापोंसे बचाने को",
-          "r": "",
+          "r": "mere paaponse bachaane ko",
           "e": ""
         },
         {
           "n": "मेरे लिए जीवन दिया है",
-          "r": "",
+          "r": "mere lie jeevan diyaa hai",
           "e": ""
         }
       ]
@@ -102,22 +102,22 @@
       "lines": [
         {
           "n": "सारे गुनहगारों के ल्एि",
-          "r": "",
+          "r": "saare gunahagaaron ke le",
           "e": ""
         },
         {
           "n": "अपना खून बहाया उसने",
-          "r": "",
+          "r": "apanaa khoon bahaayaa usane",
           "e": ""
         },
         {
           "n": "खाई कोडो की मार भी",
-          "r": "",
+          "r": "khaaee kodo kee maar bhee",
           "e": ""
         },
         {
           "n": "दी सलीब पर उसने अपनी जान",
-          "r": "",
+          "r": "dee saleeb par usane apanee jaan",
           "e": ""
         }
       ]
@@ -128,28 +128,22 @@
       "lines": [
         {
           "n": "न्याय करने आनेवाला है",
-          "r": "",
+          "r": "nyaay karane aanevaalaa hai",
           "e": ""
         },
         {
           "n": "न्याय के साथ राज्य करने को",
-          "r": "",
+          "r": "nyaay ke saath raajy karane ko",
           "e": ""
         },
         {
           "n": "धर्मियों को लेकर न्याय से",
-          "r": "",
+          "r": "dharmiyon ko lekar nyaay se",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
+        },
         {
           "n": "सिहासन पर राज्य करेंगा",
-          "r": "",
+          "r": "sihaasan par raajy karengaa",
           "e": ""
         }
       ]
@@ -180,7 +174,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

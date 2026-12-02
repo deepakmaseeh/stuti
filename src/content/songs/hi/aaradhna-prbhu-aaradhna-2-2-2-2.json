@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "आराधना प्रभु आराधना… 2… 2… 2… 2",
-    "roman": "",
+    "native": "आराधना प्रभु आराधना…",
+    "roman": "aaraadhanaa prabhu aaraadhanaa",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,13 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "आराधना प्रभु आराधना… 2… 2… 2… 2",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "हालेलुया… हालेलुयाह…2",
-          "r": "",
+          "n": "हालेलुया हालेलुयाह",
+          "r": "haaleluyaa haaleluyaah",
           "e": ""
         }
       ]
@@ -34,18 +34,18 @@
       "label": "Chorus 2",
       "lines": [
         {
-          "n": "परम पिताची आराधना…",
-          "r": "",
+          "n": "परम पिताची आराधना",
+          "r": "param pitaachee aaraadhanaa",
           "e": ""
         },
         {
-          "n": "आराधना प्रभु आराधना… 2… 2… 2… 2",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "हालेलुया… हालेलुयाह…2",
-          "r": "",
+          "n": "हालेलुया हालेलुयाह",
+          "r": "haaleluyaa haaleluyaah",
           "e": ""
         }
       ]
@@ -55,23 +55,23 @@
       "label": "Chorus 3",
       "lines": [
         {
-          "n": "प्रभु येशुची आराधना…",
-          "r": "",
+          "n": "प्रभु येशुची आराधना",
+          "r": "prabhu yeshuchee aaraadhanaa",
           "e": ""
         },
         {
-          "n": "आराधना प्रभु आराधना…",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "आराधना प्रभु आराधना… 2… 2… 2… 2",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "हालेलुया… हालेलुयाह…2",
-          "r": "",
+          "n": "हालेलुया हालेलुयाह",
+          "r": "haaleluyaa haaleluyaah",
           "e": ""
         }
       ]
@@ -81,23 +81,23 @@
       "label": "Chorus 4",
       "lines": [
         {
-          "n": "पवित्र आत्माची आराधना…",
-          "r": "",
+          "n": "पवित्र आत्माची आराधना",
+          "r": "pavitr aatmaachee aaraadhanaa",
           "e": ""
         },
         {
-          "n": "आराधना प्रभु आराधना…",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "आराधना प्रभु आराधना… 2… 2… 2… 2",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "हालेलुया… हालेलुयाह…2",
-          "r": "",
+          "n": "हालेलुया हालेलुयाह",
+          "r": "haaleluyaa haaleluyaah",
           "e": ""
         }
       ]
@@ -107,23 +107,23 @@
       "label": "Chorus 5",
       "lines": [
         {
-          "n": "पवित्र त्रयत्याची आराधना…",
-          "r": "",
+          "n": "पवित्र त्रयत्याची आराधना",
+          "r": "pavitr trayatyaachee aaraadhanaa",
           "e": ""
         },
         {
-          "n": "आराधना प्रभु आराधना…",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "आराधना प्रभु आराधना… 2… 2… 2… 2",
-          "r": "",
+          "n": "आराधना प्रभु आराधना",
+          "r": "aaraadhanaa prabhu aaraadhanaa",
           "e": ""
         },
         {
-          "n": "हालेलुया… हालेलुयाह…2… 2…2… 2",
-          "r": "",
+          "n": "हालेलुया हालेलुयाह",
+          "r": "haaleluyaa haaleluyaah",
           "e": ""
         }
       ]
@@ -156,7 +156,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

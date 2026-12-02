@@ -18,17 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "He’s my rock my soul my shield",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "He’s my rock my soul my shield,",
           "r": "",
           "e": ""
         },
         {
-          "n": "He is the wheel of the middle of the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "wheel",
+          "n": "He is the wheel of the middle of the wheel",
           "r": "",
           "e": ""
         },

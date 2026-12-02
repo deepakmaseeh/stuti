@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "होवेगी बरकत की बारिश, वायदा पुर प्यार है सही,",
-    "roman": "Howaigi barkat ki barish",
+    "roman": "hovegee barakat kee baarish, vaayadaa pur pyaar hai sahee,",
     "en": ""
   },
   "aliases": [
@@ -20,13 +20,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "होवेगी बरकत की बारिश, वायदा पुर प्यार है सही,",
-          "r": "",
+          "n": "होवेगी बरकत की बारिश, वायदा पुर प्यार है सही,आवेगी ताज़गी आसमान से, भेजेगा जिसको मसीह",
+          "r": "hovegee barakat kee baarish, vaayadaa pur pyaar hai sahee,aavegee taagee aasamaan se, bhejegaa jisako maseeh",
           "e": ""
         },
         {
-          "n": "बरकत की बारिश, बरकत की बारिश भरपूर,",
-          "r": "",
+          "n": "बरकत की बारिश, बरकत की बारिश भरपूर,हम की बूँद टपकती, पर बारिश हमको ज़रूर",
+          "r": "barakat kee baarish, barakat kee baarish bharapoor,ham kee boond tapakatee, par baarish hamako roor",
           "e": ""
         }
       ]
@@ -36,8 +36,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "होवेगी बरकत की बारिश, होगी नई कूव्वत ज़रूर,",
-          "r": "",
+          "n": "होवेगी बरकत की बारिश, होगी नई कूव्वत ज़रूर, वादी पहाड़ और मैदान पर, जब बारिश होगी भरपूर",
+          "r": "hovegee barakat kee baarish, hogee naee koovvat roor, vaadee pahaa aur maidaan par, jab baarish hogee bharapoor",
+          "e": ""
+        },
+        {
+          "n": "बरकत की बारिश, बरकत की बारिश भरपूर,हम की बूँद टपकती, पर बारिश हमको ज़रूर",
+          "r": "barakat kee baarish, barakat kee baarish bharapoor,ham kee boond tapakatee, par baarish hamako roor",
           "e": ""
         }
       ]
@@ -47,13 +52,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "होवेगी बरकत की बारिश, काश अभी पावें हम सब,",
-          "r": "",
+          "n": "होवेगी बरकत की बारिश, काश अभी पावें हम सब, यीशु तू ताज़गी अब बख्श दे, वायदे को पूरा कर अब",
+          "r": "hovegee barakat kee baarish, kaash abhee paaven ham sab,yeeshu too taagee ab bakhsh de, vaayade ko pooraa kar ab",
           "e": ""
         },
         {
-          "n": "यीशु तू ताज़गी अब बख्श दे, वायदे को पूरा कर अब",
-          "r": "",
+          "n": "बरकत की बारिश, बरकत की बारिश भरपूर,हम की बूँद टपकती, पर बारिश हमको ज़रूर",
+          "r": "barakat kee baarish, barakat kee baarish bharapoor,ham kee boond tapakatee, par baarish hamako roor",
           "e": ""
         }
       ]
@@ -63,13 +68,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "होवेगी बरकत की बारिश, भेज उसे अभी, हाँ अब,",
-          "r": "",
+          "n": "होवेगी बरकत की बारिश, भेज उसे अभी, हाँ अब, मानते गुनाह जब हम अपने, दे बारिश यीशु ऐ रब्ब",
+          "r": "hovegee barakat kee baarish, bhej use abhee, haan ab, maanate gunaah jab ham apane, de baarish yeeshu ai rabb",
           "e": ""
         },
         {
-          "n": "मानते गुनाह जब हम अपने, दे बारिश यीशु ऐ रब्ब",
-          "r": "",
+          "n": "बरकत की बारिश, बरकत की बारिश भरपूर,हम की बूँद टपकती, पर बारिश हमको ज़रूर",
+          "r": "barakat kee baarish, barakat kee baarish bharapoor,ham kee boond tapakatee, par baarish hamako roor",
           "e": ""
         }
       ]
@@ -90,7 +95,8 @@
   "tags": [
     "tlbc",
     "bhajan",
-    "imported-zip"
+    "imported-zip",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -101,7 +107,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

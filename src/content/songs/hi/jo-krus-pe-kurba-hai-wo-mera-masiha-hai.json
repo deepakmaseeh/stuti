@@ -8,35 +8,42 @@
   ],
   "title": {
     "native": "जो क्रूस पे कुरबां है, वो मेरा मसीहा है",
-    "roman": "",
+    "roman": "jo kroos pe kurabaan hai, vo meraa maseehaa hai",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जो क्रूस पे कुरबां है, वो मेरा मसीहा है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "जो क्रूस पे कुरबां है, वो मेरा मसीहा है; हर ज़ख्म जो उसका है;",
-          "r": "",
+          "n": "जो क्रूस पे कुरबां है, वो मेरा मसीहा है हर ज़ख्म जो उसका है",
+          "r": "jo kroos pe kurabaan hai, vo meraa maseehaa hai har khm jo usakaa hai",
           "e": ""
         },
         {
           "n": "वह मेरे गुनाह का है, वह मेरे गुनाह का है",
-          "r": "",
+          "r": "vah mere gunaah kaa hai, vah mere gunaah kaa hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "इस दुनियाँ में ले आए, मेरे ही गुनाह उसको मेरे ही गुनाह उसको",
+          "r": "is duniyaan men le aae, mere hee gunaah usako mere hee gunaah usako",
           "e": ""
+        },
+        {
+          "n": "ये ज़ुल्म सितम उस पर, मैंने ही कराया है मैंने ही कराया है",
+          "r": "ye zulm sitam us par, mainne hee karaayaa hai- mainne hee karaayaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,14 +52,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "इस दुनियाँ में ले आए, मेरे ही गुनाह उसको; मेरे ही गुनाह उसको",
-          "r": "",
+          "n": "इन्सान है वह कामिल, और सच्चा ख़ुदा वह है और सच्चा ख़ुदा वह है",
+          "r": "insaan hai vah kaamil, aur sachchaa khudaa vah hai aur sachchaa khudaa vah hai",
           "e": ""
         },
         {
-          "n": "ये ज़ुल्म सितम उस पर, मैंने ही कराया है- मैंने ही कराया है",
-          "r": "",
-          "e": ""
+          "n": "वह प्यार का दरिया है, सच्चाई का रास्ता है सच्चाई का रास्ता है",
+          "r": "vah pyaar kaa dariyaa hai, sachchaaee kaa raastaa hai- sachchaaee kaa raastaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -61,30 +69,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "इन्सान है वह कामिल, और सच्चा ख़ुदा वह है; और सच्चा ख़ुदा वह है",
-          "r": "",
+          "n": "देने को मुझे जीवन, खुद मौत सही उसने खुद मौत सही उसने",
+          "r": "dene ko mujhe jeevan, khud maut sahee usane khud maut sahee usane",
           "e": ""
         },
         {
-          "n": "वह प्यार का दरिया है, सच्चाई का रास्ता है- सच्चाई का रास्ता है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "देने को मुझे जीवन, खुद मौत सही उसने; खुद मौत सही उसने",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "क्या खूब है कुरबानी, क्या प्यार अनोखा है- क्या प्यार अनोखा है",
-          "r": "",
-          "e": ""
+          "n": "क्या खूब है कुरबानी, क्या प्यार अनोखा है क्या प्यार अनोखा है",
+          "r": "kyaa khoob hai kurabaanee, kyaa pyaar anokhaa hai- kyaa pyaar anokhaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -100,7 +93,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Good Friday"
   ],
   "rights": {
     "status": "licensed",
@@ -111,7 +105,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

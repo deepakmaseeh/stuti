@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ख्रीष्ट यीशु दयालु प्रभु, तू ही है सृजनहार,",
-    "roman": "",
+    "roman": "khreesht yeeshu dayaalu prabhu, too hee hai srijanahaar,",
     "en": ""
   },
   "aliases": [],
@@ -19,72 +19,91 @@
       "lines": [
         {
           "n": "ख्रीष्ट यीशु दयालु प्रभु, तू ही है सृजनहार,",
-          "r": "",
+          "r": "khreesht yeeshu dayaalu prabhu, too hee hai srijanahaar,",
           "e": ""
         },
         {
           "n": "हम सब गाते हल्लेलूयाह, तू ही है तारणहार।",
-          "r": "",
-          "e": ""
-        },
+          "r": "ham sab gaate hallelooyaah, too hee hai taaranahaar.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "जन्म तू ने जगत में लिया, कंगाल घर में जीवन बिताया,",
-          "r": "",
+          "r": "janm too ne jagat men liyaa, kangaal ghar men jeevan bitaayaa,",
           "e": ""
         },
         {
           "n": "संकट कष्ट तू ने उठाया,",
-          "r": "",
+          "r": "sankat kasht too ne uthaayaa,",
           "e": ""
         },
         {
-          "n": "किया हमारा उद्धार। (यीशु प्यारे)",
-          "r": "",
+          "n": "किया हमारा उद्धार। यीशु प्यारे",
+          "r": "kiyaa hamaaraa uddhaar. yeeshu pyaare",
           "e": ""
         },
         {
           "n": "किया हमारा उद्धार। किया हमारा उद्धार। किया हमारा उद्धार।",
-          "r": "",
+          "r": "kiyaa hamaaraa uddhaar. kiyaa hamaaraa uddhaar. kiyaa hamaaraa uddhaar.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "शिष्यों की नैय्या ख़तरे में जब थी, आँधियों से जब डगमगाती थी,",
-          "r": "",
+          "r": "shishyon kee naiyyaa tare men jab thee, aandhiyon se jab dagamagaatee thee,",
           "e": ""
         },
         {
           "n": "आज्ञा देकर तूने आँधी को थामा,",
-          "r": "",
+          "r": "aagyaa dekar toone aandhee ko thaamaa,",
           "e": ""
         },
         {
-          "n": "बेड़ा किया तू ने पार। (यीशु प्यारे)",
-          "r": "",
+          "n": "बेड़ा किया तू ने पार। यीशु प्यारे",
+          "r": "be kiyaa too ne paar. yeeshu pyaare",
           "e": ""
         },
         {
           "n": "बेड़ा किया तू ने पार। बेड़ा किया तू ने पार। बेड़ा किया तू ने पार।",
-          "r": "",
+          "r": "be kiyaa too ne paar. be kiyaa too ne paar. be kiyaa too ne paar.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "पाप का रोगी, जीवन भर मैं था, यत्न भी करता पर कुछ न बनता,",
-          "r": "",
+          "r": "paap kaa rogee, jeevan bhar main thaa, yatn bhee karataa par kuchh n banataa,",
           "e": ""
         },
         {
           "n": "यीशु जब तेरा, वस्त्र छुआ तब,",
-          "r": "",
+          "r": "yeeshu jab teraa, vastr chhuaa tab,",
           "e": ""
         },
         {
-          "n": "चंगा हुआ यह बीमार। (यीशु प्यारे)",
-          "r": "",
+          "n": "चंगा हुआ यह बीमार। यीशु प्यारे",
+          "r": "changaa huaa yah beemaar. yeeshu pyaare",
           "e": ""
         },
         {
           "n": "चंगा हुआ यह बीमार। चंगा हुआ यह बीमार। चंगा हुआ यह बीमार।",
-          "r": "",
+          "r": "changaa huaa yah beemaar. changaa huaa yah beemaar. changaa huaa yah beemaar.",
           "e": ""
         }
       ]
@@ -101,7 +120,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -112,7 +132,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

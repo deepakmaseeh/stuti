@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "परम पिता की हम स्तुति गांए",
-    "roman": "",
+    "roman": "param pitaa kee ham stuti gaane",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,22 @@
       "lines": [
         {
           "n": "परम पिता की हम स्तुति गाये",
-          "r": "",
+          "r": "param pitaa kee ham stuti gaaye",
           "e": ""
         },
         {
           "n": "वही है जो बचाया हमें",
-          "r": "",
+          "r": "vahee hai jo bachaayaa hamen",
           "e": ""
         },
         {
           "n": "सारे पापों को करता क्षमा",
-          "r": "",
+          "r": "saare paapon ko karataa kshamaa",
           "e": ""
         },
         {
           "n": "सारे रोगों को करता चंगा",
-          "r": "",
+          "r": "saare rogon ko karataa changaa",
           "e": ""
         }
       ]
@@ -45,22 +45,22 @@
       "lines": [
         {
           "n": "धन्यवाद दे उसके आसन में",
-          "r": "",
+          "r": "dhanyavaad de usake aasan men",
           "e": ""
         },
         {
           "n": "आनंद से आयें उसके चरणों मे",
-          "r": "",
+          "r": "aanand se aayen usake charanon me",
           "e": ""
         },
         {
           "n": "संगीत गाकर खुशी से",
-          "r": "",
+          "r": "sangeet gaakar khushee se",
           "e": ""
         },
         {
           "n": "मुक्ति चट,टान को जय ललकारें",
-          "r": "",
+          "r": "mukti chat,taan ko jay lalakaaren",
           "e": ""
         }
       ]
@@ -71,22 +71,22 @@
       "lines": [
         {
           "n": "वही हमारा हैं परम पिता",
-          "r": "",
+          "r": "vahee hamaaraa hain param pitaa",
           "e": ""
         },
         {
           "n": "तरस खाता हैं सर्व सदा",
-          "r": "",
+          "r": "taras khaataa hain sarv sadaa",
           "e": ""
         },
         {
           "n": "पूरब से पच्छिम है जितनी दूर",
-          "r": "",
+          "r": "poorab se pachchhim hai jitanee door",
           "e": ""
         },
         {
           "n": "उतनी ही दूर किये हमारे गुनाह",
-          "r": "",
+          "r": "utanee hee door kiye hamaare gunaah",
           "e": ""
         }
       ]
@@ -97,22 +97,22 @@
       "lines": [
         {
           "n": "माँ की तरह उसने दी तसल्ली",
-          "r": "",
+          "r": "maan kee tarah usane dee tasallee",
           "e": ""
         },
         {
           "n": "दुनिया के खतरों में छोडा नही",
-          "r": "",
+          "r": "duniyaa ke khataron men chhodaa nahee",
           "e": ""
         },
         {
           "n": "निर्मल दूध है वचन का दिया",
-          "r": "",
+          "r": "nirmal doodh hai vachan kaa diyaa",
           "e": ""
         },
         {
           "n": "और दी हमेशा की जिंदगी",
-          "r": "",
+          "r": "aur dee hameshaa kee jindagee",
           "e": ""
         }
       ]
@@ -123,22 +123,22 @@
       "lines": [
         {
           "n": "चरवाहे की मानिंद ढूंढा उसने",
-          "r": "",
+          "r": "charavaahe kee maanind dhoondhaa usane",
           "e": ""
         },
         {
           "n": "पापों के बीच से निकाला हमे",
-          "r": "",
+          "r": "paapon ke beech se nikaalaa hame",
           "e": ""
         },
         {
           "n": "हमको बचाने को जान अपनी दी",
-          "r": "",
+          "r": "hamako bachaane ko jaan apanee dee",
           "e": ""
         },
         {
           "n": "ताकि हाथ में हम उसके रहे",
-          "r": "",
+          "r": "taaki haath men ham usake rahe",
           "e": ""
         }
       ]
@@ -148,23 +148,23 @@
       "label": "Verse 6",
       "lines": [
         {
-          "n": "घोंसले को बार बार तोडकर उसने",
-          "r": "",
+          "n": "घोंसले को बार, बार तोडकर उसने",
+          "r": "ghonsale ko baar, baar todakar usane",
           "e": ""
         },
         {
           "n": "चाहा कि सीखेम् हम उडना उससे",
-          "r": "",
+          "r": "chaahaa ki seekhem ham udanaa usase",
           "e": ""
         },
         {
           "n": "परों पर उठाया उकाब की तरह",
-          "r": "",
+          "r": "paron par uthaayaa ukaab kee tarah",
           "e": ""
         },
         {
           "n": "ताकि हमको चोट न लगे",
-          "r": "",
+          "r": "taaki hamako chot n lage",
           "e": ""
         }
       ]
@@ -195,7 +195,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

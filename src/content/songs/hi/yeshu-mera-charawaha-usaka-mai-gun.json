@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु मेरा चरवाहा है उसका गुण गाता हूं",
-    "roman": "",
+    "roman": "yeeshu meraa charavaahaa hai usakaa gun gaataa hoon",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,35 @@
       "lines": [
         {
           "n": "यीशु मेरा चरवाहा है उसका गुण गाता हूँ",
-          "r": "",
+          "r": "yeeshu meraa charavaahaa hai usakaa gun gaataa hoon",
           "e": ""
         },
         {
           "n": "छोटी उसकी भेड़ उसके पीछे जाता हूँ।",
-          "r": "",
-          "e": ""
+          "r": "chhotee usakee bhe usake peechhe jaataa hoon.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हरियाली चरागाह मुझे चराता है,",
-          "r": "",
+          "r": "hariyaalee charaagaah mujhe charaataa hai,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "और निर्मल सोतों से मुझे पिलाता है,",
+          "r": "aur nirmal soton se mujhe pilaataa hai,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "वह आगे आगे चलता है, रक्षा भी करता जाता है,",
+          "r": "vah aage - aage chalataa hai, rakshaa bhee karataa jaataa hai,",
+          "e": ""
+        },
+        {
+          "n": "उसकी मधुर वाणी से मैं तृप्त हो जाता हूं ।",
+          "r": "usakee madhur vaanee se main tript ho jaataa hoon .",
           "e": ""
         }
       ]
@@ -39,13 +57,25 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "और निर्मल सोतों से मुझे पिलाता है,",
-          "r": "",
+          "n": "मौत की घाटी से मुझे ले जाता है,",
+          "r": "maut kee ghaatee se mujhe le jaataa hai,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जंगल के खतरों से मुझे बचाता है,",
+          "r": "jangal ke khataron se mujhe bachaataa hai,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "वह मलहम पट्टी करता है ढ़ाढ़स भी मुझे देता है,",
+          "r": "vah malaham pattee karataa hai s bhee mujhe detaa hai,",
           "e": ""
         },
         {
-          "n": "वह आगे - आगे चलता है, रक्षा भी करता जाता है,",
-          "r": "",
+          "n": "उसकी प्रेम सेवा से मैं आनन्द पाता हूं।",
+          "r": "usakee prem sevaa se main aanand paataa hoon.",
           "e": ""
         }
       ]
@@ -55,54 +85,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "उसकी मधुर वाणी से मैं तृप्त हो जाता हूं ।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "मौत की घाटी से मुझे ले जाता है,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जंगल के खतरों से मुझे बचाता है,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "वह मलहम पट्टी करता है ढ़ाढ़स भी मुझे देता है,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उसकी प्रेम सेवा से मैं आनन्द पाता हूं।",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "दुश्मन के सामने वह मेज बिछाता है,",
-          "r": "",
-          "e": ""
+          "r": "dushman ke saamane vah mej bichhaataa hai,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "कटोरा आनन्द से वह उमड़ जाता है,",
-          "r": "",
-          "e": ""
+          "r": "katoraa aanand se vah um jaataa hai,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वह पाक पवित्र, करता है आत्मा का दान देता है,",
-          "r": "",
+          "r": "vah paak pavitr, karataa hai aatmaa kaa daan detaa hai,",
           "e": ""
         },
         {
           "n": "उसकी रोज सहायता से जय पाता जाता हूं।",
-          "r": "",
+          "r": "usakee roj sahaayataa se jay paataa jaataa hoon.",
           "e": ""
         }
       ]
@@ -130,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तू ही मार्ग है, तू ही सत्य है; तू ही जीवन है, मेरे प्रभु",
-    "roman": "",
+    "roman": "too hee maarg hai, too hee saty hai too hee jeevan hai, mere prabhu",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,20 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तू ही मार्ग है, तू ही सत्य है; तू ही जीवन है, मेरे प्रभु – 2",
-          "r": "",
-          "e": ""
+          "n": "तू ही मार्ग है, तू ही सत्य है तू ही जीवन है, मेरे प्रभु",
+          "r": "too hee maarg hai, too hee saty hai too hee jeevan hai, mere prabhu",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तू ही मार्ग है, तू ही सत्य है; तू ही जीवन है, मेरे प्रभु -2",
-          "r": "",
-          "e": ""
+          "n": "तू ही मार्ग है, तू ही सत्य है तू ही जीवन है, मेरे प्रभु",
+          "r": "too hee maarg hai, too hee saty hai too hee jeevan hai, mere prabhu",
+          "e": "",
+          "x": 2
         },
         {
           "n": "महिमा करूँ, महिमा करूँ, महिमा करूँ",
-          "r": "",
+          "r": "mahimaa karoon, mahimaa karoon, mahimaa karoon",
           "e": ""
         }
       ]
@@ -39,18 +41,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तू ही ज्योति है, जीवन की रोटी है; मेरा छुटकारा मेरे प्रभु – 2",
-          "r": "",
-          "e": ""
+          "n": "तू ही ज्योति है, जीवन की रोटी है मेरा छुटकारा मेरे प्रभु",
+          "r": "too hee jyoti hai, jeevan kee rotee hai meraa chhutakaaraa mere prabhu",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तू ही ज्योति है, जीवन की रोटी है; मेरा छुटकारा मेरे प्रभु – 2",
-          "r": "",
-          "e": ""
+          "n": "तू ही ज्योति है, जीवन की रोटी है मेरा छुटकारा मेरे प्रभु",
+          "r": "too hee jyoti hai, jeevan kee rotee hai meraa chhutakaaraa mere prabhu",
+          "e": "",
+          "x": 2
         },
         {
           "n": "महिमा करूँ, महिमा करूँ, महिमा करूँ",
-          "r": "",
+          "r": "mahimaa karoon, mahimaa karoon, mahimaa karoon",
           "e": ""
         }
       ]
@@ -60,18 +64,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मेरी आशा तू, मुक्तिदाता तू; मेरा बल है तू मेरे प्रभु – 2",
-          "r": "",
-          "e": ""
+          "n": "मेरी आशा तू, मुक्तिदाता तू मेरा बल है तू मेरे प्रभु",
+          "r": "meree aashaa too, muktidaataa too meraa bal hai too mere prabhu",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मेरी आशा तू, मुक्तिदाता तू; मेरा बल है तू मेरे प्रभु – 2",
-          "r": "",
-          "e": ""
+          "n": "मेरी आशा तू, मुक्तिदाता तू मेरा बल है तू मेरे प्रभु",
+          "r": "meree aashaa too, muktidaataa too meraa bal hai too mere prabhu",
+          "e": "",
+          "x": 2
         },
         {
           "n": "महिमा करूँ, महिमा करूँ, महिमा करूँ",
-          "r": "",
+          "r": "mahimaa karoon, mahimaa karoon, mahimaa karoon",
           "e": ""
         }
       ]
@@ -88,7 +94,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -99,7 +106,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

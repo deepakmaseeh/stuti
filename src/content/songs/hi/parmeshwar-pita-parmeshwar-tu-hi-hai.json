@@ -8,35 +8,48 @@
   ],
   "title": {
     "native": "परमेश्वर पिता परमेश्वर तू ही है राजा हमारे जीवन का",
-    "roman": "",
+    "roman": "parameshvar pitaa parameshvar too hee hai raajaa hamaare jeevan kaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "परमेश्वर पिता परमेश्वर तू ही है राजा हमारे जीवन का",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "495360012274500कोरस:- परमेश्वर पिता परमेश्वर, तू ही है राजा हमारे जीवन का",
-          "r": "",
+          "n": "परमेश्वर पिता परमेश्वर, तू ही है राजा हमारे जीवन का",
+          "r": "parameshvar pitaa parameshvar, too hee hai raajaa hamaare jeevan kaa",
           "e": ""
         },
         {
           "n": "जीवन से भी है उत्तम, तेरी करुणा सदा हम पर",
-          "r": "",
+          "r": "jeevan se bhee hai uttam, teree karunaa sadaa ham par",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "बंजर ज़मीं से तू उगाता है फसल,",
+          "r": "banjar zameen se too ugaataa hai phasal,",
           "e": ""
+        },
+        {
+          "n": "सूखी, सूखी नदी, नदी से तू बहाता प्रेम जल",
+          "r": "sookhee, sookhee nadee, nadee se too bahaataa prem jal",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ये आसमां और ये ज़मी, गाती है तेरी महिमा",
+          "r": "ye aasamaan aur ye zamee, gaatee hai teree mahimaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,40 +58,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "417600013268000बंजर ज़मीं से तू उगाता है फसल,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सूखी सूखी नदी नदी से तू बहाता प्रेम जल",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ये आसमां और ये ज़मी, गाती है तेरी महिमा",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "हमको बनाया तूने अपने रुप में,",
-          "r": "",
+          "r": "hamako banaayaa toone apane rup men,",
           "e": ""
         },
         {
           "n": "देकर जीवन भेजा तूने संसार में",
-          "r": "",
-          "e": ""
+          "r": "dekar jeevan bhejaa toone sansaar men",
+          "e": "",
+          "x": 2
         },
         {
           "n": "ये ज़िन्दगी.. मेरी सदा, करती है तेरी महिमा।",
-          "r": "",
+          "r": "ye zindagee.. meree sadaa, karatee hai teree mahimaa.",
           "e": "",
           "x": 2
         }
@@ -96,7 +88,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -107,7 +100,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरा लहू बड़ा कीमती है प्रभु",
-    "roman": "",
+    "roman": "teraa lahoo b keematee hai prabhu",
     "en": ""
   },
   "aliases": [],
@@ -19,28 +19,24 @@
       "lines": [
         {
           "n": "तेरा लहू बड़ा कीमती है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
+          "r": "teraa lahoo b keematee hai",
+          "e": "",
+          "x": 2
+        },
         {
           "n": "क्योंकि उस लहू में वो सामर्थ्य है",
-          "r": "",
+          "r": "kyonki us lahoo men vo saamarthy hai",
           "e": ""
         },
         {
           "n": "जिससे हम पाते है छुटकारा",
-          "r": "",
-          "e": ""
+          "r": "jisase ham paate hai chhutakaaraa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरा लहू बड़ा कीमती है...",
-          "r": "",
+          "r": "teraa lahoo b keematee hai...",
           "e": ""
         }
       ]
@@ -51,17 +47,18 @@
       "lines": [
         {
           "n": "तूने अपनी देह चढ़ाई है, क्रूस पर मुक्ति दिलाई है",
-          "r": "",
-          "e": ""
+          "r": "toone apanee deh chee hai, kroos par mukti dilaaee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे कारण दुख उठाया है, पापों का दाम चुकाया है",
-          "r": "",
+          "r": "mere kaaran dukh uthaayaa hai, paapon kaa daam chukaayaa hai",
           "e": ""
         },
         {
-          "n": "क्योंकि उस लहू में वो सामर्थ्य है…….",
-          "r": "",
+          "n": "क्योंकि उस लहू में वो सामर्थ्य है.",
+          "r": "kyonki us lahoo men vo saamarthy hai.",
           "e": ""
         }
       ]
@@ -72,12 +69,13 @@
       "lines": [
         {
           "n": "तूने वह लहू बहाया है, विश्वासियों को बचाया है",
-          "r": "",
-          "e": ""
+          "r": "toone vah lahoo bahaayaa hai, vishvaasiyon ko bachaayaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जो भी उस लहू में नहाता है, पापों से साफ हो जाता है",
-          "r": "",
+          "r": "jo bhee us lahoo men nahaataa hai, paapon se saaph ho jaataa hai",
           "e": ""
         }
       ]
@@ -105,7 +103,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

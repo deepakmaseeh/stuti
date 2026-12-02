@@ -8,29 +8,35 @@
   ],
   "title": {
     "native": "तुम जगत की ज्योति हो, तुम धरा के नमक भी हो",
-    "roman": "",
+    "roman": "tum jagat kee jyoti ho, tum dharaa ke namak bhee ho",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "तुम जगत की ज्योति हो, तुम धरा के नमक भी हो",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "तुम जगत की ज्योति हो, तुम धरा के नमक भी हो",
-          "r": "",
+          "r": "tum jagat kee jyoti ho, tum dharaa ke namak bhee ho",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "तुमको पैदा इसलिये किया, तुमको जीवन इसलिये मिला",
+          "r": "tumako paidaa isaliye kiyaa, tumako jeevan isaliye milaa",
+          "e": ""
+        },
+        {
+          "n": "उसकी मर्जी़ कर सको सदा",
+          "r": "usakee marjee kar sako sadaa",
           "e": "",
           "x": 2
         }
@@ -41,14 +47,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तुमको पैदा इसलिये किया, तुमको जीवन इसलिये मिला",
-          "r": "",
+          "n": "वो नगर जो बसे शिखर पर, छिपता ही नहीं, किसी की नज़र",
+          "r": "vo nagar jo base shikhar par, chhipataa hee naheen, kisee kee nr",
           "e": ""
         },
         {
-          "n": "उसकी मर्जी़ कर सको सदा",
-          "r": "",
-          "e": ""
+          "n": "तुम्हारे भले काम चमके इस तरह",
+          "r": "tumhaare bhale kaam chamake is tarah",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -57,14 +64,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "52514507747000 वो नगर जो बसे शिखर पर, छिपता ही नहीं, किसी की नज़र",
-          "r": "",
+          "n": "पड़ोसी से प्रेम, तुमने सुना है, दुश्मनों से प्रेम मेरा कहना है",
+          "r": "psee se prem, tumane sunaa hai, dushmanon se prem meraa kahanaa hai",
           "e": ""
         },
         {
-          "n": "तुम्हारे भले काम चमके इस तरह",
-          "r": "",
-          "e": ""
+          "n": "तब ही तुम संतान, परमेश्वर समान",
+          "r": "tab hee tum santaan, parameshvar samaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -73,35 +81,20 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "52514505703000 3. पड़ोसी से प्रेम, तुमने सुना है, दुश्मनों से प्रेम मेरा कहना है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तब ही तुम संतान, परमेश्वर समान",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "521970012636500 आँख के बदले आँख, बुराई का सामना है,",
-          "r": "",
+          "n": "आँख के बदले आँख, बुराई का सामना है,",
+          "r": "aankh ke badale aankh, buraaee kaa saamanaa hai,",
           "e": ""
         },
         {
           "n": "फेरो दूसरा गाल सह लो सब अन्याय",
-          "r": "",
+          "r": "phero doosaraa gaal sah lo sab anyaay",
           "e": ""
         },
         {
           "n": "ऐसा जीवन ही, पिता को भाता है।",
-          "r": "",
-          "e": ""
+          "r": "aisaa jeevan hee, pitaa ko bhaataa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -117,7 +110,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -128,7 +122,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु को ग्रहण किया, मैं ईश्वर का पुत्र हुआ",
-    "roman": "",
+    "roman": "yeeshu ko grahan kiyaa, main eeshvar kaa putr huaa",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,30 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यीशु को ग्रहण किया, मैं ईश्वर का पुत्र हुआ",
-          "r": "",
+          "n": "यीशु को ग्रहण किया, मैं ईश्वर का पुत्र हुआ,",
+          "r": "yeeshu ko grahan kiyaa, main eeshvar kaa putr huaa,",
+          "e": ""
+        },
+        {
+          "n": "स्वर्गीय आनन्द और सच्ची शान्ति भी, बढ़कर विजय मैं पाया।",
+          "r": "svargeey aanand aur sachchee shaanti bhee, barhakar vijay main paayaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "धन्यवाद देता हूँ, अनुग्रह पाया",
+          "r": "dhanyavaad detaa hoon, anugrah paayaa",
+          "e": ""
+        },
+        {
+          "n": "राज्य में उसके, मैं अब आया।",
+          "r": "raajy men usake, main ab aayaa.",
           "e": ""
         }
       ]
@@ -29,29 +51,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "46587527493000यीशु को ग्रहण किया, मैं ईश्वर का पुत्र हुआ,",
-          "r": "",
+          "n": "पिता का प्रेम मैं पाया, और मिलन भी उससे हुआ",
+          "r": "pitaa kaa prem main paayaa, aur milan bhee usase huaa",
           "e": ""
         },
         {
-          "n": "स्वर्गीय आनन्द और सच्ची शान्ति भी, बढ़कर विजय मैं पाया।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "306935510338400कोरस:- धन्यवाद देता हूँ, अनुग्रह पाया;",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "राज्य में उसके, मैं अब आया।",
-          "r": "",
+          "n": "हाथ में अँगूठी, पाँव में जूतियाँ, और नया वस्त्र दिया।",
+          "r": "haath men angoothee, paanv men jootiyaan, aur nayaa vastr diyaa.",
           "e": ""
         }
       ]
@@ -61,13 +67,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "पिता का प्रेम मैं पाया, और मिलन भी उससे हुआ;",
-          "r": "",
+          "n": "अपराध क्षमा हो गया, और पाप मेरा ढ़ांपा गया",
+          "r": "aparaadh kshamaa ho gayaa, aur paap meraa rhaanpaa gayaa",
           "e": ""
         },
         {
-          "n": "हाथ में अँगूठी, पाँव में जूतियाँ, और नया वस्त्र दिया।",
-          "r": "",
+          "n": "अधर्म का मेरा लेखा न ले प्रभु, निर्दोश आत्मा में किया।",
+          "r": "adharm kaa meraa lekhaa n le prabhu, nirdosh aatmaa men kiyaa.",
           "e": ""
         }
       ]
@@ -77,13 +83,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "45487046325000अपराध क्षमा हो गया, और पाप मेरा ढ़ांपा गया;",
-          "r": "",
+          "n": "यीशु में दण्ड हट गया, और नई सृष्टि मैं हुआ,",
+          "r": "yeeshu men dand hat gayaa, aur naee srishti main huaa,",
           "e": ""
         },
         {
-          "n": "अधर्म का मेरा लेखा न ले प्रभु, निर्दोश आत्मा में किया।",
-          "r": "",
+          "n": "राजा और याजक, मुझको बनाया, गाऊँ मैं हाल्लेलूयाह।",
+          "r": "raajaa aur yaajak, mujhako banaayaa, gaaoon main haallelooyaah.",
           "e": ""
         }
       ]
@@ -93,29 +99,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "455449510483500यीशु में दण्ड हट गया, और नई सृष्टि मैं हुआ,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "राजा और याजक, मुझको बनाया, गाऊँ मैं हाल्लेलूयाह।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "46183679855400जग को मैं छोड़ जाऊँगा, प्रभु से मैं जा मिलूँगा;",
-          "r": "",
+          "n": "जग को मैं छोड़ जाऊँगा, प्रभु से मैं जा मिलूँगा",
+          "r": "jag ko main chhor jaaoongaa, prabhu se main jaa miloongaa",
           "e": ""
         },
         {
           "n": "वह दिन आता है, देखो अभी है, जागृत अब मुझको किया।",
-          "r": "",
+          "r": "vah din aataa hai, dekho abhee hai, jaagrit ab mujhako kiyaa.",
           "e": ""
         }
       ]
@@ -132,7 +122,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -143,7 +134,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

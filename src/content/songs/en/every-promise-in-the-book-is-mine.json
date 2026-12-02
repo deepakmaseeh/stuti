@@ -18,17 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "Every promise in the book is mine",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "Every promise in the book is mine,",
           "r": "",
           "e": ""
         },
         {
-          "n": "Every chapter, every verse, every",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "line,",
+          "n": "Every chapter, every verse, every line,",
           "r": "",
           "e": ""
         }

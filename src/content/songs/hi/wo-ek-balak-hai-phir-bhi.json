@@ -8,51 +8,64 @@
   ],
   "title": {
     "native": "वो एक बालक है फिर भी लेकिन, अजीब हस्ती बना हुआ है",
-    "roman": "",
+    "roman": "vo ek baalak hai phir bhee lekin, ajeeb hastee banaa huaa hai",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "-714375-438150वो एक बालक (कव्वाली)",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "00वो एक बालक (कव्वाली)",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "वो एक बालक है फिर भी लेकिन, अजीब हस्ती बना हुआ है",
-          "r": "",
+          "r": "vo ek baalak hai phir bhee lekin, ajeeb hastee banaa huaa hai",
           "e": "",
           "x": 4
         },
         {
           "n": "खुदा की रूह का देखो साया",
-          "r": "",
+          "r": "khudaa kee rooh kaa dekho saayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मसीह के सर पर तना हुआ है",
-          "r": "",
-          "e": ""
+          "r": "maseeh ke sar par tanaa huaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खुदा की रूह का देखो साया, मसीह के सर पर तना हुआ है",
-          "r": "",
+          "r": "khudaa kee rooh kaa dekho saayaa, maseeh ke sar par tanaa huaa hai",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "फरिश्ता आया मंजुसी आए, गडरिये आकर यह कह रहे है",
+          "r": "pharishtaa aayaa manjusee aae, gadariye aakar yah kah rahe hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "सलाम तुझको तूने ए मरियम",
+          "r": "salaam tujhako toone e mariyam",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "खुदा का बेटा जना हुआ है",
+          "r": "khudaa kaa betaa janaa huaa hai",
+          "e": ""
+        },
+        {
+          "n": "सलाम तुझको तूने ए मरियम, खुदा का बेटा जना हुआ है",
+          "r": "salaam tujhako toone e mariyam, khudaa kaa betaa janaa huaa hai",
           "e": ""
         }
       ]
@@ -62,25 +75,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "फरिश्ता आया मंजुसी आए, गडरिये आकर यह कह रहे है",
-          "r": "",
+          "n": "वो देखो गो शाला का नज़ारा, मसीह ने कैसे बदल दिया है",
+          "r": "vo dekho go shaalaa kaa nazaaraa, maseeh ne kaise badal diyaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "सलाम तुझको तूने ए मरियम",
-          "r": "",
+          "n": "चढ़ा है सोना,लोबान मुर्र भी",
+          "r": "charhaa hai sonaa,lobaan murr bhee",
           "e": "",
           "x": 2
         },
         {
-          "n": "खुदा का बेटा जना हुआ है",
-          "r": "",
+          "n": "खुशबूओं से सना हुआ है",
+          "r": "khushabooon se sanaa huaa hai",
           "e": ""
         },
         {
-          "n": "सलाम तुझको तूने ए मरियम, खुदा का बेटा जना हुआ है",
-          "r": "",
+          "n": "चढ़ा है सोना,लोबान मुर्र भी, खुशबूओं से सना हुआ है",
+          "r": "charhaa hai sonaa,lobaan murr bhee, khushabooon se sanaa huaa hai",
           "e": ""
         }
       ]
@@ -90,53 +103,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "वो देखो गो शाला का नज़ारा, मसीह ने कैसे बदल दिया है",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "चढ़ा है सोना,लोबान मुर्र भी",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "खुशबूओं से सना हुआ है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "चढ़ा है सोना,लोबान मुर्र भी, खुशबूओं से सना हुआ है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "फलक पे देखो मकान अब्दी, पढोगे बाइबिल तो जान लोगे",
-          "r": "",
+          "r": "phalak pe dekho makaan abdee, padhoge baaibil to jaan loge",
           "e": "",
           "x": 2
         },
         {
           "n": "रखा है उसके लिए सलामत",
-          "r": "",
+          "r": "rakhaa hai usake lie salaamat",
           "e": "",
           "x": 2
         },
         {
           "n": "ईमान में जो बना हुआ है",
-          "r": "",
+          "r": "eemaan men jo banaa huaa hai",
           "e": ""
         },
         {
           "n": "रखा है उसके लिए सलामत, ईमान में जो बना हुआ है",
-          "r": "",
+          "r": "rakhaa hai usake lie salaamat, eemaan men jo banaa huaa hai",
           "e": ""
         }
       ]
@@ -164,7 +149,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

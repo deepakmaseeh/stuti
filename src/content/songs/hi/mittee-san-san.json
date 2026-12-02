@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मिट्टी सान-सान",
-    "roman": "",
+    "roman": "mittee saan-saan",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,18 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मिट्टी सान-सान, मनुष्य बनाया",
-          "r": "",
+          "n": "मिट्टी सानसान, मनुष्य बनाया",
+          "r": "mittee saan-saan, manushy banaayaa",
           "e": ""
         },
         {
           "n": "गोरा बनाया, काला बनाया",
-          "r": "",
+          "r": "goraa banaayaa, kaalaa banaayaa",
           "e": ""
         },
         {
           "n": "मोटा बनाया, पतला बनाया",
-          "r": "",
+          "r": "motaa banaayaa, patalaa banaayaa",
           "e": ""
         }
       ]
@@ -39,8 +39,8 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "मिट्टी सान-सान",
-          "r": "",
+          "n": "मिट्टी सानसान",
+          "r": "mittee saan-saan",
           "e": ""
         }
       ]
@@ -51,12 +51,12 @@
       "lines": [
         {
           "n": "नाटा बनाया, लम्बा बनाया",
-          "r": "",
+          "r": "naataa banaayaa, lambaa banaayaa",
           "e": ""
         },
         {
           "n": "मुझको बनाया, आपको बनाया",
-          "r": "",
+          "r": "mujhako banaayaa, aapako banaayaa",
           "e": ""
         }
       ]
@@ -84,7 +84,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

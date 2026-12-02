@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हम है प्रभु का स्वर्गीय घराना",
-    "roman": "",
+    "roman": "ham hai prabhu kaa svargeey gharaanaa",
     "en": ""
   },
   "aliases": [],
@@ -19,79 +19,104 @@
       "lines": [
         {
           "n": "हम हैं प्रभु का स्वर्गीय घराना",
-          "r": "",
+          "r": "ham hain prabhu kaa svargeey gharaanaa",
           "e": ""
         },
         {
           "n": "जिसमें प्रभु खुद ही रहता है।",
-          "r": "",
-          "e": ""
-        },
+          "r": "jisamen prabhu khud hee rahataa hai.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "कैसा सुन्दर है प्रभु का घराना",
-          "r": "",
+          "r": "kaisaa sundar hai prabhu kaa gharaanaa",
           "e": "",
           "x": 2
         },
         {
           "n": "चारों दिशाओं से बुलाया है",
-          "r": "",
-          "e": ""
+          "r": "chaaron dishaaon se bulaayaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "एक देह बने हैं नाता है लहू का",
-          "r": "",
+          "r": "ek deh bane hain naataa hai lahoo kaa",
           "e": "",
           "x": 2
         },
         {
           "n": "चाहे हजारों भाषाओं से हैं।",
-          "r": "",
-          "e": ""
-        },
+          "r": "chaahe hajaaron bhaashaaon se hain.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "एक नया मनुष्य हमको बनाया",
-          "r": "",
+          "r": "ek nayaa manushy hamako banaayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "स्वर्गीय कुटुम्ब के तो हम सब हैं,",
-          "r": "",
-          "e": ""
+          "r": "svargeey kutumb ke to ham sab hain,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "एक साथ मिलकर गठकर रहते",
-          "r": "",
+          "r": "ek saath milakar gathakar rahate",
           "e": "",
           "x": 2
         },
         {
           "n": "ईश्वर का डेरा हम बनते हैं।",
-          "r": "",
-          "e": ""
-        },
+          "r": "eeshvar kaa deraa ham banate hain.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "न कोई काला, गोरा धनी है",
-          "r": "",
+          "r": "n koee kaalaa, goraa dhanee hai",
           "e": "",
           "x": 2
         },
         {
           "n": "और न गरीब कोई बड़ा भी है",
-          "r": "",
-          "e": ""
+          "r": "aur n gareeb koee b bhee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "न कोई छोटा, अनपढ़ और ज्ञानी",
-          "r": "",
+          "r": "n koee chhotaa, anap aur gyaanee",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु प्रभु ही तो सब कुछ है",
-          "r": "",
-          "e": ""
+          "r": "yeeshu prabhu hee to sab kuchh hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -107,7 +132,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christian Faith and Hope"
   ],
   "rights": {
     "status": "licensed",
@@ -118,7 +144,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

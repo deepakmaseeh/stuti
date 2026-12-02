@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अपना बोझ येशु पर डालो",
-    "roman": "",
+    "roman": "apanaa bojh yeshu par daalo",
     "en": ""
   },
   "aliases": [],
@@ -19,32 +19,32 @@
       "lines": [
         {
           "n": "अपना बोझ येशु पर डालो",
-          "r": "",
+          "r": "apanaa bojh yeshu par daalo",
           "e": ""
         },
         {
           "n": "वो तुमसे प्यार करता है",
-          "r": "",
+          "r": "vo tumase pyaar karataa hai",
           "e": ""
         },
         {
-          "n": "ऊँचा॥|ऊँचा॥|ऊँचा॥|ऊँचा॥|ऊँचा",
-          "r": "",
+          "n": "ऊँचा॥ऊँचा॥ऊँचा॥ऊँचा॥ऊँचा",
+          "r": "oonchaa.oonchaa.oonchaa.oonchaa.oonchaa",
           "e": ""
         },
         {
-          "n": "ऊँचा॥|ऊँचा॥|येशु को उठाओ",
-          "r": "",
+          "n": "ऊँचा॥ऊँचा॥येशु को उठाओ",
+          "r": "oonchaa.oonchaa.yeshu ko uthaao",
           "e": ""
         },
         {
           "n": "नीचा॥नीचा॥नीचा॥नीचा॥नीचा",
-          "r": "",
+          "r": "neechaa.neechaa.neechaa.neechaa.neechaa",
           "e": ""
         },
         {
           "n": "नीचा॥नीचा॥शैतान को दबाओ",
-          "r": "",
+          "r": "neechaa.neechaa.shaitaan ko dabaao",
           "e": ""
         }
       ]
@@ -77,7 +77,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

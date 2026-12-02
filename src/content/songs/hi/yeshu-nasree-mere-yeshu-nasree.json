@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु नासरी मेरे येशु नासरी",
-    "roman": "",
+    "roman": "yeshu naasaree mere yeshu naasaree",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,23 @@
       "lines": [
         {
           "n": "येशु नासरी मेरे येशु नासरी",
-          "r": "",
+          "r": "yeshu naasaree mere yeshu naasaree",
           "e": ""
         },
         {
           "n": "जीवन में मेरे तेरी इच्छा हो पूरे",
-          "r": "",
+          "r": "jeevan men mere teree ichchhaa ho poore",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हालेलुयाहालेलुयाहालेलुया",
+          "r": "haaleluyaahaaleluyaahaaleluyaa",
           "e": ""
         },
         {
-          "n": "हालेलुया…हालेलुया…हालेलुया…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हालेलुया…हालेलुया…",
-          "r": "",
+          "n": "हालेलुयाहालेलुया",
+          "r": "haaleluyaahaaleluyaa",
           "e": ""
         }
       ]
@@ -45,18 +46,20 @@
       "lines": [
         {
           "n": "तेरा गवाह बनकर जीना है मुझे",
-          "r": "",
-          "e": ""
+          "r": "teraa gavaah banakar jeenaa hai mujhe",
+          "e": "",
+          "x": 2
         },
         {
           "n": "महिमा और प्राशंसा सब देना है तुझे",
-          "r": "",
+          "r": "mahimaa aur praashansaa sab denaa hai tujhe",
           "e": ""
         },
         {
           "n": "तेरी ही सेवा में उमर बिताऊँ सारी",
-          "r": "",
-          "e": ""
+          "r": "teree hee sevaa men umar bitaaoon saaree",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,18 +69,20 @@
       "lines": [
         {
           "n": "मैं घटू और मुझमें तु बढता जाना",
-          "r": "",
-          "e": ""
+          "r": "main ghatoo aur mujhamen tu badhataa jaanaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "ये जीवन है तेरी स्तुती आराधना",
-          "r": "",
+          "r": "ye jeevan hai teree stutee aaraadhanaa",
           "e": ""
         },
         {
           "n": "तेरी ही आत्मा की मुझमे हो भर पूरी",
-          "r": "",
-          "e": ""
+          "r": "teree hee aatmaa kee mujhame ho bhar pooree",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -87,18 +92,20 @@
       "lines": [
         {
           "n": "मैंने चख कर देखा तू कैसा है भला",
-          "r": "",
-          "e": ""
+          "r": "mainne chakh kar dekhaa too kaisaa hai bhalaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे नाम से जो भी मांगा वो मिला",
-          "r": "",
+          "r": "tere naam se jo bhee maangaa vo milaa",
           "e": ""
         },
         {
           "n": "हम दोनो के बीच में कभी रहे ना दूरी",
-          "r": "",
-          "e": ""
+          "r": "ham dono ke beech men kabhee rahe naa dooree",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -130,7 +137,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

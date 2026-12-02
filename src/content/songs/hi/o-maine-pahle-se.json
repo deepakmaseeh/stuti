@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ओ मैंने पहले से कह दइ मसीह",
-    "roman": "",
+    "roman": "o mainne pahale se kah dai maseeh",
     "en": ""
   },
   "aliases": [],
@@ -19,33 +19,14 @@
       "lines": [
         {
           "n": "मैंने पहले से कह दई मसीह,",
-          "r": "",
+          "r": "mainne pahale se kah daee maseeh,",
           "e": ""
         },
         {
           "n": "मरियम का जायो रे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मसीह मरियम का जायो रे,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मसीह मरियम का जायो रे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैंने पहिले से कह दई मसीह,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मरियम का जायो रे",
-          "r": "",
-          "e": ""
+          "r": "mariyam kaa jaayo re",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -55,23 +36,23 @@
       "lines": [
         {
           "n": "स्वर्गलोक से चला फरिश्ता,",
-          "r": "",
+          "r": "svargalok se chalaa pharishtaa,",
           "e": ""
         },
         {
           "n": "ढिग मरियम के रे",
-          "r": "",
+          "r": "dhig mariyam ke re",
           "e": "",
           "x": 2
         },
         {
           "n": "मरियम से वो यूँ कर बोला",
-          "r": "",
+          "r": "mariyam se vo yoon kar bolaa",
           "e": ""
         },
         {
-          "n": "तेरा बेटा होगा रे",
-          "r": "",
+          "n": "तेरा बेटा होगा रे.",
+          "r": "teraa betaa hogaa re.",
           "e": ""
         }
       ]
@@ -82,23 +63,23 @@
       "lines": [
         {
           "n": "ये सुनकर मरियम बोली",
-          "r": "",
+          "r": "ye sunakar mariyam bolee",
           "e": ""
         },
         {
           "n": "सुनो फरिश्ता रे",
-          "r": "",
+          "r": "suno pharishtaa re",
           "e": "",
           "x": 2
         },
         {
           "n": "ब्याह हुआ न अब तक मेरा",
-          "r": "",
+          "r": "byaah huaa n ab tak meraa",
           "e": ""
         },
         {
-          "n": "कैसा होगा रे",
-          "r": "",
+          "n": "कैसा होगा रे.",
+          "r": "kaisaa hogaa re.",
           "e": ""
         }
       ]
@@ -109,23 +90,23 @@
       "lines": [
         {
           "n": "ये सुनकर के फरिश्ता बोला मैं",
-          "r": "",
+          "r": "ye sunakar ke pharishtaa bolaa main",
           "e": ""
         },
         {
           "n": "समझाऊँ रे",
-          "r": "",
+          "r": "samajhaaoon re",
           "e": "",
           "x": 2
         },
         {
           "n": "खुदा बाप की कुदरत तोह पे",
-          "r": "",
+          "r": "khudaa baap kee kudarat toh pe",
           "e": ""
         },
         {
-          "n": "साया डाले रे",
-          "r": "",
+          "n": "साया डाले रे...",
+          "r": "saayaa daale re...",
           "e": ""
         }
       ]
@@ -153,7 +134,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

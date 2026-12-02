@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मुक्ति का नायक हैे॥|जय तुझे देता है",
-    "roman": "",
+    "roman": "mukti kaa naayak hai.jay tujhe detaa hai",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मुक्ति का नायक हैे॥|जय तुझे देता है",
-          "r": "",
+          "n": "मुक्ति का नायक हैे॥जय तुझे देता है",
+          "r": "mukti kaa naayak hai.jay tujhe detaa hai",
           "e": ""
         },
         {
           "n": "मुझमे वो जीवित है॥कितना आनंद है",
-          "r": "",
-          "e": ""
+          "r": "mujhame vo jeevit hai.kitanaa aanand hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,13 +35,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैं गाते गाते रहूँगा… रोज नाचते नाचते गाऊँगा…",
-          "r": "",
+          "n": "मैं गाते,गाते रहूँगा रोज नाचते,नाचते गाऊँगा",
+          "r": "main gaate,gaate rahoongaa roj naachate,naachate gaaoongaa",
           "e": ""
         },
         {
-          "n": "और दौडते दौडते कहुँगा…मेरा येशु जिंदा हुआ है",
-          "r": "",
+          "n": "और दौडते,दौडते कहुँगामेरा येशु जिंदा हुआ है",
+          "r": "aur daudate,daudate kahungaameraa yeshu jindaa huaa hai",
           "e": ""
         }
       ]
@@ -50,13 +51,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "वो खोजते खोजते आया…मुझे गले लगाया अपने…",
-          "r": "",
+          "n": "वो खोजते,खोजते आयामुझे गले लगाया अपने",
+          "r": "vo khojate,khojate aayaamujhe gale lagaayaa apane",
           "e": ""
         },
         {
-          "n": "मेरे पापों का क्षमा किया…नये सिरेसे मुझे बनाया…",
-          "r": "",
+          "n": "मेरे पापों का क्षमा कियानये सिरेसे मुझे बनाया",
+          "r": "mere paapon kaa kshamaa kiyaanaye sirese mujhe banaayaa",
           "e": ""
         }
       ]
@@ -66,13 +67,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "वो प्रेम के अभिषेक से… चलाता है हरदम…",
-          "r": "",
+          "n": "वो प्रेम के अभिषेक से चलाता है हरदम",
+          "r": "vo prem ke abhishek se chalaataa hai haradam",
           "e": ""
         },
         {
-          "n": "शैतान को जीतने के ल्एि…अधिकार वो दे दिया है",
-          "r": "",
+          "n": "शैतान को जीतने के ल्एिअधिकार वो दे दिया है",
+          "r": "shaitaan ko jeetane ke leadhikaar vo de diyaa hai",
           "e": ""
         }
       ]
@@ -82,23 +83,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "लाल समुद्र को पार करके…",
-          "r": "",
+          "n": "लाल समुद्र को पार करकेयरदन को भी पार करूँगा",
+          "r": "laal samudr ko paar karakeyaradan ko bhee paar karoongaa",
           "e": ""
         },
         {
-          "n": "यरदन को भी पार करूँगा…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यरीहो को ज्ीतने के लिए॥",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं तुरही फँुकते रहँुगा",
-          "r": "",
+          "n": "यरीहो को ज्ीतने के लिए॥मैं तुरही फँुकते रहँुगा",
+          "r": "yareeho ko jtane ke lie.main turahee phankate rahangaa",
           "e": ""
         }
       ]
@@ -131,7 +122,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

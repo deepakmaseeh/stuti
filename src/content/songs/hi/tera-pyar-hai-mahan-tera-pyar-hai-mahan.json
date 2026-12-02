@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरा प्यार है महान तेरा प्यार है महान",
-    "roman": "",
+    "roman": "teraa pyaar hai mahaan teraa pyaar hai mahaan",
     "en": ""
   },
   "aliases": [],
@@ -18,9 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरा प्यार है महान तेरा प्यार है महान",
-          "r": "",
+          "n": "तेरा प्यार है महान तेरा प्यार महान,",
+          "r": "teraa pyaar hai mahaan teraa pyaar mahaan,",
           "e": ""
+        },
+        {
+          "n": "मैं जो पहले मुर्दा था, तू ने डाली मुझ में जान",
+          "r": "main jo pahale murdaa thaa, too ne daalee mujh men jaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -29,13 +35,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तेरा प्यार है महान तेरा प्यार महान,",
-          "r": "",
+          "n": "क्यों न बोलूँ फिर, मैं तेरी, जय जयकार",
+          "r": "kyon n boloon phir, main teree, jay jayakaar",
           "e": ""
         },
         {
-          "n": "मैं जो पहले मुर्दा था, तू ने डाली मुझ में जान",
-          "r": "",
+          "n": "जय जयकार जय जयकार",
+          "r": "jay jayakaar jay jayakaar",
+          "e": ""
+        },
+        {
+          "n": "तू ने मेरे लिए क्या कुछ न किया",
+          "r": "too ne mere lie kyaa kuchh n kiyaa",
           "e": ""
         }
       ]
@@ -45,24 +56,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": ". क्यों न बोलूँ फिर, मैं तेरी, जय जयकार",
-          "r": "",
+          "n": "मेरी सूरत बिगड़ी थी, मेरा ये दिल था खाली",
+          "r": "meree soorat big thee, meraa ye dil thaa khaalee",
           "e": ""
         },
         {
-          "n": "क्यों न बोलूँ फिर, मैं तेरी, जय जयकार",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "38912802222500 जय जयकार जय जयकार",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू ने मेरे लिए क्या कुछ न किया",
-          "r": "",
-          "e": ""
+          "n": "तू ने सींचा खून से, ताकि आए हरियाली।",
+          "r": "too ne seenchaa khoon se, taaki aae hariyaalee.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -71,14 +73,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "मेरी सूरत बिगड़ी थी, मेरा ये दिल था खाली",
-          "r": "",
+          "n": "आयी जीवन में खुशी पायी अब्दी जिन्दगी",
+          "r": "aayee jeevan men khushee paayee abdee jindagee",
           "e": ""
         },
         {
-          "n": "तू ने सींचा खून से, ताकि आए हरियाली।",
-          "r": "",
-          "e": ""
+          "n": "तू है ज़िन्दा साकिया तू ने यह है किया",
+          "r": "too hai ndaa saakiyaa too ne yah hai kiyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -87,30 +90,15 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "आयी जीवन में खुशी पायी अब्दी जिन्दगी",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तू है ज़िन्दा साकिया तू ने यह है किया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
           "n": "अपनी रुह से भर दिया, अपनी शक्ति मुझको दी",
-          "r": "",
+          "r": "apanee ruh se bhar diyaa, apanee shakti mujhako dee",
           "e": ""
         },
         {
           "n": "ताकि दूँ मैं गवाही, तेरे जी उठने की।",
-          "r": "",
-          "e": ""
+          "r": "taaki doon main gavaahee, tere jee uthane kee.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -129,7 +117,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-2"
+    "ccf-2",
+    "Prayer"
   ],
   "rights": {
     "status": "licensed",
@@ -140,7 +129,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

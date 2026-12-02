@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हवाओं में, सितारों में, ज़मीं को छोड़",
-    "roman": "",
+    "roman": "havaaon men, sitaaron men, meen ko chho",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "हवाओं में, सितारों में, ज़मीं को छोड़",
-          "r": "",
+          "r": "havaaon men, sitaaron men, meen ko chho",
           "e": ""
         },
         {
           "n": "हम आसमान चलें यीशु के पीछे हम चलें, हम चलें",
-          "r": "",
+          "r": "ham aasamaan chalen yeeshu ke peechhe ham chalen, ham chalen",
           "e": ""
         }
       ]
@@ -35,12 +35,12 @@
       "lines": [
         {
           "n": "न होगी वहाँ दिन और रातें, हरदम होंगे ख़ुदा के साथ",
-          "r": "",
+          "r": "n hogee vahaan din aur raaten, haradam honge daa ke saath",
           "e": ""
         },
         {
           "n": "भूलेंगे बीती हुयी बातें यीशु का ही होगा साथ",
-          "r": "",
+          "r": "bhoolenge beetee huyee baaten yeeshu kaa hee hogaa saath",
           "e": ""
         }
       ]
@@ -51,12 +51,12 @@
       "lines": [
         {
           "n": "ज़िन्दा ख़ुदा भी वही है जीवन भी देता वही है",
-          "r": "",
+          "r": "ndaa daa bhee vahee hai jeevan bhee detaa vahee hai",
           "e": ""
         },
         {
           "n": "आओ जीवन जल को पीओ, जीवन की रोटी भी खाओ",
-          "r": "",
+          "r": "aao jeevan jal ko peeo, jeevan kee rotee bhee khaao",
           "e": ""
         }
       ]
@@ -67,12 +67,12 @@
       "lines": [
         {
           "n": "उस पर जो विश्वास लायें पापों से छुटकारा पायें",
-          "r": "",
+          "r": "us par jo vishvaas laayen paapon se chhutakaaraa paayen",
           "e": ""
         },
         {
           "n": "धब्बे सारे मिट जायें दुनिया की बातें न आयें",
-          "r": "",
+          "r": "dhabbe saare mit jaayen duniyaa kee baaten n aayen",
           "e": ""
         }
       ]
@@ -100,7 +100,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

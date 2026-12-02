@@ -20,6 +20,17 @@
         {
           "n": "Ha – la- la- la – la – la – le len yea",
           "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Ha – la- la- la – la – la – le, len yea",
+          "r": "",
           "e": "",
           "x": 3
         },
@@ -35,54 +46,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "Shake another hand shake a hand",
+          "n": "Shake another hand shake a hand next to you",
           "r": "",
           "e": ""
         },
         {
-          "n": "next to you",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "Shake another hand and sing la – la",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
+        },
         {
           "n": "Lift another hand and … … …",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+        },
         {
           "n": "Join another hand and … … …",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
+        },
         {
           "n": "Clap another hand and … … …",
           "r": "",

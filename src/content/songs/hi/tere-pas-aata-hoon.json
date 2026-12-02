@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरे पास आता हूँ यीशु तेरे पास",
-    "roman": "",
+    "roman": "tere paas aataa hoon yeeshu tere paas",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,19 @@
       "lines": [
         {
           "n": "तेरे पास आता हूँ यीशु तेरे पास",
-          "r": "",
-          "e": ""
+          "r": "tere paas aataa hoon yeeshu tere paas",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हर पल मेरी हर साँस तेरी महिमा गाती रहे",
-          "r": "",
-          "e": ""
+          "r": "har pal meree har saans teree mahimaa gaatee rahe",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हर दिन मेरी हर बात तेरी स्तुति करती रहे",
-          "r": "",
+          "r": "har din meree har baat teree stuti karatee rahe",
           "e": ""
         }
       ]
@@ -39,20 +41,10 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "यीशु आ… यीशु आ…",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
-          "n": "यीशु आ…",
-          "r": "",
-          "e": ""
+          "n": "यीशु आ यीशु आ",
+          "r": "yeeshu aa yeeshu aa",
+          "e": "",
+          "x": 4
         }
       ]
     }
@@ -68,7 +60,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -79,7 +72,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -20,21 +20,32 @@
         {
           "n": "The best book to read is the bible",
           "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "The best book to read is the Bible",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "If you read it every day, it will help",
+          "n": "If you read it everyday",
           "r": "",
           "e": ""
         },
         {
-          "n": "you all the way",
+          "n": "It will help you all the way",
           "r": "",
           "e": ""
         },
         {
-          "n": "Oh the best book to read is the bible",
+          "n": "O the best book to read is the Bible.",
           "r": "",
           "e": ""
         }
@@ -51,22 +62,17 @@
           "x": 2
         },
         {
-          "n": "He will hear you when you call,",
+          "n": "He will hear you when you call",
           "r": "",
           "e": ""
         },
         {
-          "n": "He will keep you best of all",
+          "n": "He will keep you lest you fall",
           "r": "",
           "e": ""
         },
         {
-          "n": "Oh the best friend to have is",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Jesus",
+          "n": "O the best friend to have is Jesus.",
           "r": "",
           "e": ""
         }
@@ -77,33 +83,50 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "The best thing to do is to trust",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "him",
+          "n": "The best thing to do is to trust Him",
           "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "If you trust him till the end, he",
+          "n": "If you submit unto Him",
           "r": "",
           "e": ""
         },
         {
-          "n": "will keep you all the time",
+          "n": "He will keep you to the end",
           "r": "",
           "e": ""
         },
         {
-          "n": "Oh the best thing to do is trust",
+          "n": "O the best thing to do is to trust Him.",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "The best work to do is to Serve God",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "If you serve Him faithfully",
           "r": "",
           "e": ""
         },
         {
-          "n": "him",
+          "n": "He will give you crown of joy",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "O the best work to do is to Serve God.",
           "r": "",
           "e": ""
         }

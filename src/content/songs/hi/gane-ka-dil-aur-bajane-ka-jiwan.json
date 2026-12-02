@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "गाने का दिल और बजाने का जीवन",
-    "roman": "",
+    "roman": "gaane kaa dil aur bajaane kaa jeevan",
     "en": ""
   },
   "aliases": [],
@@ -19,27 +19,28 @@
       "lines": [
         {
           "n": "गाने का दिल और बजाने का जीवन",
-          "r": "",
+          "r": "gaane kaa dil aur bajaane kaa jeevan",
           "e": ""
         },
         {
-          "n": "हम सब ने पाया है, हम सब ने पाया है -",
-          "r": "",
-          "e": ""
+          "n": "हम सब ने पाया है, हम सब ने पाया है",
+          "r": "ham sab ne paayaa hai, ham sab ne paayaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खुशी है कैसी अनोखी, खुशी है कैसी अनोखी",
-          "r": "",
+          "r": "khushee hai kaisee anokhee, khushee hai kaisee anokhee",
           "e": ""
         },
         {
           "n": "दिल में यीशु आ गया, दिल में यीशु आ गया",
-          "r": "",
+          "r": "dil men yeeshu aa gayaa, dil men yeeshu aa gayaa",
           "e": ""
         },
         {
-          "n": "गाने का दिल और....",
-          "r": "",
+          "n": "गाने का दिल और..",
+          "r": "gaane kaa dil aur..",
           "e": ""
         }
       ]
@@ -49,18 +50,20 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जिस व्यक्ति ने विश्वास किया, जिस व्यक्ति ने विश्वास किया -",
-          "r": "",
-          "e": ""
+          "n": "जिस व्यक्ति ने विश्वास किया, जिस व्यक्ति ने विश्वास किया",
+          "r": "jis vyakti ne vishvaas kiyaa, jis vyakti ne vishvaas kiyaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "वो ईश्वर का बेटा बन गया, वो ईश्वर का बेटा बन गया -",
-          "r": "",
-          "e": ""
+          "n": "वो ईश्वर का बेटा बन गया, वो ईश्वर का बेटा बन गया",
+          "r": "vo eeshvar kaa betaa ban gayaa, vo eeshvar kaa betaa ban gayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "गाने का दिल और....",
-          "r": "",
+          "n": "गाने का दिल और...",
+          "r": "gaane kaa dil aur...",
           "e": ""
         }
       ]
@@ -70,18 +73,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जिस व्यक्ति ने यीशु को पाया, जिस व्यक्ति ने यीशु को पाया -",
-          "r": "",
-          "e": ""
+          "n": "जिस व्यक्ति ने यीशु को पाया, जिस व्यक्ति ने यीशु को पाया",
+          "r": "jis vyakti ne yeeshu ko paayaa, jis vyakti ne yeeshu ko paayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "उसका जीवन बदल गया है, उसका जीवन बदल गया है -",
-          "r": "",
-          "e": ""
+          "n": "उसका जीवन बदल गया है, उसका जीवन बदल गया है",
+          "r": "usakaa jeevan badal gayaa hai, usakaa jeevan badal gayaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "गाने का दिल और....",
-          "r": "",
+          "n": "गाने का दिल और..",
+          "r": "gaane kaa dil aur..",
           "e": ""
         }
       ]
@@ -91,18 +96,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जिस व्यक्ति ने आत्मा को पाया, जिस व्यक्ति ने आत्मा को पाया -",
-          "r": "",
-          "e": ""
+          "n": "जिस व्यक्ति ने आत्मा को पाया, जिस व्यक्ति ने आत्मा को पाया",
+          "r": "jis vyakti ne aatmaa ko paayaa, jis vyakti ne aatmaa ko paayaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "वो स्वर्गीया वारिस बन गया, वो स्वर्गीया वारिस बन गया -",
-          "r": "",
-          "e": ""
+          "n": "वो स्वर्गीया वारिस बन गया, वो स्वर्गीया वारिस बन गया",
+          "r": "vo svargeeyaa vaaris ban gayaa, vo svargeeyaa vaaris ban gayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "गाने का दिल और....",
-          "r": "",
+          "r": "gaane kaa dil aur....",
           "e": ""
         }
       ]
@@ -130,7 +137,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

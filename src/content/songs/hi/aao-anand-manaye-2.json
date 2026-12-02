@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आओ आनन्द मनाएं",
-    "roman": "",
+    "roman": "aao aanand manaaen",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आओ आनन्द मनाएं (2)यीशु राजा मेरा हो गया,",
-          "r": "",
+          "n": "आओ आनन्द मनाएं",
+          "r": "aao aanand manaaen  yeeshu raajaa meraa ho gayaa,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु राजा मेरा हो गया,",
+          "r": "a",
           "e": ""
         },
         {
-          "n": "इस सृष्टि का पालनहारा, मेरे हृदय का राजा हुआ।",
-          "r": "",
-          "e": ""
+          "n": "इस सृष्टि का पालनहारा, मेरे हृदय का राजा हुआ",
+          "r": "is srishti kaa paalanahaaraa, mere hriday kaa raajaa huaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,13 +42,14 @@
       "lines": [
         {
           "n": "अहा आनन्द है, परमानन्द है, क्या यह मेरा सौभाग्य है",
-          "r": "",
+          "r": "ahaa aanand hai, paramaanand hai, kyaa yah meraa saubhaagy hai",
           "e": ""
         },
         {
           "n": "इस सृष्टि का पालनहारा, मेरे हृदय का राजा हुआ",
-          "r": "",
-          "e": ""
+          "r": "is srishti kaa paalanahaaraa, mere hriday kaa raajaa huaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +59,14 @@
       "lines": [
         {
           "n": "मेरे बालकपन से उसने मुझे चुन लिया, मैं था भटका और दूर हो गया,",
-          "r": "",
+          "r": "mere baalakapan se usane mujhe chun liyaa, main thaa bhatakaa aur door ho gayaa,",
           "e": ""
         },
         {
           "n": "उसकी करूणा ने फिर भी न छोड़ा, नया जीवन मुझे दे दिया",
-          "r": "",
-          "e": ""
+          "r": "usakee karoonaa ne phir bhee n chho, nayaa jeevan mujhe de diyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +76,14 @@
       "lines": [
         {
           "n": "मैं बना रहूंगा प्रेम में अपने प्रभु के, चाहे कोई भी बाधा पड़े,",
-          "r": "",
+          "r": "main banaa rahoongaa prem men apane prabhu ke, chaahe koee bhee baadhaa p,",
           "e": ""
         },
         {
           "n": "उसकी आज्ञा को न भुलूंगा, जब तक उसका आना न हो",
-          "r": "",
-          "e": ""
+          "r": "usakee aagyaa ko n bhuloongaa, jab tak usakaa aanaa n ho",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,13 +93,14 @@
       "lines": [
         {
           "n": "जब प्रभु आयेगा, मुझे साथ ले जायेगा, ताकि उसके साथ मैं रहूं,",
-          "r": "",
+          "r": "jab prabhu aayegaa, mujhe saath le jaayegaa, taaki usake saath main rahoon,",
           "e": ""
         },
         {
           "n": "उसकी संगति में मैं बना रहूंगा, जहाँ आनन्द ही आनन्द है।",
-          "r": "",
-          "e": ""
+          "r": "usakee sangati men main banaa rahoongaa, jahaan aanand hee aanand hai.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -105,7 +116,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -116,7 +128,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

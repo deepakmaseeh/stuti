@@ -8,34 +8,53 @@
   ],
   "title": {
     "native": "जब से प्यारा यीशु आया मेरा जीवन बदल गया",
-    "roman": "",
+    "roman": "jab se pyaaraa yeeshu aayaa meraa jeevan badal gayaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जब से प्यारा यीशु आया मेरा जीवन बदल गया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "481945614224000कोरसः- जब से प्यारा यीशु आया मेरा जीवन बदल गया,",
-          "r": "",
-          "e": ""
+          "n": "जब से प्यारा यीशु आया मेरा जीवन बदल गया,",
+          "r": "jab se pyaaraa yeeshu aayaa meraa jeevan badal gayaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जब से मैंने उसे है पाया, मेरा जीवन बदल गया",
-          "r": "",
+          "r": "jab se mainne use hai paayaa, meraa jeevan badal gayaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मुझे गम और मुसीबतों में, सहारा देकर, सहारा देकर",
+          "r": "mujhe gam aur museebaton men, sahaaraa dekar, sahaaraa dekar",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरे पापों का बोझ लेकर, अपने ऊपर, अपने ऊपर",
+          "r": "mere paapon kaa bojh lekar, apane oopar, apane oopar",
+          "e": ""
+        },
+        {
+          "n": "क्रूस पर खून अपना बहाया,",
+          "r": "kroos par khoon apanaa bahaayaa,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरा जीवन बदल गया।",
+          "r": "meraa jeevan badal gayaa.",
           "e": ""
         }
       ]
@@ -45,24 +64,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मुझे गम और मुसीबतों में, सहारा देकर, सहारा देकर",
-          "r": "",
+          "n": "मुझे खरीदा है मसीह ने, खून देकर, खून देकर,",
+          "r": "mujhe khareedaa hai maseeh ne, khoon dekar, khoon dekar,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं हूँ उसका मेरा न कोई, सिवाय उसके, सिवाय उसके",
+          "r": "main hoon usakaa meraa n koee, sivaay usake, sivaay usake",
           "e": ""
         },
         {
-          "n": "मेरे पापों का बोझ लेकर, अपने ऊपर, अपने ऊपर",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "क्रूस पर खून अपना बहाया,",
-          "r": "",
+          "n": "पुत्र ने, पिता से, है मिलाया,",
+          "r": "putr ne, pitaa se, hai milaayaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरा जीवन बदल गया।",
-          "r": "",
+          "r": "meraa jeevan badal gayaa.",
           "e": ""
         }
       ]
@@ -72,51 +92,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मुझे खरीदा है मसीह ने, खून देकर, खून देकर,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं हूँ उसका मेरा न कोई, सिवाय उसके, सिवाय उसके",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पुत्र ने, पिता से, है मिलाया,",
-          "r": "",
+          "n": "इस जहां की गन्दगी से, मुझे छुड़ाया, मुझे छुड़ाया,",
+          "r": "is jahaan kee gandagee se, mujhe chhuyaa, mujhe chhuyaa,",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरा जीवन बदल गया।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "48199738895300 इस जहां की गन्दगी से, मुझे छुड़ाया, मुझे छुड़ाया,",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "दाम देकर मुझे गुनाहों से, है बचाया, है बचाया,",
-          "r": "",
+          "r": "daam dekar mujhe gunaahon se, hai bachaayaa, hai bachaayaa,",
           "e": ""
         },
         {
           "n": "इसलिए मेरा मन, मेरी काया",
-          "r": "",
+          "r": "isalie meraa man, meree kaayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मेरा जीवन बदल गया।",
-          "r": "",
+          "r": "meraa jeevan badal gayaa.",
           "e": ""
         }
       ]
@@ -133,7 +127,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -144,7 +139,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

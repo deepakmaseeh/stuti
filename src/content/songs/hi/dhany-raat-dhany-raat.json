@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "धन्य रात ,धन्य रात",
-    "roman": "",
+    "roman": "dhany raat ,dhany raat",
     "en": ""
   },
   "aliases": [],
@@ -23,32 +23,17 @@
       "lines": [
         {
           "n": "धन्य रात,धन्य रात जिसमें ख्रीस्त कृपा नाथ",
-          "r": "",
+          "r": "dhany raat,dhany raat jisamen khreest kripaa naath",
           "e": ""
         },
         {
           "n": "स्वर्ग से आया है जगत में, अपने पिता की गोद में से",
-          "r": "",
+          "r": "svarg se aayaa hai jagat men, apane pitaa kee god men se",
           "e": ""
         },
         {
           "n": "पापी मनुष्य के पास, पापी मनुष्य के पास",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "धन्य रात, धन्य रात पापी लोग डरो मत",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पापी से तुम्हें बचाने को ईश्वर बाप से मिलाने को",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जग में वह आया है, जग में वह आया है",
-          "r": "",
+          "r": "paapee manushy ke paas, paapee manushy ke paas",
           "e": ""
         }
       ]
@@ -58,48 +43,81 @@
       "label": "Verse 2",
       "lines": [
         {
+          "n": "धन्य रात, धन्य रात पापी लोग डरो मत",
+          "r": "dhany raat, dhany raat paapee log daro mat",
+          "e": ""
+        },
+        {
+          "n": "पापी से तुम्हें बचाने को ईश्वर बाप से मिलाने को",
+          "r": "paapee se tumhen bachaane ko eeshvar baap se milaane ko",
+          "e": ""
+        },
+        {
+          "n": "जग में वह आया है, जग में वह आया है",
+          "r": "jag men vah aayaa hai, jag men vah aayaa hai",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
           "n": "धन्य रात,धन्य रात, आ औऱ देख कैसी बात",
-          "r": "",
+          "r": "dhany raat,dhany raat, aa au dekh kaisee baat",
           "e": ""
         },
         {
           "n": "वह जो सबका है सृजनहार एक कुवांरी से लेता अवतार",
-          "r": "",
+          "r": "vah jo sabakaa hai srijanahaar ek kuvaanree se letaa avataar",
           "e": ""
         },
         {
           "n": "बैतलहम नगर में",
-          "r": "",
+          "r": "baitalaham nagar men",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "धन्य रात, धन्य रात, भजन कर मेरे साथ",
-          "r": "",
+          "r": "dhany raat, dhany raat, bhajan kar mere saath",
           "e": ""
         },
         {
           "n": "जो उस चरनी में पड़ा है,जान वह ईश्वर का बेटा है",
-          "r": "",
+          "r": "jo us charanee men paraa hai,jaan vah eeshvar kaa betaa hai",
           "e": ""
         },
         {
           "n": "यीशु है उसका नाम यीशु है उसका नाम",
-          "r": "",
+          "r": "yeeshu hai usakaa naam yeeshu hai usakaa naam",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "धन्य रात धन्य रात, तेरे पाप और अपराध",
-          "r": "",
+          "r": "dhany raat dhany raat, tere paap aur aparaadh",
           "e": ""
         },
         {
           "n": "वह उठाने को आता है, केवल उसी से मुक्ति है",
-          "r": "",
+          "r": "vah uthaane ko aataa hai, keval usee se mukti hai",
           "e": ""
         },
         {
           "n": "उस पर करो विश्वास, उस पर करो विश्वास ।",
-          "r": "",
+          "r": "us par karo vishvaas, us par karo vishvaas .",
           "e": ""
         }
       ]
@@ -128,7 +146,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

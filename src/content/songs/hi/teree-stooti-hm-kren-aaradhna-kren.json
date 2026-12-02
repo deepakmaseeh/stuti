@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरी स्तूति हम करें आराधना करें",
-    "roman": "Teri stuti main karu",
+    "roman": "teree stooti ham karen aaraadhanaa karen",
     "en": ""
   },
   "aliases": [
@@ -20,23 +20,25 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "346710013525600तेरी स्तूति हम करें आराधना करें",
-          "r": "",
+          "n": "तेरी स्तूति हम करें आराधना करें",
+          "r": "teree stooti ham karen aaraadhanaa karen",
           "e": ""
         },
         {
-          "n": "सच्चाई से... सच्चाई से...",
-          "r": "",
-          "e": ""
+          "n": "सच्चाई से... सच्चाई से",
+          "r": "sachchaaee se... sachchaaee se",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "इस जहांन में तेरा राज्य हो-2",
-          "r": "",
-          "e": ""
+          "n": "इस जहांन में तेरा राज्य हो",
+          "r": "is jahaann men teraa raajy ho",
+          "e": "",
+          "x": 2
         },
         {
           "n": "ऐ प्रभू... तू ही तू...",
-          "r": "",
+          "r": "ai prabhoo... too hee too...",
           "e": ""
         }
       ]
@@ -46,23 +48,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "चाहे जहाँ... हम रहें… वहाँ तेरी स्तुती हो-2",
-          "r": "",
-          "e": ""
+          "n": "चाहे जहाँ... हम रहें वहाँ तेरी स्तुती हो",
+          "r": "chaahe jahaan... ham rahen vahaan teree stutee ho",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "पापियों को बचाता तू-2",
-          "r": "",
-          "e": ""
+          "n": "पापियों को बचाता तू",
+          "r": "paapiyon ko bachaataa too",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "ऐ यीशु… तू ही तू...",
-          "r": "",
+          "n": "ऐ यीशु तू ही तू...",
+          "r": "ai yeeshu too hee too...",
           "e": ""
         },
         {
           "n": "तेरी स्तुति...",
-          "r": "",
+          "r": "teree stuti...",
           "e": ""
         }
       ]
@@ -72,28 +76,30 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "32099257810500खुशी और गम में, साथ है तेरा",
-          "r": "",
+          "n": "खुशी और गम में, साथ है तेरा",
+          "r": "khushee aur gam men, saath hai teraa",
           "e": ""
         },
         {
-          "n": "आरम्भ और अन्त में, नाम है तेरा...",
-          "r": "",
-          "e": ""
+          "n": "आरम्भ और अन्त में, नाम है तेरा",
+          "r": "aarambh aur ant men, naam hai teraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "विश्वासियों का सहारा तू-2",
-          "r": "",
-          "e": ""
+          "n": "विश्वासियों का सहारा तू",
+          "r": "vishvaasiyon kaa sahaaraa too-",
+          "e": "",
+          "x": 2
         },
         {
           "n": "ऐ प्रभू ... तू ही तू...",
-          "r": "",
+          "r": "ai prabhoo ... too hee too...",
           "e": ""
         },
         {
           "n": "तेरी स्तुति...",
-          "r": "",
+          "r": "teree stuti...",
           "e": ""
         }
       ]
@@ -125,7 +131,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "बोलो जय मिलकर जय,",
-    "roman": "",
+    "roman": "bolo jay milakar jay,",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "बोलो जय॥मिलकर जय",
-          "r": "",
+          "r": "bolo jay.milakar jay",
           "e": ""
         },
         {
           "n": "बोलो जय॥येशु की जय",
-          "r": "",
+          "r": "bolo jay.yeshu kee jay",
           "e": ""
         },
         {
           "n": "बोलो जय जय जय",
-          "r": "",
-          "e": ""
+          "r": "bolo jay jay jay",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,19 +40,21 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "प्रेम की तेरी यही रीत… मन मे भर दे अपना प्रीत",
-          "r": "",
-          "e": ""
+          "n": "प्रेम की तेरी यही रीत मन मे भर दे अपना प्रीत",
+          "r": "prem kee teree yahee reet man me bhar de apanaa preet",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे प्रेम के गाये गीत ॥हालेलुयाह",
-          "r": "",
+          "r": "tere prem ke gaaye geet .haaleluyaah",
           "e": ""
         },
         {
           "n": "तेरे प्रेम के गाये गीत",
-          "r": "",
-          "e": ""
+          "r": "tere prem ke gaaye geet",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -60,19 +63,21 @@
       "label": "Chorus 2",
       "lines": [
         {
-          "n": "क्रुस पर अपना खून बहाया…मुझ पापी की दी शिफा",
-          "r": "",
-          "e": ""
+          "n": "क्रुस पर अपना खून बहायामुझ पापी की दी शिफा",
+          "r": "krus par apanaa khoon bahaayaamujh paapee kee dee shiphaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मन मेरे तू बोल सदा ॥हालेलुयाह",
-          "r": "",
+          "r": "man mere too bol sadaa .haaleluyaah",
           "e": ""
         },
         {
           "n": "मन मेरे तू बोल सदा",
-          "r": "",
-          "e": ""
+          "r": "man mere too bol sadaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -81,24 +86,21 @@
       "label": "Chorus 3",
       "lines": [
         {
-          "n": "तेरी कुदरत की यही शान …",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "खुद ही दाता खुद ही दान …",
-          "r": "",
-          "e": ""
+          "n": "तेरी कुदरत की यही शान खुद ही दाता खुद ही दान",
+          "r": "teree kudarat kee yahee shaan khud hee daataa khud hee daan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पूरे कर मन के अरमान ॥हालेलुयाह",
-          "r": "",
+          "r": "poore kar man ke aramaan .haaleluyaah",
           "e": ""
         },
         {
           "n": "पूरे कर मन के अरमान",
-          "r": "",
-          "e": ""
+          "r": "poore kar man ke aramaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -107,19 +109,21 @@
       "label": "Chorus 4",
       "lines": [
         {
-          "n": "खिदमत अपनी ले मुझ से… इस मंदिर में तू बसे…",
-          "r": "",
-          "e": ""
+          "n": "खिदमत अपनी ले मुझ से इस मंदिर में तू बसे",
+          "r": "khidamat apanee le mujh se is mandir men too base",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हिंद में तेरा नाम रहे ॥हालेलुयाह",
-          "r": "",
+          "r": "hind men teraa naam rahe .haaleluyaah",
           "e": ""
         },
         {
           "n": "हिंद में तेरा नाम रहे",
-          "r": "",
-          "e": ""
+          "r": "hind men teraa naam rahe",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -138,7 +142,8 @@
     "tlbc",
     "bhajan",
     "praise",
-    "ccf-7"
+    "ccf-7",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -149,7 +154,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

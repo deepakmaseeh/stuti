@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "क्या दे सकता हू",
-    "roman": "",
+    "roman": "kyaa de sakataa hoo",
     "en": ""
   },
   "aliases": [],
@@ -19,48 +19,44 @@
       "lines": [
         {
           "n": "क्या दे सकता हू, क्या ला सकता हू",
-          "r": "",
+          "r": "kyaa de sakataa hoo, kyaa laa sakataa hoo",
           "e": ""
         },
         {
-          "n": "कहता तुझे बस शुक्रिया (x2)",
-          "r": "",
-          "e": ""
+          "n": "कहता तुझे बस शुक्रिया",
+          "r": "kahataa tujhe bas shukriyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तुझमे ही मेरी सुबह, तुझमे ही हर शाम",
-          "r": "",
+          "r": "tujhame hee meree subah, tujhame hee har shaam",
           "e": ""
         },
         {
           "n": "तुझसे ही करता शुरू, हर कोई काम",
-          "r": "",
-          "e": ""
+          "r": "tujhase hee karataa shuroo, har koee kaam",
+          "e": "",
+          "x": 2
         },
         {
           "n": "शुक्रिया करता हू मैं, लेके तेरा नाम",
-          "r": "",
+          "r": "shukriyaa karataa hoo main, leke teraa naam",
           "e": ""
         },
         {
           "n": "आदर और धन्यवाद आज तेरे नाम",
-          "r": "",
+          "r": "aadar aur dhanyavaad aaj tere naam",
           "e": ""
         },
         {
           "n": "शुक्रिया, शुक्रिया, शुक्रिया तेरा",
-          "r": "",
+          "r": "shukriyaa, shukriyaa, shukriyaa teraa",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
+        },
         {
           "n": "शुक्रिया, शुक्रिया, शुक्रिया येशू तेरा",
-          "r": "",
+          "r": "shukriyaa, shukriyaa, shukriyaa yeshoo teraa",
           "e": ""
         }
       ]
@@ -71,58 +67,38 @@
       "lines": [
         {
           "n": "सारी दुनिया तेरी है,",
-          "r": "",
+          "r": "saaree duniyaa teree hai,",
           "e": ""
         },
         {
           "n": "सब कुछ तुनें रचाया है",
-          "r": "",
+          "r": "sab kuchh tunen rachaayaa hai",
           "e": ""
         },
         {
           "n": "मुझको भी तुनें बनाया है,",
-          "r": "",
+          "r": "mujhako bhee tunen banaayaa hai,",
           "e": ""
         },
         {
           "n": "तेरे जैसा किया है",
-          "r": "",
-          "e": ""
+          "r": "tere jaisaa kiyaa hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "क्या दे सकता हू, क्या ला सकता हू",
-          "r": "",
+          "r": "kyaa de sakataa hoo, kyaa laa sakataa hoo",
           "e": ""
         },
         {
           "n": "कहता तुझे बस शुक्रिया",
-          "r": "",
+          "r": "kahataa tujhe bas shukriyaa",
           "e": ""
         },
         {
           "n": "शुक्रिया, शुक्रिया, शुक्रिया तेरा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "तुझमे ही मेरी सुबह,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तुझमे ही मेरी हर शाम",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "शुक्रिया, शुक्रिया, शुक्रिया तेरा",
-          "r": "",
+          "r": "shukriyaa, shukriyaa, shukriyaa teraa",
           "e": ""
         }
       ]
@@ -150,7 +126,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

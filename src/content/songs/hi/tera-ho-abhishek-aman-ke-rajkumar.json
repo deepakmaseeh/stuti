@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरा हो अभिषेक, अमन के राजकुमार",
-    "roman": "",
+    "roman": "teraa ho abhishek, aman ke raajakumaar",
     "en": ""
   },
   "aliases": [],
@@ -19,8 +19,19 @@
       "lines": [
         {
           "n": "तेरा हो अभिषेक, अमन के राजकुमार।",
-          "r": "",
+          "r": "teraa ho abhishek, aman ke raajakumaar.",
           "e": ""
+        },
+        {
+          "n": "आज हमारे दिल में जनम ले,",
+          "r": "aaj hamaare dil men janam le,",
+          "e": ""
+        },
+        {
+          "n": "हे प्रभु यीशु महान।",
+          "r": "he prabhu yeeshu mahaan.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -29,18 +40,24 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तेरा हो अभिषेक, अमन के राजकुमार।",
-          "r": "",
+          "n": "घोर अंधेरा था, राहें उलझी थीं,",
+          "r": "ghor andheraa thaa, raahen ulajhee theen,",
           "e": ""
         },
         {
-          "n": "आज हमारे दिल में जनम ले,",
-          "r": "",
+          "n": "यह ज़मी कुछ थी, आसमां कुछ था,",
+          "r": "yah mee kuchh thee, aasamaan kuchh thaa,",
           "e": ""
         },
         {
-          "n": "हे प्रभु यीशु महान।",
-          "r": "",
+          "n": "तूने आकर फिर संभाला,",
+          "r": "toone aakar phir sanbhaalaa,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरा प्रेम अपार।",
+          "r": "teraa prem apaar.",
           "e": ""
         }
       ]
@@ -50,51 +67,24 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "घोर अंधेरा था, राहें उलझी थीं,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यह ज़मी कुछ थी, आसमां कुछ था,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तूने आकर फिर संभाला,",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तेरा प्रेम अपार।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "क्या चढ़ाएँ हम भेंट में तुझको,",
-          "r": "",
+          "r": "kyaa chen ham bhent men tujhako,",
           "e": ""
         },
         {
           "n": "सेना, मुर, लोबान, पास न देने को,",
-          "r": "",
+          "r": "senaa, mur, lobaan, paas n dene ko,",
           "e": ""
         },
         {
           "n": "वर दे ऐसा तुझ पे कर दें",
-          "r": "",
+          "r": "var de aisaa tujh pe kar den",
           "e": "",
           "x": 2
         },
         {
           "n": "जीवन अपना निसार।",
-          "r": "",
+          "r": "jeevan apanaa nisaar.",
           "e": ""
         }
       ]
@@ -111,7 +101,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -122,7 +113,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

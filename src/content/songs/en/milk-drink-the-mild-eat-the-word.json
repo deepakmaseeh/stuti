@@ -21,19 +21,20 @@
           "n": "Milk drink the mild, Eat the word",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "and get stronger",
+          "n": "Milk drink the mild, Eat the word and get stronger",
           "r": "",
           "e": ""
         },
         {
-          "n": "Mr. postman sent to me ye … ye …",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ye",
+          "n": "Mr. Postman sent to me ye … ye …ye",
           "r": "",
           "e": ""
         },
@@ -53,12 +54,12 @@
           "e": ""
         },
         {
-          "n": "Shoobi, shoobab, shoobi shoobab,",
+          "n": "Shoobi shoobab, shoobi shoobab,",
           "r": "",
           "e": ""
         },
         {
-          "n": "ye … ye … ye",
+          "n": "ye… ye … ye",
           "r": "",
           "e": ""
         },

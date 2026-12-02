@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अमूल्य लहू से बचे हुए जन",
-    "roman": "",
+    "roman": "amooly lahoo se bache hue jan",
     "en": ""
   },
   "aliases": [],
@@ -19,68 +19,108 @@
       "lines": [
         {
           "n": "अमूल्य लहू से बचे हुए जन, प्रतापमय ईश्वर की है सन्तान",
-          "r": "",
+          "r": "amooly lahoo se bache hue jan, prataapamay eeshvar kee hai santaan",
           "e": ""
         },
         {
           "n": "प्रभु का भजन गाओ सन्तगण,",
-          "r": "",
+          "r": "prabhu kaa bhajan gaao santagan,",
           "e": ""
         },
         {
           "n": "आदर, महिमा, स्तुति जयगान, आदर, महिमा, स्तुति जयगान",
-          "r": "",
+          "r": "aadar, mahimaa, stuti jayagaan, aadar, mahimaa, stuti jayagaan",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "बीत रहा था यह जीवन, कुमार्ग से मेरा यह तन",
-          "r": "",
-          "e": ""
+          "r": "beet rahaa thaa yah jeevan, kumaarg se meraa yah tan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "कहता था मैं कुवचन, था नहीं मन में शान्ति और चैन।",
-          "r": "",
-          "e": ""
-        },
+          "r": "kahataa thaa main kuvachan, thaa naheen man men shaanti aur chain.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "चलता था मैं चाकल पथ में, जिसके अन्त में था मरण",
-          "r": "",
-          "e": ""
+          "r": "chalataa thaa main chaakal path men, jisake ant men thaa maran",
+          "e": "",
+          "x": 2
         },
         {
           "n": "नरक के दण्ड को अपनाकर, कमाई करता था पाप का धन।",
-          "r": "",
-          "e": ""
-        },
+          "r": "narak ke dand ko apanaakar, kamaaee karataa thaa paap kaa dhan.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "जीवित सत्य ईवर का, लेता नहीं था उसका नाम",
-          "r": "",
-          "e": ""
+          "r": "jeevit saty eevar kaa, letaa naheen thaa usakaa naam",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "दुनियाँ के धर्म-कर्म से, जाना चाहता था स्वर्ग-धाम।",
-          "r": "",
-          "e": ""
-        },
+          "n": "दुनियाँ के धर्मकर्म से, जाना चाहता था स्वर्गधाम।",
+          "r": "duniyaan ke dharm-karm se, jaanaa chaahataa thaa svarg-dhaam.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "असीम करूणा के कारण, किया मानव रूप धारण",
-          "r": "",
-          "e": ""
+          "r": "aseem karoonaa ke kaaran, kiyaa maanav roop dhaaran",
+          "e": "",
+          "x": 2
         },
         {
           "n": "देकर क्रूस पर अमूल्य प्राण, किया हमारा पूर्ण तारण।",
-          "r": "",
-          "e": ""
-        },
+          "r": "dekar kroos par amooly praan, kiyaa hamaaraa poorn taaran.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "पवित्र लहू की धारा में, शु़द्व हुआ मैं अब पापी जन",
-          "r": "",
-          "e": ""
+          "r": "pavitr lahoo kee dhaaraa men, shudv huaa main ab paapee jan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खोला जो आत्मिक यह नयन, भर दिया प्रभु ने स्वर्गीय ज्ञान।",
-          "r": "",
-          "e": ""
+          "r": "kholaa jo aatmik yah nayan, bhar diyaa prabhu ne svargeey gyaan.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -96,7 +136,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -107,7 +148,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

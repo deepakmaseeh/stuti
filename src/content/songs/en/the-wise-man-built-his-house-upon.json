@@ -21,12 +21,18 @@
           "n": "The wise man built his house upon",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "the rock",
+          "n": "The wise man built his house upon the rock",
           "r": "",
           "e": "",
-          "x": 3
+          "x": 2
         },
         {
           "n": "And the rains came tumbling down",
@@ -34,12 +40,7 @@
           "e": ""
         },
         {
-          "n": "The rains came down and the floods",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "came up",
+          "n": "The rains came down and the floods came up",
           "r": "",
           "e": "",
           "x": 2
@@ -56,12 +57,7 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "The foolish man built his house upon",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "the sand",
+          "n": "The foolish man built his house upon the sand",
           "r": "",
           "e": "",
           "x": 3
@@ -72,23 +68,13 @@
           "e": ""
         },
         {
-          "n": "The rains came down and the floods",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "came up",
+          "n": "The rains came down and the floods came up",
           "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "And the house on the sand was",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "smashed",
+          "n": "And the house on the sand was smashed",
           "r": "",
           "e": ""
         }
@@ -99,33 +85,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "So build your life on lord Jesus",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Christ",
+          "n": "So build your life on lord Jesus Christ",
           "r": "",
           "e": "",
           "x": 3
         },
         {
-          "n": "And the blessings will come",
+          "n": "And the blessings will come down",
           "r": "",
           "e": ""
         },
         {
-          "n": "down",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "The blessings will come down",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "and the praise go up",
+          "n": "The blessings will come down and the praise go up",
           "r": "",
           "e": "",
           "x": 2

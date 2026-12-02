@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "छोड़ दे, छोड़ दे, अपने आप का भरोसा,",
-    "roman": "",
+    "roman": "chho de, chho de, apane aap kaa bharosaa,",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,15 @@
       "lines": [
         {
           "n": "छोड़ दे, छोड़ दे, अपने आप का भरोसा,",
-          "r": "",
-          "e": ""
+          "r": "chho de, chho de, apane aap kaa bharosaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "कर मसीह पर भरोसा, वो तुझे जानता है",
-          "r": "",
-          "e": ""
+          "r": "kar maseeh par bharosaa, vo tujhe jaanataa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,18 +36,20 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "दो-चार दिन की है तेरी, यह रंग, रूप और यह जवानी,",
-          "r": "",
-          "e": ""
+          "n": "दोचार दिन की है तेरी, यह रंग, रूप और यह जवानी,",
+          "r": "do-chaar din kee hai teree, yah rang, roop aur yah javaanee,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यह धन-दौलत और शौहरत, हो जाएगी एक दिन फानी,",
-          "r": "",
-          "e": ""
+          "n": "यह धनदौलत और शौहरत, हो जाएगी एक दिन फानी,",
+          "r": "yah dhan-daulat aur shauharat, ho jaaegee ek din phaanee,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "चलने वाली साँसें भी ठहर जाऐंगें",
-          "r": "",
+          "r": "chalane vaalee saansen bhee thahar jaaaingen",
           "e": ""
         }
       ]
@@ -56,17 +60,18 @@
       "lines": [
         {
           "n": "दुनियाँ की ताकत का, तू कभी भी भरोसा न कर,",
-          "r": "",
-          "e": ""
+          "r": "duniyaan kee taakat kaa, too kabhee bhee bharosaa n kar,",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यह झूठा प्यारा झूठा जग सारा, किसी पर भरोसा न कर,",
-          "r": "",
+          "n": "यह झूठा प्यारा झूठा जग सारा, किसी पर भरोसा न कर..,",
+          "r": "yah jhoothaa pyaaraa jhoothaa jag saaraa, kisee par bharosaa n kar..,",
           "e": ""
         },
         {
           "n": "कच्चे धागों का यह बंधन टूट जाएगा",
-          "r": "",
+          "r": "kachche dhaagon kaa yah bandhan toot jaaegaa",
           "e": ""
         }
       ]
@@ -94,7 +99,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

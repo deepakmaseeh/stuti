@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "वादा जो किया, वह निभाना तुम सदा -2",
-    "roman": "Vaada Jo Kiya",
+    "roman": "vaadaa jo kiyaa, vah nibhaanaa tum sadaa -",
     "en": ""
   },
   "aliases": [
@@ -20,13 +20,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "वादा जो किया, वह निभाना तुम सदा -2",
-          "r": "",
+          "n": "वादा जो किया, वह निभाना तुम सदा",
+          "r": "vaadaa jo kiyaa, vah nibhaanaa tum sadaa -",
           "e": ""
         },
         {
-          "n": "जिस तरह मेरे परमेश्वर ने है साथ तुमको दिया -2",
-          "r": "",
+          "n": "जिस तरह मेरे परमेश्वर ने है साथ तुमको दिया",
+          "r": "jis tarah mere parameshvar ne hai saath tumako diyaa -",
           "e": ""
         }
       ]
@@ -37,32 +37,32 @@
       "lines": [
         {
           "n": "स्वार्थ न हो शर्त न हो प्यार ऐसा करो,",
-          "r": "",
+          "r": "svaarth n ho shart n ho pyaar aisaa karo,",
           "e": ""
         },
         {
           "n": "हर कमी को प्यार से तुम दिल से पूरा करो।",
-          "r": "",
+          "r": "har kamee ko pyaar se tum dil se pooraa karo.",
           "e": ""
         },
         {
           "n": "हर ख़ुशी हर गम में भी तुम दोनों साथ रहो,",
-          "r": "",
+          "r": "har shee har gam men bhee tum donon saath raho,",
           "e": ""
         },
         {
           "n": "हर कदम पे बनके ताकत साथ चलते रहो।",
-          "r": "",
+          "r": "har kadam pe banake taakat saath chalate raho.",
           "e": ""
         },
         {
           "n": "जो गलती हो अगर माफ़ कर दो उस तरह",
-          "r": "",
+          "r": "jo galatee ho agar maa kar do us tarah",
           "e": ""
         },
         {
           "n": "जिस तरह मेरे परमेश्वर ने है माफ़ तुमको किया।",
-          "r": "",
+          "r": "jis tarah mere parameshvar ne hai maa tumako kiyaa.",
           "e": ""
         }
       ]
@@ -73,32 +73,32 @@
       "lines": [
         {
           "n": "आरज़ू है घर तुम्हारा प्यार से ही बने,",
-          "r": "",
+          "r": "aar hai ghar tumhaaraa pyaar se hee bane,",
           "e": ""
         },
         {
           "n": "ज़िन्दगी में अब तुम्हारे खुदा ही पहले रहे।",
-          "r": "",
+          "r": "ndagee men ab tumhaare khudaa hee pahale rahe.",
           "e": ""
         },
         {
           "n": "सारे सपने सारे अरमां साथ पूरे करो एक हुए हो,",
-          "r": "",
+          "r": "saare sapane saare aramaan saath poore karo ek hue ho,",
           "e": ""
         },
         {
           "n": "एक रहोगे ये आज वादा करो।",
-          "r": "",
+          "r": "ek rahoge ye aaj vaadaa karo.",
           "e": ""
         },
         {
           "n": "करो इतना प्यार तूम जो कभी न हो ख़त्म,",
-          "r": "",
+          "r": "karo itanaa pyaar toom jo kabhee n ho tm,",
           "e": ""
         },
         {
           "n": "जिस तरह मेरे परमेश्वर ने है प्यार तुमसे किया।",
-          "r": "",
+          "r": "jis tarah mere parameshvar ne hai pyaar tumase kiyaa.",
           "e": ""
         }
       ]
@@ -130,7 +130,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

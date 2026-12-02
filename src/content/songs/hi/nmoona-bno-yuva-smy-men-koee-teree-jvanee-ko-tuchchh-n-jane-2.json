@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "नमूना बनो युवा समय में ,कोई तेरी जवानी को तुच्छ न जाने -2",
-    "roman": "Namuna bano yuva samay mein",
+    "roman": "namoonaa bano yuvaa samay men ,koee teree javaanee ko tuchchh n jaane -",
     "en": ""
   },
   "aliases": [
@@ -20,34 +20,63 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "नमूना बनो युवा समय में,कोई तेरी जवानी को तुच्छ न जाने -2",
-          "r": "",
+          "n": "नमूना बनो युवा समय में,",
+          "r": "namoonaa bano yuvaa samay men,",
           "e": ""
         },
         {
-          "n": "चाल से चलन से नमूना बनो,युवा समय में -2",
-          "r": "",
-          "e": ""
-        },
+          "n": "कोई तेरी जवानी को तुच्छ न जाने",
+          "r": "koee teree javaanee ko tuchchh n jaane",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
-          "n": "प्रार्थना करने में नमूना बनो,युवा समय में -2",
-          "r": "",
-          "e": ""
-        },
+          "n": "चाल से चलन से नमूना बनो,युवा समय में",
+          "r": "chaal se chalan se namoonaa bano,yuvaa samay men",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "संगती करने में नमूना बनो,युवा समय में -2",
-          "r": "",
-          "e": ""
-        },
+          "n": "प्रार्थना करने में नमूना बनो,युवा समय में",
+          "r": "praarthanaa karane men namoonaa bano,yuvaa samay men",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
-          "n": "वचन पढ़ने में नमूना बनो",
-          "r": "",
-          "e": ""
-        },
+          "n": "संगती करने में नमूना बनो,युवा समय में",
+          "r": "sangatee karane men namoonaa bano,yuvaa samay men",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
-          "n": "युवा समय में -2",
-          "r": "",
-          "e": ""
+          "n": "वचन पढ़ने में नमूना बनो युवा समय में",
+          "r": "vachan pne men namoonaa bano yuvaa samay men",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -78,7 +107,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

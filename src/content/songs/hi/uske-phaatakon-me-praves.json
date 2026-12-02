@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "उसके फाटको में प्रवेश करूंगा",
-    "roman": "",
+    "roman": "usake phaatako men pravesh karoongaa",
     "en": ""
   },
   "aliases": [],
@@ -19,42 +19,44 @@
       "lines": [
         {
           "n": "उसके फाटको में प्रवेश करूंगा धन्यवाद के साथ",
-          "r": "",
+          "r": "usake phaatako men pravesh karoongaa dhanyavaad ke saath",
           "e": ""
         },
         {
           "n": "उसके आंगनों में स्तुति करूंगा",
-          "r": "",
-          "e": ""
+          "r": "usake aanganon men stuti karoongaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मैं कहूंगा यह दिन यहोवा ने बनाया",
-          "r": "",
+          "r": "main kahoongaa yah din yahovaa ne banaayaa",
           "e": ""
         },
         {
           "n": "मैं खुश हूं कि उसने आनन्दित किया",
-          "r": "",
+          "r": "main khush hoon ki usane aanandit kiyaa",
           "e": ""
         },
         {
           "n": "आनन्दित किया मुझे आनन्दित किया",
-          "r": "",
-          "e": ""
+          "r": "aanandit kiyaa mujhe aanandit kiyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मैं खुश हूं उसने आनन्दित किया",
-          "r": "",
+          "r": "main khush hoon usane aanandit kiyaa",
           "e": ""
         },
         {
           "n": "आनन्दित किया आनन्दित किया",
-          "r": "",
+          "r": "aanandit kiyaa aanandit kiyaa",
           "e": ""
         },
         {
           "n": "मैं खुश हूं कि उसने आनन्दित किया",
-          "r": "",
+          "r": "main khush hoon ki usane aanandit kiyaa",
           "e": ""
         }
       ]
@@ -82,7 +84,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

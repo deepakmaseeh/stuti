@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हृदय भेंट चढ़ाएँ प्रभु को",
-    "roman": "",
+    "roman": "hriday bhent chen prabhu ko",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,19 @@
       "lines": [
         {
           "n": "हृदय भेंट चढ़ाएँ प्रभु को,",
-          "r": "",
+          "r": "hriday bhent chen prabhu ko,",
           "e": ""
         },
         {
           "n": "स्तुति प्रशंसा करें,",
-          "r": "",
+          "r": "stuti prashansaa karen,",
           "e": ""
         },
         {
           "n": "हम सब सन्त मिलकर।",
-          "r": "",
-          "e": ""
+          "r": "ham sab sant milakar.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,18 +41,19 @@
       "lines": [
         {
           "n": "पाप का भार उठाने, आया मसीह जग में",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पापियों के सब पाप मिटाने,",
-          "r": "",
+          "r": "paap kaa bhaar uthaane, aayaa maseeh jag men",
           "e": "",
           "x": 2
         },
         {
-          "n": "जीवन सनातन दिया।",
-          "r": "",
+          "n": "पापियों के सब पाप मिटाने,",
+          "r": "paapiyon ke sab paap mitaane,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जीवन सनातन दिया।...",
+          "r": "jeevan sanaatan diyaa....",
           "e": ""
         }
       ]
@@ -62,18 +64,19 @@
       "lines": [
         {
           "n": "संकट, क्लेश उठाया, नम्र और दीन बनकर",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "द्वार उद्धार का खोला प्रभु जी,",
-          "r": "",
+          "r": "sankat, klesh uthaayaa, namr aur deen banakar",
           "e": "",
           "x": 2
         },
         {
-          "n": "सनातन आशा दी।",
-          "r": "",
+          "n": "द्वार उद्धार का खोला प्रभु जी,",
+          "r": "dvaar uddhaar kaa kholaa prabhu jee,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "सनातन आशा दी।..",
+          "r": "sanaatan aashaa dee...",
           "e": ""
         }
       ]
@@ -84,18 +87,19 @@
       "lines": [
         {
           "n": "आश्चर्य स्वर्गीय प्रेम, हम पापियों के लिए",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "फिर मत जाना पापी जगत में,",
-          "r": "",
+          "r": "aashchary svargeey prem, ham paapiyon ke lie",
           "e": "",
           "x": 2
         },
         {
-          "n": "पाप में न फँसकर।",
-          "r": "",
+          "n": "फिर मत जाना पापी जगत में,",
+          "r": "phir mat jaanaa paapee jagat men,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "पाप में न फँसकर।...",
+          "r": "paap men n phansakar....",
           "e": ""
         }
       ]
@@ -106,18 +110,19 @@
       "lines": [
         {
           "n": "अर्पण करते हैं तुझको, आत्मा प्राण देह भी",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "रक्षा करो प्रभु इस जीवन की,",
-          "r": "",
+          "r": "arpan karate hain tujhako, aatmaa praan deh bhee",
           "e": "",
           "x": 2
         },
         {
-          "n": "विनती हमारी यही।",
-          "r": "",
+          "n": "रक्षा करो प्रभु इस जीवन की,",
+          "r": "rakshaa karo prabhu is jeevan kee,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "विनती हमारी यही।.",
+          "r": "vinatee hamaaree yahee..",
           "e": ""
         }
       ]
@@ -134,7 +139,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Thanksgiving"
   ],
   "rights": {
     "status": "licensed",
@@ -145,7 +151,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

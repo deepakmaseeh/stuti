@@ -21,42 +21,45 @@
           "n": "Joy that I have, the world cant",
           "r": "",
           "e": ""
-        },
-        {
-          "n": "give it to me",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "The world cant give it and the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "world cant take it away",
-          "r": "",
-          "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "Peace that I have",
+          "n": "This joy that I haveThe world didn't give it to me (oh, oh, oh)This joy that I haveThe world didn't give it to me (don't you know that)This joy that I haveThe world didn't give it",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
-          "n": "Jesus that I have",
+          "n": "to meOoh I said, the world didn't give itThe world can't take it away",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "VERSE 2  (verse)All this strength that I have, this strength that I haveThis strength that I have (oh yeah, now)The world didn't give it to me (world didn't give it to me)This",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "strength that I have (oh yeah)The world didn't give it to me (world didn't give it to me)This strength that I have (oh yeah)The world didn't give it to meOoh I said, the world",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "didn't give itThe world can't take it away",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "VERSE 3  (verse)All this love, this love that I haveThis love that I have (oh yeah, now)The world didn't give it to me (the world didn't give it to me)This love that I have (oh",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "yeah)The world didn't give it to me (don't you know that)",
           "r": "",
           "e": ""
         }

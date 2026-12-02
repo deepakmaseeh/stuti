@@ -8,34 +8,47 @@
   ],
   "title": {
     "native": "धन्यवाद सदा प्रभु ख्रीष्ट तुझे",
-    "roman": "",
+    "roman": "dhanyavaad sadaa prabhu khreesht tujhe",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "धन्यवाद सदा प्रभु ख्रीष्ट तुझे",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "545274511430000कोरस:- धन्यवाद सदा प्रभु ख्रीष्ट तुझे, तेरे सन्मुख शीश नवाते हैं",
-          "r": "",
+          "n": "धन्यवाद सदा प्रभु ख्रीष्ट तुझे, तेरे सन्मुख शीश नवाते हैं",
+          "r": "dhanyavaad sadaa prabhu khreesht tujhe, tere sanmukh sheesh navaate hain",
           "e": ""
         },
         {
           "n": "हम तेरी आराधना करने को, मन्दिर में तेरे आते हैं।",
-          "r": "",
+          "r": "ham teree aaraadhanaa karane ko, mandir men tere aate hain.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "धन्य वीरों का इस मंडली के, तेरे नाम पे जो बलिदान हुए",
+          "r": "dhany veeron kaa is mandalee ke, tere naam pe jo balidaan hue",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हम उनके साहस त्याग को ले,",
+          "r": "ham unake saahas tyaag ko le,",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "नित्य आगे बढ़ते जाते हैं।",
+          "r": "nity aage bte jaate hain.",
           "e": ""
         }
       ]
@@ -45,20 +58,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "धन्य वीरों का इस मंडली के, तेरे नाम पे जो बलिदान हुए",
-          "r": "",
+          "n": "अपराध क्षमा कर दयानिधि, बल पौरुष दे अगुवाई कर",
+          "r": "aparaadh kshamaa kar dayaanidhi, bal paurush de aguvaaee kar",
           "e": "",
           "x": 2
         },
         {
-          "n": "हम उनके साहस त्याग को ले,",
-          "r": "",
+          "n": "फिर अपने तन मन जीवन को,",
+          "r": "phir apane tan man jeevan ko,",
           "e": "",
           "x": 2
         },
         {
-          "n": "नित्य आगे बढ़ते जाते हैं।",
-          "r": "",
+          "n": "वेदी पर आज चढ़ाते हैं।",
+          "r": "vedee par aaj chte hain.",
           "e": ""
         }
       ]
@@ -68,43 +81,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "अपराध क्षमा कर दयानिधि, बल पौरुष दे अगुवाई कर",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "फिर अपने तन मन जीवन को,",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "वेदी पर आज चढ़ाते हैं।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "जिस क्रूस पे तेरा रक्त बहा, संसार के पापी जन के लिए",
-          "r": "",
+          "r": "jis kroos pe teraa rakt bahaa, sansaar ke paapee jan ke lie",
           "e": "",
           "x": 2
         },
         {
-          "n": "उस क्रूस-ध्वजा से प्रेम तेरा,",
-          "r": "",
-          "e": "",
-          "x": 2
+          "n": "उस क्रूसध्वजा से प्रेम तेरा..,",
+          "r": "us kroos-dhvajaa se prem teraa..,",
+          "e": ""
         },
         {
           "n": "हम दुनियाँ में फैलाते हैं।",
-          "r": "",
+          "r": "ham duniyaan men phailaate hain.",
           "e": ""
         }
       ]
@@ -132,7 +121,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

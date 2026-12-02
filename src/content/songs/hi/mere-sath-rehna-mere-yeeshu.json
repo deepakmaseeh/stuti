@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरे साथ रेहना मेरे यीशु",
-    "roman": "",
+    "roman": "mere saath rehanaa mere yeeshu",
     "en": ""
   },
   "aliases": [],
@@ -19,22 +19,23 @@
       "lines": [
         {
           "n": "मेरे साथ रेहना मेरे यीशु",
-          "r": "",
+          "r": "mere saath rehanaa mere yeeshu",
           "e": ""
         },
         {
           "n": "मैं तेरे बीना जीना पाऊंगा",
-          "r": "",
-          "e": ""
+          "r": "main tere beenaa jeenaa paaoongaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हाल्लेलुया हाल्लेलुया हाल्लेलुया",
-          "r": "",
+          "r": "haalleluyaa haalleluyaa haalleluyaa",
           "e": ""
         },
         {
           "n": "हाल्लेलुया हाल्लेलुया",
-          "r": "",
+          "r": "haalleluyaa haalleluyaa",
           "e": ""
         }
       ]
@@ -45,13 +46,14 @@
       "lines": [
         {
           "n": "प्राार्थना के समय मेरे प्रभु तुम बनो",
-          "r": "",
+          "r": "praarthanaa ke samay mere prabhu tum bano",
           "e": ""
         },
         {
           "n": "वचनों के समय मेरे गुरू तुम बनो",
-          "r": "",
-          "e": ""
+          "r": "vachanon ke samay mere guroo tum bano",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -61,13 +63,14 @@
       "lines": [
         {
           "n": "असुवों के समय मेरी माता तुम बनो",
-          "r": "",
+          "r": "asuvon ke samay meree maataa tum bano",
           "e": ""
         },
         {
           "n": "डर के समय में मेरीे पिता तुम बनो",
-          "r": "",
-          "e": ""
+          "r": "dar ke samay men meree pitaa tum bano",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -77,13 +80,14 @@
       "lines": [
         {
           "n": "अन्धकार के समय मेरी ज्योती तुम बनो",
-          "r": "",
+          "r": "andhakaar ke samay meree jyotee tum bano",
           "e": ""
         },
         {
           "n": "निराश के समय मेरी आशा तुम बनो",
-          "r": "",
-          "e": ""
+          "r": "niraash ke samay meree aashaa tum bano",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -115,7 +119,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

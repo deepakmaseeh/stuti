@@ -21,16 +21,18 @@
           "n": "Father I adore you",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "Lay my life before you",
+          "n": "Father, I adore You,Lay my life before You,How I love You",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "How I love you",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,9 +41,10 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "Jesus I adore you",
+          "n": "Jesus, I adore You,Lay my life before You,How I love You",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,9 +53,10 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "Spirit I adore you",
+          "n": "Spirit, I adore You,Lay my life before You,How I love You",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

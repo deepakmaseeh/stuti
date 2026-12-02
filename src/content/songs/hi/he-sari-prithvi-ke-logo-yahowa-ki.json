@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे सारी पृथ्वी के लोगों, यहोवा की स्तुति तुम करो,",
-    "roman": "",
+    "roman": "he saaree prithvee ke logon, yahovaa kee stuti tum karo,",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "हे सारी पृथ्वी के लोगों, यहोवा की स्तुति तुम करो,",
-          "r": "",
+          "r": "he saaree prithvee ke logon, yahovaa kee stuti tum karo,",
           "e": ""
         }
       ]
@@ -30,17 +30,17 @@
       "lines": [
         {
           "n": "हे सारी पृथ्वी के लोगों, यहोवा की स्तुति तुम करो,",
-          "r": "",
+          "r": "he saaree prithvee ke logon, yahovaa kee stuti tum karo,",
           "e": ""
         },
         {
           "n": "आनन्द करते सम्मुख आओ, जय जयकार सदा करो।",
-          "r": "",
+          "r": "aanand karate sammukh aao, jay jayakaar sadaa karo.",
           "e": ""
         },
         {
           "n": "उसकी स्तुति तुम करो।",
-          "r": "",
+          "r": "usakee stuti tum karo.",
           "e": ""
         }
       ]
@@ -51,19 +51,19 @@
       "lines": [
         {
           "n": "काम सामर्थी उसने किए है, पापी बचाने हुआ बलिदान,",
-          "r": "",
+          "r": "kaam saamarthee usane kie hai, paapee bachaane huaa balidaan,",
           "e": "",
           "x": 2
         },
         {
           "n": "शत्रु के राज्य को तोड़ दिया है,",
-          "r": "",
+          "r": "shatru ke raajy ko to diyaa hai,",
           "e": "",
           "x": 2
         },
         {
           "n": "उसको तुम सब याद करो, उसकी, उसकी की स्तुति तुम करो।",
-          "r": "",
+          "r": "usako tum sab yaad karo, usakee, usakee kee stuti tum karo.",
           "e": ""
         }
       ]
@@ -74,19 +74,19 @@
       "lines": [
         {
           "n": "तुम जो प्रभु की निज प्रजा हो, लहू से उसने खरीदा तुम्हें,",
-          "r": "",
+          "r": "tum jo prabhu kee nij prajaa ho, lahoo se usane khareedaa tumhen,",
           "e": "",
           "x": 2
         },
         {
           "n": "आत्मा बचाया मण्डली बनाया,",
-          "r": "",
+          "r": "aatmaa bachaayaa mandalee banaayaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "उसकी योजना याद करो, उसकी, उसकी, उसकी की स्तुति तुम करो।",
-          "r": "",
+          "r": "usakee yojanaa yaad karo, usakee, usakee, usakee kee stuti tum karo.",
           "e": ""
         }
       ]
@@ -97,19 +97,19 @@
       "lines": [
         {
           "n": "प्रभु बुलाता अपनी सेवा में, आज आवाज़ तुम उसकी सुनो,",
-          "r": "",
+          "r": "prabhu bulaataa apanee sevaa men, aaj aavaa tum usakee suno,",
           "e": "",
           "x": 2
         },
         {
           "n": "अर्पण कर दो अपने को तुम,",
-          "r": "",
+          "r": "arpan kar do apane ko tum,",
           "e": "",
           "x": 2
         },
         {
           "n": "दण्डवत् उसको सब करो, उसकी, उसकी, उसकी की स्तुति तुम करो।",
-          "r": "",
+          "r": "dandavat usako sab karo, usakee, usakee, usakee kee stuti tum karo.",
           "e": ""
         }
       ]
@@ -126,7 +126,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -137,7 +138,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

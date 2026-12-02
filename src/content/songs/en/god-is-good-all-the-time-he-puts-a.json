@@ -21,9 +21,20 @@
           "n": "God is good all the time, he puts a",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "God is good all the time, he puts a",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "song of praise in the hearts of mine,",
+          "n": "Song of praise in the hearts of mine,",
           "r": "",
           "e": ""
         },
@@ -33,12 +44,7 @@
           "e": ""
         },
         {
-          "n": "Though the darkest night, his light",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "will shine",
+          "n": "Though the darkest night, his light will shine",
           "r": "",
           "e": ""
         },

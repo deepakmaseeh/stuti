@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सीयोन में प्रभु की होवे जयजयकार",
-    "roman": "",
+    "roman": "seeyon men prabhu kee hove jayajayakaar",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,17 @@
       "lines": [
         {
           "n": "सीयोन में प्रभु की होवे जयजयकार",
-          "r": "",
+          "r": "seeyon men prabhu kee hove jayajayakaar",
           "e": ""
         },
         {
           "n": "आसमान के आसमान में",
-          "r": "",
+          "r": "aasamaan ke aasamaan men",
           "e": ""
         },
         {
           "n": "गाये परम्पार",
-          "r": "",
+          "r": "gaaye parampaar",
           "e": ""
         }
       ]
@@ -40,17 +40,17 @@
       "lines": [
         {
           "n": "स्तुति और महिमा पराक्रम",
-          "r": "",
+          "r": "stuti aur mahimaa paraakram",
           "e": ""
         },
         {
           "n": "विजय हम्हारे मसिह येशु का है",
-          "r": "",
+          "r": "vijay hamhaare masih yeshu kaa hai",
           "e": ""
         },
         {
-          "n": "हालेलुयाह आमेन…3",
-          "r": "",
+          "n": "हालेलुयाह आमेन",
+          "r": "haaleluyaah aamen",
           "e": ""
         }
       ]
@@ -61,12 +61,12 @@
       "lines": [
         {
           "n": "जिन्दा है॥प्रभु जिन्दा है",
-          "r": "",
+          "r": "jindaa hai.prabhu jindaa hai",
           "e": ""
         },
         {
           "n": "मेरा येशु मसिह जिन्दा है",
-          "r": "",
+          "r": "meraa yeshu masih jindaa hai",
           "e": ""
         }
       ]
@@ -76,13 +76,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मारा गया था…गाडा गया था",
-          "r": "",
+          "n": "मारा गया थागाडा गया था",
+          "r": "maaraa gayaa thaagaadaa gayaa thaa",
           "e": ""
         },
         {
-          "n": "दिस्रो दिन जी उठा है …|सीयोन में",
-          "r": "",
+          "n": "दिस्रो दिन जी उठा है सीयोन में",
+          "r": "disro din jee uthaa hai seeyon men",
           "e": ""
         }
       ]
@@ -93,22 +93,22 @@
       "lines": [
         {
           "n": "सुन्दर है अधी सुन्दर है",
-          "r": "",
+          "r": "sundar hai adhee sundar hai",
           "e": ""
         },
         {
           "n": "हजारो में वो प्रिाय है",
-          "r": "",
+          "r": "hajaaro men vo priy hai",
           "e": ""
         },
         {
-          "n": "सारोन का गुलाब है…भोर का तारा है",
-          "r": "",
+          "n": "सारोन का गुलाब हैभोर का तारा है",
+          "r": "saaron kaa gulaab haibhor kaa taaraa hai",
           "e": ""
         },
         {
           "n": "लाखो में वो मेरा प्रिाय है",
-          "r": "",
+          "r": "laakho men vo meraa priy hai",
           "e": ""
         }
       ]
@@ -141,7 +141,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

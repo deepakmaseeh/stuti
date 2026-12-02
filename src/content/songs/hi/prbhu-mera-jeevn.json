@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रभु मेरा जीवन ॥",
-    "roman": "",
+    "roman": "prabhu meraa jeevan .",
     "en": ""
   },
   "aliases": [],
@@ -18,38 +18,109 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "प्रभु मेरा जीवन ॥|",
-          "r": "",
+          "n": "प्रभु मेरा जीवन तूने कितने आशीेषों से भरा",
+          "r": "prabhu meraa jeevan toone kitane aasheeshon se bharaa",
           "e": ""
         },
         {
-          "n": "तूने कितने आशीेषों से भरा॥|",
-          "r": "",
+          "n": "इसलिए मैं कहता ह हूँ प्रभु से प्यार है",
+          "r": "isalie main kahataa h hoon prabhu se pyaar hai",
           "e": ""
         },
         {
-          "n": "इसलिए मैं कहता हहूँ",
-          "r": "",
+          "n": "इसलिए मैं कहता ह हूँ प्रभु से प्यार है मुझे",
+          "r": "isalie main kahataa h hoon prabhu se pyaar hai mujhe",
           "e": ""
         },
         {
-          "n": "प्रभु से प्यार है",
-          "r": "",
+          "n": "और ऊँचा, ऊँचा रहे तेरा नाम",
+          "r": "aur oonchaa, oonchaa rahe teraa naam",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "हर तरफ उदासी थी आँखे मेरी प्यासी थी",
+          "r": "har taraph udaasee thee aankhe meree pyaasee thee",
           "e": ""
         },
         {
-          "n": "इसलिए मैं कहता हहूँ",
-          "r": "",
+          "n": "मेरे जीवन में तू आया टूटी सारी आशा थी",
+          "r": "mere jeevan men too aayaa tootee saaree aashaa thee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "इसलिए मैं कहता हूँ तुझसे प्यार है मुझे",
+          "r": "isalie main kahataa hoon tujhase pyaar hai mujhe",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "तुही मेरा स्वामी है अन्तर्यामी है",
+          "r": "tuhee meraa svaamee hai antaryaamee hai",
           "e": ""
         },
         {
-          "n": "प्रभु से प्यार है मुझे",
-          "r": "",
+          "n": "संग तेरे चलने में कुछ नहीं हानि है",
+          "r": "sang tere chalane men kuchh naheen haani hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरी स्तुति करता रहूँ गीत तेरे गाता रहूँ",
+          "r": "teree stuti karataa rahoon geet tere gaataa rahoon",
           "e": ""
         },
         {
-          "n": "और ऊँचा ऊँचा रहे तेरा नाम",
-          "r": "",
+          "n": "जीवन में मैंने अब यही ठानी है",
+          "r": "jeevan men mainne ab yahee thaanee hai",
+          "e": ""
+        },
+        {
+          "n": "इसलिए मैं कहता हूँ तुझसे प्यार है मुझ",
+          "r": "isalie main kahataa hoon tujhase pyaar hai mujh",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "आता तेरे क्रूस तले तेरा प्यार मुझको मिले",
+          "r": "aataa tere kroos tale teraa pyaar mujhako mile",
+          "e": ""
+        },
+        {
+          "n": "मात्र तू ही दाता है इस आकाश तले",
+          "r": "maatr too hee daataa hai is aakaash tale",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरी करुणा के विषय में तेरी कलवारी के विषय में",
+          "r": "teree karunaa ke vishay men teree kalavaaree ke vishay men",
+          "e": ""
+        },
+        {
+          "n": "सबको बताने में अबसे मेरा जीवन चले",
+          "r": "sabako bataane men abase meraa jeevan chale",
+          "e": ""
+        },
+        {
+          "n": "इसलिए मैं कहता हूँ तुझसे प्यार है मुझे",
+          "r": "isalie main kahataa hoon tujhase pyaar hai mujhe",
           "e": ""
         }
       ]
@@ -82,7 +153,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

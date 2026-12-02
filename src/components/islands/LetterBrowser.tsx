@@ -198,11 +198,19 @@ export default function LetterBrowser({
   }, [browse, meta, book, topic, topicMap]);
 
   const hits: Hit[] = useMemo(() => {
-    if (!meta || !letter || !browse) return [];
-    let ids = browse.byLetter[letter] ?? [];
-    if (topic !== 'all') {
-      const tIds = new Set(topicMap[topic] ?? []);
-      ids = ids.filter((id) => tIds.has(id));
+    if (!meta) return [];
+    let ids: string[];
+    if (letter) {
+      if (!browse) return [];
+      ids = browse.byLetter[letter] ?? [];
+      if (topic !== 'all') {
+        const tIds = new Set(topicMap[topic] ?? []);
+        ids = ids.filter((id) => tIds.has(id));
+      }
+    } else if (topic !== 'all') {
+      ids = topicMap[topic] ?? [];
+    } else {
+      return [];
     }
     const out: Hit[] = [];
     for (const id of ids) {
@@ -254,6 +262,7 @@ export default function LetterBrowser({
 
   const backToLetters = () => {
     setLetter(null);
+    if (!letter && topic !== 'all') setTopic('all');
     requestAnimationFrame(() => window.scrollTo(0, gridScrollRef.current));
   };
 
@@ -263,10 +272,11 @@ export default function LetterBrowser({
   };
 
   const filtersOn = book !== 'all' || topic !== 'all';
+  const showResults = Boolean(letter) || topic !== 'all';
 
   return (
     <div class="letter-browser" data-feature="language">
-      {!letter ? (
+      {!showResults ? (
         <>
           <h2 class="letter-browser__title">Find a song</h2>
 
@@ -302,19 +312,19 @@ export default function LetterBrowser({
               <ChevronDown size={18} strokeWidth={1.75} aria-hidden="true" />
             </label>
             <label class="v3-sel">
-              <span class="visually-hidden">Topic</span>
+              <span class="visually-hidden">Category</span>
               <select
                 value={topic}
                 onChange={(e) => {
                   setTopic(e.currentTarget.value);
                   setLetter(null);
                 }}
-                aria-label="Topic"
+                aria-label="Category"
               >
-                <option value="all">Topic: All</option>
+                <option value="all">Category: All</option>
                 {topics.map((name) => (
                   <option key={name} value={name}>
-                    Topic:{' '}
+                    Category:{' '}
                     {name === 'Sunday-school'
                       ? t('search.topicSundaySchool')
                       : name === 'Christmas'
@@ -365,7 +375,7 @@ export default function LetterBrowser({
             <span>
               {lang ? LANG_NATIVE[lang] : ''} ›{' '}
               <span class="hi" style={{ fontSize: 20 }}>
-                {letter}
+                {letter ?? topic}
               </span>{' '}
               <span class="muted" style={{ fontWeight: 500 }}>
                 · {hits.length === 1 ? t('desktop.songCount.one') : t('desktop.songCount', { n: hits.length })}

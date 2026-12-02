@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सिय्योन देश हमारा है देश",
-    "roman": "",
+    "roman": "siyyon desh hamaaraa hai desh",
     "en": ""
   },
   "aliases": [],
@@ -19,63 +19,92 @@
       "lines": [
         {
           "n": "सिय्योन देश हमारा है देश",
-          "r": "",
+          "r": "siyyon desh hamaaraa hai desh",
           "e": ""
         },
         {
           "n": "रहते हैं हम परदेश, जायेंगे हम अपने देश",
-          "r": "",
-          "e": ""
+          "r": "rahate hain ham paradesh, jaayenge ham apane desh",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हाल्लेलूयाह, हाल्लेलूयाह",
-          "r": "",
-          "e": ""
-        },
+          "r": "haallelooyaah, haallelooyaah",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "मन ना लगायें यहाँ, जाना हैं हमको वहाँ",
-          "r": "",
-          "e": ""
+          "r": "man naa lagaayen yahaan, jaanaa hain hamako vahaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यहाँ के सुखों का अन्त होगा",
-          "r": "",
-          "e": ""
+          "r": "yahaan ke sukhon kaa ant hogaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वहाँ के सुखों का अन्त न होगा।",
-          "r": "",
-          "e": ""
-        },
+          "r": "vahaan ke sukhon kaa ant n hogaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "दुख जो हमारे यहाँ, न होगें फिर वहाँ",
-          "r": "",
-          "e": ""
+          "r": "dukh jo hamaare yahaan, n hogen phir vahaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सारे दुःखों का अन्त होगा",
-          "r": "",
-          "e": ""
+          "r": "saare duhkhon kaa ant hogaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दुःख के ये आँसू यीशु पोंछेगा।",
-          "r": "",
-          "e": ""
-        },
+          "r": "duhkh ke ye aansoo yeeshu ponchhegaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "आयेगा यीशु यहाँ, ले जायेगा हमको वहाँ",
-          "r": "",
-          "e": ""
+          "r": "aayegaa yeeshu yahaan, le jaayegaa hamako vahaan",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वादा यीशु का पूरा होगा,",
-          "r": "",
-          "e": ""
+          "r": "vaadaa yeeshu kaa pooraa hogaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अनन्त जीवन हमको मिलेगा।",
-          "r": "",
-          "e": ""
+          "r": "anant jeevan hamako milegaa.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -94,7 +123,8 @@
     "tlbc",
     "bhajan",
     "worship",
-    "ccf-1"
+    "ccf-1",
+    "Second Coming"
   ],
   "rights": {
     "status": "licensed",
@@ -105,7 +135,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

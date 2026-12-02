@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु का दरबार हमको… प्यारा लगत है",
-    "roman": "",
+    "roman": "yeshu kaa darabaar hamako pyaaraa lagat hai",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु का दरबार हमको… प्यारा लगत है…",
-          "r": "",
+          "n": "येशु का दरबार हमको प्यारा लगत है",
+          "r": "yeshu kaa darabaar hamako pyaaraa lagat hai",
           "e": ""
         },
         {
-          "n": "प्यारा लगत है… दुलारा लगत है",
-          "r": "",
-          "e": ""
+          "n": "प्यारा लगत है दुलारा लगत है",
+          "r": "pyaaraa lagat hai dulaaraa lagat hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,13 +35,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "येशु के दरबार में… कौन कौन आए",
-          "r": "",
-          "e": ""
+          "n": "येशु के दरबार में कौन, कौन आए",
+          "r": "yeshu ke darabaar men kaun, kaun aae",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अंधे लुले लाचार… हमको प्यारा लगत है",
-          "r": "",
+          "n": "अंधे लुले लाचार हमको प्यारा लगत है",
+          "r": "andhe lule laachaar hamako pyaaraa lagat hai",
           "e": ""
         }
       ]
@@ -50,13 +52,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "येशु के दरबार में… क्या क्या मिलत है",
-          "r": "",
-          "e": ""
+          "n": "येशु के दरबार में क्या क्या मिलत है",
+          "r": "yeshu ke darabaar men kyaa kyaa milat hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "शांती और मुक्ति उद्धार… हमको प्यारा लगत है",
-          "r": "",
+          "n": "शांती और मुक्ति उद्धार हमको प्यारा लगत है",
+          "r": "shaantee aur mukti uddhaar hamako pyaaraa lagat hai",
           "e": ""
         }
       ]
@@ -66,13 +69,14 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "येशु के दरबार में… क्या क्या मिलत है",
-          "r": "",
-          "e": ""
+          "n": "येशु के दरबार में क्या क्या मिलत है",
+          "r": "yeshu ke darabaar men kyaa kyaa milat hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मुरख और पंडित गवार… हमको प्यारा लगत है",
-          "r": "",
+          "n": "मुरख और पंडित गवार हमको प्यारा लगत है",
+          "r": "murakh aur pandit gavaar hamako pyaaraa lagat hai",
           "e": ""
         }
       ]
@@ -105,7 +109,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तू ही सहारा",
-    "roman": "",
+    "roman": "too hee sahaaraa",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,17 @@
       "lines": [
         {
           "n": "तू ही सहारा, तू ही भरोसा, संगीत तू ही, तू ही है भाषा",
-          "r": "",
+          "r": "too hee sahaaraa, too hee bharosaa, sangeet too hee, too hee hai bhaashaa",
           "e": ""
         },
         {
           "n": "गाऊँ मैं गीत तेरे, गाऊँ तेरी शान में,",
-          "r": "",
+          "r": "gaaoon main geet tere, gaaoon teree shaan men,",
           "e": ""
         },
         {
           "n": "आवाज़ गूंजे मेरी, धरती और आसमान में,",
-          "r": "",
+          "r": "aavaaz goonje meree, dharatee aur aasamaan men,",
           "e": ""
         }
       ]
@@ -40,7 +40,7 @@
       "lines": [
         {
           "n": "तू ही सहारा",
-          "r": "",
+          "r": "too hee sahaaraa",
           "e": ""
         }
       ]
@@ -51,17 +51,17 @@
       "lines": [
         {
           "n": "तेरे दम से है ये दुनियाँ, और कुछ भी जानू ना",
-          "r": "",
+          "r": "tere dam se hai ye duniyaan, aur kuchh bhee jaanoo naa",
           "e": ""
         },
         {
           "n": "चारों तरफ है मेरे, तेरे प्रशंसा का गान,",
-          "r": "",
+          "r": "chaaron taraph hai mere, tere prashansaa kaa gaan,",
           "e": ""
         },
         {
           "n": "तू मुझको यहां लाया, यही है मेरा ठिकाना",
-          "r": "",
+          "r": "too mujhako yahaan laayaa, yahee hai meraa thikaanaa",
           "e": ""
         }
       ]
@@ -72,7 +72,7 @@
       "lines": [
         {
           "n": "यीशु तेरे वचनों से, भर जाए जीवन मेरा",
-          "r": "",
+          "r": "yeeshu tere vachanon se, bhar jaae jeevan meraa",
           "e": ""
         }
       ]
@@ -100,7 +100,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

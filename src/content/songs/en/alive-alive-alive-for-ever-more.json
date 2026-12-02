@@ -21,32 +21,24 @@
           "n": "Alive, Alive, Alive for ever more",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "My Jesus is alive, alive for ever more",
+          "n": "Alive, alive, alive forevermore!My Jesus is alive, alive forevermore!Alive, alive, alive forevermore!My Jesus is alive",
           "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "Sing hallelujah, sing hallelujah, my",
+          "n": "Sing hallelujah! Sing hallelujah!My Jesus is alive forevermore!Sing hallelujah! Sing hallelujah!My Jesus is alive",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "Jesus is alive for ever more",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Sing hallelujah, sing hallelujah, my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "Jesus is alive …",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

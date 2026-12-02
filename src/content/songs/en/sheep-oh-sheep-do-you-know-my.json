@@ -21,9 +21,15 @@
           "n": "Sheep Oh Sheep do you know my",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "voice",
+          "n": "Sheep Oh Sheep do you know my voice",
           "r": "",
           "e": ""
         },
@@ -33,19 +39,15 @@
           "e": ""
         },
         {
-          "n": "I know your voice by the reading of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "the word",
+          "n": "I know your voice by the reading of the word",
           "r": "",
           "e": ""
         },
         {
           "n": "Yes my lord I know your voice",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -64,19 +66,15 @@
           "e": ""
         },
         {
-          "n": "I know the road by the blood stains on",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "the way",
+          "n": "I know the road by the blood stains on the way",
           "r": "",
           "e": ""
         },
         {
           "n": "Yes my lord I know the road",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -93,27 +91,17 @@
           "n": "Yes my lord I’ll follow thee",
           "r": "",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "I’ll follow thee where ever you may",
-          "r": "",
-          "e": ""
         },
         {
-          "n": "lead",
+          "n": "I’ll follow thee where ever you may lead",
           "r": "",
           "e": ""
         },
         {
           "n": "Yes my lord I’ll follow thee",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आनंद मनाए॥ आनंद मनाए",
-    "roman": "",
+    "roman": "aanand manaae. aanand manaae",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "आनंद मनाए॥ आनंद मनाए",
-          "r": "",
+          "r": "aanand manaae. aanand manaae",
           "e": ""
         },
         {
           "n": "आनंद मनाए येशु में",
-          "r": "",
+          "r": "aanand manaae yeshu men",
           "e": ""
         }
       ]
@@ -34,8 +34,8 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हालेलुयाह आमेन हालेलुयाह॥॥4",
-          "r": "",
+          "n": "हालेलुयाह आमेन हालेलुयाह॥॥",
+          "r": "haaleluyaah aamen haaleluyaah..",
           "e": ""
         }
       ]
@@ -46,12 +46,12 @@
       "lines": [
         {
           "n": "आनंद है अब आनंद है",
-          "r": "",
+          "r": "aanand hai ab aanand hai",
           "e": ""
         },
         {
-          "n": "मेरे आनंद मेरे जीवन में॥| हालेलुायाह",
-          "r": "",
+          "n": "मेरे आनंद मेरे जीवन में॥ हालेलुायाह",
+          "r": "mere aanand mere jeevan men. haaleluyaah",
           "e": ""
         }
       ]
@@ -62,12 +62,12 @@
       "lines": [
         {
           "n": "दुख नही अब दर्द नही",
-          "r": "",
+          "r": "dukh nahee ab dard nahee",
           "e": ""
         },
         {
-          "n": "मेरे आनंद मेरे जीवन में॥| हालेलुायाह",
-          "r": "",
+          "n": "मेरे आनंद मेरे जीवन में॥ हालेलुायाह",
+          "r": "mere aanand mere jeevan men. haaleluyaah",
           "e": ""
         }
       ]
@@ -78,12 +78,12 @@
       "lines": [
         {
           "n": "बिमारी नही अब उदासी नही",
-          "r": "",
+          "r": "bimaaree nahee ab udaasee nahee",
           "e": ""
         },
         {
-          "n": "मेरे आनंद मेरे जीवन में॥| हालेलुायाह",
-          "r": "",
+          "n": "मेरे आनंद मेरे जीवन में॥ हालेलुायाह",
+          "r": "mere aanand mere jeevan men. haaleluyaah",
           "e": ""
         }
       ]
@@ -116,7 +116,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

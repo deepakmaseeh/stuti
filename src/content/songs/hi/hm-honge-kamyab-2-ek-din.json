@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हम होंगे कामयाब …2 एक दिन",
-    "roman": "",
+    "roman": "ham honge kaamayaab  ek din",
     "en": ""
   },
   "aliases": [],
@@ -18,9 +18,25 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हम होंगे कामयाब …2 एक दिन",
-          "r": "",
+          "n": "हम होंगे कामयाब एक दिन",
+          "r": "ham honge kaamayaab ek din",
           "e": ""
+        },
+        {
+          "n": "ओ॥हो ॥मन में है विश्वास",
+          "r": "o.ho .man men hai vishvaas",
+          "e": ""
+        },
+        {
+          "n": "पूरा है विश्वास",
+          "r": "pooraa hai vishvaas",
+          "e": ""
+        },
+        {
+          "n": "हम होंगे कामयाब एक दिन",
+          "r": "ham honge kaamayaab ek din",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -29,23 +45,29 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हम होंगे कामयाब एक दिन",
-          "r": "",
+          "n": "हम चलेंगे साथ, साथ",
+          "r": "ham chalenge saath, saath",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हम चलेंगे साथ, साथ एक दिन",
+          "r": "ham chalenge saath, saath ek din",
           "e": ""
         },
         {
           "n": "ओ॥हो ॥मन में है विश्वास",
-          "r": "",
+          "r": "o.ho .man men hai vishvaas",
           "e": ""
         },
         {
           "n": "पूरा है विश्वास",
-          "r": "",
+          "r": "pooraa hai vishvaas",
           "e": ""
         },
         {
-          "n": "हम होंगे कामयाब …एक दिन",
-          "r": "",
+          "n": "हम चलेंगे साथ, साथ एक दिन",
+          "r": "ham chalenge saath, saath ek din",
           "e": ""
         }
       ]
@@ -55,59 +77,29 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "हम चलेंगे साथ साथ …2",
-          "r": "",
-          "e": ""
+          "n": "होगी शांति चारों तरफ",
+          "r": "hogee shaanti chaaron taraph",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हम चलेंगे साथ साथ एक दिन",
-          "r": "",
+          "n": "होगी शांति चारों तरफ एक दिन",
+          "r": "hogee shaanti chaaron taraph ek din",
           "e": ""
         },
         {
           "n": "ओ॥हो ॥मन में है विश्वास",
-          "r": "",
+          "r": "o.ho .man men hai vishvaas",
           "e": ""
         },
         {
           "n": "पूरा है विश्वास",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हम चलेंगे साथ साथ …एक दिन",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "होगी शांति चारों तरफ …2",
-          "r": "",
+          "r": "pooraa hai vishvaas",
           "e": ""
         },
         {
           "n": "होगी शांति चारों तरफ एक दिन",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ओ॥हो ॥मन में है विश्वास",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पूरा है विश्वास",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "होगी शांति चारों तरफ एक दिन",
-          "r": "",
+          "r": "hogee shaanti chaaron taraph ek din",
           "e": ""
         }
       ]
@@ -140,7 +132,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

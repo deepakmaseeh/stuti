@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मेरे गीतों का विषय तू मेरी आराधना",
-    "roman": "",
+    "roman": "mere geeton kaa vishay too meree aaraadhanaa",
     "en": ""
   },
   "aliases": [],
@@ -19,24 +19,19 @@
       "lines": [
         {
           "n": "मेरे गीतों का विषय तू मेरी आराधना",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे गीतों का विषय तू मेरी आराधना",
-          "r": "",
+          "r": "mere geeton kaa vishay too meree aaraadhanaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "ः- तेरी महिमा मुझ से होवे, ये मेरी है कामना।",
-          "r": "",
+          "n": "तेरी महिमा मुझ से होवे, ये मेरी है कामना।",
+          "r": "teree mahimaa mujh se hove, ye meree hai kaamanaa.",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरे गीतों का विषय………",
-          "r": "",
+          "n": "मेरे गीतों का विषय",
+          "r": "mere geeton kaa vishay",
           "e": ""
         }
       ]
@@ -47,25 +42,22 @@
       "lines": [
         {
           "n": "तुझको मैंने मेरे प्रभुजी जब से पाया है, तेरे अनोखे प्रेम के आगे शीश झुकाया है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "tujhako mainne mere prabhujee jab se paayaa hai, tere anokhe prem ke aage sheesh jhukaayaa hai",
+          "e": ""
         },
         {
           "n": "तेरी महिमा गाने को जो साज उठाया है, गीत नया जीवन में मेरे तब से आया है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "teree mahimaa gaane ko jo saaj uthaayaa hai, geet nayaa jeevan men mere tab se aayaa hai",
+          "e": ""
         },
         {
           "n": "जीवन का हर पल अब मेरा,",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "jeevan kaa har pal ab meraa,",
+          "e": ""
         },
         {
-          "n": "तू ही मुझको थामना। तेरी महिमा……..",
-          "r": "",
+          "n": "तू ही मुझको थामना। तेरी महिमा..",
+          "r": "too hee mujhako thaamanaa. teree mahimaa..",
           "e": ""
         }
       ]
@@ -76,25 +68,22 @@
       "lines": [
         {
           "n": "तेरा वचन जो राहों में मेरे दीप सा जलता है, मेरे जीवन का हर पहलू उसमें ढलता है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "teraa vachan jo raahon men mere deep saa jalataa hai, mere jeevan kaa har pahaloo usamen dhalataa hai",
+          "e": ""
         },
         {
           "n": "तेरे वचन के द्वारा मुझको साहस मिलता है, वह तो कभी न भटकेगा जो उन पर चलता है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "tere vachan ke dvaaraa mujhako saahas milataa hai, vah to kabhee n bhatakegaa jo un par chalataa hai",
+          "e": ""
         },
         {
           "n": "तेरे वचन को थामे रहूँ,",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "tere vachan ko thaame rahoon,",
+          "e": ""
         },
         {
-          "n": "हो मेरी वह साधना। तेरी महिमा……..",
-          "r": "",
+          "n": "हो मेरी वह साधना। तेरी महिमा..",
+          "r": "ho meree vah saadhanaa. teree mahimaa..",
           "e": ""
         }
       ]
@@ -105,25 +94,22 @@
       "lines": [
         {
           "n": "वक्त चुनौती देकर पूछे तुमसे बारम्बार, यीशु मसीह को बनाया तुमने जीवन का आधार",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "vakt chunautee dekar poochhe tumase baarambaar, yeeshu maseeh ko banaayaa tumane jeevan kaa aadhaar",
+          "e": ""
         },
         {
           "n": "सोचना होगा हर प्राणी को क्या वह है तैयार, देखो शायद कल न आए करना न इन्कार।",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "sochanaa hogaa har praanee ko kyaa vah hai taiyaar, dekho shaayad kal n aae karanaa n inkaar.",
+          "e": ""
         },
         {
           "n": "एक दिन करना होगा,",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "ek din karanaa hogaa,",
+          "e": ""
         },
         {
-          "n": "सबको उसका सामना। तेरी महिमा……",
-          "r": "",
+          "n": "सबको उसका सामना। तेरी महिमा",
+          "r": "sabako usakaa saamanaa. teree mahimaa",
           "e": ""
         }
       ]
@@ -140,7 +126,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -151,7 +138,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

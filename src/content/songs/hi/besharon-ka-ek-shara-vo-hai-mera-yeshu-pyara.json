@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "बेसहारों का एक सहारा… वो है मेरा येशु प्यारा",
-    "roman": "",
+    "roman": "besahaaron kaa ek sahaaraa vo hai meraa yeshu pyaaraa",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "बेसहारों का एक सहारा… वो है मेरा येशु प्यारा…",
-          "r": "",
+          "n": "बेसहारों का एक सहारा वो है मेरा येशु प्यारा",
+          "r": "besahaaron kaa ek sahaaraa vo hai meraa yeshu pyaaraa",
           "e": ""
         },
         {
-          "n": "बेसहारों का…",
-          "r": "",
-          "e": ""
+          "n": "बेसहारों का",
+          "r": "besahaaron kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,14 +35,16 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "निराश क्यौं होते हो… आशा क्यों खोते हो… 2",
-          "r": "",
-          "e": ""
+          "n": "निराश क्यौं होते हो आशा क्यों खोते हो",
+          "r": "niraash kyaun hote ho aashaa kyon khote ho",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आओ आओ येशु पास…पाओ तुम छुटकारा… 2",
-          "r": "",
-          "e": ""
+          "n": "आओ, आओ येशु पासपाओ तुम छुटकारा",
+          "r": "aao, aao yeshu paaspaao tum chhutakaaraa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,14 +53,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "खतरों से क्यों डरते हो…आगे क्यों नही बढते हो…",
-          "r": "",
-          "e": ""
+          "n": "खतरों से क्यों डरते होआगे क्यों नही बढते हो",
+          "r": "khataron se kyon darate hoaage kyon nahee badhate ho",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "पाओ पाओ येशु से … शक्ति और सहारा… 2",
-          "r": "",
-          "e": ""
+          "n": "पाओ, पाओ येशु से शक्ति और सहारा",
+          "r": "paao, paao yeshu se shakti aur sahaaraa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,14 +71,16 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "जीवन की इस नैय्या को…गर दोगे तुम येशु को…2",
-          "r": "",
-          "e": ""
+          "n": "जीवन की इस नैय्या कोगर दोगे तुम येशु को",
+          "r": "jeevan kee is naiyyaa kogar doge tum yeshu ko",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "पार लगाएगा इसको… जहाँ मंजिल है…तुम्हारा…2",
-          "r": "",
-          "e": ""
+          "n": "पार लगाएगा इसको जहाँ मंजिल हैतुम्हारा",
+          "r": "paar lagaaegaa isako jahaan manjil haitumhaaraa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -105,7 +112,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

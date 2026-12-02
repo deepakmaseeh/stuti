@@ -8,40 +8,30 @@
   ],
   "title": {
     "native": "खुल जायेंगी किताबें जब भी हिसाब होगा",
-    "roman": "",
+    "roman": "khul jaayengee kitaaben jab bhee hisaab hogaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "खुल जायेंगी किताबें जब भी हिसाब होगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "40215958763000कोरस:- खुल जायेंगी किताबें, जब भी हिसाब होगा,",
-          "r": "",
+          "n": "खुल जायेंगी किताबें, जब भी हिसाब होगा,",
+          "r": "khul jaayengee kitaaben, jab bhee hisaab hogaa,",
           "e": ""
         },
         {
           "n": "इन्साफ का तराजू, यीशु के हाथ होगा।",
-          "r": "",
+          "r": "insaaph kaa taraajoo, yeeshu ke haath hogaa.",
           "e": ""
         },
         {
-          "n": "खुल जायेंगी किताबें…..",
-          "r": "",
-          "e": ""
+          "n": "खुल जायेंगी किताबें",
+          "r": "khul jaayengee kitaaben",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,24 +41,24 @@
       "lines": [
         {
           "n": "जो भी तू कर रहा है, यीशु वह देखता है",
-          "r": "",
+          "r": "jo bhee too kar rahaa hai, yeeshu vah dekhataa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "हर पल का तुझको इन्सान,",
-          "r": "",
+          "r": "har pal kaa tujhako insaan,",
           "e": "",
           "x": 2
         },
         {
           "n": "देना हिसाब होगा",
-          "r": "",
+          "r": "denaa hisaab hogaa",
           "e": ""
         },
         {
           "n": "इन्साफ का तराजू, यीशु के हाथ होगा",
-          "r": "",
+          "r": "insaaph kaa taraajoo, yeeshu ke haath hogaa",
           "e": ""
         }
       ]
@@ -79,24 +69,24 @@
       "lines": [
         {
           "n": "आजा अभी भी मुड़कर, यीशु बुला रहा है",
-          "r": "",
+          "r": "aajaa abhee bhee murakar, yeeshu bulaa rahaa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "वरना तू याद कर ले,",
-          "r": "",
+          "r": "varanaa too yaad kar le,",
           "e": "",
           "x": 2
         },
         {
           "n": "तेरा ही नाश होगा",
-          "r": "",
+          "r": "teraa hee naash hogaa",
           "e": ""
         },
         {
           "n": "इन्साफ का तराजू, यीशु के हाथ होगा",
-          "r": "",
+          "r": "insaaph kaa taraajoo, yeeshu ke haath hogaa",
           "e": ""
         }
       ]
@@ -107,30 +97,24 @@
       "lines": [
         {
           "n": "कदमों में उसके रोले, तौबा गुनाह से कर ले",
-          "r": "",
+          "r": "kadamon men usake role, taubaa gunaah se kar le",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+        },
         {
           "n": "फिदिया मसीह ने दिया",
-          "r": "",
+          "r": "phidiyaa maseeh ne diyaa",
           "e": "",
           "x": 2
         },
         {
           "n": "माफी तू आज ले ले",
-          "r": "",
+          "r": "maaphee too aaj le le",
           "e": ""
         },
         {
           "n": "इन्साफ का तराजू, यीशु के हाथ होगा",
-          "r": "",
+          "r": "insaaph kaa taraajoo, yeeshu ke haath hogaa",
           "e": ""
         }
       ]
@@ -158,7 +142,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

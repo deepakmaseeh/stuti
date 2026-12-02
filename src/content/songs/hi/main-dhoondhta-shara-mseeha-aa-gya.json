@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मैं ढूँढता सहारा मसीहा आ गया",
-    "roman": "Mai Dhonta sahara",
+    "roman": "main dhoondhataa sahaaraa maseehaa aa gayaa",
     "en": ""
   },
   "aliases": [
@@ -21,8 +21,20 @@
       "lines": [
         {
           "n": "मैं ढूँढता सहारा मसीहा आ गया",
-          "r": "",
+          "r": "main dhoondhataa sahaaraa maseehaa aa gayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरे बोझ को उठाकर मेरे साथ चल दिया",
+          "r": "mere bojh ko uthaakar mere saath chal diyaa",
           "e": ""
+        },
+        {
+          "n": "मैं ढूँढता सहारा मसीहा आ गया",
+          "r": "main dhoondhataa sahaaraa maseehaa aa gayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,18 +43,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैं ढूँढता सहारा मसीहा आ गया-2",
-          "r": "",
-          "e": ""
+          "n": "गुनाहों से जिंदगी मेरी हो रही थी जो खतम",
+          "r": "gunaahon se jindagee meree ho rahee thee jo khatam",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मसीहा ने अपने खून से धो दिए गुनाह मेरे",
+          "r": "maseehaa ne apane khoon se dho die gunaah mere",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे बोझ को उठाकर मेरे साथ चल दिया",
-          "r": "",
+          "r": "mere bojh ko uthaakar mere saath chal diyaa",
           "e": ""
         },
         {
           "n": "मैं ढूँढता सहारा मसीहा आ गया",
-          "r": "",
+          "r": "main dhoondhataa sahaaraa maseehaa aa gayaa",
           "e": ""
         }
       ]
@@ -52,23 +71,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "गुनाहों से जिंदगी मेरी हो रही थी जो खतम-2",
-          "r": "",
-          "e": ""
+          "n": "मेरे दिल को घायल कर दिया काई बार दुष्ट ने",
+          "r": "mere dil ko ghaayal kar diyaa kaaee baar dusht ne",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मसीहा ने अपने खून से धो दिए गुनाह मेरे-2",
-          "r": "",
-          "e": ""
+          "n": "मसीहा ने अपने प्यार से भर दिए जाखम मेरे",
+          "r": "maseehaa ne apane pyaar se bhar die jaakham mere",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे बोझ को उठाकर मेरे साथ चल दिया",
-          "r": "",
+          "r": "mere bojh ko uthaakar mere saath chal diyaa",
           "e": ""
         },
         {
           "n": "मैं ढूँढता सहारा मसीहा आ गया",
-          "r": "",
+          "r": "main dhoondhataa sahaaraa maseehaa aa gayaa",
           "e": ""
         }
       ]
@@ -78,49 +99,25 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "मेरे दिल को घायल कर दिया काई बार दुष्ट ने-2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मसीहा ने अपने प्यार से भर दिए जाखम मेरे-2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरे बोझ को उठाकर मेरे साथ चल दिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं ढूँढता सहारा मसीहा आ गया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "मसीहा बना सहारा, मसीहा बना हमारा-2",
-          "r": "",
-          "e": ""
+          "n": "मसीहा बना सहारा, मसीहा बना हमारा",
+          "r": "maseehaa banaa sahaaraa, maseehaa banaa hamaaraa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मसीहा ने अब खुशी से भर दिए दिल मेरे",
-          "r": "",
-          "e": ""
+          "r": "maseehaa ne ab khushee se bhar die dil mere",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे बोझ को उठाकर मेरे साथ चल दिया",
-          "r": "",
+          "r": "mere bojh ko uthaakar mere saath chal diyaa",
           "e": ""
         },
         {
           "n": "मैं ढूँढता सहारा मसीहा आ गया",
-          "r": "",
+          "r": "main dhoondhataa sahaaraa maseehaa aa gayaa",
           "e": ""
         }
       ]
@@ -152,7 +149,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

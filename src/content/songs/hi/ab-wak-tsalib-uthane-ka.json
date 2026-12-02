@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अब वक्त सलीब उठाने का",
-    "roman": "",
+    "roman": "ab vakt saleeb uthaane kaa",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "अब वक्त सलीब उठाने का",
-          "r": "",
+          "r": "ab vakt saleeb uthaane kaa",
           "e": ""
         },
         {
-          "n": "दुनिया में धूम मचाने का-2",
-          "r": "",
-          "e": ""
+          "n": "दुनिया में धूम मचाने का",
+          "r": "duniyaa men dhoom machaane kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,14 +35,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "अब जागिए नींद बिसारिए जी-2, यीशु नाम से नारे मारिऐ-2",
-          "r": "",
-          "e": ""
+          "n": "अब जागिए नींद बिसारिए जी, यीशु नाम से नारे मारिऐ",
+          "r": "ab jaagie neend bisaarie jee-, yeeshu naam se naare maariai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अब सुस्त पड़े जो सोते हैं, अब वक्त है उनको जगाने का-2",
-          "r": "",
-          "e": ""
+          "n": "अब सुस्त पड़े जो सोते हैं, अब वक्त है उनको जगाने का",
+          "r": "ab sust pare jo sote hain, ab vakt hai unako jagaane kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,14 +53,16 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "यीशु बेटा बनके आया  है-2, इस दुनिया को आन बचाया है-2",
-          "r": "",
-          "e": ""
+          "n": "यीशु बेटा बनके आया है, इस दुनिया को आन बचाया है",
+          "r": "yeeshu betaa banake aayaa hai-, is duniyaa ko aan bachaayaa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "ज्योति दिलों में हमारे लाया है-2 यह वक्त है ज्योति चमकाने का-2",
-          "r": "",
-          "e": ""
+          "n": "ज्योति दिलों में हमारे लाया है यह वक्त है ज्योति चमकाने का",
+          "r": "jyoti dilon men hamaare laayaa hai- yah vakt hai jyoti chamakaane kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,14 +71,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "आत्मा के लो हथियार भाई-2 कमर कस के हो जाओ तैयार भाई-2",
-          "r": "",
-          "e": ""
+          "n": "आत्मा के लो हथियार भाई कमर कस के हो जाओ तैयार भाई",
+          "r": "aatmaa ke lo hathiyaar bhaaee- kamar kas ke ho jaao taiyaar bhaaee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हर गली कूचे में जा जा के, यह वक्त है वचन सुनाने का-2",
-          "r": "",
-          "e": ""
+          "n": "हर गली कूचे में जा जा के, यह वक्त है वचन सुनाने का",
+          "r": "har galee kooche men jaa jaa ke, yah vakt hai vachan sunaane kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -82,14 +89,16 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "अब छोड़िए नींद पुरानी को-2 जो पापी को नर्क पहुंचाती है-2",
-          "r": "",
-          "e": ""
+          "n": "अब छोड़िए नींद पुरानी को जो पापी को नर्क पहुंचाती है",
+          "r": "ab chhorie neend puraanee ko- jo paapee ko nark pahunchaatee hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अब सिखिए क्रूस कहानी को, यह वक्त नहीं सुस्ताने का-2",
-          "r": "",
-          "e": ""
+          "n": "अब सिखिए क्रूस कहानी को, यह वक्त नहीं सुस्ताने का",
+          "r": "ab sikhie kroos kahaanee ko, yah vakt naheen sustaane kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -98,14 +107,16 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "करो तौबा जो मुक्ति पानी है-2 और सोचो जान बचानी है-2",
-          "r": "",
-          "e": ""
+          "n": "करो तौबा जो मुक्ति पानी है और सोचो जान बचानी है",
+          "r": "karo taubaa jo mukti paanee hai- aur socho jaan bachaanee hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "पापी बन्द गुनाहों से कर तौबा, अब वक्त कयामत आने का-2",
-          "r": "",
-          "e": ""
+          "n": "पापी बन्द गुनाहों से कर तौबा, अब वक्त कयामत आने का",
+          "r": "paapee band gunaahon se kar taubaa, ab vakt kayaamat aane kaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -132,7 +143,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

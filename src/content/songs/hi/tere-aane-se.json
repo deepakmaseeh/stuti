@@ -8,92 +8,51 @@
   ],
   "title": {
     "native": "तेरे आने से",
-    "roman": "",
+    "roman": "tere aane se",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "तेरे आने से, तेरे आने से, तेरे आने से, आने से, आने से",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "कोड़ों से चलनी हुआ, ज़ख्मों से चूर हुआ",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सूली की राहों पर, गम से न ढाल हुआ",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "तेरे आने से",
-          "r": "",
+          "n": "हालात बदल जाते हैं, हालात बदल जाते हैंयेशु तेरे आने से, येशु तेरे आने सेतेरे आने से तेरे आने से, तेरे आने से आने से आने सेहालात बदल जाते हैं, हालात बदल जाते हैं",
+          "r": "haalaat badal jaate hain, haalaat badal jaate hainyeshu tere aane se, yeshu tere aane setere aane se tere aane se, tere aane se aane se aane sehaalaat badal jaate hain, haalaat badal jaate hain",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "बीमार शिफ़ा पाते हैं-२ यीशु तेरे आने से-",
-          "r": "",
+          "n": "कोड़ों से छलनी हुआ, ज़ख्मो से चूर हुआसूली की राहों पर,ग़म से निढाल हुआबीमार शिफा पाते हैं,बीमार शिफा पाते हैं",
+          "r": "kon se chhalanee huaa, khmo se choor huaasoolee kee raahon par ,gham se nidhaal huaabeemaar shiphaa paate hain,beemaar shiphaa paate hain",
           "e": ""
         },
         {
-          "n": "यायिर की बेटी को, यीशु ने जिंदा किया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मुर्दा लाज़र को, यीशु ने जिंदा किया",
-          "r": "",
+          "n": "येशु तेरे छूने से, येशु तेरे छूने से तेरे छूने से छूने से छूने से.हालात बदल जाते हैं,हालात बदल जाते हैं",
+          "r": "yeshu tere chhoonese, yeshu tere chhoonese tere chhoonese chhoonese chhoonese.haalaat badal jaate hain,haalaat badal jaate hain",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "याईर की बेटी को,येशु ने ज़िंदा किया…….(2)मुर्दा लाज़र को,येशु ने ज़िंदा किया…….(2)मुर्दे भी जी उठते हैं,मुर्दे भी जी उठते हैंयेशु तेरे आने से,येशु तेरे आने सेतेरे आने से तेरे आने से…….(2)Verse 3",
       "lines": [
         {
-          "n": "मुर्दे भी जी उठते हैं -२ यीशु तेरे आने से",
-          "r": "",
-          "e": ""
+          "n": "सूली पे डाकू को,येशु ने माफ़ किया",
+          "r": "soolee pe daakoo ko,yeshu ne maa kiyaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "सूली पे डाकू को, यीशु ने माफ़ किया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "खून की धारा से, सबको साफ़ किया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "बदकार बदल जाते हैं-2 यीशु तेरे आने से-",
-          "r": "",
+          "n": "खून की धारा से,सभों को साफ़ किया.बदकार बदल जाते हैं,येशु तेरे आने सेतेरे आने से तेरे आने से,तेरे आने से आने से आने से",
+          "r": "khoon kee dhaaraa se,sabhon ko saa kiyaa.badakaar badal jaate hain,yeshu tere aane setere aane setere aane se,tere aane se aane se aane se",
           "e": ""
         }
       ]
@@ -121,7 +80,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

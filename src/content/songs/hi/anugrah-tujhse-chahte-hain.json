@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "अनुग्रह तुझसे चाहते है",
-    "roman": "",
+    "roman": "anugrah tujhase chaahate hai",
     "en": ""
   },
   "aliases": [],
@@ -18,72 +18,101 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "अनुग्रह तुझसे चाहते हैं,  हे स्वर्गीय पिता हम आते है।",
-          "r": "",
-          "e": ""
-        },
+          "n": "अनुग्रह तुझसे चाहते हैं, हे स्वर्गीय पिता हम आते है।",
+          "r": "anugrah tujhase chaahate hain, he svargeey pitaa ham aate hai.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "कोई खूबी है न लियाकत, बख्शो हमको अपनी ताकत",
-          "r": "",
-          "e": ""
+          "r": "koee khoobee hai n liyaakat, bakhsho hamako apanee taakat",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खाली दिलों को लाते हैं।",
-          "r": "",
+          "r": "khaalee dilon ko laate hain.",
           "e": "",
           "x": 2
         },
         {
           "n": "हे स्वर्गीय पिता हम आते है",
-          "r": "",
+          "r": "he svargeey pitaa ham aate hai",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "हमने बहुत खताएँ की हैं, रहे निकम्मे जफाएँ की हैं,",
-          "r": "",
-          "e": ""
+          "r": "hamane bahut khataaen kee hain, rahe nikamme japhaaen kee hain,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "शर्म से सिर झुक जाते हैं।",
-          "r": "",
+          "r": "sharm se sir jhuk jaate hain.",
           "e": "",
           "x": 2
         },
         {
           "n": "हे स्वर्गीय पिता हम आते हैं।",
-          "r": "",
+          "r": "he svargeey pitaa ham aate hain.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "तुम हो शक्तिमान प्रभुजी, कुदरत तुम्हारी शान यीशु जी",
-          "r": "",
-          "e": ""
+          "r": "tum ho shaktimaan prabhujee, kudarat tumhaaree shaan yeeshu jee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हम्द-ओ-सन्ना हम गाते हैं",
-          "r": "",
+          "n": "हम्दओसन्ना हम गाते हैं",
+          "r": "hamd-o-sannaa ham gaate hain",
           "e": "",
           "x": 2
         },
         {
           "n": "हे स्वर्गीय पिता हम आते हैं।",
-          "r": "",
+          "r": "he svargeey pitaa ham aate hain.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "बंदे को तू कभी न भूले, दुःख सहे दुनियाँ में तूने,",
-          "r": "",
-          "e": ""
+          "r": "bande ko too kabhee n bhoole, duhkh sahe duniyaan men toone,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "उसी प्यार को चाहते हैं।",
-          "r": "",
+          "r": "usee pyaar ko chaahate hain.",
           "e": "",
           "x": 2
         },
         {
           "n": "हे स्वर्गीय पिता हम आते हैं।",
-          "r": "",
+          "r": "he svargeey pitaa ham aate hain.",
           "e": ""
         }
       ]
@@ -100,7 +129,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Prayer"
   ],
   "rights": {
     "status": "licensed",
@@ -111,7 +141,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

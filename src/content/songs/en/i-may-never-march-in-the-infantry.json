@@ -21,14 +21,20 @@
           "n": "I may never march in the infantry",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "ride on the cavalry, shoot in",
+          "n": "I may never march in the infantry",
           "r": "",
           "e": ""
         },
         {
-          "n": "artillery.",
+          "n": "Ride on the cavalry, shoot in artillery.",
           "r": "",
           "e": ""
         },
@@ -46,7 +52,7 @@
           "n": "I am in the lord’s army yes sir",
           "r": "",
           "e": "",
-          "x": 2
+          "x": 3
         }
       ]
     }

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आनन्द आनन्द आनन्द है",
-    "roman": "",
+    "roman": "aanand aanand aanand hai",
     "en": ""
   },
   "aliases": [],
@@ -19,19 +19,20 @@
       "lines": [
         {
           "n": "आनन्द आनन्द आनन्द है,",
-          "r": "",
+          "r": "aanand aanand aanand hai,",
           "e": "",
           "x": 2
         },
         {
           "n": "अब्दी मुहब्बत से हमें प्रेम किया,",
-          "r": "",
+          "r": "abdee muhabbat se hamen prem kiyaa,",
           "e": ""
         },
         {
           "n": "अपना बेटा हमें बना लिया, ये हमारा सौभाग्य है।",
-          "r": "",
-          "e": ""
+          "r": "apanaa betaa hamen banaa liyaa, ye hamaaraa saubhaagy hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -41,13 +42,13 @@
       "lines": [
         {
           "n": "हल्लेलुय्याह सदा गायेंगें,",
-          "r": "",
+          "r": "halleluyyaah sadaa gaayengen,",
           "e": "",
           "x": 2
         },
         {
           "n": "हम प्रभु यीशु के लिए।",
-          "r": "",
+          "r": "ham prabhu yeeshu ke lie.",
           "e": ""
         }
       ]
@@ -58,19 +59,20 @@
       "lines": [
         {
           "n": "आनन्द आनन्द आनन्द है,",
-          "r": "",
+          "r": "aanand aanand aanand hai,",
           "e": "",
           "x": 2
         },
         {
           "n": "आनन्द के तेल से मस्सा किया है,",
-          "r": "",
+          "r": "aanand ke tel se massaa kiyaa hai,",
           "e": ""
         },
         {
           "n": "पवित्र स्थान में दाखिल हुए, ये हमारा सौभाग्य है।",
-          "r": "",
-          "e": ""
+          "r": "pavitr sthaan men daakhil hue, ye hamaaraa saubhaagy hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -80,19 +82,20 @@
       "lines": [
         {
           "n": "आनन्द आनन्द आनन्द है,",
-          "r": "",
+          "r": "aanand aanand aanand hai,",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रभु की स्तुति करना आनन्द है,",
-          "r": "",
+          "r": "prabhu kee stuti karanaa aanand hai,",
           "e": ""
         },
         {
           "n": "प्रभु की सेवा करेंगें सदा, ये हमारा सौभाग्य है।",
-          "r": "",
-          "e": ""
+          "r": "prabhu kee sevaa karengen sadaa, ye hamaaraa saubhaagy hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -102,19 +105,20 @@
       "lines": [
         {
           "n": "आनन्द आनन्द आनन्द है,",
-          "r": "",
+          "r": "aanand aanand aanand hai,",
           "e": "",
           "x": 2
         },
         {
           "n": "प्रभु के आगमन की खुशी है,",
-          "r": "",
+          "r": "prabhu ke aagaman kee khushee hai,",
           "e": ""
         },
         {
           "n": "ले जाएगा हमें ललकार के साथ, ये हमारा सौभाग्य है।",
-          "r": "",
-          "e": ""
+          "r": "le jaaegaa hamen lalakaar ke saath, ye hamaaraa saubhaagy hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -124,19 +128,20 @@
       "lines": [
         {
           "n": "आनन्द आनन्द आनन्द है,",
-          "r": "",
+          "r": "aanand aanand aanand hai,",
           "e": "",
           "x": 2
         },
         {
           "n": "सिय्योन जलाल में वास करेंगें,",
-          "r": "",
+          "r": "siyyon jalaal men vaas karengen,",
           "e": ""
         },
         {
           "n": "पिता के दाहिने बैठ जायेंगें, ये हमारा सौभाग्य है।",
-          "r": "",
-          "e": ""
+          "r": "pitaa ke daahine baith jaayengen, ye hamaaraa saubhaagy hai.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -152,7 +157,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -163,7 +169,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

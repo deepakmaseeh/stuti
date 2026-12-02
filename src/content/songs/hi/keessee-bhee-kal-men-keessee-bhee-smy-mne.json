@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "कीस्सी भी काल में… कीस्सी भी समय मंे",
-    "roman": "",
+    "roman": "keessee bhee kaal men keessee bhee samay man",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "कीस्सी भी काल में… कीस्सी भी समय मंे",
-          "r": "",
+          "n": "कीस्सी भी काल में कीस्सी भी समय मंे",
+          "r": "keessee bhee kaal men keessee bhee samay man",
           "e": ""
         },
         {
           "n": "धन्यवाद के साथ स्तुती करू",
-          "r": "",
+          "r": "dhanyavaad ke saath stutee karoo",
           "e": ""
         },
         {
           "n": "येशु तेरी आराधना सदा मैं करू",
-          "r": "",
+          "r": "yeshu teree aaraadhanaa sadaa main karoo",
           "e": ""
         },
         {
           "n": "हर समय तेरी महिमा करू",
-          "r": "",
+          "r": "har samay teree mahimaa karoo",
           "e": ""
         }
       ]
@@ -44,13 +44,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "आदि भी तु है… अन्त भी तु है",
-          "r": "",
+          "n": "आदि भी तु है अन्त भी तु है",
+          "r": "aadi bhee tu hai ant bhee tu hai",
           "e": ""
         },
         {
-          "n": "ज्योती भी तु है … मेरा बन्त भी है",
-          "r": "",
+          "n": "ज्योती भी तु है मेरा बन्त भी है",
+          "r": "jyotee bhee tu hai meraa bant bhee hai",
           "e": ""
         }
       ]
@@ -60,13 +60,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "ऊँचाई में तु … गहराई में तु",
-          "r": "",
+          "n": "ऊँचाई में तु गहराई में तु",
+          "r": "oonchaaee men tu gaharaaee men tu",
           "e": ""
         },
         {
-          "n": "भीमारी में तु … मेरा मार्ग में भी तु",
-          "r": "",
+          "n": "भीमारी में तु मेरा मार्ग में भी तु",
+          "r": "bheemaaree men tu meraa maarg men bhee tu",
           "e": ""
         }
       ]
@@ -76,13 +76,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "दुख के समय… मेरा आनन्द भी है तु",
-          "r": "",
+          "n": "दुख के समय मेरा आनन्द भी है तु",
+          "r": "dukh ke samay meraa aanand bhee hai tu",
           "e": ""
         },
         {
-          "n": "कष्ट के समय… मेरा प्राीय भी है तु",
-          "r": "",
+          "n": "कष्ट के समय मेरा प्राीय भी है तु",
+          "r": "kasht ke samay meraa praay bhee hai tu",
           "e": ""
         }
       ]
@@ -92,13 +92,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "छुटकारा भी तु… मेरा चरवाहा भी तु",
-          "r": "",
+          "n": "छुटकारा भी तु मेरा चरवाहा भी तु",
+          "r": "chhutakaaraa bhee tu meraa charavaahaa bhee tu",
           "e": ""
         },
         {
-          "n": "आदर भी तु… मेरी महीमा भी तु",
-          "r": "",
+          "n": "आदर भी तु मेरी महीमा भी तु",
+          "r": "aadar bhee tu meree maheemaa bhee tu",
           "e": ""
         }
       ]
@@ -108,13 +108,13 @@
       "label": "Verse 6",
       "lines": [
         {
-          "n": "मेरा प्रभु भी तु…,मेरा जीवन भी तु",
-          "r": "",
+          "n": "मेरा प्रभु भी तु,मेरा जीवन भी तु",
+          "r": "meraa prabhu bhee tu,meraa jeevan bhee tu",
           "e": ""
         },
         {
-          "n": "राजा भी राज… मेरा सरवस्ट भी तु",
-          "r": "",
+          "n": "राजा भी राज मेरा सरवस्ट भी तु",
+          "r": "raajaa bhee raaj meraa saravast bhee tu",
           "e": ""
         }
       ]
@@ -147,7 +147,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

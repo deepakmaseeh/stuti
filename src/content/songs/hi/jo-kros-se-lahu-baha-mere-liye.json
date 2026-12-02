@@ -8,43 +8,66 @@
   ],
   "title": {
     "native": "जो क्रूस से लहू बहा, मेरे लिए",
-    "roman": "",
+    "roman": "jo kroos se lahoo bahaa, mere lie",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "जो क्रूस से लहू बहा, मेरे लिए",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "जो क्रूस से लहू बहा, मेरे लिए",
-          "r": "",
+          "r": "jo kroos se lahoo bahaa, mere lie",
           "e": "",
           "x": 2
         },
         {
           "n": "काफी है वह मेरे गुनाह, धोने के लिये",
-          "r": "",
+          "r": "kaaphee hai vah mere gunaah, dhone ke liye",
           "e": "",
           "x": 2
         },
         {
           "n": "जो क्रूस से लहू बहा मेरे लिए",
-          "r": "",
+          "r": "jo kroos se lahoo bahaa mere lie",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "दुखों को मेरे वो उठा लिया,",
+          "r": "dukhon ko mere vo uthaa liyaa,",
+          "e": ""
+        },
+        {
+          "n": "अपराधों के कारण वो, घायल हुआ",
+          "r": "aparaadhon ke kaaran vo, ghaayal huaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरी शान्ति के लिये उस पर ताड़ना पड़ी",
+          "r": "meree shaanti ke liye us par taaranaa paree",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "उसके कोड़े खाने से ही, क्षमा मैं पाया",
+          "r": "usake kore khaane se hee, kshamaa main paayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जो क्रूस से लहू...................",
+          "r": "jo kroos se lahoo...................",
+          "e": ""
         }
       ]
     },
@@ -53,69 +76,31 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दुखों को मेरे वो उठा लिया,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अपराधों के कारण वो, घायल हुआ",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरी शान्ति के लिये उस पर ताड़ना पड़ी",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "उसके कोड़े खाने से ही, क्षमा मैं पाया",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "जो क्रूस से लहू...................",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "प्याले को उसने उठाकर कहा,",
-          "r": "",
+          "r": "pyaale ko usane uthaakar kahaa,",
           "e": ""
         },
         {
           "n": "मेरे लहू की यही एक नई वाचा",
-          "r": "",
-          "e": ""
+          "r": "mere lahoo kee yahee ek naee vaachaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "है बहाया ये लहू, तेरे गुनाह के लिये",
-          "r": "",
+          "r": "hai bahaayaa ye lahoo, tere gunaah ke liye",
           "e": "",
           "x": 2
         },
         {
           "n": "इस में से जो भी पीयेगा, कभी न मरेगा",
-          "r": "",
+          "r": "is men se jo bhee peeyegaa, kabhee n maregaa",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+        },
         {
           "n": "जो क्रूस से लहू...................",
-          "r": "",
+          "r": "jo kroos se lahoo...................",
           "e": ""
         }
       ]
@@ -132,7 +117,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Good Friday"
   ],
   "rights": {
     "status": "licensed",
@@ -143,7 +129,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

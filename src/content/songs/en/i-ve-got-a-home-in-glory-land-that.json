@@ -21,9 +21,20 @@
           "n": "I’ve got a home in glory land that",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "I’ve got a home in glory land that",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "outstands the sun",
+          "n": "Outstands the sun",
           "r": "",
           "e": "",
           "x": 3
@@ -45,25 +56,15 @@
           "e": ""
         },
         {
-          "n": "remember me",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "I took Jesus as my savior you",
+          "n": "Remember me",
           "r": "",
           "e": ""
         },
         {
-          "n": "take him too",
+          "n": "I took Jesus as my savior you take him too",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

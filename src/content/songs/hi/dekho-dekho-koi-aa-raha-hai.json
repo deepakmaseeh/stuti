@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "देखो देखो कोई आ रहा है",
-    "roman": "",
+    "roman": "dekho dekho koee aa rahaa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,23 +19,15 @@
       "lines": [
         {
           "n": "देखो देखो कोई आ रहा है, कैसी महिमा! मसीह आ रहा है।",
-          "r": "",
-          "e": ""
+          "r": "dekho dekho koee aa rahaa hai, kaisee mahimaa! maseeh aa rahaa hai.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आँखें अपनी उठाकर तो देखो, कैसी शान से मसीह आ रहा है।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "वो भी कैसी सवारी है देखो, आसमान की बेदारी तो देखो",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "बाजे बजते हैं, दूत गाते है, कैसे शान से मसीह आ रहा है।",
-          "r": "",
-          "e": ""
+          "r": "aankhen apanee uthaakar to dekho, kaisee shaan se maseeh aa rahaa hai.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -44,13 +36,14 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "वहाँ सूरज और चाँद है न कोई, अब तो मुर्दे पड़ें हैं न कोई",
-          "r": "",
-          "e": ""
+          "n": "वो भी कैसी सवारी है देखो, आसमान की बेदारी तो देखो",
+          "r": "vo bhee kaisee savaaree hai dekho, aasamaan kee bedaaree to dekho",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "हम सब डरते हैं, और काँपते हैं, न्याय करने मसीह आ रहा है।",
-          "r": "",
+          "n": "बाजे बजते हैं, दूत गाते है, कैसे शान से मसीह आ रहा है।",
+          "r": "baaje bajate hain, doot gaate hai, kaise shaan se maseeh aa rahaa hai.",
           "e": ""
         }
       ]
@@ -60,13 +53,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "अब नहीं है वो काँटों का मुकुट, वह तो पहने है महिमा का मुकुट",
-          "r": "",
-          "e": ""
+          "n": "वहाँ सूरज और चाँद है न कोई, अब तो मुर्दे पड़ें हैं न कोई",
+          "r": "vahaan sooraj aur chaand hai n koee, ab to murde pn hain n koee",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "कैसी प्यारी दुल्हन! जो संवारी हुई! जिसको लेने मसीह आ रहा है।",
-          "r": "",
+          "n": "हम सब डरते हैं, और काँपते हैं, न्याय करने मसीह आ रहा है।",
+          "r": "ham sab darate hain, aur kaanpate hain, nyaay karane maseeh aa rahaa hai.",
           "e": ""
         }
       ]
@@ -76,13 +70,31 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "यह दुनिया हमारी मिटेगी, एक नई दुनिया फिर से बनेगी",
-          "r": "",
+          "n": "अब नहीं है वो काँटों का मुकुट, वह तो पहने है महिमा का मुकुट",
+          "r": "ab naheen hai vo kaanton kaa mukut, vah to pahane hai mahimaa kaa mukut",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "कैसी प्यारी दुल्हन! जो संवारी हुई! जिसको लेने मसीह आ रहा है।",
+          "r": "kaisee pyaaree dulhan! jo sanvaaree huee! jisako lene maseeh aa rahaa hai.",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "यह दुनिया हमारी मिटेगी, एक नई दुनिया फिर से बनेगी",
+          "r": "yah duniyaa hamaaree mitegee, ek naee duniyaa phir se banegee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सब नया होगा, जग नया होगा, राज्य करने मसीह आ रहा है।",
-          "r": "",
+          "r": "sab nayaa hogaa, jag nayaa hogaa, raajy karane maseeh aa rahaa hai.",
           "e": ""
         }
       ]
@@ -99,7 +111,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Second Coming"
   ],
   "rights": {
     "status": "licensed",
@@ -110,7 +123,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

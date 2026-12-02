@@ -8,40 +8,47 @@
   ],
   "title": {
     "native": "यीशु तेरी कृपा से",
-    "roman": "",
+    "roman": "yeeshu teree kripaa se",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
+          "n": "येशु तेरी दया से, मैं जीवन जीता हूँ",
+          "r": "yeshu teree dayaa se, main jeevan jeetaa hoon",
+          "e": ""
+        },
+        {
           "n": "यीशु तेरी कृपा से, मैं आगे बढ़ता हूँ",
-          "r": "",
+          "r": "yeeshu teree kripaa se, main aage barhataa hoon",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धन्यवाद...धन्यवाद...यीशु तेरी धन्यवाद",
+          "r": "dhanyavaad...dhanyavaad...yeeshu teree dhanyavaad",
           "e": ""
         }
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "धन्यवाद...धन्यवाद...यीशु तेरी धन्यवाद",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "फूलों में रंग तुने डाला, पंछी को गाना तुने शिखाया",
-          "r": "",
+          "r": "phoolon men rang tune daalaa, panchhee ko gaanaa tune shikhaayaa",
           "e": ""
         },
         {
           "n": "सागर से गहरा प्यार तेरा, आसमानों से तुं है उँचा",
-          "r": "",
-          "e": ""
+          "r": "saagar se gaharaa pyaar teraa, aasamaanon se tun hai unchaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -51,13 +58,14 @@
       "lines": [
         {
           "n": "भोजन से तृप्त करता, तन को मेरे कपड़ो से ढकता",
-          "r": "",
+          "r": "bhojan se tript karataa, tan ko mere kaparo se dhakataa",
           "e": ""
         },
         {
-          "n": "मेरे सारे दु:ख दर्द को, नृत्य में बदल देता है",
-          "r": "",
-          "e": ""
+          "n": "मेरे सारे दुख दर्द को, नृत्य में बदल देता है",
+          "r": "mere saare dukh dard ko, nrity men badal detaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -67,13 +75,14 @@
       "lines": [
         {
           "n": "तुं है यहोवा सालोम, शांति देनेवाला",
-          "r": "",
+          "r": "tun hai yahovaa saalom, shaanti denevaalaa",
           "e": ""
         },
         {
           "n": "तुं है यहोवा नीस्सी, जय हरदम देनेवाला",
-          "r": "",
-          "e": ""
+          "r": "tun hai yahovaa neessee, jay haradam denevaalaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -83,13 +92,14 @@
       "lines": [
         {
           "n": "यीशु तेरी दया से, मैं जीवन जीता हूँ",
-          "r": "",
+          "r": "yeeshu teree dayaa se, main jeevan jeetaa hoon",
           "e": ""
         },
         {
           "n": "यीशु तेरी कृपा से, अब तक मरा नहीं जींदा हूं मैं",
-          "r": "",
-          "e": ""
+          "r": "yeeshu teree kripaa se, ab tak maraa naheen jeendaa hoon main",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -98,29 +108,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "धन्यवाद....(2), राजा तेरा धन्यवाद",
-          "r": "",
+          "n": "धन्यवाद...., राजा तेरा धन्यवाद",
+          "r": "dhanyavaad...., raajaa teraa dhanyavaad",
           "e": ""
         },
         {
-          "n": "धन्यवाद....(2), यीशु तेरा धन्यवाद",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "धन्यवाद....(2), पिता तेरा धन्यवाद",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "धन्यवाद....(2), यीशु तेरा धन्यवाद",
-          "r": "",
+          "n": "धन्यवाद...., यीशु तेरा धन्यवाद",
+          "r": "dhanyavaad...., yeeshu teraa dhanyavaad",
           "e": ""
         }
       ]
@@ -148,7 +142,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

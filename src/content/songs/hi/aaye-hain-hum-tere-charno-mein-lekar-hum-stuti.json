@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आये है हम तेरे चरणों में लेकर हम स्तुति",
-    "roman": "",
+    "roman": "aaye hai ham tere charanon men lekar ham stuti",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "आये है हम तेरे चरणों में लेकर हम स्तुति",
-          "r": "",
+          "r": "aaye hai ham tere charanon men lekar ham stuti",
           "e": ""
         },
         {
-          "n": "आये है हम तेरे चरणों में लेकर हम स्तुति",
-          "r": "",
-          "e": ""
+          "n": "आये है हम तेरे चरणों में लेकर हम, स्तुति",
+          "r": "aaye hai ham tere charanon men lekar ham, stuti",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,8 +35,8 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हाल्लेलुयाह हाल्लेलुयाह, हाल्लेलुयाह हाल्लेलुयाह-2",
-          "r": "",
+          "n": "हाल्लेलुयाह हाल्लेलुयाह, हाल्लेलुयाह हाल्लेलुयाह",
+          "r": "haalleluyaah haalleluyaah, haalleluyaah haalleluyaah-",
           "e": ""
         }
       ]
@@ -46,13 +47,14 @@
       "lines": [
         {
           "n": "हम बच्चें हैं परम पिता के बढ़ना है हमें वचनों में",
-          "r": "",
+          "r": "ham bachchen hain param pitaa ke bnaa hai hamen vachanon men",
           "e": ""
         },
         {
           "n": "हम बच्चें हैं परम पिता के बढ़ना है हमें वचनों में",
-          "r": "",
-          "e": ""
+          "r": "ham bachchen hain param pitaa ke bnaa hai hamen vachanon men",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -62,13 +64,14 @@
       "lines": [
         {
           "n": "मिलती है हमें तुझमे शांती देता तू हमें पापों से मुक्ति",
-          "r": "",
+          "r": "milatee hai hamen tujhame shaantee detaa too hamen paapon se mukti",
           "e": ""
         },
         {
           "n": "मिलती है हमें तुझमे शांती देता तू हमें पापों से मुक्ति",
-          "r": "",
-          "e": ""
+          "r": "milatee hai hamen tujhame shaantee detaa too hamen paapon se mukti",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -78,13 +81,14 @@
       "lines": [
         {
           "n": "हम तैयार यीशु तेरे लिए जल्दी आ तू हम को लेने",
-          "r": "",
+          "r": "ham taiyaar yeeshu tere lie jaldee aa too ham ko lene",
           "e": ""
         },
         {
           "n": "हम तैयार यीशु तेरे लिए जल्दी आ तू हम को लेने",
-          "r": "",
-          "e": ""
+          "r": "ham taiyaar yeeshu tere lie jaldee aa too ham ko lene",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -114,7 +118,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

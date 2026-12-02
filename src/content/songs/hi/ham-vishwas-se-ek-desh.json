@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हम विश्वास से एक देश देखें हैं",
-    "roman": "",
+    "roman": "ham vishvaas se ek desh dekhen hain",
     "en": ""
   },
   "aliases": [],
@@ -18,28 +18,28 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "5714365985340हम विश्वास से एक देश देखें हैं,",
-          "r": "",
+          "n": "हम विश्वास से एक देश देखें हैं,",
+          "r": "ham vishvaas se ek desh dekhen hain,",
           "e": ""
         },
         {
           "n": "जो है सूर्य से अधिक ज्योतिमान,",
-          "r": "",
+          "r": "jo hai soory se adhik jyotimaan,",
           "e": ""
         },
         {
           "n": "वहाँ यीशु कर रहा तैयार, सबके लिए एक रहने का स्थान।",
-          "r": "",
+          "r": "vahaan yeeshu kar rahaa taiyaar, sabake lie ek rahane kaa sthaan.",
           "e": ""
         },
         {
           "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
           "e": ""
         },
         {
           "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
           "e": ""
         }
       ]
@@ -50,17 +50,27 @@
       "lines": [
         {
           "n": "अपने काम से विश्राम करेंगे,",
-          "r": "",
+          "r": "apane kaam se vishraam karenge,",
           "e": ""
         },
         {
-          "n": "दुख और क्लेश और सब कष्ट होंगे दूर;",
-          "r": "",
+          "n": "दुख और क्लेश और सब कष्ट होंगे दूर",
+          "r": "dukh aur klesh aur sab kasht honge door",
           "e": ""
         },
         {
           "n": "स्तुती भजन मनोहर वहाँ, हम सब गायेंगे हाल्लेलूय्याह।",
-          "r": "",
+          "r": "stutee bhajan manohar vahaan, ham sab gaayenge haallelooyyaah.",
+          "e": ""
+        },
+        {
+          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
+          "e": ""
+        },
+        {
+          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
           "e": ""
         }
       ]
@@ -70,13 +80,23 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "यीशु के साथ रहेंगे वहाँ, सन्तों के साथ रहेंगे वहाँ;",
-          "r": "",
+          "n": "यीशु के साथ रहेंगे वहाँ, सन्तों के साथ रहेंगे वहाँ",
+          "r": "yeeshu ke saath rahenge vahaan, santon ke saath rahenge vahaan",
           "e": ""
         },
         {
           "n": "फिर न होगा सन्ताप और विलाप, यीशु पोछेगा आँसू वहाँ।",
-          "r": "",
+          "r": "phir n hogaa santaap aur vilaap, yeeshu pochhegaa aansoo vahaan.",
+          "e": ""
+        },
+        {
+          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
+          "e": ""
+        },
+        {
+          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
           "e": ""
         }
       ]
@@ -86,13 +106,23 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "उस देश के आनन्द के सामने, इस पृथ्वी का अनन्द कुछ नहीं;",
-          "r": "",
+          "n": "उस देश के आनन्द के सामने, इस पृथ्वी का अनन्द कुछ नहीं",
+          "r": "us desh ke aanand ke saamane, is prithvee kaa anand kuchh naheen",
           "e": ""
         },
         {
           "n": "उस देश के मीठे गान के सामने, इस पृथ्वी का संगीत कुछ नहीं।",
-          "r": "",
+          "r": "us desh ke meethe gaan ke saamane, is prithvee kaa sangeet kuchh naheen.",
+          "e": ""
+        },
+        {
+          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
+          "e": ""
+        },
+        {
+          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
+          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
           "e": ""
         }
       ]
@@ -120,7 +150,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

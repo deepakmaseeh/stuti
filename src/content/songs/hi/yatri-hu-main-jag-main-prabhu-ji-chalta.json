@@ -8,47 +8,36 @@
   ],
   "title": {
     "native": "यात्री हूँ मैं जग में प्रभुजी",
-    "roman": "",
+    "roman": "yaatree hoon main jag men prabhujee",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यात्री हूँ मैं जग में प्रभुजी",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "यात्री हूँ मैं जग में प्रभुजी,",
-          "r": "",
+          "r": "yaatree hoon main jag men prabhujee,",
           "e": "",
           "x": 2
         },
         {
           "n": "चलता हूँ मार्ग में तेरा",
-          "r": "",
+          "r": "chalataa hoon maarg men teraa",
           "e": "",
           "x": 2
         },
         {
           "n": "वो निशान तू ही है यीशु जी,",
-          "r": "",
+          "r": "vo nishaan too hee hai yeeshu jee,",
           "e": "",
           "x": 2
         },
         {
           "n": "बन्दरगाह तू मेरा बन्दरगाह तू मेरा।",
-          "r": "",
+          "r": "bandaragaah too meraa bandaragaah too meraa.",
           "e": ""
         }
       ]
@@ -59,25 +48,25 @@
       "lines": [
         {
           "n": "सोचा था मैं यह जग मेरा,",
-          "r": "",
+          "r": "sochaa thaa main yah jag meraa,",
           "e": "",
           "x": 2
         },
         {
           "n": "खेस कुटुम्ब सब बहुत है प्यारा",
-          "r": "",
+          "r": "khes kutumb sab bahut hai pyaaraa",
           "e": "",
           "x": 2
         },
         {
           "n": "धोखा सब! कोई न सहारा,",
-          "r": "",
+          "r": "dhokhaa sab! koee n sahaaraa,",
           "e": "",
           "x": 2
         },
         {
           "n": "व्यर्थ ही व्यर्थ है सारा व्यर्थ ही व्यर्थ है सारा।",
-          "r": "",
+          "r": "vyarth hee vyarth hai saaraa vyarth hee vyarth hai saaraa.",
           "e": ""
         }
       ]
@@ -88,25 +77,25 @@
       "lines": [
         {
           "n": "धन दौलत सब मान और इज्जत,",
-          "r": "",
+          "r": "dhan daulat sab maan aur ijjat,",
           "e": "",
           "x": 2
         },
         {
           "n": "यहीं रहेगा जल जाएगा",
-          "r": "",
+          "r": "yaheen rahegaa jal jaaegaa",
           "e": "",
           "x": 2
         },
         {
           "n": "यह जगत! पाप से है भरा,",
-          "r": "",
+          "r": "yah jagat! paap se hai bharaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "श्राप ही श्राप है सारा श्राप ही श्राप है सारा।",
-          "r": "",
+          "r": "shraap hee shraap hai saaraa shraap hee shraap hai saaraa.",
           "e": ""
         }
       ]
@@ -117,25 +106,25 @@
       "lines": [
         {
           "n": "ऐसा कर प्रभु अन्त मैं जानूँ,",
-          "r": "",
+          "r": "aisaa kar prabhu ant main jaanoon,",
           "e": "",
           "x": 2
         },
         {
           "n": "और जानूँ मेरी आयु के दिन को",
-          "r": "",
+          "r": "aur jaanoon meree aayu ke din ko",
           "e": "",
           "x": 2
         },
         {
           "n": "अब बता कैसा अनित्य हूँ,",
-          "r": "",
+          "r": "ab bataa kaisaa anity hoon,",
           "e": "",
           "x": 2
         },
         {
           "n": "खेदित हूँ मैं पूरा, खेदित हूँ मैं पूरा।",
-          "r": "",
+          "r": "khedit hoon main pooraa, khedit hoon main pooraa.",
           "e": ""
         }
       ]
@@ -146,25 +135,25 @@
       "lines": [
         {
           "n": "जान गया मैं उस दिन प्रभुजी,",
-          "r": "",
+          "r": "jaan gayaa main us din prabhujee,",
           "e": "",
           "x": 2
         },
         {
           "n": "बदला जीवन लहू से मेरा",
-          "r": "",
+          "r": "badalaa jeevan lahoo se meraa",
           "e": "",
           "x": 2
         },
         {
           "n": "बड़ा आनन्द तू ने कहा था,",
-          "r": "",
+          "r": "b aanand too ne kahaa thaa,",
           "e": "",
           "x": 2
         },
         {
           "n": "पाप क्षमा हुआ तेरा, पाप क्षमा हुआ तेरा।",
-          "r": "",
+          "r": "paap kshamaa huaa teraa, paap kshamaa huaa teraa.",
           "e": ""
         }
       ]
@@ -175,25 +164,25 @@
       "lines": [
         {
           "n": "इस जग में अब मैं हू मुसाफिर,",
-          "r": "",
+          "r": "is jag men ab main hoo musaaphir,",
           "e": "",
           "x": 2
         },
         {
           "n": "क्रूस उठाकर चलता रहूँगा",
-          "r": "",
+          "r": "kroos uthaakar chalataa rahoongaa",
           "e": "",
           "x": 2
         },
         {
           "n": "पाया मैं। अनमोल धन को,",
-          "r": "",
+          "r": "paayaa main. anamol dhan ko,",
           "e": "",
           "x": 2
         },
         {
           "n": "है जो यीशु से भरा, है जो यीशु से भरा।",
-          "r": "",
+          "r": "hai jo yeeshu se bharaa, hai jo yeeshu se bharaa.",
           "e": ""
         }
       ]
@@ -204,25 +193,25 @@
       "lines": [
         {
           "n": "आँख जब मेरी बन्द हो जाए,",
-          "r": "",
+          "r": "aankh jab meree band ho jaae,",
           "e": "",
           "x": 2
         },
         {
           "n": "यात्रा मेरी पूरी हो जाए",
-          "r": "",
+          "r": "yaatraa meree pooree ho jaae",
           "e": "",
           "x": 2
         },
         {
           "n": "पहुचूँ मैं स्वर्गीय वतन में,",
-          "r": "",
+          "r": "pahuchoon main svargeey vatan men,",
           "e": "",
           "x": 2
         },
         {
           "n": "यह है गीत अब मेरा यह है गीत अब मेरा।",
-          "r": "",
+          "r": "yah hai geet ab meraa yah hai geet ab meraa.",
           "e": ""
         }
       ]
@@ -239,7 +228,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -250,7 +240,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

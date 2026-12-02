@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "शोर दुनिया में ये हो गया",
-    "roman": "",
+    "roman": "shor duniyaa men ye ho gayaa",
     "en": ""
   },
   "aliases": [],
@@ -19,68 +19,111 @@
       "lines": [
         {
           "n": "शोर दुनिया में ये हो गया",
-          "r": "",
-          "e": ""
+          "r": "shor duniyaa men ye ho gayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आज पैदा मसीह हो गया",
-          "r": "",
-          "e": ""
-        },
+          "r": "aaj paidaa maseeh ho gayaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "दुनियाँ वालों उठों नींद से",
-          "r": "",
-          "e": ""
+          "r": "duniyaan vaalon uthon neend se",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जागने का समय आ गया है",
-          "r": "",
-          "e": ""
+          "r": "jaagane kaa samay aa gayaa hai",
+          "e": "",
+          "x": 2
         },
         {
+          "n": "आज पैदा मसीह हो गया",
+          "r": "aaj paidaa maseeh ho gayaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
           "n": "गड़रिये रात में भेड़ों को चराते थे",
-          "r": "",
-          "e": ""
+          "r": "griye raat men bhen ko charaate the",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दूत संदेश ये दे गया,",
-          "r": "",
-          "e": ""
+          "r": "doot sandesh ye de gayaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आज पैदा मसीह हो गया।",
-          "r": "",
-          "e": ""
-        },
+          "r": "aaj paidaa maseeh ho gayaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "स्वर्ग झूम-झूम करके ये गाता था",
-          "r": "",
-          "e": ""
+          "n": "स्वर्ग झूमझूम करके ये गाता था",
+          "r": "svarg jhoom-jhoom karake ye gaataa thaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "सारी दुनियाँ का नूर आ गया",
-          "r": "",
-          "e": ""
+          "r": "saaree duniyaan kaa noor aa gayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आज पैदा मसीह हो गया।",
-          "r": "",
-          "e": ""
-        },
+          "r": "aaj paidaa maseeh ho gayaa.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "मंजूसी सोना मुर्र लोबान ले के आए थे",
-          "r": "",
-          "e": ""
+          "r": "manjoosee sonaa murr lobaan le ke aae the",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुक्तिदाता यीशु आ गया,",
-          "r": "",
-          "e": ""
+          "r": "muktidaataa yeeshu aa gayaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आज पैदा मसीह हो गया।",
-          "r": "",
-          "e": ""
+          "r": "aaj paidaa maseeh ho gayaa.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -96,7 +139,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -107,7 +151,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

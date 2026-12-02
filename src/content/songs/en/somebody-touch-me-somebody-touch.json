@@ -21,24 +21,102 @@
           "n": "Somebody touch me somebody touch",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "me",
+          "n": "While I was praying somebody touched me",
           "r": "",
           "e": ""
         },
         {
-          "n": "Somebody touch my soul",
+          "n": "While I was praying somebody touched me",
           "r": "",
           "e": ""
         },
         {
-          "n": "When I was praying, praying to Jesus,",
+          "n": "While I was praying somebody touched me",
           "r": "",
           "e": ""
         },
         {
-          "n": "Jesus touch my soul",
+          "n": "Must've been the hand of the Lord",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "Glory,glory,glory somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Glory,glory, glory somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "Glory, glory,glory somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "It Must've been the hand of the Lord",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "While I was singing somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "While I was singing somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "While I was singing somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "It Must've been the hand of the Lord",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "While I was preaching somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "While I was preaching somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "While I was preaching somebody touched me",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "It Must've been the hand of the Lord",
           "r": "",
           "e": ""
         }

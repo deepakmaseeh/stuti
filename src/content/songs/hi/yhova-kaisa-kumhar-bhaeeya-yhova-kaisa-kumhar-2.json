@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "- यहोवा कैसा कुम्हार भाईया, यहोवा कैसा कुम्हार (2)",
-    "roman": "",
+    "roman": "- yahovaa kaisaa kumhaar bhaaeeyaa, yahovaa kaisaa kumhaar",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "यहोवा कैसा कुम्हार भाईया, यहोवा कैसा कुम्हार",
-          "r": "",
+          "r": "yahovaa kaisaa kumhaar bhaaeeyaa, yahovaa kaisaa kumhaar",
           "e": "",
           "x": 2
         }
@@ -30,8 +30,8 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मिट्टी सान-सान, मनुष्य बनाया",
-          "r": "",
+          "n": "मिट्टी सानसान, मनुष्य बनाया",
+          "r": "mittee saan-saan, manushy banaayaa",
           "e": "",
           "x": 2
         }
@@ -43,7 +43,7 @@
       "lines": [
         {
           "n": "गोरा बनाया, काला बनाया",
-          "r": "",
+          "r": "goraa banaayaa, kaalaa banaayaa",
           "e": "",
           "x": 2
         }
@@ -55,7 +55,7 @@
       "lines": [
         {
           "n": "मोटा बनाया, पतला बनाया",
-          "r": "",
+          "r": "motaa banaayaa, patalaa banaayaa",
           "e": "",
           "x": 2
         }
@@ -67,7 +67,7 @@
       "lines": [
         {
           "n": "नाटा बनाया, लम्बा बनाया",
-          "r": "",
+          "r": "naataa banaayaa, lambaa banaayaa",
           "e": "",
           "x": 2
         }
@@ -79,7 +79,7 @@
       "lines": [
         {
           "n": "मुझको बनाया, आपको बनाया",
-          "r": "",
+          "r": "mujhako banaayaa, aapako banaayaa",
           "e": "",
           "x": 2
         }
@@ -112,7 +112,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

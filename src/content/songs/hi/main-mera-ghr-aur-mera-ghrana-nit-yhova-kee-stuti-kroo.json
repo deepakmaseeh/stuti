@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मैं मेरा घर और मेरा घराना, नित यहोवा की स्तुति करू",
-    "roman": "Ebenezere",
+    "roman": "main meraa ghar aur meraa gharaanaa, nit yahovaa kee stuti karoo",
     "en": ""
   },
   "aliases": [
@@ -21,32 +21,34 @@
       "lines": [
         {
           "n": "मैं मेरा घर और मेरा घराना, नित यहोवा की स्तुति करू",
-          "r": "",
-          "e": ""
+          "r": "main meraa ghar aur meraa gharaanaa, nit yahovaa kee stuti karoo",
+          "e": "",
+          "x": 2
         },
         {
           "n": "माँ के समान तूने प्यार किया, हर दर्द को तूने सहलाया",
-          "r": "",
-          "e": ""
+          "r": "maan ke samaan toone pyaar kiyaa, har dard ko toone sahalaayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "एबेनेज़र, एबेनेज़र, तूने मुझे संभाला",
-          "r": "",
+          "r": "ebenezar, ebenezar, toone mujhe sanbhaalaa",
           "e": ""
         },
         {
           "n": "एबेनेज़र, एबेनेज़र, तूने मुझे बचाया है",
-          "r": "",
+          "r": "ebenezar, ebenezar, toone mujhe bachaayaa hai",
           "e": ""
         },
         {
           "n": "धन्य धन्य धन्यवाद, अब्बा पिता तेरा धन्यवाद",
-          "r": "",
+          "r": "dhany dhany dhanyavaad, abbaa pitaa teraa dhanyavaad",
           "e": ""
         },
         {
           "n": "धन्य धन्य धन्यवाद, गले से लगाया धन्यवाद",
-          "r": "",
+          "r": "dhany dhany dhanyavaad, gale se lagaayaa dhanyavaad",
           "e": ""
         }
       ]
@@ -57,13 +59,15 @@
       "lines": [
         {
           "n": "टूटे हुए मन को तूने सवारा, खुशियों से है भरा",
-          "r": "",
-          "e": ""
+          "r": "toote hue man ko toone savaaraa, khushiyon se hai bharaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे हर दुखो को तूने उठाया, मैं धन्यवाद करता रहूँगा",
-          "r": "",
-          "e": ""
+          "r": "mere har dukho ko toone uthaayaa, main dhanyavaad karataa rahoongaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -73,13 +77,15 @@
       "lines": [
         {
           "n": "सब नामो से ऊँचा तेरा ही नाम, मांगने से ज्यादा मिला",
-          "r": "",
-          "e": ""
+          "r": "sab naamo se oonchaa teraa hee naam, maangane se jyaadaa milaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अपने हाथो से मुझको बुनाया, तेरी राहों पर चलना सिखाया",
-          "r": "",
-          "e": ""
+          "r": "apane haatho se mujhako bunaayaa, teree raahon par chalanaa sikhaayaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -89,13 +95,15 @@
       "lines": [
         {
           "n": "ज्ञानिओं के बीच तेरी बुलाहट, मुझ मूर्खता को जीवन दिया",
-          "r": "",
-          "e": ""
+          "r": "gyaanion ke beech teree bulaahat, mujh moorkhataa ko jeevan diyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मैं योग्य नहीं हु प्रभुजी, अपना बेटा मुझको बनाया",
-          "r": "",
-          "e": ""
+          "r": "main yogy naheen hu prabhujee, apanaa betaa mujhako banaayaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -126,7 +134,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

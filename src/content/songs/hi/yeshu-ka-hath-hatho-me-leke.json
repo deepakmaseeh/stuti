@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु का हाथ हाथों में लेके, तूफानी लहरों पर मैं चलूँगा",
-    "roman": "",
+    "roman": "yeeshu kaa haath haathon men leke, toophaanee laharon par main chaloongaa",
     "en": ""
   },
   "aliases": [],
@@ -19,17 +19,18 @@
       "lines": [
         {
           "n": "यीशु का हाथ हाथों में लेके, तूफानी लहरों पर मैं चलूँगा",
-          "r": "",
-          "e": ""
+          "r": "yeeshu kaa haath haathon men leke, toophaanee laharon par main chaloongaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हो चाहे सामने कैसी भी मुश्किल",
-          "r": "",
+          "r": "ho chaahe saamane kaisee bhee mushkil",
           "e": ""
         },
         {
           "n": "मैं न डरुँगा मैं न डरुँगा",
-          "r": "",
+          "r": "main n darungaa main n darungaa",
           "e": ""
         }
       ]
@@ -40,17 +41,18 @@
       "lines": [
         {
           "n": "राहों में हो काँटे या अन्धेरा, न कोई साथी अकेला चलूँगा",
-          "r": "",
-          "e": ""
+          "r": "raahon men ho kaante yaa andheraa, n koee saathee akelaa chaloongaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "शैतान के तीर घायल भी कर दे",
-          "r": "",
+          "r": "shaitaan ke teer ghaayal bhee kar de",
           "e": ""
         },
         {
           "n": "मैं न डरुँगा मैं न डरुँगा",
-          "r": "",
+          "r": "main n darungaa main n darungaa",
           "e": ""
         }
       ]
@@ -61,17 +63,18 @@
       "lines": [
         {
           "n": "मेरे लिए जिसने दी जिन्दगानी, मैं उसकी सेवा सदा ही करुँगा",
-          "r": "",
-          "e": ""
+          "r": "mere lie jisane dee jindagaanee, main usakee sevaa sadaa hee karungaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यदि जाए जान उसकी लगन में,",
-          "r": "",
+          "r": "yadi jaae jaan usakee lagan men,",
           "e": ""
         },
         {
           "n": "मैं डरुँगा मैं न डरुँगा",
-          "r": "",
+          "r": "main darungaa main n darungaa",
           "e": ""
         }
       ]
@@ -99,7 +102,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

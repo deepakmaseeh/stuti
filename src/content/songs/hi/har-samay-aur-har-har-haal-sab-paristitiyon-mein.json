@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हर समय और हर हाल सब परिस्थितियों में",
-    "roman": "",
+    "roman": "har samay aur har haal sab paristhitiyon men",
     "en": ""
   },
   "aliases": [],
@@ -19,62 +19,70 @@
       "lines": [
         {
           "n": "हर समय और हर हाल सब परिस्थितियों में",
-          "r": "",
+          "r": "har samay aur har haal sab paristhitiyon men",
           "e": ""
         },
         {
           "n": "भजूँगा अपने यीशु को मै,",
-          "r": "",
+          "r": "bhajoongaa apane yeeshu ko mai,",
           "e": ""
         },
         {
           "n": "मेरे जीवन का एक ही सहारा वह है",
-          "r": "",
+          "r": "mere jeevan kaa ek hee sahaaraa vah hai",
           "e": ""
         },
         {
           "n": "गाऊंगा गुण सदा यीशु के।",
-          "r": "",
-          "e": ""
+          "r": "gaaoongaa gun sadaa yeeshu ke.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "प्रायश्चित वह मेरा है उद्वार वह करता है",
-          "r": "",
+          "r": "praayashchit vah meraa hai udvaar vah karataa hai",
           "e": ""
         },
         {
           "n": "वह मुक्तिदाता है उद्वार भी ठहरा है।",
-          "r": "",
-          "e": ""
-        },
+          "r": "vah muktidaataa hai udvaar bhee thaharaa hai.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "नम्र और खेदित जन के पास वह रहता है",
-          "r": "",
+          "r": "namr aur khedit jan ke paas vah rahataa hai",
           "e": ""
         },
         {
           "n": "सुन के दुआओं को छुटकारा देता है।",
-          "r": "",
+          "r": "sun ke duaaon ko chhutakaaraa detaa hai.",
           "e": ""
         },
         {
           "n": "जिसने तुझे देखा प्रकाशित हो गया",
-          "r": "",
+          "r": "jisane tujhe dekhaa prakaashit ho gayaa",
           "e": ""
         },
         {
           "n": "लज्जित वह न हुआ आनन्द से भर गया।",
-          "r": "",
+          "r": "lajjit vah n huaa aanand se bhar gayaa.",
           "e": ""
         },
         {
           "n": "आओ स्तुति करें हम उसको सराहें",
-          "r": "",
+          "r": "aao stuti karen ham usako saraahen",
           "e": ""
         },
         {
           "n": "और दण्डवत् भी करें साष्टागं प्रणाम करें।",
-          "r": "",
+          "r": "aur dandavat bhee karen saashtaagan pranaam karen.",
           "e": ""
         }
       ]
@@ -91,7 +99,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -102,7 +111,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

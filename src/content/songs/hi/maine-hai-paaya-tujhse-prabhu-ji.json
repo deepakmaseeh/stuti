@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मैंने है पाया तुझसे प्रभु जी",
-    "roman": "",
+    "roman": "mainne hai paayaa tujhase prabhu jee",
     "en": ""
   },
   "aliases": [],
@@ -19,73 +19,98 @@
       "lines": [
         {
           "n": "मैंने है पाया तुझसे प्रभु जी",
-          "r": "",
+          "r": "mainne hai paayaa tujhase prabhu jee",
           "e": ""
         },
         {
           "n": "सब कुछ है उत्तम जो मुझे दिया।",
-          "r": "",
-          "e": ""
+          "r": "sab kuchh hai uttam jo mujhe diyaa.",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "जीवन की यात्रा में आज तक चला मैं (2)p",
-          "r": "",
-          "e": ""
+          "n": "जीवन की यात्रा में आज तक चला मैं",
+          "r": "jeevan kee yaatraa men aaj tak chalaa main",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पूरे समय मेरा साथ है दिया",
-          "r": "",
-          "e": ""
+          "r": "poore samay meraa saath hai diyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "एबेनेजर बनकर तू ही तो प्रभुजी",
-          "r": "",
-          "e": ""
+          "r": "ebenejar banakar too hee to prabhujee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरा सहायक और रक्षक हुआ",
-          "r": "",
-          "e": ""
-        },
+          "r": "meraa sahaayak aur rakshak huaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "आँधी तूफानों के बीच से मैं आया",
-          "r": "",
-          "e": ""
+          "r": "aandhee toophaanon ke beech se main aayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अन्धकार की शक्तियाँ प्रबल जो थी",
-          "r": "",
-          "e": ""
+          "r": "andhakaar kee shaktiyaan prabal jo thee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पंखों में मुझको छिपा कर प्रभुजी",
-          "r": "",
-          "e": ""
+          "r": "pankhon men mujhako chhipaa kar prabhujee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरा सहायक और रक्षक हुआ",
-          "r": "",
-          "e": ""
-        },
+          "r": "meraa sahaayak aur rakshak huaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "दुःख की घड़ी जब मुझ पर आई",
-          "r": "",
-          "e": ""
+          "r": "duhkh kee gh jab mujh par aaee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पास रहकर वह अपना आनन्द दिया",
-          "r": "",
-          "e": ""
+          "r": "paas rahakar vah apanaa aanand diyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "भय और निराशा के समय में प्रभु जी",
-          "r": "",
-          "e": ""
+          "r": "bhay aur niraashaa ke samay men prabhu jee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तू ही मुझे बड़ा हियाव दिया",
-          "r": "",
-          "e": ""
+          "r": "too hee mujhe b hiyaav diyaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -101,7 +126,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Testimony"
   ],
   "rights": {
     "status": "licensed",
@@ -112,7 +138,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु का नाम सुखदायी भजन करो भाई",
-    "roman": "",
+    "roman": "yeshu kaa naam sukhadaayee bhajan karo bhaaee",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "येशु का नाम सुखदायी भजन करो भाई",
-          "r": "",
+          "r": "yeshu kaa naam sukhadaayee bhajan karo bhaaee",
           "e": ""
         },
         {
-          "n": "ये जीवन दो दिन का…",
-          "r": "",
-          "e": ""
+          "n": "ये जीवन दो दिन का",
+          "r": "ye jeevan do din kaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,17 +36,18 @@
       "lines": [
         {
           "n": "ये जीवन है माटी का पुतला",
-          "r": "",
-          "e": ""
+          "r": "ye jeevan hai maatee kaa putalaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "पानी पडत धुल जाई॥ भजन करो भाई",
-          "r": "",
+          "r": "paanee padat dhul jaaee. bhajan karo bhaaee",
           "e": ""
         },
         {
-          "n": "ये जीवन दो दिन का…",
-          "r": "",
+          "n": "ये जीवन दो दिन का",
+          "r": "ye jeevan do din kaa",
           "e": ""
         }
       ]
@@ -56,17 +58,18 @@
       "lines": [
         {
           "n": "ये जीवन है फूलों का माला",
-          "r": "",
-          "e": ""
+          "r": "ye jeevan hai phoolon kaa maalaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "धूप लगत मुरजाई॥ भजन करो भाई",
-          "r": "",
+          "r": "dhoop lagat murajaaee. bhajan karo bhaaee",
           "e": ""
         },
         {
-          "n": "ये जीवन दो दिन का…",
-          "r": "",
+          "n": "ये जीवन दो दिन का",
+          "r": "ye jeevan do din kaa",
           "e": ""
         }
       ]
@@ -77,17 +80,18 @@
       "lines": [
         {
           "n": "ये जीवन है चंदन की लकडी",
-          "r": "",
-          "e": ""
+          "r": "ye jeevan hai chandan kee lakadee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "आग लगत जल जाई॥ भजन करो भाई",
-          "r": "",
+          "r": "aag lagat jal jaaee. bhajan karo bhaaee",
           "e": ""
         },
         {
-          "n": "ये जीवन दो दिन का…",
-          "r": "",
+          "n": "ये जीवन दो दिन का",
+          "r": "ye jeevan do din kaa",
           "e": ""
         }
       ]
@@ -98,17 +102,18 @@
       "lines": [
         {
           "n": "ये जीवन है कागज की टुकडा",
-          "r": "",
-          "e": ""
+          "r": "ye jeevan hai kaagaj kee tukadaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हवा लगत उड जाई॥ भजन करो भाई",
-          "r": "",
+          "r": "havaa lagat ud jaaee. bhajan karo bhaaee",
           "e": ""
         },
         {
-          "n": "ये जीवन दो दिन का…",
-          "r": "",
+          "n": "ये जीवन दो दिन का",
+          "r": "ye jeevan do din kaa",
           "e": ""
         }
       ]
@@ -142,7 +147,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

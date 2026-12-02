@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "उसका सजदा कर…. मेरे मन Capo on 2nd",
-    "roman": "Uska Sajda Kar",
+    "roman": "usakaa sajadaa kar. mere man Capo on nd",
     "en": ""
   },
   "aliases": [
@@ -20,9 +20,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "उसका सजदा कर…. मेरे मन Capo on 2nd",
-          "r": "",
+          "n": "उसका सजदा कर. मेरे मन, येशु नाम की स्तुति कर।",
+          "r": "usakaa sajadaa kar. mere man, yeshu naam kee stuti kar.",
           "e": ""
+        },
+        {
+          "n": "पहले से बढ़कर मेरे मन, येशु नाम की स्तुति कर।",
+          "r": "pahale se bkar mere man, yeshu naam kee stuti kar.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,13 +37,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "उसका सजदा कर…. मेरे मन, येशु नाम की स्तुति कर।",
-          "r": "",
+          "n": "सूर्य ऊगा एक नया दिन आया, फिर आया समय, तेरा गीत गाऊँ",
+          "r": "soory oogaa ek nayaa din aayaa, phir aayaa samay, teraa geet gaaoon",
           "e": ""
         },
         {
-          "n": "पहले से बढ़कर … मे..रे मन, येशु नाम की स्तुति कर।",
-          "r": "",
+          "n": "चाहे जो भी हो, और होता रहे अब, गाता रहूंगा जब तक शाम हो जाए।",
+          "r": "chaahe jo bhee ho, aur hotaa rahe ab, gaataa rahoongaa jab tak shaam ho jaae.",
           "e": ""
         }
       ]
@@ -47,13 +53,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "सूर्य ऊगा एक नया दिन आया, फिर आया समय, तेरा गीत गाऊँ",
-          "r": "",
+          "n": "तू प्रेम का धनी और क्रोध में है धीमा, बड़ा है नाम तेरी बड़ी दया।",
+          "r": "too prem kaa dhanee aur krodh men hai dheemaa, b hai naam teree b dayaa.",
           "e": ""
         },
         {
-          "n": "चाहे जो भी हो, और होता रहे अब, गाता रहूंगा जब तक शाम हो जाए।",
-          "r": "",
+          "n": "तेरी भलाई सदा गाता रहूँ मैं, हजारों वजह मेरे दिल में है।",
+          "r": "teree bhalaaee sadaa gaataa rahoon main, hajaaron vajah mere dil men hai.",
           "e": ""
         }
       ]
@@ -63,29 +69,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "तू प्रेम का धनी और क्रोध में है धीमा, बड़ा है नाम तेरी बड़ी दया।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरी भलाई सदा गाता रहूँ मैं, हजारों वजह मेरे दिल में है।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "और जिस दिन मेरा बल घट जाएं, अंत हो करीब, सब थम जाएं।",
-          "r": "",
+          "r": "aur jis din meraa bal ghat jaaen, ant ho kareeb, sab tham jaaen.",
           "e": ""
         },
         {
           "n": "तब भी मेरा प्राण ये गाता रहेगा, हजारों वर्ष और सर्वदा।",
-          "r": "",
+          "r": "tab bhee meraa praan ye gaataa rahegaa, hajaaron varsh aur sarvadaa.",
           "e": ""
         }
       ]
@@ -117,7 +107,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

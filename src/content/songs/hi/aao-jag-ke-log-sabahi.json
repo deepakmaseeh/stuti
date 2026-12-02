@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आओ जग के लोग सब ही",
-    "roman": "",
+    "roman": "aao jag ke log sab hee",
     "en": ""
   },
   "aliases": [],
@@ -18,37 +18,32 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "आओ जग के लोग सब ही",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "आओ जग के लोग सब ही, यीशु राजा बुलाता है",
-          "r": "",
+          "r": "aao jag ke log sab hee, yeeshu raajaa bulaataa hai",
           "e": "",
           "x": 2
         },
         {
           "n": "जग में जिसका स्थान नहीं है",
-          "r": "",
+          "r": "jag men jisakaa sthaan naheen hai",
           "e": "",
           "x": 2
         },
         {
           "n": "जग में जिसका मान नहीं है",
-          "r": "",
+          "r": "jag men jisakaa maan naheen hai",
           "e": "",
           "x": 2
         },
         {
           "n": "राज्य तुम्हें देने के लिए",
-          "r": "",
+          "r": "raajy tumhen dene ke lie",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु राजा बुलाता है।",
-          "r": "",
+          "r": "yeeshu raajaa bulaataa hai.",
           "e": ""
         }
       ]
@@ -59,25 +54,25 @@
       "lines": [
         {
           "n": "सिर पर काँटो का ताज निशानी",
-          "r": "",
+          "r": "sir par kaanto kaa taaj nishaanee",
           "e": "",
           "x": 2
         },
         {
           "n": "छाप है उसकी बहती पसली",
-          "r": "",
+          "r": "chhaap hai usakee bahatee pasalee",
           "e": "",
           "x": 2
         },
         {
           "n": "छेदे हाथ पसारे हुए",
-          "r": "",
+          "r": "chhede haath pasaare hue",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु राजा बुलाता है।",
-          "r": "",
+          "r": "yeeshu raajaa bulaataa hai.",
           "e": ""
         }
       ]
@@ -88,25 +83,25 @@
       "lines": [
         {
           "n": "आओ भाईयों आओ बहनों",
-          "r": "",
+          "r": "aao bhaaeeyon aao bahanon",
           "e": "",
           "x": 2
         },
         {
           "n": "आकर उसको परखो देखो",
-          "r": "",
+          "r": "aakar usako parakho dekho",
           "e": "",
           "x": 2
         },
         {
           "n": "सारा भार उठाने के लिये",
-          "r": "",
+          "r": "saaraa bhaar uthaane ke liye",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु राजा बुलाता है।",
-          "r": "",
+          "r": "yeeshu raajaa bulaataa hai.",
           "e": ""
         }
       ]
@@ -134,7 +129,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

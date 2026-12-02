@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आओ हम यहोवा के लिए ऊँचे स्वर से गाएँ",
-    "roman": "",
+    "roman": "aao ham yahovaa ke lie oonche svar se gaaen",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "आओ हम यहोवा के लिए, ऊँचे स्वर से गाएँ,",
-          "r": "",
+          "r": "aao ham yahovaa ke lie, oonche svar se gaaen,",
           "e": ""
         },
         {
-          "n": "अपनी मुक्ति की चट्टान का, जय जयकार करें।-2",
-          "r": "",
+          "n": "अपनी मुक्ति की चट्टान का, जय जयकार करें।",
+          "r": "apanee mukti kee chattaan kaa, jay jayakaar karen.-",
           "e": ""
         }
       ]
@@ -35,12 +35,12 @@
       "lines": [
         {
           "n": "धन्यवाद करते हुए, उसके सन्मुख आये",
-          "r": "",
+          "r": "dhanyavaad karate hue, usake sanmukh aaye",
           "e": ""
         },
         {
-          "n": "भजन गाते हुए, उसका जय जयकार करें।-2",
-          "r": "",
+          "n": "भजन गाते हुए, उसका जय जयकार करें।",
+          "r": "bhajan gaate hue, usakaa jay jayakaar karen.-",
           "e": ""
         }
       ]
@@ -51,12 +51,12 @@
       "lines": [
         {
           "n": "क्योंकि यहोवा, महान ईश्वर है,",
-          "r": "",
+          "r": "kyonki yahovaa, mahaan eeshvar hai,",
           "e": ""
         },
         {
-          "n": "सारे देवताओं के ऊपर, महान राजा है।-2",
-          "r": "",
+          "n": "सारे देवताओं के ऊपर, महान राजा है।",
+          "r": "saare devataaon ke oopar, mahaan raajaa hai.-",
           "e": ""
         }
       ]
@@ -67,12 +67,12 @@
       "lines": [
         {
           "n": "क्योंकि, वह हमारा, परमेश्वर है,",
-          "r": "",
+          "r": "kyonki, vah hamaaraa, parameshvar hai,",
           "e": ""
         },
         {
-          "n": "और हम उसकी प्रजा, उसके राज्य की भेड़ें हैं।-2",
-          "r": "",
+          "n": "और हम उसकी प्रजा, उसके राज्य की भेड़ें हैं।",
+          "r": "aur ham usakee prajaa, usake raajy kee bhen hain.-",
           "e": ""
         }
       ]
@@ -89,7 +89,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -100,7 +101,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

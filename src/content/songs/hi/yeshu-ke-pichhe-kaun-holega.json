@@ -8,34 +8,23 @@
   ],
   "title": {
     "native": "यीशु के पीछे कौन हो लेगा? अपनी सलीब कौन उठाएगा?",
-    "roman": "",
+    "roman": "yeeshu ke peechhe kaun ho legaa? apanee saleeb kaun uthaaegaa?",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "यीशु के पीछे कौन हो लेगा? अपनी सलीब कौन उठाएगा?",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
       "label": "Verse 2",
       "lines": [
         {
           "n": "यीशु के पीछे कौन हो लेगा? अपनी सलीब कौन उठाएगा?",
-          "r": "",
+          "r": "yeeshu ke peechhe kaun ho legaa? apanee saleeb kaun uthaaegaa?",
           "e": ""
         },
         {
           "n": "कौन अब तैयार है, अभी पुकार है, कौन ताज आसमानी पायेगा?",
-          "r": "",
+          "r": "kaun ab taiyaar hai, abhee pukaar hai, kaun taaj aasamaanee paayegaa?",
           "e": ""
         }
       ]
@@ -46,12 +35,12 @@
       "lines": [
         {
           "n": "कौन है तैयार, अभी तैयार? यीशु के पीछे कौन हो लेगा।",
-          "r": "",
+          "r": "kaun hai taiyaar, abhee taiyaar? yeeshu ke peechhe kaun ho legaa.",
           "e": ""
         },
         {
           "n": "यीशु के पीछे कौन हो लेगा? अभी कौन तैयार?",
-          "r": "",
+          "r": "yeeshu ke peechhe kaun ho legaa? abhee kaun taiyaar?",
           "e": ""
         }
       ]
@@ -62,12 +51,12 @@
       "lines": [
         {
           "n": "यीशु के पीछे कौन हो लेगा? कौन उसके साथ अब हो जावेगा?",
-          "r": "",
+          "r": "yeeshu ke peechhe kaun ho legaa? kaun usake saath ab ho jaavegaa?",
           "e": ""
         },
         {
           "n": "पूरा उद्धार है, हो उसकी जय, जय, कौन उसकी सन्ना गायेगी?",
-          "r": "",
+          "r": "pooraa uddhaar hai, ho usakee jay, jay, kaun usakee sannaa gaayegee?",
           "e": ""
         }
       ]
@@ -78,12 +67,12 @@
       "lines": [
         {
           "n": "यीशु के पीछे कौन हो लेगा, संकट और जोखिम की राहों पर?",
-          "r": "",
+          "r": "yeeshu ke peechhe kaun ho legaa, sankat aur jokhim kee raahon par?",
           "e": ""
         },
         {
           "n": "पापों को छोड़के, मुक्त उनसे हो के, कौन आता जीवन अर्पित कर?",
-          "r": "",
+          "r": "paapon ko chhoke, mukt unase ho ke, kaun aataa jeevan arpit kar?",
           "e": ""
         }
       ]
@@ -94,12 +83,12 @@
       "lines": [
         {
           "n": "यीशु के पीछे कौन हो लेगा, कि उससे पाये जीवन अपार",
-          "r": "",
+          "r": "yeeshu ke peechhe kaun ho legaa, ki usase paaye jeevan apaar",
           "e": ""
         },
         {
           "n": "सिद्ध हो विजय में, ताज उससे पाने, कि मिलेगा वह सुख अपार।",
-          "r": "",
+          "r": "siddh ho vijay men, taaj usase paane, ki milegaa vah sukh apaar.",
           "e": ""
         }
       ]
@@ -110,12 +99,12 @@
       "lines": [
         {
           "n": "मैं हूं तैयार, अभी तैयार, यीशु के पीछे मैं हो लूंगा,",
-          "r": "",
+          "r": "main hoon taiyaar, abhee taiyaar, yeeshu ke peechhe main ho loongaa,",
           "e": ""
         },
         {
           "n": "यीशु के पीछे मैं हो लूंगा अब, अभी हूं तैयार।",
-          "r": "",
+          "r": "yeeshu ke peechhe main ho loongaa ab, abhee hoon taiyaar.",
           "e": ""
         }
       ]
@@ -143,7 +132,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

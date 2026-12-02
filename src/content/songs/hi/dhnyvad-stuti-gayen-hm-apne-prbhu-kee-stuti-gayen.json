@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "धन्यवाद स्तुति गायें…हम अपने प्रभु की स्तुति गायें",
-    "roman": "",
+    "roman": "dhanyavaad stuti gaayenham apane prabhu kee stuti gaayen",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "धन्यवाद स्तुति गायें…हम अपने प्रभु की स्तुति गायें",
-          "r": "",
+          "n": "धन्यवाद स्तुति गायेंहम अपने प्रभु की स्तुति गायें",
+          "r": "dhanyavaad stuti gaayenham apane prabhu kee stuti gaayen",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "वो अच्छा है॥भला है॥",
+          "r": "vo achchhaa hai.bhalaa hai.",
           "e": ""
         },
         {
-          "n": "हलेलुयाह स्तुति गायें …",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हम अपने प्रभु की स्तुति गायें …",
-          "r": "",
-          "e": ""
+          "n": "मेरा येशु अच्छा है मेरे लिये पर्याप्त है",
+          "r": "meraa yeshu achchhaa hai mere liye paryaapt hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,13 +41,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "वो अच्छा है॥भला है॥",
-          "r": "",
+          "n": "येरीहो जैसी बाध आए तो अगुवाई येशु करेगा",
+          "r": "yereeho jaisee baadh aae to aguvaaee yeshu karegaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "डरेंगे नही घबरायेंगे नही",
+          "r": "darenge nahee ghabaraayenge nahee",
           "e": ""
         },
         {
-          "n": "मेरा येशु अच्छा है… मेरे लिये पर्याप्त है…",
-          "r": "",
+          "n": "स्तुति से हम जय पायेंगे ..॥ धन्यवाद",
+          "r": "stuti se ham jay paayenge ... dhanyavaad",
           "e": ""
         }
       ]
@@ -55,18 +63,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "येरीहो जैसी बाध आए तो… अगुवाई येशु करेगा…",
-          "r": "",
+          "n": "लाल समुद्र जैसी आजमाइशें हो",
+          "r": "laal samudr jaisee aajamaaishen ho",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशु तेरे आगे चलेगा विवास से आगे बढो तुम",
+          "r": "yeshu tere aage chalegaa viXvaas se aage badho tum",
           "e": ""
         },
         {
-          "n": "डरेंगे नही… घबरायेंगे नही…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "स्तुति से हम जय पायेंगे ॥ धन्यवाद",
-          "r": "",
+          "n": "समुद्र में रास्ते खुलेगा ..॥ धन्यवाद",
+          "r": "samudr men raaste khulegaa ... dhanyavaad",
           "e": ""
         }
       ]
@@ -76,39 +85,25 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "लाल समुद्र जैसी आजमाइशें हो…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "येशु तेरे आगे चलेगा… विXवास से आगे बढो तुम",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "समुद्र में रास्ते खुलेगा ॥ धन्यवाद",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "शरीर प्रााण और आत्मा भी॥",
-          "r": "",
+          "r": "shareer praan aur aatmaa bhee.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मुश्किल में पड जाये तो स्तुति गीतो को गाने से",
+          "r": "mushkil men pad jaaye to stuti geeto ko gaane se",
           "e": ""
         },
         {
-          "n": "मुश्किल में पड जाये तो… स्तुति गीतो को गाने से…",
-          "r": "",
-          "e": ""
+          "n": "प्रभु से सामर्थ मिलेगी ॥..",
+          "r": "prabhu se saamarth milegee ... dhanyavaad",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "प्रभु से सामर्थ मिलेगी ॥ धन्यवाद",
-          "r": "",
+          "n": "धन्यवाद",
+          "r": "a",
           "e": ""
         }
       ]
@@ -141,7 +136,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

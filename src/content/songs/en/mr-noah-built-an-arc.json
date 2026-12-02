@@ -21,6 +21,17 @@
           "n": "Mr. Noah built an arc",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Mr. Noah built an arc",
+          "r": "",
+          "e": ""
         },
         {
           "n": "People thought him quiet a rot",
@@ -40,8 +51,7 @@
         {
           "n": "Down came the rain and torrent",
           "r": "",
-          "e": "",
-          "x": 3
+          "e": ""
         },
         {
           "n": "And only eight were saved",
@@ -60,12 +70,7 @@
           "e": ""
         },
         {
-          "n": "The bear and the giraffe and the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "kangaroo",
+          "n": "The bear and the giraffe and the kangaroo",
           "r": "",
           "e": ""
         },
@@ -82,8 +87,7 @@
         {
           "n": "When you see the rainbow",
           "r": "",
-          "e": "",
-          "x": 3
+          "e": ""
         },
         {
           "n": "Remember God is love",

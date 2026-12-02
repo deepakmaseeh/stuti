@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे मेरे मन यहोवा को धन्य धन्य कहो … 2",
-    "roman": "",
+    "roman": "he mere man yahovaa ko dhany dhany kaho",
     "en": ""
   },
   "aliases": [],
@@ -18,13 +18,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हे मेरे मन यहोवा को धन्य धन्य कहो … 2",
-          "r": "",
+          "n": "हे मेरे मन यहोवा को धन्य धन्य कहो",
+          "r": "he mere man yahovaa ko dhany dhany kaho",
           "e": ""
         },
         {
           "n": "जो कुछ भी मुझ में है यहोवा को धन्य धन्य कहे",
-          "r": "",
+          "r": "jo kuchh bhee mujh men hai yahovaa ko dhany dhany kahe",
           "e": ""
         }
       ]
@@ -35,27 +35,27 @@
       "lines": [
         {
           "n": "वही तेरे अधमों को क्षमा करता है",
-          "r": "",
+          "r": "vahee tere adhamon ko kshamaa karataa hai",
           "e": ""
         },
         {
           "n": "तेरे सब रोगों को चंगा करता है",
-          "r": "",
+          "r": "tere sab rogon ko changaa karataa hai",
           "e": ""
         },
         {
-          "n": "हालेलुयाह … हालेलुया …",
-          "r": "",
+          "n": "हालेलुयाह हालेलुया",
+          "r": "haaleluyaah haaleluyaa",
           "e": ""
         },
         {
           "n": "वही तो तेरे प्रााण को",
-          "r": "",
+          "r": "vahee to tere praan ko",
           "e": ""
         },
         {
-          "n": "नाश होने से बचाता है …2 … हे मेरे मन",
-          "r": "",
+          "n": "नाश होने से बचाता है हे मेरे मन",
+          "r": "naash hone se bachaataa hai  he mere man",
           "e": ""
         }
       ]
@@ -66,27 +66,27 @@
       "lines": [
         {
           "n": "सत्यनाश के गढ, गढ, से मुझे निकाला",
-          "r": "",
+          "r": "satyanaash ke gadh, gadh, se mujhe nikaalaa",
           "e": ""
         },
         {
-          "n": "दल दल की कींच से मुझे उभारा",
-          "r": "",
+          "n": "दल, दल की कींच से मुझे उभारा",
+          "r": "dal, dal kee keench se mujhe ubhaaraa",
           "e": ""
         },
         {
-          "n": "हालेलुयाह … हालेलुया …",
-          "r": "",
+          "n": "हालेलुयाह हालेलुया",
+          "r": "haaleluyaah haaleluyaa",
           "e": ""
         },
         {
           "n": "मेरे पैरों को दॄढ, किया है",
-          "r": "",
+          "r": "mere pairon ko ddh, kiyaa hai",
           "e": ""
         },
         {
-          "n": "चट्टान पर खदा किया है … 2 … हे मेरे मन",
-          "r": "",
+          "n": "चट्टान पर खदा किया है हे मेरे मन",
+          "r": "chattaan par khadaa kiyaa hai  he mere man",
           "e": ""
         }
       ]
@@ -97,22 +97,22 @@
       "lines": [
         {
           "n": "हे यहोवा के दूतों उसको धन्य कहो",
-          "r": "",
+          "r": "he yahovaa ke dooton usako dhany kaho",
           "e": ""
         },
         {
           "n": "हे सारी सृष्टि उसको धन्य कहो धन्य हो धन्य हो",
-          "r": "",
+          "r": "he saaree srishti usako dhany kaho dhany ho dhany ho",
           "e": ""
         },
         {
           "n": "उसके राज्य के सब स्थानों में",
-          "r": "",
+          "r": "usake raajy ke sab sthaanon men",
           "e": ""
         },
         {
-          "n": "यहोवा को धन्य कहो … हे मेरे मन",
-          "r": "",
+          "n": "यहोवा को धन्य कहो हे मेरे मन",
+          "r": "yahovaa ko dhany kaho he mere man",
           "e": ""
         }
       ]
@@ -145,7 +145,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

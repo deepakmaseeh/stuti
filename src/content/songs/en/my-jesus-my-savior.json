@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "My Jesus, My savior",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "My Jesus, My savior,",
           "r": "",
           "e": ""
@@ -33,7 +44,7 @@
           "e": ""
         },
         {
-          "n": "the wonders of mighty love",
+          "n": "The wonders of mighty love",
           "r": "",
           "e": ""
         }
@@ -80,12 +91,7 @@
           "e": ""
         },
         {
-          "n": "Mountains bow down, and the seas will",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "roar",
+          "n": "Mountains bow down, and the seas will roar",
           "r": "",
           "e": ""
         },
@@ -101,12 +107,7 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "I’ll sing for the joy at the works of your",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "hand",
+          "n": "I’ll sing for the joy at the works of your hand",
           "r": "",
           "e": ""
         },
@@ -116,12 +117,7 @@
           "e": ""
         },
         {
-          "n": "Nothing compares to the promise that I",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "have in you",
+          "n": "Nothing compares to the promise that I have in you",
           "r": "",
           "e": ""
         }

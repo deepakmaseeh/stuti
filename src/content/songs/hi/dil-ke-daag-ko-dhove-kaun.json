@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "दिल के दाग को धोवे कौन, लहू जो कि क्रूस से जारी",
-    "roman": "",
+    "roman": "dil ke daag ko dhove kaun, lahoo jo ki kroos se jaaree",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "दिल के दाग को धोवे कौन, लहू जो कि क्रूस से जारी;",
-          "r": "",
+          "n": "दिल के दाग को धोवे कौन, लहू जो कि क्रूस से जारी",
+          "r": "dil ke daag ko dhove kaun, lahoo jo ki kroos se jaaree",
           "e": ""
         },
         {
           "n": "मेरे मर्ज को खोवे कौन, लहू जो कि क्रूस से जारी।",
-          "r": "",
-          "e": ""
+          "r": "mere marj ko khove kaun, lahoo jo ki kroos se jaaree.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,18 +35,18 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "वह चश्मा  है मामूर, दाग दिल के करता दूर,",
-          "r": "",
+          "n": "वह चश्मा है मामूर, दाग दिल के करता दूर,",
+          "r": "vah chashmaa hai maamoor, daag dil ke karataa door,",
           "e": ""
         },
         {
           "n": "है मुझको दिल मंजूर, लहू जो कि क्रूस से जारी।",
-          "r": "",
+          "r": "hai mujhako dil manjoor, lahoo jo ki kroos se jaaree.",
           "e": ""
         },
         {
           "n": "मेरे मर्ज का शाफी है, लहू जो कि क्रूस से जारी,",
-          "r": "",
+          "r": "mere marj kaa shaaphee hai, lahoo jo ki kroos se jaaree,",
           "e": ""
         }
       ]
@@ -56,12 +57,12 @@
       "lines": [
         {
           "n": "मुआफी को वह काफी है, लहू जो कि क्रूस से जारी।",
-          "r": "",
+          "r": "muaaphee ko vah kaaphee hai, lahoo jo ki kroos se jaaree.",
           "e": ""
         },
         {
           "n": "वह है मेरे कर्ज का दाम, लहू जो कि क्रूस से जारी,",
-          "r": "",
+          "r": "vah hai mere karj kaa daam, lahoo jo ki kroos se jaaree,",
           "e": ""
         }
       ]
@@ -71,13 +72,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "वह है मेरा खास इनाम, लहू जो कि क्रूस से जारी।",
-          "r": "",
+          "n": "मेरी वह उम्मीद है खास, लहू जो कि क्रूस से जारी,",
+          "r": "meree vah ummeed hai khaas, lahoo jo ki kroos se jaaree,",
           "e": ""
         },
         {
-          "n": "मेरी वह उम्मीद है खास, लहू जो कि क्रूस से जारी,",
-          "r": "",
+          "n": "राही का है खुश लिबास, लहू जो कि क्रूस से जारी।",
+          "r": "raahee kaa hai khush libaas, lahoo jo ki kroos se jaaree.",
           "e": ""
         }
       ]
@@ -87,13 +88,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "राही का है खुश लिबास, लहू जो कि क्रूस से जारी।",
-          "r": "",
+          "n": "दुःख तकलीफ में है पनाह, लहू जो कि क्रूस से जारी,",
+          "r": "duhkh takaleeph men hai panaah, lahoo jo ki kroos se jaaree,",
           "e": ""
         },
         {
-          "n": "दुःख तकलीफ में है पनाह, लहू जो कि क्रूस से जारी,",
-          "r": "",
+          "n": "वह मेरे घर की राह, लहू जो कि क्रूस से जारी।",
+          "r": "vah mere ghar kee raah, lahoo jo ki kroos se jaaree.",
           "e": ""
         }
       ]
@@ -103,8 +104,8 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "वह मेरे घर की राह, लहू जो कि क्रूस से जारी।",
-          "r": "",
+          "n": "वह है मेरा खास इनाम, लहू जो कि क्रूस से जारी।",
+          "r": "vah hai meraa khaas inaam, lahoo jo ki kroos se jaaree.",
           "e": ""
         }
       ]
@@ -121,7 +122,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Good Friday"
   ],
   "rights": {
     "status": "licensed",
@@ -132,7 +134,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

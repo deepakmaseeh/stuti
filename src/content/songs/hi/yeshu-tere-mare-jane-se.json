@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु तेरे मारे जाने से, ज़िन्दगी मेरी बदल गयी।",
-    "roman": "",
+    "roman": "yeeshu tere maare jaane se, zindagee meree badal gayee.",
     "en": ""
   },
   "aliases": [],
@@ -19,7 +19,30 @@
       "lines": [
         {
           "n": "यीशु तेरे मारे जाने से, ज़िन्दगी मेरी बदल गयी।",
-          "r": "",
+          "r": "yeeshu tere maare jaane se, zindagee meree badal gayee.",
+          "e": ""
+        },
+        {
+          "n": "यीशु तेरे जी उठने से, ज़िन्दगी मेरी संवर गयी।",
+          "r": "yeeshu tere jee uthane se, zindagee meree sanvar gayee.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तूने मुझे है बचाया, तूने मुझे है छुड़ाया",
+          "r": "toone mujhe hai bachaayaa, toone mujhe hai chhuraayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं धन्यवाद करता रहूँगा, यीशु धन्यवाद करता रहूँगा",
+          "r": "main dhanyavaad karataa rahoongaa, yeeshu dhanyavaad karataa rahoongaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धन्यवाद......धन्यवाद.......धन्यवाद....धन्यवाद...",
+          "r": "dhanyavaad......dhanyavaad.......dhanyavaad....dhanyavaad...",
           "e": ""
         }
       ]
@@ -29,29 +52,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "37769968526800यीशु तेरे मारे जाने से, ज़िन्दगी मेरी बदल गयी।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु तेरे जी उठने से, ज़िन्दगी मेरी संवर गयी।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तूने मुझे है बचाया, तूने मुझे है छुड़ाया-2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मैं धन्यवाद करता रहूँगा, यीशु धन्यवाद करता रहूँगा",
-          "r": "",
+          "n": "मैं जो पापों में डूबा हुआ था, और जो तुझ से दूर हुआ था",
+          "r": "main jo paapon men doobaa huaa thaa, aur jo tujh se door huaa thaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "धन्यवाद......धन्यवाद.......धन्यवाद....धन्यवाद...",
-          "r": "",
+          "n": "तूने मुझे है छुड़ाया, अपनी राह पर चलाया",
+          "r": "toone mujhe hai chhuraayaa, apanee raah par chalaayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं धन्यवाद करता रहूँगा, यीशु धन्यवाद करता रहूँगा",
+          "r": "main dhanyavaad karataa rahoongaa, yeeshu dhanyavaad karataa rahoongaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धन्यवाद......धन्यवाद.......धन्यवाद....धन्यवाद",
+          "r": "dhanyavaad......dhanyavaad.......dhanyavaad....dhanyavaad",
           "e": "",
           "x": 2
         }
@@ -62,56 +82,26 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मैं जो पापों में डूबा हुआ था, और जो तुझ से दूर हुआ था",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तूने मुझे है छुड़ाया, अपनी राह पर चलाया",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "मैं धन्यवाद करता रहूँगा, यीशु धन्यवाद करता रहूँगा",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "धन्यवाद......धन्यवाद.......धन्यवाद....धन्यवाद...",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "यीशु ने ऐसा प्रेम दिखाया, मुझ को अपना भाई बनाया",
-          "r": "",
+          "r": "yeeshu ne aisaa prem dikhaayaa, mujh ko apanaa bhaaee banaayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "अपना लहू बहाया, जीवन नया दिलाया",
-          "r": "",
+          "r": "apanaa lahoo bahaayaa, jeevan nayaa dilaayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मैं धन्यवाद करता रहूँगा, यीशु धन्यवाद करता रहूँगा",
-          "r": "",
+          "r": "main dhanyavaad karataa rahoongaa, yeeshu dhanyavaad karataa rahoongaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "धन्यवाद......धन्यवाद.......धन्यवाद....धन्यवाद...",
-          "r": "",
+          "n": "धन्यवाद......धन्यवाद.......धन्यवाद....धन्यवाद",
+          "r": "dhanyavaad......dhanyavaad.......dhanyavaad....dhanyavaad",
           "e": "",
           "x": 2
         }
@@ -129,7 +119,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -140,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

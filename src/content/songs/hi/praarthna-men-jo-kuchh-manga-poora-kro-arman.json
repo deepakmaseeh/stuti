@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्राार्थना में जो कुछ माँगा… पूरा करो अरमान",
-    "roman": "",
+    "roman": "praarthanaa men jo kuchh maangaa pooraa karo aramaan",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "प्राार्थना में जो कुछ माँगा… पूरा करो अरमान…",
-          "r": "",
-          "e": ""
+          "n": "प्राार्थना में जो कुछ माँगा पूरा करो अरमान",
+          "r": "praarthanaa men jo kuchh maangaa pooraa karo aramaan",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "सारी खताएँ मानता हूँ … तेरा करू अब ध्यान",
-          "r": "",
-          "e": ""
+          "n": "सारी खताएँ मानता हूँ तेरा करू अब ध्यान",
+          "r": "saaree khataaen maanataa hoon teraa karoo ab dhyaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,14 +36,20 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दिल में धीमी आवाज आई…अपने गुनाहों को मान",
-          "r": "",
+          "n": "दिल में धीमी आवाज आईअपने गुनाहों को मान",
+          "r": "dil men dheemee aavaaj aaeeapane gunaahon ko maan",
           "e": ""
         },
         {
           "n": "जान लिया मैंने आवाज उसकी",
-          "r": "",
+          "r": "jaan liyaa mainne aavaaj usakee",
           "e": ""
+        },
+        {
+          "n": "जिसका किया अपमान",
+          "r": "jisakaa kiyaa apamaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -50,30 +58,20 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जिसका किया अपमान",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "ईमान लाए तुझ पे मसीहा… आए तुम्हारे पास",
-          "r": "",
+          "n": "ईमान लाए तुझ पे मसीहा आए तुम्हारे पास",
+          "r": "eemaan laae tujh pe maseehaa aae tumhaare paas",
           "e": ""
         },
         {
           "n": "माफ करो अब पाप हमारे",
-          "r": "",
+          "r": "maaph karo ab paap hamaare",
           "e": ""
         },
         {
           "n": "कर दो लहू से साफ",
-          "r": "",
-          "e": ""
+          "r": "kar do lahoo se saaph",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -82,19 +80,20 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "जाना सभी को आखिर वहाँ पे…होगा जहाँ इन्साफ",
-          "r": "",
+          "n": "जाना सभी को आखिर वहाँ पेहोगा जहाँ इन्साफ",
+          "r": "jaanaa sabhee ko aakhir vahaan pehogaa jahaan insaaph",
           "e": ""
         },
         {
           "n": "धो दे दिलों का आज हमारे",
-          "r": "",
+          "r": "dho de dilon kaa aaj hamaare",
           "e": ""
         },
         {
           "n": "कर दे लहू से साफ",
-          "r": "",
-          "e": ""
+          "r": "kar de lahoo se saaph",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -126,7 +125,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

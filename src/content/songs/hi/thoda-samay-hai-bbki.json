@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "थोड़ा समय है बाकी, सेवा अभी है काफी",
-    "roman": "",
+    "roman": "thoraa samay hai baakee, sevaa abhee hai kaaphee",
     "en": ""
   },
   "aliases": [],
@@ -19,19 +19,21 @@
       "lines": [
         {
           "n": "थोड़ा समय है बाकी, सेवा अभी है काफी।",
-          "r": "",
-          "e": ""
+          "r": "thoraa samay hai baakee, sevaa abhee hai kaaphee.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हम रुके नहीं, पीछे मुड़े नहीं।",
-          "r": "",
+          "r": "ham ruke naheen, peechhe mure naheen.",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु है हमारा साथी।",
-          "r": "",
-          "e": ""
+          "r": "yeeshu hai hamaaraa saathee.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -41,17 +43,19 @@
       "lines": [
         {
           "n": "सन्देश सुनाते जाना, सेवा से नहीं शर्माना।",
-          "r": "",
-          "e": ""
+          "r": "sandesh sunaate jaanaa, sevaa se naheen sharmaanaa.",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "चाहे जग हमें रोके, आये दु:ख के झकोरे।",
-          "r": "",
-          "e": ""
+          "n": "चाहे जग हमें रोके, आये दुख के झकोरे।",
+          "r": "chaahe jag hamen roke, aaye dukh ke jhakore.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हमें देगा वह भरपूर शांति।",
-          "r": "",
+          "r": "hamen degaa vah bharapoor shaanti.",
           "e": ""
         }
       ]
@@ -62,17 +66,19 @@
       "lines": [
         {
           "n": "हम अपना क्रूस उठायें, और यीशु के पीछे आयें।",
-          "r": "",
-          "e": ""
+          "r": "ham apanaa kroos uthaayen, aur yeeshu ke peechhe aayen.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अपने को त्यागें, यीशु से मन लगायें।",
-          "r": "",
-          "e": ""
+          "r": "apane ko tyaagen, yeeshu se man lagaayen.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हम उस के हैं विश्वासी।",
-          "r": "",
+          "r": "ham us ke hain vishvaasee.",
           "e": ""
         }
       ]
@@ -83,17 +89,19 @@
       "lines": [
         {
           "n": "प्रतिफल हमें वो देगा, विश्वास में स्थिर करेगा।",
-          "r": "",
-          "e": ""
+          "r": "pratiphal hamen vo degaa, vishvaas men sthir karegaa.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "उसकी आज्ञा हम मानें, उससे शान्ति हम पायें।",
-          "r": "",
-          "e": ""
+          "r": "usakee aagyaa ham maanen, usase shaanti ham paayen.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "प्रतिज्ञा है उसकी काफी।",
-          "r": "",
+          "r": "pratigyaa hai usakee kaaphee.",
           "e": ""
         }
       ]
@@ -104,17 +112,19 @@
       "lines": [
         {
           "n": "यीशु ने हमें भेजा है, उसका काम दिन ही दिन में करना है।",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne hamen bhejaa hai, usakaa kaam din hee din men karanaa hai.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वह रात आने वाली, ये हमारी जिम्मेदारी।",
-          "r": "",
-          "e": ""
+          "r": "vah raat aane vaalee, ye hamaaree jimmedaaree.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु है हमारा न्यायी।",
-          "r": "",
+          "r": "yeeshu hai hamaaraa nyaayee.",
           "e": "",
           "x": 2
         }
@@ -143,7 +153,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

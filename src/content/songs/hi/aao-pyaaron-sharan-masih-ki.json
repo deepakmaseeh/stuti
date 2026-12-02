@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आओ प्यारो शरण मसीह की",
-    "roman": "",
+    "roman": "aao pyaaro sharan maseeh kee",
     "en": ""
   },
   "aliases": [
@@ -22,12 +22,13 @@
       "lines": [
         {
           "n": "आओ प्यारो शरण मसीह की,",
-          "r": "",
-          "e": ""
+          "r": "aao pyaaro sharan maseeh kee,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वही हमारा परमेश्वर है।",
-          "r": "",
+          "r": "vahee hamaaraa parameshvar hai.",
           "e": ""
         }
       ]
@@ -37,19 +38,20 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "वही सबका सृजनहारा, पालनहारा, तारणहारा,",
-          "r": "",
-          "e": ""
+          "n": "वही सबका सृजनहारा, पालनहारा, तारणहारा",
+          "r": "vahee sabakaa srijanahaaraa, paalanahaaraa, taaranahaaraa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "स्वर्ग भूलोक पाताल का स्वामी,",
-          "r": "",
+          "r": "svarg bhoolok paataal kaa svaamee,",
           "e": "",
           "x": 2
         },
         {
           "n": "वही हमारा परमेश्वर है।",
-          "r": "",
+          "r": "vahee hamaaraa parameshvar hai.",
           "e": ""
         }
       ]
@@ -60,18 +62,19 @@
       "lines": [
         {
           "n": "आत्मा प्रेम दया पवित्र, शक्ति,जीवन, ज्योति, शान्ति",
-          "r": "",
-          "e": ""
+          "r": "aatmaa prem dayaa pavitr, shakti,jeevan, jyoti, shaanti",
+          "e": "",
+          "x": 2
         },
         {
           "n": "और भी गुण, महिमा दिखलाते,",
-          "r": "",
+          "r": "aur bhee gun, mahimaa dikhalaate,",
           "e": "",
           "x": 2
         },
         {
           "n": "वही हमारा परमेश्वर है।",
-          "r": "",
+          "r": "vahee hamaaraa parameshvar hai.",
           "e": ""
         }
       ]
@@ -82,18 +85,19 @@
       "lines": [
         {
           "n": "स्वर्ग में महिमा, इच्छा, पूरी, होवे इस भूलोक के अन्दर",
-          "r": "",
-          "e": ""
+          "r": "svarg men mahimaa, ichchhaa, pooree, hove is bhoolok ke andar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "शीश नवाऐं जय ललकारें,",
-          "r": "",
+          "r": "sheesh navaaain jay lalakaaren,",
           "e": "",
           "x": 2
         },
         {
           "n": "वही हमारा परमेश्वर है।",
-          "r": "",
+          "r": "vahee hamaaraa parameshvar hai.",
           "e": ""
         }
       ]
@@ -104,18 +108,19 @@
       "lines": [
         {
           "n": "दीन के बन्धु, हीन के सिन्धु, हर के प्रभु लाचार के प्रेमी",
-          "r": "",
-          "e": ""
+          "r": "deen ke bandhu, heen ke sindhu, har ke prabhu laachaar ke premee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "महिमा उसकी बुद्धि से बाहर,",
-          "r": "",
+          "r": "mahimaa usakee buddhi se baahar,",
           "e": "",
           "x": 2
         },
         {
           "n": "वही हमारा परमेश्वर है।",
-          "r": "",
+          "r": "vahee hamaaraa parameshvar hai.",
           "e": ""
         }
       ]
@@ -143,7 +148,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

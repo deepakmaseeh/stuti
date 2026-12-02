@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "स्तुति आराधना ऊपर जाती है",
-    "roman": "",
+    "roman": "stuti aaraadhanaa oopar jaatee hai",
     "en": ""
   },
   "aliases": [],
@@ -19,27 +19,29 @@
       "lines": [
         {
           "n": "स्तुति आराधना ऊपर जाती है",
-          "r": "",
+          "r": "stuti aaraadhanaa oopar jaatee hai",
           "e": ""
         },
         {
           "n": "आशीष देखो नीचे आती है",
-          "r": "",
-          "e": ""
+          "r": "aasheesh dekho neeche aatee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "प्रभु हमारा कितना महाान",
-          "r": "",
+          "r": "prabhu hamaaraa kitanaa mahaan",
           "e": ""
         },
         {
           "n": "देखो हमसे करता है प्यार",
-          "r": "",
-          "e": ""
+          "r": "dekho hamase karataa hai pyaar",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हालेलु हालेलुायाह",
-          "r": "",
+          "r": "haalelu haaleluyaah",
           "e": ""
         }
       ]
@@ -50,23 +52,25 @@
       "lines": [
         {
           "n": "बिन्ती और प्राार्थना ऊपर जाती है",
-          "r": "",
+          "r": "bintee aur praarthanaa oopar jaatee hai",
           "e": ""
         },
         {
           "n": "उत्तर लेकर नीचे आती है",
-          "r": "",
-          "e": ""
+          "r": "uttar lekar neeche aatee hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "प्रभु हमारा कितना महाान",
-          "r": "",
+          "r": "prabhu hamaaraa kitanaa mahaan",
           "e": ""
         },
         {
           "n": "देखो हमसे करता है प्यार",
-          "r": "",
-          "e": ""
+          "r": "dekho hamase karataa hai pyaar",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -98,7 +102,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

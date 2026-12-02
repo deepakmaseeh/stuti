@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "तेरे बिन मैं कुछ भी नहीं",
-    "roman": "",
+    "roman": "tere bin main kuchh bhee naheen",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,21 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरे बिन मैं कुछ भी नहीं, ऐ प्रभु यीशु 2",
-          "r": "",
-          "e": ""
+          "n": "तेरे बिन मैं कुछ भी नहीं, ऐ प्रभु यीशु",
+          "r": "tere bin main kuchh bhee naheen, ai prabhu yeeshu",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "यीशु आ - यीशु आ, करुं आराधना",
-          "r": "",
+          "n": "यीशु आ यीशु आ, करुं आराधना",
+          "r": "yeeshu aa - yeeshu aa, karun aaraadhanaa",
           "e": ""
         },
         {
           "n": "हाथों को अपने उठाकर तुझे दूं महिमा",
-          "r": "",
-          "e": ""
+          "r": "haathon ko apane uthaakar tujhe doon mahimaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,7 +42,7 @@
       "lines": [
         {
           "n": "तेरे बिन मैं कुछ भी नहीं",
-          "r": "",
+          "r": "tere bin main kuchh bhee naheen",
           "e": ""
         }
       ]
@@ -51,18 +53,19 @@
       "lines": [
         {
           "n": "निर्बल हूँ, बल दे मुझको तू",
-          "r": "",
+          "r": "nirbal hoon, bal de mujhako too",
           "e": ""
         },
         {
           "n": "है दुआ तुझ से, है दुआ तुझ से",
-          "r": "",
+          "r": "hai duaa tujh se, hai duaa tujh se",
           "e": ""
         },
         {
           "n": "मैं कुछ भी नहीं बिना तेरे",
-          "r": "",
-          "e": ""
+          "r": "main kuchh bhee naheen binaa tere",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -78,7 +81,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -89,7 +93,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

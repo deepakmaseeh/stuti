@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मैं तुझको पसंद आऊं, मैं तेरे दिल को भाऊं,",
-    "roman": "Aisa mujhko bana",
+    "roman": "main tujhako pasand aaoon, main tere dil ko bhaaoon,",
     "en": ""
   },
   "aliases": [
@@ -21,12 +21,12 @@
       "lines": [
         {
           "n": "मैं तुझको पसंद आऊं, मैं तेरे दिल को भाऊं,",
-          "r": "",
+          "r": "main tujhako pasand aaoon, main tere dil ko bhaaoon,",
           "e": ""
         },
         {
-          "n": "ऐसा मुझको बना, ऐसा मुझको बना -",
-          "r": "",
+          "n": "ऐसा मुझको बना, ऐसा मुझको बना",
+          "r": "aisaa mujhako banaa, aisaa mujhako banaa",
           "e": "",
           "x": 2
         }
@@ -38,18 +38,18 @@
       "lines": [
         {
           "n": "मेरे अंदर तेरी आदतों को भर दे,",
-          "r": "",
+          "r": "mere andar teree aadaton ko bhar de,",
           "e": ""
         },
         {
-          "n": "मेरे अंदर तेरी चाहतों को भर दे -",
-          "r": "",
+          "n": "मेरे अंदर तेरी चाहतों को भर दे",
+          "r": "mere andar teree chaahaton ko bhar de",
           "e": "",
           "x": 2
         },
         {
-          "n": "(मैं तुझको पसंद आऊं…)",
-          "r": "",
+          "n": "मैं तुझको पसंद आऊं",
+          "r": "main tujhako pasand aaoon",
           "e": ""
         }
       ]
@@ -59,14 +59,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मैं ना करूँ मेरे मन की, दौडू़ तेरी मर्जी को -",
-          "r": "",
+          "n": "मैं ना करूँ मेरे मन की, दौडू़ तेरी मर्जी को",
+          "r": "main naa karoon mere man kee, daudoo teree marjee ko",
           "e": "",
           "x": 2
         },
         {
           "n": "लग जाए ऐसी लत तेरी कुछ और ना अब रिझाये",
-          "r": "",
+          "r": "lag jaae aisee lat teree kuchh aur naa ab rijhaaye",
           "e": ""
         }
       ]
@@ -77,12 +77,12 @@
       "lines": [
         {
           "n": "तेरी हर ख्वाहिश को, मैं अपनी आदत बना लूं,",
-          "r": "",
+          "r": "teree har khvaahish ko, main apanee aadat banaa loon,",
           "e": ""
         },
         {
-          "n": "ऐसा मुझको बना, ऐसा मुझको बना -",
-          "r": "",
+          "n": "ऐसा मुझको बना, ऐसा मुझको बना",
+          "r": "aisaa mujhako banaa, aisaa mujhako banaa",
           "e": "",
           "x": 2
         }
@@ -93,23 +93,23 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "ऐसा तू भर दे -2",
-          "r": "",
+          "n": "ऐसा तू भर दे",
+          "r": "aisaa too bhar de -",
           "e": ""
         },
         {
           "n": "ऐसा तू भर दे मुझे",
-          "r": "",
+          "r": "aisaa too bhar de mujhe",
           "e": ""
         },
         {
-          "n": "खुद सा बना दे -2",
-          "r": "",
+          "n": "खुद सा बना दे",
+          "r": "khud saa banaa de -",
           "e": ""
         },
         {
           "n": "खुद सा बना दे मुझे",
-          "r": "",
+          "r": "khud saa banaa de mujhe",
           "e": ""
         }
       ]
@@ -120,12 +120,12 @@
       "lines": [
         {
           "n": "तेरी हर ख्वाहिश को, मैं अपनी आदत बना लूं,",
-          "r": "",
+          "r": "teree har khvaahish ko, main apanee aadat banaa loon,",
           "e": ""
         },
         {
-          "n": "ऐसा मुझको बना, ऐसा मुझको बना -",
-          "r": "",
+          "n": "ऐसा मुझको बना, ऐसा मुझको बना",
+          "r": "aisaa mujhako banaa, aisaa mujhako banaa",
           "e": "",
           "x": 2
         }
@@ -158,7 +158,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

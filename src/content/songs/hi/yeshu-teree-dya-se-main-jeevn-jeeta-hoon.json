@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु तेरी दया से मैं जीवन जीता हूँ।",
-    "roman": "Yeshu Teri Daya Se",
+    "roman": "yeshu teree dayaa se main jeevan jeetaa hoon.",
     "en": ""
   },
   "aliases": [
@@ -21,7 +21,7 @@
       "lines": [
         {
           "n": "येशु तेरी दया से मैं जीवन जीता हूँ।",
-          "r": "",
+          "r": "yeshu teree dayaa se main jeevan jeetaa hoon.",
           "e": ""
         }
       ]
@@ -31,8 +31,8 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "येशु तेरी दया से…… मैं जीवन जीता हूँ।",
-          "r": "",
+          "n": "येशु तेरी दया से मैं जीवन जीता हूँ।",
+          "r": "yeshu teree dayaa se main jeevan jeetaa hoon.",
           "e": ""
         }
       ]
@@ -43,7 +43,7 @@
       "lines": [
         {
           "n": "फूलो में रंग तूने डाला, पंछी को गाना तूने सिखाया।",
-          "r": "",
+          "r": "phoolo men rang toone daalaa, panchhee ko gaanaa toone sikhaayaa.",
           "e": ""
         }
       ]
@@ -54,7 +54,7 @@
       "lines": [
         {
           "n": "भोजन से तृप्त करता, तन को मेरे कपड़ो से ढकता।",
-          "r": "",
+          "r": "bhojan se tript karataa, tan ko mere kap se dhakataa.",
           "e": ""
         }
       ]
@@ -64,8 +64,8 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "तू …है यहोवा शालोम, शांति देने वाला।",
-          "r": "",
+          "n": "तू है यहोवा शालोम, शांति देने वाला।",
+          "r": "too hai yahovaa shaalom, shaanti dene vaalaa.",
           "e": ""
         }
       ]
@@ -97,7 +97,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

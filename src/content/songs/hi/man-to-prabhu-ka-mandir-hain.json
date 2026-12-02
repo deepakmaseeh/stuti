@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मन तो प्रभु का मन्दिर है, तन अपना दान करो",
-    "roman": "",
+    "roman": "man to prabhu kaa mandir hai, tan apanaa daan karo",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "मन तो प्रभु का मन्दिर है, तन अपना दान करो",
-          "r": "",
+          "r": "man to prabhu kaa mandir hai, tan apanaa daan karo",
           "e": ""
         },
         {
           "n": "अपने प्रभु की सेवा में, सब अपना दान करो।",
-          "r": "",
+          "r": "apane prabhu kee sevaa men, sab apanaa daan karo.",
           "e": ""
         }
       ]
@@ -35,17 +35,17 @@
       "lines": [
         {
           "n": "है याद तुम्हें जन्में थे तुम पाप के सागर में",
-          "r": "",
+          "r": "hai yaad tumhen janmen the tum paap ke saagar men",
           "e": ""
         },
         {
           "n": "और पाने तुम्हें आया, वह पाप के सागर में",
-          "r": "",
+          "r": "aur paane tumhen aayaa, vah paap ke saagar men",
           "e": ""
         },
         {
           "n": "उस प्यारे प्रभु के नाम के लिये कुछ अपना दान करो।",
-          "r": "",
+          "r": "us pyaare prabhu ke naam ke liye kuchh apanaa daan karo.",
           "e": ""
         }
       ]
@@ -56,17 +56,17 @@
       "lines": [
         {
           "n": "कल तुम जो भटकते थे, अनजान सी राहों में",
-          "r": "",
+          "r": "kal tum jo bhatakate the, anajaan see raahon men",
           "e": ""
         },
         {
           "n": "यीशु ने बचा लिया, अपने प्यार की बाहों में",
-          "r": "",
+          "r": "yeeshu ne bachaa liyaa, apane pyaar kee baahon men",
           "e": ""
         },
         {
           "n": "जो भी मिला है प्रभु में तुम्हें, औरों को दान करो।",
-          "r": "",
+          "r": "jo bhee milaa hai prabhu men tumhen, auron ko daan karo.",
           "e": ""
         }
       ]
@@ -77,17 +77,17 @@
       "lines": [
         {
           "n": "अन्धकार से जीवन में, वह रोशनी ले आया",
-          "r": "",
+          "r": "andhakaar se jeevan men, vah roshanee le aayaa",
           "e": ""
         },
         {
           "n": "उस रोशनी में हमने, एक मार्ग नया पाया",
-          "r": "",
+          "r": "us roshanee men hamane, ek maarg nayaa paayaa",
           "e": ""
         },
         {
           "n": "जीवन तुम्हारा है उसके लिए, जीवन बलिदान करो।",
-          "r": "",
+          "r": "jeevan tumhaaraa hai usake lie, jeevan balidaan karo.",
           "e": ""
         }
       ]
@@ -104,7 +104,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Bhajan"
   ],
   "rights": {
     "status": "licensed",
@@ -115,7 +116,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

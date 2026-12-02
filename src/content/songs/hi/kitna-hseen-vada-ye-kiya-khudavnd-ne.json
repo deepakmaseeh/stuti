@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "कितना हसीन वादा ये,किया खुदावंद ने",
-    "roman": "Kitna haseen wada ye",
+    "roman": "kitanaa haseen vaadaa ye,kiyaa khudaavand ne",
     "en": ""
   },
   "aliases": [
@@ -20,9 +20,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "कितना हसीन वादा ये,किया खुदावंद ने",
-          "r": "",
-          "e": ""
+          "n": "कितना हसीन वादा ये, किया खुदावंद ने",
+          "r": "kitanaa haseen vaadaa ye, kiyaa khudaavand ne",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें",
+          "r": "jahaan do yaa teen jamaa hon, main hoon haazir unamen",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -31,53 +38,53 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "कितना हसीन वादा ये, किया खुदावंद ने -2",
-          "r": "",
-          "e": ""
+          "n": "तुझे अकेला ना छोड़ूँ मैं, रूह अपनी भेजूँ",
+          "r": "tujhe akelaa naa chhoroon main, rooh apanee bhejoon",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें -2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तुझे अकेला ना छोड़ूँ मैं, रूह अपनी भेजूँ -2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तुझे अनाथ भी, ना छोड़ूँ, एक मददगार भेजूँ -2",
-          "r": "",
-          "e": ""
+          "n": "तुझे अनाथ भी, ना छोड़ूँ, एक मददगार भेजूँ",
+          "r": "tujhe anaath bhee, naa chhoroon, ek madadagaar bhejoon",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु के सिवा ये, बात कही किसने,",
-          "r": "",
+          "r": "yeeshu ke sivaa ye, baat kahee kisane,",
           "e": ""
         },
         {
-          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें…..",
-          "r": "",
+          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें..",
+          "r": "jahaan do yaa teen jamaa hon, main hoon haazir unamen..",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "दस्तक वो देता है चाहे, हर दिल में आना",
+          "r": "dastak vo detaa hai chaahe, har dil men aanaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "दस्तक वो देता है चाहे, हर दिल में आना -2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "भरता उसको रूह से अपनी, जिसने उसे जाना -2",
-          "r": "",
-          "e": ""
+          "n": "भरता उसको रूह से अपनी, जिसने उसे जाना",
+          "r": "bharataa usako rooh se apanee, jisane use jaanaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जिसका बने है माली वो, कलियाँ लगे खिलने",
-          "r": "",
+          "r": "jisakaa bane hai maalee vo, kaliyaan lage khilane",
           "e": ""
         },
         {
-          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें…..",
-          "r": "",
+          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें..",
+          "r": "jahaan do yaa teen jamaa hon, main hoon haazir unamen..",
           "e": ""
         }
       ]
@@ -109,7 +116,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

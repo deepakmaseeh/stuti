@@ -18,6 +18,17 @@
       "label": "Verse 1",
       "lines": [
         {
+          "n": "Change my heart, O God",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "Change my heart, O God,",
           "r": "",
           "e": ""
@@ -25,7 +36,8 @@
         {
           "n": "Make it ever true",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "Change my heart, O God,",
@@ -35,7 +47,8 @@
         {
           "n": "May I be like you",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "You are the potter, I am the clay,",

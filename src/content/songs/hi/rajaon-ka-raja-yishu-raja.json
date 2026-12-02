@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "राजाओं का राजा यीशु राजा",
-    "roman": "",
+    "roman": "raajaaon kaa raajaa yeeshu raajaa",
     "en": ""
   },
   "aliases": [],
@@ -19,48 +19,70 @@
       "lines": [
         {
           "n": "राजाओं का राजा यीशु राजा",
-          "r": "",
+          "r": "raajaaon kaa raajaa yeeshu raajaa",
           "e": ""
         },
         {
           "n": "जगत में राज्य करेगा, हल्लेलूयाह हल्लेलूयाह",
-          "r": "",
+          "r": "jagat men raajy karegaa, hallelooyaah hallelooyaah",
           "e": ""
         },
         {
           "n": "उसका धन्यवाद करो।",
-          "r": "",
-          "e": ""
-        },
+          "r": "usakaa dhanyavaad karo.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "यहोवा का धन्यवाद करो, क्योंकि वह भला है,",
-          "r": "",
+          "r": "yahovaa kaa dhanyavaad karo, kyonki vah bhalaa hai,",
           "e": ""
         },
         {
           "n": "उसकी करूणा सदा की है, धन्यवाद करो।",
-          "r": "",
-          "e": ""
-        },
+          "r": "usakee karoonaa sadaa kee hai, dhanyavaad karo.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "जो ईश्वरों का परमेश्वर है, उसका धन्यवाद करो,",
-          "r": "",
+          "r": "jo eeshvaron kaa parameshvar hai, usakaa dhanyavaad karo,",
           "e": ""
         },
         {
           "n": "उसकी करूणा सदा की है, धन्यवाद करो।",
-          "r": "",
-          "e": ""
-        },
+          "r": "usakee karoonaa sadaa kee hai, dhanyavaad karo.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "जो प्रभुओं का प्रभु है, उसका धन्यवाद करो,",
-          "r": "",
+          "r": "jo prabhuon kaa prabhu hai, usakaa dhanyavaad karo,",
           "e": ""
         },
         {
           "n": "उसकी करूणा सदा की है, धन्यवाद करो।",
-          "r": "",
-          "e": ""
+          "r": "usakee karoonaa sadaa kee hai, dhanyavaad karo.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -76,7 +98,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -87,7 +110,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

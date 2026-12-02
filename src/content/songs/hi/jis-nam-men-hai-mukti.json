@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जिस नाम में है मुक्ति",
-    "roman": "",
+    "roman": "jis naam men hai mukti",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "जिस नाम में है मुक्ति, जिस नाम में है शक्ति",
-          "r": "",
+          "r": "jis naam men hai mukti, jis naam men hai shakti",
           "e": ""
         },
         {
           "n": "जिस नाम में है शांति, देता वो नाम चंगाई",
-          "r": "",
-          "e": ""
+          "r": "jis naam men hai shaanti, detaa vo naam changaaee",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,7 +36,17 @@
       "lines": [
         {
           "n": "जिस नाम में है ज़िन्दगी, यीशु है वो नाम",
-          "r": "",
+          "r": "jis naam men hai zindagee, yeeshu hai vo naam",
+          "e": ""
+        },
+        {
+          "n": "जिस नाम में है बंदगी, यीशु है वो नाम",
+          "r": "jis naam men hai bandagee, yeeshu hai vo naam",
+          "e": ""
+        },
+        {
+          "n": "यीशु तेरा नाम सबसे ऊँचा है",
+          "r": "yeeshu teraa naam sabase oonchaa hai",
           "e": ""
         }
       ]
@@ -45,28 +56,8 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जिस नाम में है बंदगी, यीशु है वो नाम",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु तेरा नाम सबसे ऊँचा है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पाप से, अन्धकार से; संसार से, है छुड़ाता।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "वो नाम है जो भटकों को, राह भी है दिखाता।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जिस नाम में रौशनी यीशु है वो नाम",
-          "r": "",
+          "n": "बीमारी से, गरीबी से, श्रापों से है छुड़ाता,वो नाम है जो अंधों को रोशनी भी है देता।जिस नाम में है ज़िंदगी, यीशु है वो नाम,जिस नाम में है बंदगी, यीशु है वो नाम।",
+          "r": "beemaaree se, gareebee se, shraapon se hai chhuraataa,vo naam hai jo andhon ko roshanee bhee hai detaa.jis naam men hai zindagee, yeeshu hai vo naam,jis naam men hai bandagee, yeeshu hai vo naam.",
           "e": ""
         }
       ]
@@ -76,18 +67,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "यीशु तेरा नाम सबसे ऊँचा है",
-          "r": "",
+          "n": "पाप से, अन्धकार से संसार से, है छुड़ाता।",
+          "r": "paap se, andhakaar se sansaar se, hai chhuraataa.",
           "e": ""
         },
         {
-          "n": "बिमारी से गरीबी से, श्रापों से है छुड़ाता",
-          "r": "",
+          "n": "वो नाम है जो भटकों को, राह भी है दिखाता।",
+          "r": "vo naam hai jo bhatakon ko, raah bhee hai dikhaataa.",
           "e": ""
         },
         {
-          "n": "वो नाम है जो अन्धो को रौशनी भी है देता",
-          "r": "",
+          "n": "जिस नाम में रौशनी यीशु है वो नाम",
+          "r": "jis naam men raushanee yeeshu hai vo naam",
           "e": ""
         }
       ]
@@ -97,34 +88,55 @@
       "label": "Verse 4",
       "lines": [
         {
+          "n": "यीशु तेरा नाम सबसे ऊँचा है",
+          "r": "yeeshu teraa naam sabase oonchaa hai",
+          "e": ""
+        },
+        {
+          "n": "बिमारी से गरीबी से, श्रापों से है छुड़ाता",
+          "r": "bimaaree se gareebee se, shraapon se hai chhuraataa",
+          "e": ""
+        },
+        {
+          "n": "वो नाम है जो अन्धो को रौशनी भी है देता",
+          "r": "vo naam hai jo andho ko raushanee bhee hai detaa",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
+        {
           "n": "जिस नाम में है बंदगी, यीशु है वो नाम",
-          "r": "",
+          "r": "jis naam men hai bandagee, yeeshu hai vo naam",
           "e": ""
         },
         {
           "n": "शालोम शांति और सलाम, लाये हैं आपके नाम।",
-          "r": "",
+          "r": "shaalom shaanti aur salaam, laaye hain aapake naam.",
           "e": ""
         },
         {
           "n": "शालोम शांति और सलाम, मेरे यीशु का पैगाम",
-          "r": "",
+          "r": "shaalom shaanti aur salaam, mere yeeshu kaa paigaam",
           "e": ""
         },
         {
-          "n": "तो गाओ हल्लेलू-याह",
-          "r": "",
+          "n": "तो गाओ हल्लेलूयाह",
+          "r": "to gaao halleloo-yaah",
           "e": "",
           "x": 2
         },
         {
-          "n": "तो गाओ हल्लेलू-याह",
-          "r": "",
+          "n": "तो गाओ हल्लेलूयाह",
+          "r": "to gaao halleloo-yaah",
           "e": ""
         },
         {
           "n": "यीशु तेरा नाम सबसे ऊँचा है",
-          "r": "",
+          "r": "yeeshu teraa naam sabase oonchaa hai",
           "e": ""
         }
       ]
@@ -141,7 +153,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -152,7 +165,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

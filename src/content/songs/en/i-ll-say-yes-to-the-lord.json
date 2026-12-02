@@ -20,6 +20,17 @@
         {
           "n": "I’ll say yes to the lord",
           "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "I’ll say yes to the lord",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -44,7 +55,7 @@
           "e": ""
         },
         {
-          "n": "they all came immediately",
+          "n": "They all came immediately",
           "r": "",
           "e": ""
         },

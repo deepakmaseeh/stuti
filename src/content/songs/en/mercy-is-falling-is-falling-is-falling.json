@@ -21,14 +21,20 @@
           "n": "Mercy is falling, is falling, is falling",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "Mercy is falling like the sweet spring",
+          "n": "Mercy is falling, is falling, is falling",
           "r": "",
           "e": ""
         },
         {
-          "n": "rain",
+          "n": "Mercy is falling like the sweet spring rain",
           "r": "",
           "e": ""
         },

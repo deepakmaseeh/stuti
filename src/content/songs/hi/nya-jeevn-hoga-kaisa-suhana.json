@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "नया जीवन होगा कैसा सुहाना,",
-    "roman": "Naya Jeeavan Hoga Kaisa Suhana",
+    "roman": "nayaa jeevan hogaa kaisaa suhaanaa,",
     "en": ""
   },
   "aliases": [
@@ -21,13 +21,14 @@
       "lines": [
         {
           "n": "नया जीवन होगा कैसा सुहाना,",
-          "r": "",
+          "r": "nayaa jeevan hogaa kaisaa suhaanaa,",
           "e": ""
         },
         {
-          "n": "जहाँ तुम रहोगे.. वहाँ मैं रहूँगा... अनंत जीवन होगा। – 2",
-          "r": "",
-          "e": ""
+          "n": "जहाँ तुम रहोगे.. वहाँ मैं रहूँगा... अनंत जीवन होगा।",
+          "r": "jahaan tum rahoge.. vahaan main rahoongaa... anant jeevan hogaa.",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -36,13 +37,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दुनिया की ये शाम ढल जायेगी, कैसा सुहाना आलौकिक दिन होगा – 2",
-          "r": "",
-          "e": ""
+          "n": "दुनिया की ये शाम ढल जायेगी, कैसा सुहाना आलौकिक दिन होगा",
+          "r": "duniyaa kee ye shaam dhal jaayegee, kaisaa suhaanaa aalaukik din hogaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जहाँ तुम रहोगे.. वहाँ मैं रहूँगा... अनंत जीवन होगा।",
-          "r": "",
+          "r": "jahaan tum rahoge.. vahaan main rahoongaa... anant jeevan hogaa.",
           "e": ""
         }
       ]
@@ -52,13 +54,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "यीशु महिमा की धूम मचेगी, कैसा निराला ईश्वरीय दिन होगा। -2",
-          "r": "",
-          "e": ""
+          "n": "यीशु महिमा की धूम मचेगी, कैसा निराला ईश्वरीय दिन होगा।",
+          "r": "yeeshu mahimaa kee dhoom machegee, kaisaa niraalaa eeshvareey din hogaa.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जहाँ तुम रहोगे.. वहाँ मैं रहूँगा... अनंत जीवन होगा।",
-          "r": "",
+          "r": "jahaan tum rahoge.. vahaan main rahoongaa... anant jeevan hogaa.",
           "e": ""
         }
       ]
@@ -68,13 +71,14 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "हाल्लेलुयाह हाल्लेलुयाह.... कैसा मनोरम आनंदमय दिन होगा। -2",
-          "r": "",
-          "e": ""
+          "n": "हाल्लेलुयाह हाल्लेलुयाह.... कैसा मनोरम आनंदमय दिन होगा।",
+          "r": "haalleluyaah haalleluyaah.... kaisaa manoram aanandamay din hogaa.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जहाँ योहन गाएगा, वहाँ पतरस नाचेगा....अनंत जीवन होगा।",
-          "r": "",
+          "r": "jahaan yohan gaaegaa, vahaan pataras naachegaa....anant jeevan hogaa.",
           "e": ""
         }
       ]
@@ -84,13 +88,14 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "नरसिंघा जब फुका जाएगा, हम सब के सब पल में बदल जायेंगे। -2",
-          "r": "",
-          "e": ""
+          "n": "नरसिंघा जब फुका जाएगा, हम सब के सब पल में बदल जायेंगे।",
+          "r": "narasinghaa jab phukaa jaaegaa, ham sab ke sab pal men badal jaayenge.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "राजा यीशु आएगा, हम को लेने आएगा...अनन्त जीवन होगा।",
-          "r": "",
+          "r": "raajaa yeeshu aaegaa, ham ko lene aaegaa...anant jeevan hogaa.",
           "e": ""
         }
       ]
@@ -122,7 +127,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

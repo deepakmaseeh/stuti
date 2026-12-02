@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "प्रार्थना में जो कुछ माँगा, पूरा किया अरमान",
-    "roman": "",
+    "roman": "praarthanaa men jo kuchh maangaa, pooraa kiyaa aramaan",
     "en": ""
   },
   "aliases": [],
@@ -19,27 +19,17 @@
       "lines": [
         {
           "n": "प्रार्थना में जो कुछ माँगा, पूरा किया अरमान,",
-          "r": "",
+          "r": "praarthanaa men jo kuchh maangaa, pooraa kiyaa aramaan,",
           "e": ""
         },
         {
           "n": "सारी खताएं मान करूँ मैं, तेरा करूँ अब ध्यान",
-          "r": "",
+          "r": "saaree khataaen maan karoon main, teraa karoon ab dhyaan",
           "e": ""
         },
         {
           "n": "प्रार्थना में जो कुछ माँगा, पूरा किया अरमान,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दिल में धीमी आवाज़ आई, अपने गुनाहों को मान,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जान लिया मैंने आवाज़ उसकी, जिसका किया अपमान",
-          "r": "",
+          "r": "praarthanaa men jo kuchh maangaa, pooraa kiyaa aramaan,",
           "e": ""
         }
       ]
@@ -49,14 +39,15 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "ईमान लाये तुझ पे मसीहा, आये तुम्हारे पास",
-          "r": "",
+          "n": "दिल में धीमी आवाज़ आई, अपने गुनाहों को मान,",
+          "r": "dil men dheemee aavaaz aaee, apane gunaahon ko maan,",
           "e": ""
         },
         {
-          "n": "माफ करो अब पाप हमारे, कर दो लहू से साफ",
-          "r": "",
-          "e": ""
+          "n": "जान लिया मैंने आवाज़ उसकी, जिसका किया अपमान",
+          "r": "jaan liyaa mainne aavaaz usakee, jisakaa kiyaa apamaan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -65,14 +56,32 @@
       "label": "Verse 2",
       "lines": [
         {
+          "n": "ईमान लाये तुझ पे मसीहा, आये तुम्हारे पास",
+          "r": "eemaan laaye tujh pe maseehaa, aaye tumhaare paas",
+          "e": ""
+        },
+        {
+          "n": "माफ करो अब पाप हमारे, कर दो लहू से साफ",
+          "r": "maaph karo ab paap hamaare, kar do lahoo se saaph",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
           "n": "जाना सभी को आखिर वहीं है, होगा जहाँ इन्साफ",
-          "r": "",
+          "r": "jaanaa sabhee ko aakhir vaheen hai, hogaa jahaan insaaph",
           "e": ""
         },
         {
           "n": "धो दो दिलों को आज हमारे, कर दो लहू से साफ",
-          "r": "",
-          "e": ""
+          "r": "dho do dilon ko aaj hamaare, kar do lahoo se saaph",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -99,7 +108,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

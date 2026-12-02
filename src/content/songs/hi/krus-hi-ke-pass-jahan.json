@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "क्रूस ही के पास जहाँ खून",
-    "roman": "",
+    "native": "क्रूस ही के पास जहाँ खून,",
+    "roman": "kroos hee ke paas jahaan khoon,",
     "en": ""
   },
   "aliases": [],
@@ -19,13 +19,14 @@
       "lines": [
         {
           "n": "क्रूस ही के पास जहाँ खून, दब के गुनाहों से मैं गया",
-          "r": "",
+          "r": "kroos hee ke paas jahaan khoon, dab ke gunaahon se main gayaa",
           "e": ""
         },
         {
           "n": "खून से वहाँ, यह दिल साफ हुआ,",
-          "r": "",
-          "e": ""
+          "r": "khoon se vahaan, yah dil saaph huaa,",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -35,17 +36,17 @@
       "lines": [
         {
           "n": "उसकी हो तारीफ, उसकी हो तारीफ",
-          "r": "",
+          "r": "usakee ho taareeph, usakee ho taareeph",
           "e": ""
         },
         {
           "n": "खून से वहाँ, यह दिल साफ हुआ,",
-          "r": "",
+          "r": "khoon se vahaan, yah dil saaph huaa,",
           "e": ""
         },
         {
           "n": "उसकी हो तारीफ",
-          "r": "",
+          "r": "usakee ho taareeph",
           "e": ""
         }
       ]
@@ -55,18 +56,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दूर हैं मेरे बिल यकीन, दिल में अब है यीशु तख्त – नशीन",
-          "r": "",
+          "n": "दूर हैं मेरे बिल यकीन, दिल में अब है यीशु तख्त नशीन",
+          "r": "door hain mere bil yakeen, dil men ab hai yeeshu takht nasheen",
           "e": ""
         },
         {
           "n": "क्रूस ही का गीत मुझको है शीरीन,",
-          "r": "",
+          "r": "kroos hee kaa geet mujhako hai sheereen,",
           "e": ""
         },
         {
           "n": "उसकी हो तारीफ।",
-          "r": "",
+          "r": "usakee ho taareeph.",
           "e": ""
         }
       ]
@@ -77,17 +78,17 @@
       "lines": [
         {
           "n": "क्रूस का वह चश्मा है बेशबहा, खुश हूँ कि मैं उसके पास गया",
-          "r": "",
+          "r": "kroos kaa vah chashmaa hai beshabahaa, khush hoon ki main usake paas gayaa",
           "e": ""
         },
         {
           "n": "खूब मुझको यीशु ने साफ किया,",
-          "r": "",
+          "r": "khoob mujhako yeeshu ne saaph kiyaa,",
           "e": ""
         },
         {
           "n": "उसकी हो तारीफ।",
-          "r": "",
+          "r": "usakee ho taareeph.",
           "e": ""
         }
       ]
@@ -98,17 +99,17 @@
       "lines": [
         {
           "n": "आ देख यह चश्मा है साफ सफ्फा, आ ताकि हो तेरे गुनाह माफ",
-          "r": "",
+          "r": "aa dekh yah chashmaa hai saaph saphphaa, aa taaki ho tere gunaah maaph",
           "e": ""
         },
         {
           "n": "आ इसी वक्त अभी हो तू साफ,",
-          "r": "",
+          "r": "aa isee vakt abhee ho too saaph,",
           "e": ""
         },
         {
           "n": "उसकी हो तारीफ",
-          "r": "",
+          "r": "usakee ho taareeph",
           "e": ""
         }
       ]
@@ -125,7 +126,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Good Friday"
   ],
   "rights": {
     "status": "licensed",
@@ -136,7 +138,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "मन मंदिर में येशु आया",
-    "roman": "",
+    "roman": "man mandir men yeshu aayaa",
     "en": ""
   },
   "aliases": [],
@@ -18,48 +18,30 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "मन मंदिर में येशु आया…",
-          "r": "",
-          "e": ""
+          "n": "मन मंदिर में येशु आया",
+          "r": "man mandir men yeshu aayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दिल मेरा खुशियों से भर गया",
-          "r": "",
+          "r": "dil meraa khushiyon se bhar gayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हालेलुयाह॥हालेलुयाह॥",
+          "r": "haaleluyaah.haaleluyaah.",
           "e": ""
         },
         {
           "n": "हालेलुयाह॥हालेलुयाह॥",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "हालेलुयाह॥हालेलुयाह॥",
-          "r": "",
+          "r": "haaleluyaah.haaleluyaah.",
           "e": ""
         },
         {
           "n": "हालेलुयाह॥",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "आतमा से भर के स्तुति करे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उसकी जयजयकार करें",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उसने नया जीवन दिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "दिल मेरा खुशियों से भर गया",
-          "r": "",
+          "r": "haaleluyaah.",
           "e": ""
         }
       ]
@@ -69,23 +51,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "धन्यवाद येशु का करते रहें",
-          "r": "",
+          "n": "आतमा से भर के स्तुति करे",
+          "r": "aatamaa se bhar ke stuti kare",
           "e": ""
         },
         {
-          "n": "आशीषों से भरते रहें",
-          "r": "",
-          "e": ""
+          "n": "उसकी जयजयकार करें",
+          "r": "usakee jayajayakaar karen",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मंदिर येशु से भर गया",
-          "r": "",
-          "e": ""
+          "n": "उसने नया जीवन दिया",
+          "r": "usane nayaa jeevan diyaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दिल मेरा खुशियों से भर गया",
-          "r": "",
+          "r": "dil meraa khushiyon se bhar gayaa",
           "e": ""
         }
       ]
@@ -95,23 +79,53 @@
       "label": "Verse 3",
       "lines": [
         {
+          "n": "धन्यवाद येशु का करते रहें",
+          "r": "dhanyavaad yeshu kaa karate rahen",
+          "e": ""
+        },
+        {
+          "n": "आशीषों से भरते रहें",
+          "r": "aasheeshon se bharate rahen",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मंदिर येशु से भर गया",
+          "r": "mandir yeshu se bhar gayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "दिल मेरा खुशियों से भर गया",
+          "r": "dil meraa khushiyon se bhar gayaa",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
           "n": "जब से आया येशु मन में मेरे",
-          "r": "",
+          "r": "jab se aayaa yeshu man men mere",
           "e": ""
         },
         {
           "n": "दूर हुए गम दिल से मेरे",
-          "r": "",
-          "e": ""
+          "r": "door hue gam dil se mere",
+          "e": "",
+          "x": 2
         },
         {
           "n": "शैतान का डर दिल से गया",
-          "r": "",
-          "e": ""
+          "r": "shaitaan kaa dar dil se gayaa",
+          "e": "",
+          "x": 2
         },
         {
           "n": "दिल मेरा खुशियों से भर गया",
-          "r": "",
+          "r": "dil meraa khushiyon se bhar gayaa",
           "e": ""
         }
       ]
@@ -144,7 +158,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

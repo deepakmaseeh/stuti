@@ -8,35 +8,43 @@
   ],
   "title": {
     "native": "धन्यवाद के साथ स्तुति गाऊँगा",
-    "roman": "",
+    "roman": "dhanyavaad ke saath stuti gaaoongaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "धन्यवाद के साथ स्तुति गाऊँगा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
-          "n": "5615700434890कोरस:- धन्यवाद के साथ स्तुति गाऊँगा, हे यीशु मेरे खुदा",
-          "r": "",
+          "n": "धन्यवाद के साथ स्तुति गाऊँगा, हे यीशु मेरे खुदा",
+          "r": "dhanyavaad ke saath stuti gaaoongaa, he yeeshu mere khudaa",
           "e": ""
         },
         {
           "n": "उपकार तेरे है बेशुमार, कोटी कोटी स्तुति धन्यवाद।",
-          "r": "",
-          "e": ""
+          "r": "upakaar tere hai beshumaar, kotee kotee stuti dhanyavaad.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "योग्यता से बढ़ के दिया, है अपनी दया से तू ने मुझे",
+          "r": "yogyataa se b ke diyaa, hai apanee dayaa se too ne mujhe",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "माँगने से ज्यादा मिला मुझे, आभारी हूँ प्रभु मैं",
+          "r": "maangane se jyaadaa milaa mujhe, aabhaaree hoon prabhu main",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,32 +53,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "योग्यता से बढ़ के दिया, है अपनी दया से तू ने मुझे",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "माँगने से ज्यादा मिला मुझे, आभारी हूँ प्रभु मैं",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "तू है सच्चा जि़न्दा खुदा, है तुझ पर ही भरोसा मेरा",
-          "r": "",
+          "r": "too hai sachchaa jindaa khudaa, hai tujh par hee bharosaa meraa",
           "e": "",
           "x": 2
         },
         {
           "n": "सेवा पूरी करके पाऊँ इनाम, प्रभु ऐसा दो वरदान",
-          "r": "",
+          "r": "sevaa pooree karake paaoon inaam, prabhu aisaa do varadaan",
           "e": "",
           "x": 2
         }
@@ -88,7 +78,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Chorus"
   ],
   "rights": {
     "status": "licensed",
@@ -99,7 +90,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,42 +8,53 @@
   ],
   "title": {
     "native": "झूमों नाचों खुशी से आज, यीशु पैदा हुआ",
-    "roman": "",
+    "roman": "jhoomon naachon khushee se aaj, yeeshu paidaa huaa",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "झूमों नाचों खुशी से आज, यीशु पैदा हुआ",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "झूमों नाचो खुशी से आज, यीशु पैदा हुआ",
-          "r": "",
+          "r": "jhoomon naacho khushee se aaj, yeeshu paidaa huaa",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु पैदा हुआ हो, हो, यीशु पैदा हुआ हो, हो, यीशु पैदा हुआ",
-          "r": "",
+          "r": "yeeshu paidaa huaa ho, ho, yeeshu paidaa huaa ho, ho, yeeshu paidaa huaa",
           "e": ""
         },
         {
           "n": "झूमों नाचों खुशी से आज, यीशु पैदा हुआ",
-          "r": "",
+          "r": "jhoomon naachon khushee se aaj, yeeshu paidaa huaa",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "बैतलहम की छोटी नगरिया चमका सितारा रे",
+          "r": "baitalaham kee chhotee nagariyaa chamakaa sitaaraa re",
+          "e": ""
+        },
+        {
+          "n": "चरनी में आया यीशु मसीहा, दुतों ने गाया रे",
+          "r": "charanee men aayaa yeeshu maseehaa, duton ne gaayaa re",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "प्रभु सबका आया हो, हो यीशु सबका आया, हो, हो यीशु सबका आया",
+          "r": "prabhu sabakaa aayaa ho, ho yeeshu sabakaa aayaa, ho, ho yeeshu sabakaa aayaa",
+          "e": ""
         }
       ]
     },
@@ -52,18 +63,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "बैतलहम की छोटी नगरिया चमका सितारा रे",
-          "r": "",
+          "n": "राजा सब घबरा ही गए थे, यीशु के आने से",
+          "r": "raajaa sab ghabaraa hee gae the, yeeshu ke aane se",
           "e": ""
         },
         {
-          "n": "चरनी में आया यीशु मसीहा, दुतों ने गाया रे",
-          "r": "",
-          "e": ""
+          "n": "द्वारद्वार ढूढ़ंवाया यीशु को, पाया पता न रे",
+          "r": "dvaar-dvaar dhoorhanvaayaa yeeshu ko, paayaa pataa n re",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "प्रभु सबका आया हो, हो यीशु सबका आया, हो, हो यीशु सबका आया",
-          "r": "",
+          "n": "यीशु राजा आया, हो, हो यीशु राजा आया, हो, हो यीशु राजा आया",
+          "r": "yeeshu raajaa aayaa, ho, ho yeeshu raajaa aayaa, ho, ho yeeshu raajaa aayaa",
           "e": ""
         }
       ]
@@ -73,39 +85,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "376555010731500राजा सब घबरा ही गए थे, यीशु के आने से",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "द्वार-द्वार ढूढ़ंवाया यीशु को, पाया पता न रे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "यीशु राजा आया, हो, हो यीशु राजा आया, हो, हो यीशु राजा आया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "38354009779000आनन्द खुशियाँ आयी जगत में, यीशु के आने से",
-          "r": "",
+          "n": "आनन्द खुशियाँ आयी जगत में, यीशु के आने से",
+          "r": "aanand khushiyaan aayee jagat men, yeeshu ke aane se",
           "e": ""
         },
         {
           "n": "ज्योति मुक्ति आयी जगत में, यीशु के आने से",
-          "r": "",
-          "e": ""
+          "r": "jyoti mukti aayee jagat men, yeeshu ke aane se",
+          "e": "",
+          "x": 2
         },
         {
           "n": "मुक्तिदाता आया, हो, हो मुक्तिदाता आया, हो, हो मुक्तिदाता आया।",
-          "r": "",
+          "r": "muktidaataa aayaa, ho, ho muktidaataa aayaa, ho, ho muktidaataa aayaa.",
           "e": ""
         }
       ]
@@ -133,7 +125,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

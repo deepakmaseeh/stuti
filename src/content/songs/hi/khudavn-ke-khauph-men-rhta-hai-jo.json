@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "खुदावन के खौफ में रहता है जो)",
-    "roman": "Khudawand Ke Khauf Me Rehta Hai Jo",
+    "roman": "khudaavan ke khauph men rahataa hai jo",
     "en": ""
   },
   "aliases": [
@@ -17,37 +17,26 @@
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "(खुदावन के खौफ में रहता है जो)",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
       "label": "Verse 2",
       "lines": [
         {
           "n": "खुदावंद के खौफ में रहता है जो, उसकी राहों पे चलता है जो,",
-          "r": "",
+          "r": "khudaavand ke khauph men rahataa hai jo, usakee raahon pe chalataa hai jo,",
           "e": ""
         },
         {
           "n": "अपनी मेहनत का फल वो पायेगा, अपनी मेहनत का फल वो पायेगा",
-          "r": "",
+          "r": "apanee mehanat kaa phal vo paayegaa, apanee mehanat kaa phal vo paayegaa",
           "e": ""
         },
         {
-          "n": "होगा वो मुबारक बरकत पायेगा,…. मुबारक हो सख्स है मुबारक",
-          "r": "",
+          "n": "होगा वो मुबारक बरकत पायेगा,. मुबारक हो सख्स है मुबारक",
+          "r": "hogaa vo mubaarak barakat paayegaa,. mubaarak ho sakhs hai mubaarak",
           "e": ""
         },
         {
-          "n": "खुदावंद के खौफ में रहता है जो, उसकी राहों पे चलता है जो…",
-          "r": "",
+          "n": "खुदावंद के खौफ में रहता है जो, उसकी राहों पे चलता है जो",
+          "r": "khudaavand ke khauph men rahataa hai jo, usakee raahon pe chalataa hai jo",
           "e": ""
         }
       ]
@@ -58,27 +47,27 @@
       "lines": [
         {
           "n": "तेरी पत्नी तेरे घर के अंदर, मेवादार दाखलता जैसी रहेगी,",
-          "r": "",
+          "r": "teree patnee tere ghar ke andar, mevaadaar daakhalataa jaisee rahegee,",
           "e": ""
         },
         {
           "n": "तेरे दस्तरखान पे तेरी औलाद, जैतुन के पौधों की मानिंद रहेगी",
-          "r": "",
+          "r": "tere dastarakhaan pe teree aulaad, jaitun ke paudhon kee maanind rahegee",
           "e": ""
         },
         {
           "n": "ऐसी बरकत उसी को मिलेगी, जो कि खुदा से डरता है",
-          "r": "",
+          "r": "aisee barakat usee ko milegee, jo ki khudaa se darataa hai",
           "e": ""
         },
         {
           "n": "अपनी मेहनत का फल वो पायेगा, अपनी मेहनत का फल वो पायेगा",
-          "r": "",
+          "r": "apanee mehanat kaa phal vo paayegaa, apanee mehanat kaa phal vo paayegaa",
           "e": ""
         },
         {
-          "n": "होगा वो मुबारक बरकत पायेगा,…. मुबारक हो सख्स है मुबारक",
-          "r": "",
+          "n": "होगा वो मुबारक बरकत पायेगा,. मुबारक हो सख्स है मुबारक",
+          "r": "hogaa vo mubaarak barakat paayegaa,. mubaarak ho sakhs hai mubaarak",
           "e": ""
         }
       ]
@@ -89,27 +78,27 @@
       "lines": [
         {
           "n": "खुदावंद सिय्योन से तुझे बरकत दे, और तू हमेशा भलाई देखे",
-          "r": "",
+          "r": "khudaavand siyyon se tujhe barakat de, aur too hameshaa bhalaaee dekhe",
           "e": ""
         },
         {
           "n": "देखे तू बच्चों के बच्चों को, सलामती जिनकी हमेशा रहे",
-          "r": "",
+          "r": "dekhe too bachchon ke bachchon ko, salaamatee jinakee hameshaa rahe",
           "e": ""
         },
         {
           "n": "ऐसी बरकत उसी को मिलेगी, जो कि खुदा से डरता है",
-          "r": "",
+          "r": "aisee barakat usee ko milegee, jo ki khudaa se darataa hai",
           "e": ""
         },
         {
           "n": "अपनी मेहनत का फल वो पायेगा, अपनी मेहनत का फल वो पायेगा",
-          "r": "",
+          "r": "apanee mehanat kaa phal vo paayegaa, apanee mehanat kaa phal vo paayegaa",
           "e": ""
         },
         {
-          "n": "होगा वो मुबारक बरकत पायेगा,…. मुबारक हो सख्स है मुबारक",
-          "r": "",
+          "n": "होगा वो मुबारक बरकत पायेगा,. मुबारक हो सख्स है मुबारक",
+          "r": "hogaa vo mubaarak barakat paayegaa,. mubaarak ho sakhs hai mubaarak",
           "e": ""
         }
       ]
@@ -141,7 +130,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

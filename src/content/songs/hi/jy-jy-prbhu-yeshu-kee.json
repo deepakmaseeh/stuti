@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जय जय प्रभु येशु की",
-    "roman": "",
+    "roman": "jay jay prabhu yeshu kee",
     "en": ""
   },
   "aliases": [],
@@ -18,23 +18,24 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जय जय प्रभु येशु की",
-          "r": "",
+          "n": "जय,जय प्रभु येशु की",
+          "r": "jay,jay prabhu yeshu kee",
           "e": ""
         },
         {
-          "n": "जय जय प्रभु येशु की",
-          "r": "",
-          "e": ""
+          "n": "जय,जय प्रभु येशु की",
+          "r": "jay,jay prabhu yeshu kee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हमको बचाने आया जगत में",
-          "r": "",
+          "r": "hamako bachaane aayaa jagat men",
           "e": ""
         },
         {
           "n": "उसकी स्तुति करो",
-          "r": "",
+          "r": "usakee stuti karo",
           "e": ""
         }
       ]
@@ -44,23 +45,23 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "हा… हा… हा… हा… हा… हालेलुयाह…",
-          "r": "",
+          "n": "हा हा हा हा हा हालेलुयाह",
+          "r": "haa haa haa haa haa haaleluyaah",
           "e": ""
         },
         {
-          "n": "हो… हो… हो… हो… हो… होसन्ना…",
-          "r": "",
+          "n": "हो हो हो हो हो होसन्ना",
+          "r": "ho ho ho ho ho hosannaa",
           "e": ""
         },
         {
-          "n": "ला… ला… ला… ला… ला… ला…",
-          "r": "",
+          "n": "ला ला ला ला ला ला",
+          "r": "laa laa laa laa laa laa",
           "e": ""
         },
         {
           "n": "हालेलुयाह आमेन",
-          "r": "",
+          "r": "haaleluyaah aamen",
           "e": ""
         }
       ]
@@ -71,23 +72,24 @@
       "lines": [
         {
           "n": "खून की धारा बहती सूली से",
-          "r": "",
+          "r": "khoon kee dhaaraa bahatee soolee se",
           "e": ""
         },
         {
           "n": "जिसमें धूले सब पाप",
-          "r": "",
+          "r": "jisamen dhoole sab paap",
           "e": ""
         },
         {
           "n": "धोलो तुम भी अपने हॄदय को",
-          "r": "",
+          "r": "dholo tum bhee apane hday ko",
           "e": ""
         },
         {
           "n": "उसमें रहे ना दाग",
-          "r": "",
-          "e": ""
+          "r": "usamen rahe naa daag",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -97,23 +99,24 @@
       "lines": [
         {
           "n": "ग्रहण करो तुम आज येशु को",
-          "r": "",
+          "r": "grahan karo tum aaj yeshu ko",
           "e": ""
         },
         {
           "n": "खून की बहती धार",
-          "r": "",
+          "r": "khoon kee bahatee dhaar",
           "e": ""
         },
         {
           "n": "उसको बनालो खेवन हारा",
-          "r": "",
+          "r": "usako banaalo khevan haaraa",
           "e": ""
         },
         {
           "n": "नैया लगालो पार",
-          "r": "",
-          "e": ""
+          "r": "naiyaa lagaalo paar",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -123,23 +126,24 @@
       "lines": [
         {
           "n": "वापस आता मेरा प्रभुजी",
-          "r": "",
+          "r": "vaapas aataa meraa prabhujee",
           "e": ""
         },
         {
           "n": "ले जायेगा साथ",
-          "r": "",
+          "r": "le jaayegaa saath",
           "e": ""
         },
         {
           "n": "आशा मेरी अब तो यही है",
-          "r": "",
+          "r": "aashaa meree ab to yahee hai",
           "e": ""
         },
         {
           "n": "चलो तुम मेरे साथ",
-          "r": "",
-          "e": ""
+          "r": "chalo tum mere saath",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -149,23 +153,24 @@
       "lines": [
         {
           "n": "हर दम होंगे साथ येशु के",
-          "r": "",
+          "r": "har dam honge saath yeshu ke",
           "e": ""
         },
         {
           "n": "खुशी और शांति आराम",
-          "r": "",
+          "r": "khushee aur shaanti aaraam",
           "e": ""
         },
         {
           "n": "आयेगा वो लेने तुमको",
-          "r": "",
+          "r": "aayegaa vo lene tumako",
           "e": ""
         },
         {
           "n": "रहना तुम तैयार",
-          "r": "",
-          "e": ""
+          "r": "rahanaa tum taiyaar",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -197,7 +202,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

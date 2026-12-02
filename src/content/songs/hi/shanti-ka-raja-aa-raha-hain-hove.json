@@ -8,35 +8,25 @@
   ],
   "title": {
     "native": "शान्ति का राजा आ रहा है,",
-    "roman": "",
+    "roman": "shaanti kaa raajaa aa rahaa hai,",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "शान्ति का राजा आ रहा है,",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "शान्ति का राजा आ रहा है, होवे जय जयकार, होवे जय जयकार",
-          "r": "",
+          "r": "shaanti kaa raajaa aa rahaa hai, hove jay jayakaar, hove jay jayakaar",
           "e": ""
         },
         {
           "n": "राजाओं के राजा यीशु मसीह की, होवे जय जयकार, होवे जय जयकार",
-          "r": "",
-          "e": ""
+          "r": "raajaaon ke raajaa yeeshu maseeh kee, hove jay jayakaar, hove jay jayakaar",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -46,19 +36,17 @@
       "lines": [
         {
           "n": "बालक उसका स्वागत करते, राह में अपने कपड़े बिछाते",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "baalak usakaa svaagat karate, raah men apane kap bichhaate",
+          "e": ""
         },
         {
           "n": "इतना गहरा प्यार दिखाते, मानो अपने दिल हैं बिछाते",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "itanaa gaharaa pyaar dikhaate, maano apane dil hain bichhaate",
+          "e": ""
         },
         {
           "n": "ऊंचे स्वर से दिल से कहते, होवे जय जयकार, होवे जय जयकार।",
-          "r": "",
+          "r": "oonche svar se dil se kahate, hove jay jayakaar, hove jay jayakaar.",
           "e": ""
         }
       ]
@@ -69,19 +57,17 @@
       "lines": [
         {
           "n": "होशन्ना के नारे उनके, सारे आकाश में गूँज रहे हैं",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "hoshannaa ke naare unake, saare aakaash men goonj rahe hain",
+          "e": ""
         },
         {
           "n": "श्रद्धा भक्ति और खुशी से, दिल भी अपने झूम रहे हैं",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "shraddhaa bhakti aur khushee se, dil bhee apane jhoom rahe hain",
+          "e": ""
         },
         {
           "n": "दाऊदवंशी यीशु मसीह की, होवे जय जयकार, होवे जय जयकार।",
-          "r": "",
+          "r": "daaoodavanshee yeeshu maseeh kee, hove jay jayakaar, hove jay jayakaar.",
           "e": ""
         }
       ]
@@ -92,19 +78,17 @@
       "lines": [
         {
           "n": "सुनने वालों आज दिलों को, सामने उसके अर्पण कर दो",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "sunane vaalon aaj dilon ko, saamane usake arpan kar do",
+          "e": ""
         },
         {
           "n": "खाली दिलों को अर्पण करके, उसकी महिमा का दर्शन कर लो",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "khaalee dilon ko arpan karake, usakee mahimaa kaa darshan kar lo",
+          "e": ""
         },
         {
           "n": "साथ हमारे आवाज मिलाओ, होवे जय जयकार, होवे जय जयकार।",
-          "r": "",
+          "r": "saath hamaare aavaaj milaao, hove jay jayakaar, hove jay jayakaar.",
           "e": ""
         }
       ]
@@ -121,7 +105,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Palm Sunday"
   ],
   "rights": {
     "status": "licensed",
@@ -132,7 +117,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

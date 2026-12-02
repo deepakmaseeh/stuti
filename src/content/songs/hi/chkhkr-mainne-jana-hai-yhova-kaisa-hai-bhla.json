@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "चखकर मैंने जाना है, यहोवा कैसा है भला",
-    "roman": "Chakkar maine jana hai yahowa kaisa hai bhala",
+    "roman": "chakhakar mainne jaanaa hai, yahovaa kaisaa hai bhalaa",
     "en": ""
   },
   "aliases": [
@@ -21,23 +21,14 @@
       "lines": [
         {
           "n": "चखकर मैंने जाना है, यहोवा कैसा है भला",
-          "r": "",
+          "r": "chakhakar mainne jaanaa hai, yahovaa kaisaa hai bhalaa",
           "e": ""
         },
         {
           "n": "उद्धारकर्ता की शरण में, मैं आकर धन्य हुआ",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जीवन भर मैं तेरी, स्तुति सदा करूँगा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उत्तम पदार्थों से, तूने मुझको है तृप्त किया। चखकर…",
-          "r": "",
-          "e": ""
+          "r": "uddhaarakartaa kee sharan men, main aakar dhany huaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -46,8 +37,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जीवन भर मैं तेरी, करूणा को ना भूलूँगा",
-          "r": "",
+          "n": "जीवन भर मैं तेरी, स्तुति सदा करूँगा",
+          "r": "jeevan bhar main teree, stuti sadaa karoongaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "उत्तम पदार्थों से, तूने मुझको है तृप्त किया। चखकर",
+          "r": "uttam padaarthon se, toone mujhako hai tript kiyaa. chakhakar",
           "e": ""
         }
       ]
@@ -57,8 +54,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "संकट में जब मैं पड़ा, तूने आकर सहारा दिया। चखकर…",
-          "r": "",
+          "n": "जीवन भर मैं तेरी, करूणा को ना भूलूँगा",
+          "r": "jeevan bhar main teree, karoonaa ko naa bhooloongaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "संकट में जब मैं पड़ा, तूने आकर सहारा दिया। चखकर",
+          "r": "sankat men jab main paraa, toone aakar sahaaraa diyaa. chakhakar",
           "e": ""
         }
       ]
@@ -69,18 +72,13 @@
       "lines": [
         {
           "n": "प्रतिकूल परिस्थिति में, सामर्थ मैंने तेरी देखी",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+          "r": "pratikool paristhiti men, saamarth mainne teree dekhee",
+          "e": "",
+          "x": 2
+        },
         {
-          "n": "अपने वायदों को तूने, मेरे जीवन में पूरा किया। चखकर…",
-          "r": "",
+          "n": "अपने वायदों को तूने, मेरे जीवन में पूरा किया। चखकर",
+          "r": "apane vaayadon ko toone, mere jeevan men pooraa kiyaa. chakhakar",
           "e": ""
         }
       ]
@@ -112,7 +110,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

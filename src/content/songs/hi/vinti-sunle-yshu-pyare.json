@@ -8,18 +8,52 @@
   ],
   "title": {
     "native": "विनती सुन ले यीशु प्यारे,",
-    "roman": "",
+    "roman": "vinatee sun le yeeshu pyaare,",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "विनती सुन ले यीशु प्यारे, विनती सुन ले यीशु प्यारे मोहे",
+          "r": "vinatee sun le yeeshu pyaare, vinatee sun le yeeshu pyaare mohe",
+          "e": ""
+        },
+        {
+          "n": "संग रखो महाराज अब तुम, राखो मेरी लाज प्रभु तुम राखो मेरी लाज।",
+          "r": "sang rakho mahaaraaj ab tum, raakho meree laaj prabhu tum raakho meree laaj.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
       "type": "verse",
       "label": "Verse 1",
       "lines": [
         {
-          "n": "विनती सुन ले यीशु प्यारे,",
-          "r": "",
+          "n": "विनती करूँ तुम से कर जोरी अब तुम विनती सुन लो मोरी",
+          "r": "vinatee karoon tum se kar joree ab tum vinatee sun lo moree",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मोहे आशा लग रही तोरी",
+          "r": "mohe aashaa lag rahee toree",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "दर्शन दिखा दो आज विनती सुनो मेरी महाराज",
+          "r": "darshan dikhaa do aaj vinatee suno meree mahaaraaj",
+          "e": ""
+        },
+        {
+          "n": "अब तुम राखो मेरी लाज प्रभु तुम राखो मेरी लाज।",
+          "r": "ab tum raakho meree laaj prabhu tum raakho meree laaj.",
           "e": ""
         }
       ]
@@ -29,29 +63,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "सुनिये अर्ज महाराज रे राखो मेरी लाज",
-          "r": "",
+          "n": "तुम ही हमारे नैनों के तारे मन के प्यारे दिल के दुलारे",
+          "r": "tum hee hamaare nainon ke taare man ke pyaare dil ke dulaare",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तुम ही हमारे तारणहारे",
+          "r": "tum hee hamaare taaranahaare",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "हमारे तुम सरताज विनती सुनो मेरी महाराज",
+          "r": "hamaare tum sarataaj vinatee suno meree mahaaraaj",
           "e": ""
         },
         {
-          "n": "दया करो और कष्ट मिटा दो मन को कीजो साफ",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "विनती सुन ले यीशु प्यारे, विनती सुन ले यीशु प्यारे मोहे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "संग रखो महाराज अब तुम, राखो मेरी लाज प्रभु तुम राखो मेरी लाज।",
-          "r": "",
+          "n": "अब तुम राखो मेरी लाज प्रभु तुम राखो मेरी लाज।",
+          "r": "ab tum raakho meree laaj prabhu tum raakho meree laaj.",
           "e": ""
         }
       ]
@@ -61,69 +91,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "विनती करूँ तुम से कर जोरी अब तुम विनती सुन लो मोरी",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "मोहे आशा लग रही तोरी",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "दर्शन दिखा दो आज विनती सुनो मेरी महाराज",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अब तुम राखो मेरी लाज प्रभु तुम राखो मेरी लाज।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "तुम ही हमारे नैनों के तारे मन के प्यारे दिल के दुलारे",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तुम ही हमारे तारणहारे -2 हमारे तुम सरताज विनती सुनो मेरी महाराज",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अब तुम राखो मेरी लाज प्रभु तुम राखो मेरी लाज।",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "आप का मैं शैदा कहलाऊँ आस लगी तोहे दर्शन पाऊँ",
-          "r": "",
+          "r": "aap kaa main shaidaa kahalaaoon aas lagee tohe darshan paaoon",
           "e": "",
           "x": 2
         },
         {
-          "n": "युग युग आप का मैं गुण गाऊँ -2 मेरे गरीब नवाज़ विनती सुनो मेरी महाराज",
-          "r": "",
+          "n": "युग, युग आप का मैं गुण गाऊँ",
+          "r": "yug, yug aap kaa main gun gaaoon",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरे गरीब नवाज़ विनती सुनो मेरी महाराज",
+          "r": "mere gareeb navaa vinatee suno meree mahaaraaj",
           "e": ""
         },
         {
           "n": "अब तुम राखो मेरी लाज प्रभु तुम राखो मेरी लाज।",
-          "r": "",
+          "r": "ab tum raakho meree laaj prabhu tum raakho meree laaj.",
           "e": ""
         }
       ]
@@ -151,7 +137,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

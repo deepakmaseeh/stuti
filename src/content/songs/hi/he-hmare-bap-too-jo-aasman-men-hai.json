@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे हमारे बाप तू जो आसमान में है",
-    "roman": "",
+    "roman": "he hamaare baap too jo aasamaan men hai",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,15 @@
       "lines": [
         {
           "n": "हे हमारे बाप तू जो आसमान में है",
-          "r": "",
-          "e": ""
+          "r": "he hamaare baap too jo aasamaan men hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरा नाम पाक माना जाए",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरा बादशाहत आए",
-          "r": "",
-          "e": ""
+          "n": "तेरा नाम पाक माना जाए, तेरा बादशाहत आए",
+          "r": "teraa naam paak maanaa jaae, teraa baadashaahat aae",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -39,13 +36,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जैसे तेरी मर्जी… आसमान में पूरी होती",
-          "r": "",
+          "n": "जैसे तेरी मर्जी आसमान में पूरी होती",
+          "r": "jaise teree marjee aasamaan men pooree hotee",
           "e": ""
         },
         {
-          "n": "वैसे ही तेरी मर्जी… जगत में पूरी हो जाए",
-          "r": "",
+          "n": "वैसे ही तेरी मर्जी जगत में पूरी हो जाए",
+          "r": "vaise hee teree marjee jagat men pooree ho jaae",
           "e": ""
         }
       ]
@@ -55,14 +52,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "रोज की रोटी हमारी… आज हमको दे दे",
-          "r": "",
+          "n": "रोज की रोटी हमारी आज हमको दे, दे",
+          "r": "roj kee rotee hamaaree aaj hamako de, de",
           "e": ""
         },
         {
-          "n": "जीवन की रोटी तू है… तू ही हमारा बल है",
-          "r": "",
-          "e": ""
+          "n": "जीवन की रोटी तू है तू ही हमारा बल है",
+          "r": "jeevan kee rotee too hai too hee hamaaraa bal hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -71,14 +69,15 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "जिस तरह हम अपने… अपराधी को माफ करते",
-          "r": "",
+          "n": "जिस तरह हम अपने अपराधी को माफ करते",
+          "r": "jis tarah ham apane aparaadhee ko maaph karate",
           "e": ""
         },
         {
-          "n": "उस तरह ही हमारे… अपराध को माफ कर दे",
-          "r": "",
-          "e": ""
+          "n": "उस तरह ही हमारे अपराध को माफ कर दे",
+          "r": "us tarah hee hamaare aparaadh ko maaph kar de",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -87,14 +86,15 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "हमे अज्,ामाइशों में… जाने तू न दे",
-          "r": "",
+          "n": "हमे अज्,ामाइशों में जाने तू न दे",
+          "r": "hame aj,maaishon men jaane too n de",
           "e": ""
         },
         {
-          "n": "बल्कि बुराई से बचा… तेरी राह में चला",
-          "r": "",
-          "e": ""
+          "n": "बल्कि बुराई से बचा तेरी राह में चला",
+          "r": "balki buraaee se bachaa teree raah men chalaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -103,14 +103,15 @@
       "label": "Verse 6",
       "lines": [
         {
-          "n": "क्योंकि आसमानी बादशाह… और कदरत",
-          "r": "",
+          "n": "क्योंकि आसमानी बादशाह और कदरत",
+          "r": "kyonki aasamaanee baadashaah aur kadarat",
           "e": ""
         },
         {
-          "n": "सारा जमीन का जलाल है… हमेशा तेरा आमीन",
-          "r": "",
-          "e": ""
+          "n": "सारा जमीन का जलाल है हमेशा तेरा आमीन",
+          "r": "saaraa jameen kaa jalaal hai hameshaa teraa aameen",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -142,7 +143,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

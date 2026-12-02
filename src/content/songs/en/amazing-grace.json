@@ -20,16 +20,24 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "Amazing grace! How sweet the sound"
+          "n": "Amazing grace! How sweet the sound",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "That saved a wretch like me!"
+          "n": "That saved a wretch like me!",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "I once was lost, but now am found;"
+          "n": "I once was lost, but now am found;",
+          "r": "",
+          "e": ""
         },
         {
-          "n": "Was blind, but now I see."
+          "n": "Was blind, but now I see.",
+          "r": "",
+          "e": ""
         }
       ]
     }

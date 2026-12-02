@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "चरनी में देखो पैदा हुआ है, मरियम का राजदुलारा --",
-    "roman": "",
+    "roman": "charanee men dekho paidaa huaa hai, mariyam kaa raajadulaaraa --",
     "en": ""
   },
   "aliases": [],
@@ -22,102 +22,85 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "-503023-444843चरनी में देखो पैदा हुआ है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "00चरनी में देखो पैदा हुआ है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
-        {
-          "n": "चरनी में देखो पैदा हुआ है, मरियम का राजदुलारा --",
-          "r": "",
+          "n": "चरनी में देखो पैदा हुआ है, मरियम का राजदुलारा",
+          "r": "charanee men dekho paidaa huaa hai, mariyam kaa raajadulaaraa",
           "e": "",
           "x": 2
         },
         {
           "n": "आओ हम भी चलें उसका वंदन करें",
-          "r": "",
+          "r": "aao ham bhee chalen usakaa vandan karen",
           "e": ""
         },
         {
           "n": "हम भी चलें उसका वंदन करें, हम भी चलें उसका वंदन करें",
-          "r": "",
+          "r": "ham bhee chalen usakaa vandan karen, ham bhee chalen usakaa vandan karen",
           "e": ""
         },
         {
           "n": "आओ तन मन धन अर्पण करें",
-          "r": "",
+          "r": "aao tan man dhan arpan karen",
           "e": ""
         },
         {
-          "n": "जग के पापों को हरने को आया, हमको जीवन देने को आया --",
-          "r": "",
+          "n": "जग के पापों को हरने को आया, हमको जीवन देने को आया",
+          "r": "jag ke paapon ko harane ko aayaa, hamako jeevan dene ko aayaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "परमेश्वर का पुत्र वो प्यारा, है वो हमारा यीशु --",
-          "r": "",
+          "n": "परमेश्वर का पुत्र वो प्यारा, है वो हमारा यीशु",
+          "r": "parameshvar kaa putr vo pyaaraa, hai vo hamaaraa yeeshu",
           "e": "",
           "x": 2
         }
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 3",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आओ हम भी चलें उसका वंदन करें,हम भी चलें उसका वंदन करें",
-          "r": "",
+          "n": "आओ हम भी चलें उसका वंदन करें, हम भी चलें उसका वंदन करें",
+          "r": "aao ham bhee chalen usakaa vandan karen, ham bhee chalen usakaa vandan karen",
           "e": ""
         },
         {
           "n": "हम भी चलें उसका वंदन करें, आओ तन मन धन अर्पण करें",
-          "r": "",
+          "r": "ham bhee chalen usakaa vandan karen, aao tan man dhan arpan karen",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
+        },
         {
-          "n": "आओ मिलकर उसको सराहें, उसकी महिमा में गीत गायें --",
-          "r": "",
+          "n": "अब आओ विश्वासियों जयजय करते आओअब आओ हम चलें बेथलहम कोचरनी में देखो महिमा का राजाअब आओ हम सराहें ख्रीष्ट प्रभु को",
+          "r": "ab aao vishvaasiyon jay-jay karate aaoab aao ham chalen bethalaham kocharanee men dekho mahimaa kaa raajaaab aao ham saraahen khreesht prabhu ko",
+          "e": ""
+        },
+        {
+          "n": "आओ मिलकर उसको सराहें, उसकी महिमा में गीत गाये",
+          "r": "aao milakar usako saraahen, usakee mahimaa men geet gaaye",
           "e": "",
           "x": 2
         },
         {
-          "n": "जग का वो है तारणहारा, है वो हमारा यीशु --",
-          "r": "",
+          "n": "जग का वो है तारणहारा, है वो हमारा यीशु",
+          "r": "jag kaa vo hai taaranahaaraa, hai vo hamaaraa yeeshu",
           "e": "",
           "x": 2
         }
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 5",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "आओ हम भी चलें उसका वंदन करें,हम भी चलें उसका वंदन करें",
-          "r": "",
+          "r": "aao ham bhee chalen usakaa vandan karen,ham bhee chalen usakaa vandan karen",
           "e": ""
         },
         {
           "n": "हम भी चलें उसका वंदन करें, आओ तन मन धन अर्पण करें",
-          "r": "",
+          "r": "ham bhee chalen usakaa vandan karen, aao tan man dhan arpan karen",
           "e": ""
         }
       ]
@@ -146,7 +129,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

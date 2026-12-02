@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "राजा यीशु आया, राजा यीशु आया",
-    "roman": "",
+    "roman": "raajaa yeeshu aayaa, raajaa yeeshu aayaa",
     "en": ""
   },
   "aliases": [],
@@ -19,18 +19,17 @@
       "lines": [
         {
           "n": "राजा यीशु आया, राजा यीशु आया",
-          "r": "",
+          "r": "raajaa yeeshu aayaa, raajaa yeeshu aayaa",
           "e": ""
         },
         {
           "n": "राजा यीशु आया, राजा यीशु आया",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "raajaa yeeshu aayaa, raajaa yeeshu aayaa",
+          "e": ""
         },
         {
           "n": "शैतान को जीतने के लिए, राजा यीशु आया",
-          "r": "",
+          "r": "shaitaan ko jeetane ke lie, raajaa yeeshu aayaa",
           "e": "",
           "x": 2
         }
@@ -42,13 +41,13 @@
       "lines": [
         {
           "n": "दुनियाँ में तो पाप और दुख, होते हैं बहुतेरे",
-          "r": "",
+          "r": "duniyaan men to paap aur dukh, hote hain bahutere",
           "e": "",
           "x": 2
         },
         {
           "n": "पूरी शान्ति देने के लिए राजा यीशु आया",
-          "r": "",
+          "r": "pooree shaanti dene ke lie raajaa yeeshu aayaa",
           "e": "",
           "x": 2
         }
@@ -60,13 +59,13 @@
       "lines": [
         {
           "n": "देके क्रूस पर अपनी जान, आपको किया बलिदान",
-          "r": "",
+          "r": "deke kroos par apanee jaan, aapako kiyaa balidaan",
           "e": "",
           "x": 2
         },
         {
           "n": "सारे जग का त्राता होके राजा यीशु आया",
-          "r": "",
+          "r": "saare jag kaa traataa hoke raajaa yeeshu aayaa",
           "e": "",
           "x": 2
         }
@@ -78,13 +77,13 @@
       "lines": [
         {
           "n": "हुआ मैं आनन्दित, पाकर पाप की माफी",
-          "r": "",
+          "r": "huaa main aanandit, paakar paap kee maaphee",
           "e": "",
           "x": 2
         },
         {
           "n": "दिल को साफ करने के लिए राजा यीशु आया",
-          "r": "",
+          "r": "dil ko saaph karane ke lie raajaa yeeshu aayaa",
           "e": "",
           "x": 2
         }
@@ -96,13 +95,13 @@
       "lines": [
         {
           "n": "राजा यीशु आया, मेरे दिल में आया",
-          "r": "",
+          "r": "raajaa yeeshu aayaa, mere dil men aayaa",
           "e": "",
           "x": 2
         },
         {
           "n": "मुझको मुक्ति देने के लिए राजा यीशु आया।",
-          "r": "",
+          "r": "mujhako mukti dene ke lie raajaa yeeshu aayaa.",
           "e": "",
           "x": 2
         }
@@ -120,7 +119,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -131,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

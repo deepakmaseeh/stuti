@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यीशु नाम मिला",
-    "roman": "",
+    "roman": "yeeshu naam milaa",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,48 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "-583565-89245यीशु नाम मिला",
-          "r": "",
+          "n": "यीशु नाम मिला",
+          "r": "yeeshu naam milaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरा जीवन सवर गया मेरा जीवन संवर गया",
+          "r": "meraa jeevan savar gayaa meraa jeevan sanvar gayaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "तूने लहू के कतरों को, मेरे लिए बहा दिया",
+          "r": "toone lahoo ke kataron ko, mere lie bahaa diyaa",
+          "e": ""
+        },
+        {
+          "n": "तूने जान बदन देकर, यीशु मुझको बचा लिया",
+          "r": "toone jaan badan dekar, yeeshu mujhako bachaa liyaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरे लहू से",
+          "r": "tere lahoo se",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु के लहू से, मसीह के लहू से",
+          "r": "yeeshu ke lahoo se, maseeh ke lahoo se",
+          "e": ""
+        },
+        {
+          "n": "मेरा जीवन सवर गया, मेरा जीवन संवर गया",
+          "r": "meraa jeevan savar gayaa, meraa jeevan sanvar gayaa",
           "e": ""
         }
       ]
@@ -29,8 +69,30 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "00यीशु नाम मिला",
-          "r": "",
+          "n": "तेरा नाम जो लेता है, वो ज़िन्दगी पाता है।",
+          "r": "teraa naam jo letaa hai, vo zindagee paataa hai.",
+          "e": ""
+        },
+        {
+          "n": "तेरी राहों पे चलकर, रूहएइनाम में पाता है",
+          "r": "teree raahon pe chalakar, rooh-e-inaam men paataa hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरे रूह से",
+          "r": "tere rooh se",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "ख़ुदा के रूह से, तेरे रूह से,",
+          "r": "khudaa ke rooh se, tere rooh se,",
+          "e": ""
+        },
+        {
+          "n": "मेरा जीवन सवर गया, मेरा जीवन संवर गया",
+          "r": "meraa jeevan savar gayaa, meraa jeevan sanvar gayaa",
           "e": ""
         }
       ]
@@ -40,104 +102,30 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "38298601438700यीशु नाम मिला",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "मेरा जीवन सवर गया मेरा जीवन संवर गया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "39312001230900तूने लहू के कतरों को, मेरे लिए बहा दिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तूने जान बदन देकर, यीशु मुझको बचा लिया",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे लहू से",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "यीशु के लहू से, मसीह के लहू से",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरा जीवन सवर गया, मेरा जीवन संवर गया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "तेरा नाम जो लेता है, वो ज़िन्दगी पाता है।",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरी राहों पे चलकर, रूह-ए-इनाम में पाता है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे रूह से (2), ख़ुदा के रूह से, तेरे रूह से,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "मेरा जीवन सवर गया, मेरा जीवन संवर गया",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "42399101255150यीशु अब मेरे जीवन का, एक तू ही सहारा है",
-          "r": "",
+          "n": "यीशु अब मेरे जीवन का, एक तू ही सहारा है",
+          "r": "yeeshu ab mere jeevan kaa, ek too hee sahaaraa hai",
           "e": ""
         },
         {
           "n": "मेरे जीवन की कश्ती का, यीशु तू ही किनारा हैं",
-          "r": "",
-          "e": ""
+          "r": "mere jeevan kee kashtee kaa, yeeshu too hee kinaaraa hain",
+          "e": "",
+          "x": 2
         },
         {
           "n": "यीशु तू मिला",
-          "r": "",
+          "r": "yeeshu too milaa",
           "e": "",
           "x": 2
         },
         {
           "n": "हाँ मुझे तू मिला, यीशु तू मिला",
-          "r": "",
+          "r": "haan mujhe too milaa, yeeshu too milaa",
           "e": ""
         },
         {
           "n": "मेरा जीवन सवर गया, मेरा जीवन संवर गया",
-          "r": "",
+          "r": "meraa jeevan savar gayaa, meraa jeevan sanvar gayaa",
           "e": ""
         }
       ]
@@ -165,7 +153,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "बैतलहम के गाँव में, एक छोटे गाँव में",
-    "roman": "Christmas Song For Ladies",
+    "roman": "baitalaham ke gaanv men, ek chhote gaanv men",
     "en": ""
   },
   "aliases": [
@@ -24,18 +24,18 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "489065612988500सुनके पुकार यीशु, सुनके पुकार -2 धरती पे लेके आईले मानव अवतार-2 यीशु चरनी में आईले न-2 ओ देखा दाऊद नगरिया में यीशु जी आईले न-2",
-          "r": "",
+          "n": "बैतलहम के गाँव में, एक छोटे गाँव में",
+          "r": "baitalaham ke gaanv men, ek chhote gaanv men",
           "e": ""
         },
         {
-          "n": "पहला संदेशा आईल मरियम के पास में, दूसरा संदेशा मिला जोसेफ के रात में-2 लेके समाचार हो शुभ समाचार, स्वर्ग से दूत आईले लेके समाचार-2 यीशु राजा जन्म ले ना, मुक्तिदाता जन्म ले ना।",
-          "r": "",
+          "n": "एक बालक पैदा हुआ, पैदा हुआ है यीशु पैदा हुआ है यीशु",
+          "r": "ek baalak paidaa huaa, paidaa huaa hai yeeshu paidaa huaa hai yeeshu",
           "e": ""
         },
         {
-          "n": "ओ देखा दाऊद नगरिया में यीशु जी आईले न-2",
-          "r": "",
+          "n": "देखो मेरा मसीहा",
+          "r": "dekho meraa maseehaa",
           "e": ""
         }
       ]
@@ -45,18 +45,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "अगला संदेशा हो गड़रियन के रात में, जा दर्शन करीला गौशाला में राजा के-2 बनके उद्धार हो बनके उद्धार, यीशु जी करीहे सबके उद्धार-2 राजा चरनी में आईले न, यीशु चरनी में आईले न।",
-          "r": "",
+          "n": "ईश्वर का बेटा है वह सृष्टिकर्ता है मानव की रचना उसने की",
+          "r": "eeshvar kaa betaa hai vah srishtikartaa hai maanav kee rachanaa usane kee",
           "e": ""
         },
         {
-          "n": "ओ देखा दाऊद नगरिया में यीशु जी आईले न-2",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सुनके पुकार यीशु, सुनके पुकार यीशु-2 धरती पे लेके आईले मानव अवतार-2 यीशु चरनी में आईले न-2 ओ देखा दाऊद नगरिया में यीशु जी आईले न-2",
-          "r": "",
+          "n": "मानव बचाने को मानव बनकर आया महिमा उसने अपनी छोड़ी",
+          "r": "maanav bachaane ko maanav banakar aayaa mahimaa usane apanee chho",
           "e": ""
         }
       ]
@@ -66,8 +61,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "बैतलहम के गाँव में, एक छोटे गाँव में",
-          "r": "",
+          "n": "दुनिया का सृष्टि करता दुनिया में जब आया दुनिया में जगह न मिली",
+          "r": "duniyaa kaa srishti karataa duniyaa men jab aayaa duniyaa men jagah n milee",
+          "e": ""
+        },
+        {
+          "n": "मुझको दीन धनी बनाने निर्धन वो बनकर आया चरनी में वो पैदा हुआ है",
+          "r": "mujhako deen dhanee banaane nirdhan vo banakar aayaa charanee men vo paidaa huaa hai",
           "e": ""
         }
       ]
@@ -77,8 +77,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "एक बालक पैदा हुआ, पैदा हुआ है यीशु पैदा हुआ है यीशु",
-          "r": "",
+          "n": "आकाश में महिमा हो पृथ्वी पर शांति हो दूतों ने यह घोषणा की",
+          "r": "aakaash men mahimaa ho prithvee par shaanti ho dooton ne yah ghoshanaa kee",
+          "e": ""
+        },
+        {
+          "n": "पूर्व में एक तारा विधवानों ने देखा सच्ची यह भविष्यवाणी थी",
+          "r": "poorv men ek taaraa vidhavaanon ne dekhaa sachchee yah bhavishyavaanee thee",
           "e": ""
         }
       ]
@@ -88,96 +93,13 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "देखो मेरा मसीहा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "ईश्वर का बेटा है वह सृष्टिकर्ता है मानव की रचना उसने की",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 7",
-      "lines": [
-        {
-          "n": "मानव बचाने को मानव बनकर आया महिमा उसने अपनी छोड़ी",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 8",
-      "lines": [
-        {
-          "n": "दुनिया का सृष्टि करता दुनिया में जब आया दुनिया में जगह न मिली",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 9",
-      "lines": [
-        {
-          "n": "मुझको दीन धनी बनाने निर्धन वो बनकर आया चरनी में वो पैदा हुआ है",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 10",
-      "lines": [
-        {
-          "n": "आकाश में महिमा हो पृथ्वी पर शांति हो दूतों ने यह घोषणा की",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 11",
-      "lines": [
-        {
-          "n": "पूर्व में एक तारा विधवानों ने देखा सच्ची यह भविष्यवाणी थी",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 12",
-      "lines": [
-        {
           "n": "उसके काँधों पर प्रभुता अद्भुत युक्ति करने वाला पराक्रमी परमेश्वर वो है",
-          "r": "",
+          "r": "usake kaandhon par prabhutaa adbhut yukti karane vaalaa paraakramee parameshvar vo hai",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 13",
-      "lines": [
+        },
         {
           "n": "अनंतकाल का पिता वो शांति का राजकुमार मेरे लिए पैदा हुआ है",
-          "r": "",
+          "r": "anantakaal kaa pitaa vo shaanti kaa raajakumaar mere lie paidaa huaa hai",
           "e": ""
         }
       ]
@@ -210,7 +132,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

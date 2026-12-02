@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "महिमा मिले तुझको प्रभु",
-    "roman": "",
+    "roman": "mahimaa mile tujhako prabhu",
     "en": ""
   },
   "aliases": [],
@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "महिमा मिले तुझको प्रभु",
-          "r": "",
+          "r": "mahimaa mile tujhako prabhu",
           "e": ""
         },
         {
           "n": "महिमा तुझको प्रभु",
-          "r": "",
+          "r": "mahimaa tujhako prabhu",
           "e": ""
         }
       ]
@@ -35,7 +35,7 @@
       "lines": [
         {
           "n": "तेरा नाम महान और सबसे ऊंचा है",
-          "r": "",
+          "r": "teraa naam mahaan aur sabase oonchaa hai",
           "e": ""
         }
       ]
@@ -46,12 +46,12 @@
       "lines": [
         {
           "n": "महिमा मिले तुझको प्रभु",
-          "r": "",
+          "r": "mahimaa mile tujhako prabhu",
           "e": ""
         },
         {
           "n": "महिमा तुझको प्रभु",
-          "r": "",
+          "r": "mahimaa tujhako prabhu",
           "e": ""
         }
       ]
@@ -62,12 +62,12 @@
       "lines": [
         {
           "n": "पावन कहते तुझको प्रभु",
-          "r": "",
+          "r": "paavan kahate tujhako prabhu",
           "e": ""
         },
         {
-          "n": "पावन तुझको प्रभु॥॥| तेरा नाम",
-          "r": "",
+          "n": "पावन तुझको प्रभु॥॥ तेरा नाम",
+          "r": "paavan tujhako prabhu.. teraa naam",
           "e": ""
         }
       ]
@@ -78,12 +78,12 @@
       "lines": [
         {
           "n": "आदर देते तुझको प्रभु",
-          "r": "",
+          "r": "aadar dete tujhako prabhu",
           "e": ""
         },
         {
-          "n": "आदर तुझको प्रभु॥॥|तेरा नाम",
-          "r": "",
+          "n": "आदर तुझको प्रभु॥॥तेरा नाम",
+          "r": "aadar tujhako prabhu..teraa naam",
           "e": ""
         }
       ]
@@ -94,12 +94,12 @@
       "lines": [
         {
           "n": "येशु किर्तीे तुझको प्रभु",
-          "r": "",
+          "r": "yeshu kirtee tujhako prabhu",
           "e": ""
         },
         {
-          "n": "येशु तुझको प्रभु॥॥|तेरा नाम",
-          "r": "",
+          "n": "येशु तुझको प्रभु॥॥तेरा नाम",
+          "r": "yeshu tujhako prabhu..teraa naam",
           "e": ""
         }
       ]
@@ -132,7 +132,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "येशु ने हमे छुडाया है… पापों के जाल से",
-    "roman": "",
+    "roman": "yeshu ne hame chhudaayaa hai paapon ke jaal se",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,21 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "येशु ने हमे छुडाया है… पापों के जाल से",
-          "r": "",
+          "n": "येशु ने हमे छुडाया है पापों के जाल से",
+          "r": "yeshu ne hame chhudaayaa hai paapon ke jaal se",
           "e": ""
         },
         {
-          "n": "येशु ने हमे बचाया है… शैतान के चाल से",
-          "r": "",
-          "e": ""
+          "n": "येशु ने हमे बचाया है शैतान के चाल से",
+          "r": "yeshu ne hame bachaayaa hai shaitaan ke chaal se",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तो गाओ हालेलुयाह",
-          "r": "",
-          "e": ""
+          "r": "to gaao haaleluyaah",
+          "e": "",
+          "x": 4
         }
       ]
     },
@@ -39,34 +41,67 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "हमने शांति पाई है… येशु के नाम से…",
-          "r": "",
+          "n": "हमने शांति पाई है येशु के नाम से",
+          "r": "hamane shaanti paaee hai yeshu ke naam se",
           "e": ""
         },
         {
-          "n": "हमने पाई है क्षमा… मुक्ति श्राप से",
-          "r": "",
+          "n": "हमने पाई है क्षमा मुक्ति श्राप से",
+          "r": "hamane paaee hai kshamaa mukti shraap se",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तो गाओ हालेलुयाह",
+          "r": "to gaao haaleluyaah",
+          "e": "",
+          "x": 4
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "अब हम ना डरेंगे येशु जो साथ है",
+          "r": "ab ham naa darenge yeshu jo saath hai",
           "e": ""
         },
         {
-          "n": "अब हम ना डरेंगे… येशु जो साथ है",
-          "r": "",
+          "n": "शैतान से हम लढेंगे येशु के नाम से",
+          "r": "shaitaan se ham ladhenge yeshu ke naam se",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तो गाओ हालेलुयाह",
+          "r": "to gaao haaleluyaah",
+          "e": "",
+          "x": 4
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "शालोम शांति और सलाम लाये है आपके नाम",
+          "r": "shaalom shaanti aur salaam laaye hai aapake naam",
           "e": ""
         },
         {
-          "n": "शैतान से हम लढेंगे… येशु के नाम से",
-          "r": "",
-          "e": ""
+          "n": "शालोम शांति और सलाम ये है येशु का पे नाम",
+          "r": "shaalom shaanti aur salaam ye hai yeshu kaa pe naam",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "शालोम शांति और सलाम… लाये है आपके नाम",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "शालोम शांति और सलाम… ये है येशु का पे नाम",
-          "r": "",
-          "e": ""
+          "n": "तो गाओ हालेलुयाह",
+          "r": "to gaao haaleluyaah",
+          "e": "",
+          "x": 4
         }
       ]
     }
@@ -99,7 +134,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

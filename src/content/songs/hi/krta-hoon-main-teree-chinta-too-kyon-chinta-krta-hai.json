@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "करता हूँ मैं तेरी चिंता… तू क्यों चिंता करता है",
-    "roman": "",
+    "roman": "karataa hoon main teree chintaa too kyon chintaa karataa hai",
     "en": ""
   },
   "aliases": [],
@@ -18,14 +18,16 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "करता हूँ मैं तेरी चिंता… तू क्यों चिंता करता है…",
-          "r": "",
-          "e": ""
+          "n": "करता हूँ मैं तेरी चिंता तू क्यों चिंता करता है",
+          "r": "karataa hoon main teree chintaa too kyon chintaa karataa hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आसुवोंकि खातिरों में… हाथ न छोडुंगा तेरा …",
-          "r": "",
-          "e": ""
+          "n": "आसुवोंकि खातिरों में हाथ न छोडुंगा तेरा",
+          "r": "aasuvonki khaatiron men haath n chhodungaa teraa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -34,9 +36,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मेरी महिमा तु देखेगा…",
-          "r": "",
+          "n": "मेरी महिमा तु देखेगा",
+          "r": "meree mahimaa tu dekhegaa",
           "e": ""
+        },
+        {
+          "n": "खुद, को मेरे हाथों मे देदे",
+          "r": "khud, ko mere haathon me dede",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरे शक्ति मैं तुझको देता हूँ",
+          "r": "mere shakti main tujhako detaa hoon",
+          "e": ""
+        },
+        {
+          "n": "चलाऊंगा तुझे मैं मेरा कॄपा में ...",
+          "r": "chalaaoongaa tujhe main meraa kpaa men ...",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -45,19 +64,26 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "खुद, को मेरे हाथों मे देदे…",
-          "r": "",
+          "n": "सभी तुझको भूलेंगा तोभी",
+          "r": "sabhee tujhako bhoolengaa tobhee",
           "e": ""
         },
         {
-          "n": "मेरे शक्ति मैं तुझको देता हूँ",
-          "r": "",
+          "n": "क्या मैं तुझको भूलूंगा कभी",
+          "r": "kyaa main tujhako bhooloongaa kabhee",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अपने हाथों में तुझे ुउट्टाकर",
+          "r": "apane haathon men tujhe uttaakar",
           "e": ""
         },
         {
-          "n": "चलाऊंगा तुझे मैं मेरा कॄपा में… करता हू^",
-          "r": "",
-          "e": ""
+          "n": "चलाऊंगा हरदिन तुझे इस जहाँ में",
+          "r": "chalaaoongaa haradin tujhe is jahaan men",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -66,49 +92,24 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "सभी तुझको भूलेंगा तोभी…",
-          "r": "",
+          "n": "अब्रााहाम का मैं परमेश्वर हूँ",
+          "r": "abraahaam kaa main parameshvar hoon",
           "e": ""
         },
         {
-          "n": "क्या मैं तुझको भूलूंगा कभी…",
-          "r": "",
-          "e": ""
+          "n": "अद्भूत कार्य क्यों न करूँगा",
+          "r": "adbhoot kaary kyon n karoongaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अपने हाथों में तुझे ुउट्टाकर…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "चलाऊंगा हरदिन तुझे इस जहाँ में… करता हू^",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "अब्रााहाम का मैं परमेश्वर हूँ…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "अद्भूत कार्य क्यों न करूँगा…",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "लाल सागर में रस्था दिया…",
-          "r": "",
+          "n": "लाल सागर में रस्था दिया",
+          "r": "laal saagar men rasthaa diyaa",
           "e": ""
         },
         {
           "n": "आजदिन में करने का योग्य मैं हूँ",
-          "r": "",
+          "r": "aajadin men karane kaa yogy main hoon",
           "e": ""
         }
       ]
@@ -141,7 +142,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

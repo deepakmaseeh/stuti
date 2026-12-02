@@ -8,54 +8,44 @@
   ],
   "title": {
     "native": "पूरब दिशा से तारा लाया सन्देशा प्यारा",
-    "roman": "",
+    "roman": "poorab dishaa se taaraa laayaa sandeshaa pyaaraa",
     "en": ""
   },
   "aliases": [],
   "sections": [
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "पूरब दिशा से तारा लाया सन्देशा प्यारा",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
     {
       "type": "chorus",
       "label": "Chorus",
       "lines": [
         {
           "n": "पूरब दिशा से तारा लाया सन्देशा प्यारा",
-          "r": "",
+          "r": "poorab dishaa se taaraa laayaa sandeshaa pyaaraa",
           "e": ""
         },
         {
           "n": "पैदा हुआ है राजा, वो है मुन्जी हमारा",
-          "r": "",
-          "e": ""
+          "r": "paidaa huaa hai raajaa, vo hai munjee hamaaraa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आ आ...",
-          "r": "",
+          "n": "आ, आ...",
+          "r": "aa, aa...",
           "e": ""
         },
         {
           "n": "पूरे हुए है इरादे, किये थे जो तुझे वादे",
-          "r": "",
+          "r": "poore hue hai iraade, kiye the jo tujhe vaade",
           "e": ""
         },
         {
           "n": "चरनी में भेजा न्यारा मरियम का राजदुलारी",
-          "r": "",
+          "r": "charanee men bhejaa nyaaraa mariyam kaa raajadulaaree",
           "e": ""
         },
         {
           "n": "पूरब.........",
-          "r": "",
+          "r": "poorab.........",
           "e": ""
         }
       ]
@@ -65,39 +55,78 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जागो मसीहियों जागो, नन्हे यीशु को सराहे",
-          "r": "",
+          "n": "आओ मसिहो आओ",
+          "r": "aao masiho aao",
           "e": ""
         },
         {
-          "n": "परम पिता कि इच्छा से आया है तारणहारा",
-          "r": "",
+          "n": "नन्हे येशू को सराहो",
+          "r": "nanhe yeshoo ko saraaho",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धरती पे आके येशूने",
+          "r": "dharatee pe aake yeshoone",
           "e": ""
         },
         {
-          "n": "पूरब.....",
-          "r": "",
+          "n": "पापोसे हमको बचाया",
+          "r": "paapose hamako bachaayaa",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "दूतों ने साज बजाया बाहों में झूला झुलाया",
-          "r": "",
+          "n": "दुतों ने साज बजाया",
+          "r": "duton ne saaj bajaayaa",
           "e": ""
         },
         {
-          "n": "होशन्ना-2 तेरी सबने ये मिलकर पुकारा",
-          "r": "",
+          "n": "बाहोमे झुला झुलाया",
+          "r": "baahome jhulaa jhulaayaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "होसन्ना होसन्ना हो तेरी",
+          "r": "hosannaa hosannaa ho 'teree",
           "e": ""
         },
         {
-          "n": "पूरब.....",
-          "r": "",
+          "n": "सबने मिल के पुकारा",
+          "r": "sabane mil ke pukaaraa",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "पुरे हुये है इरादे",
+          "r": "pure huye hai iraade",
+          "e": ""
+        },
+        {
+          "n": "किये थे तुने जो वादे",
+          "r": "kiye the tune jo vaade",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "चरनी में भेजा प्यारा",
+          "r": "charanee men bhejaa pyaaraa",
+          "e": ""
+        },
+        {
+          "n": "मरियम का राज दुलारा",
+          "r": "mariyam kaa raaj dulaaraa",
           "e": ""
         }
       ]
@@ -125,7 +154,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

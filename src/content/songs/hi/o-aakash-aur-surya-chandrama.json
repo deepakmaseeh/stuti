@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "ओ आकाश और सूर्य चंद्रमा",
-    "roman": "",
+    "roman": "o aakaash aur soory chandramaa",
     "en": ""
   },
   "aliases": [],
@@ -19,43 +19,68 @@
       "lines": [
         {
           "n": "ओ आकाश और सूर्य चंद्रमा,",
-          "r": "",
+          "r": "o aakaash aur soory chandramaa,",
           "e": ""
         },
         {
           "n": "स्तुति करो सारा भूमण्डल",
-          "r": "",
-          "e": ""
-        },
+          "r": "stuti karo saaraa bhoomandal",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "यीशु ने तुझ से प्रेम किया, तेरे लिए अपना प्राण दिया,",
-          "r": "",
-          "e": ""
+          "r": "yeeshu ne tujh se prem kiyaa, tere lie apanaa praan diyaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "नरक से आत्मा को बचा लिया, अनन्त जीवन सबको दिया,",
-          "r": "",
-          "e": ""
-        },
+          "r": "narak se aatmaa ko bachaa liyaa, anant jeevan sabako diyaa,",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "अनुग्रहकारी प्रिय यीशु, धर्मी होकर वह दुख सहा,",
-          "r": "",
-          "e": ""
+          "r": "anugrahakaaree priy yeeshu, dharmee hokar vah dukh sahaa,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हरा दिया बैरी शैतान को, मृत्यु पर यीशु विजयी हुआ,",
-          "r": "",
-          "e": ""
-        },
+          "r": "haraa diyaa bairee shaitaan ko, mrityu par yeeshu vijayee huaa,",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "दूतों ने सुनाया सुसमाचार, यीशु जी उठा है ज़रूर,",
-          "r": "",
-          "e": ""
+          "r": "dooton ne sunaayaa susamaachaar, yeeshu jee uthaa hai roor,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "जाके बताओ यह समाचार, बाजे बजाते गाते जय जयकार,",
-          "r": "",
-          "e": ""
+          "r": "jaake bataao yah samaachaar, baaje bajaate gaate jay jayakaar,",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -71,7 +96,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Praise-Adoration"
   ],
   "rights": {
     "status": "licensed",
@@ -82,7 +108,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

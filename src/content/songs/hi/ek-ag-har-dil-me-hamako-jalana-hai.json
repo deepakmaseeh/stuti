@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "एक आग हर दिल में",
-    "roman": "",
+    "roman": "ek aag har dil men",
     "en": ""
   },
   "aliases": [],
@@ -18,25 +18,19 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "एक आग हर दिल में",
-          "r": "",
+          "n": "एक आग हर दिल में, हमको जलाना है,",
+          "r": "ek aag har dil men, hamako jalaanaa hai,",
           "e": ""
         },
         {
-          "n": "एक आग हर दिल में, हमको जलाना है,",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
           "n": "भटके हुए जीवन को, प्रभु से मिलाना है।",
-          "r": "",
+          "r": "bhatake hue jeevan ko, prabhu se milaanaa hai.",
           "e": "",
           "x": 2
         },
         {
-          "n": "एक आग हर दिल में,………",
-          "r": "",
+          "n": "एक आग हर दिल में,",
+          "r": "ek aag har dil men,",
           "e": ""
         }
       ]
@@ -47,29 +41,28 @@
       "lines": [
         {
           "n": "संसार की आशा भरी, नज़रे हम ही पर है",
-          "r": "",
+          "r": "sansaar kee aashaa bharee, nazare ham hee par hai",
           "e": ""
         },
         {
           "n": "उद्धार का संदेश भी, कन्धो के ऊपर है",
-          "r": "",
-          "e": ""
+          "r": "uddhaar kaa sandesh bhee, kandho ke oopar hai",
+          "e": "",
+          "x": 2
         },
         {
           "n": "एक दिप से लाखों दीये हमको ज़लाना है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "ek dip se laakhon deeye hamako zalaanaa hai",
+          "e": ""
         },
         {
           "n": "भटके हुए जीवन को, प्रभु से मिलाना है।",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "bhatake hue jeevan ko, prabhu se milaanaa hai.",
+          "e": ""
         },
         {
-          "n": "एक आग हर दिल में,………",
-          "r": "",
+          "n": "एक आग हर दिल में,",
+          "r": "ek aag har dil men,",
           "e": ""
         }
       ]
@@ -80,29 +73,28 @@
       "lines": [
         {
           "n": "इतने सरल ये रास्ते, कल न खुले होंगे",
-          "r": "",
+          "r": "itane saral ye raaste, kal n khule honge",
           "e": ""
         },
         {
           "n": "प्रचार के अवसर हमें, हासिल नहीं होंगे",
-          "r": "",
-          "e": ""
+          "r": "prachaar ke avasar hamen, haasil naheen honge",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तैयार रहना कल हमें, खुद को मिटाना है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "taiyaar rahanaa kal hamen, khud ko mitaanaa hai",
+          "e": ""
         },
         {
           "n": "भटके हुए जीवन को, प्रभु से मिलाना है।",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "bhatake hue jeevan ko, prabhu se milaanaa hai.",
+          "e": ""
         },
         {
-          "n": "एक आग हर दिल में,………",
-          "r": "",
+          "n": "एक आग हर दिल में,",
+          "r": "ek aag har dil men,",
           "e": ""
         }
       ]
@@ -112,30 +104,29 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "34321318768200बरबाद इस संसार की, हमको चुनौती है",
-          "r": "",
+          "n": "बरबाद इस संसार की, हमको चुनौती है",
+          "r": "barabaad is sansaar kee, hamako chunautee hai",
           "e": ""
         },
         {
           "n": "ज़ोखिम भरे ये रास्ते, तकलीफ होती हैं",
-          "r": "",
-          "e": ""
+          "r": "zokhim bhare ye raaste, takaleeph hotee hain",
+          "e": "",
+          "x": 2
         },
         {
           "n": "रूकना नहीं झुकना नहीं, बढ़ते ही जाना है",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "rookanaa naheen jhukanaa naheen, barhate hee jaanaa hai",
+          "e": ""
         },
         {
           "n": "भटके हुए जीवन को, प्रभु से मिलाना है।",
-          "r": "",
-          "e": "",
-          "x": 2
+          "r": "bhatake hue jeevan ko, prabhu se milaanaa hai.",
+          "e": ""
         },
         {
-          "n": "एक आग हर दिल में,………",
-          "r": "",
+          "n": "एक आग हर दिल में,",
+          "r": "ek aag har dil men,",
           "e": ""
         }
       ]
@@ -166,7 +157,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

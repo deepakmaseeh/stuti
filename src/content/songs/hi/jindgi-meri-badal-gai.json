@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "जिन्दगी मेरी बदल गई",
-    "roman": "",
+    "roman": "jindagee meree badal gaee",
     "en": ""
   },
   "aliases": [],
@@ -18,19 +18,15 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "जिन्दगी मेरी बदल गई",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "42459276794500 कोरस:- जिन्दगी मेरी बदल गई, जब से मसीह को पाया है",
-          "r": "",
+          "n": "जिन्दगी मेरी बदल गई, जब से मसीह को पाया है",
+          "r": "jindagee meree badal gaee, jab se maseeh ko paayaa hai",
           "e": ""
         },
         {
           "n": "खिल गई हैं कलियाँ नई, यीशु बहार लाया है",
-          "r": "",
-          "e": ""
+          "r": "khil gaee hain kaliyaan naee, yeeshu bahaar laayaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,19 +36,19 @@
       "lines": [
         {
           "n": "जीवन है क्या पल ही दो पल का, किसने है जाना होगा क्या कल का",
-          "r": "",
+          "r": "jeevan hai kyaa pal hee do pal kaa, kisane hai jaanaa hogaa kyaa kal kaa",
           "e": "",
           "x": 2
         },
         {
           "n": "घड़ियाँ सुनहरी फिर न लौटेंगी",
-          "r": "",
+          "r": "ghariyaan sunaharee phir n lautengee",
           "e": "",
           "x": 2
         },
         {
           "n": "मुक्ति और जीवन वह लाया है",
-          "r": "",
+          "r": "mukti aur jeevan vah laayaa hai",
           "e": ""
         }
       ]
@@ -63,19 +59,19 @@
       "lines": [
         {
           "n": "मार्ग में हमारे वह दर्शक रहेगा, कदम डगमगाये हाथ वो थामेगा",
-          "r": "",
+          "r": "maarg men hamaare vah darshak rahegaa, kadam dagamagaaye haath vo thaamegaa",
           "e": "",
           "x": 2
         },
         {
           "n": "भटके हुओं को राह दिखाने",
-          "r": "",
+          "r": "bhatake huon ko raah dikhaane",
           "e": "",
           "x": 2
         },
         {
           "n": "इस धरती पर वह आया है",
-          "r": "",
+          "r": "is dharatee par vah aayaa hai",
           "e": ""
         }
       ]
@@ -86,19 +82,19 @@
       "lines": [
         {
           "n": "जीवन की रोटी और अमृत जल को, कैसी भरपूरी से देता वह हमको",
-          "r": "",
+          "r": "jeevan kee rotee aur amrit jal ko, kaisee bharapooree se detaa vah hamako",
           "e": "",
           "x": 2
         },
         {
           "n": "लहू बहाकर पाप हमारा",
-          "r": "",
+          "r": "lahoo bahaakar paap hamaaraa",
           "e": "",
           "x": 2
         },
         {
           "n": "प्यारे प्रभु ने उठाया है",
-          "r": "",
+          "r": "pyaare prabhu ne uthaayaa hai",
           "e": ""
         }
       ]
@@ -126,7 +122,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -20,26 +20,37 @@
         {
           "n": "Praise ye the lord Halleluiah",
           "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Praise ye the lord Halleluiah",
+          "r": "",
           "e": "",
-          "x": 3
+          "x": 2
         },
         {
           "n": "Stuthinchudi Halleluiah",
           "r": "",
           "e": "",
-          "x": 3
+          "x": 2
         },
         {
           "n": "Dhanyavad karo Halleluiah",
           "r": "",
           "e": "",
-          "x": 3
+          "x": 2
         },
         {
-          "n": "China cha cha cho Halleluiah",
+          "n": "China cha, cha cho Halleluiah",
           "r": "",
           "e": "",
-          "x": 3
+          "x": 2
         }
       ]
     }

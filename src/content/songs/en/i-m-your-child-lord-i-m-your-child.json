@@ -21,26 +21,28 @@
           "n": "I’m your child lord I’m your child",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "Every day, every hour, I need your",
+          "n": "I’m your child lord I’m your child",
           "r": "",
           "e": ""
         },
         {
-          "n": "mighty power",
+          "n": "Every day, every hour, I need your mighty power",
           "r": "",
           "e": ""
         },
         {
-          "n": "Walk with me, lord Jesus walk with",
+          "n": "Walk with me, lord Jesus walk with me",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "me",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }

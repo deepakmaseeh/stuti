@@ -21,9 +21,15 @@
           "n": "The joy of the Lord is my strength",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "(3)",
+          "n": "The joy of the Lord is my strength",
           "r": "",
           "e": ""
         },
@@ -38,17 +44,17 @@
           "e": ""
         },
         {
-          "n": "I say – Ha Ha Ha",
+          "n": "I say – Ha, Ha, Ha",
           "r": "",
           "e": ""
         },
         {
-          "n": "I say – Ho Ho Ho",
+          "n": "I say – Ho, Ho, Ho",
           "r": "",
           "e": ""
         },
         {
-          "n": "I say – La La La",
+          "n": "I say – La, La, La",
           "r": "",
           "e": ""
         }

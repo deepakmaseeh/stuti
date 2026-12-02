@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "हे स्वर्गीय पिता हो धन्यवाद",
-    "roman": "",
+    "roman": "he svargeey pitaa ho dhanyavaad",
     "en": ""
   },
   "aliases": [],
@@ -19,8 +19,24 @@
       "lines": [
         {
           "n": "हे स्वर्गीय पिता हो धन्यवाद",
-          "r": "",
+          "r": "he svargeey pitaa ho dhanyavaad",
           "e": ""
+        },
+        {
+          "n": "हो तेरी स्तुति आराधना",
+          "r": "ho teree stuti aaraadhanaa",
+          "e": ""
+        },
+        {
+          "n": "करता समर्पण आत्मा और जीवन",
+          "r": "karataa samarpan aatmaa aur jeevan",
+          "e": ""
+        },
+        {
+          "n": "तेरी आराधना ले तन मन धन",
+          "r": "teree aaraadhanaa le tan man dhan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -29,9 +45,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हो तेरी स्तुति आराधना",
-          "r": "",
+          "n": "मेरे मसिहा हो धन्यवाद",
+          "r": "mere masihaa ho dhanyavaad",
           "e": ""
+        },
+        {
+          "n": "हो तेरी स्तुति आराधना",
+          "r": "ho teree stuti aaraadhanaa",
+          "e": ""
+        },
+        {
+          "n": "करता समर्पण आत्मा और जीवन",
+          "r": "karataa samarpan aatmaa aur jeevan",
+          "e": ""
+        },
+        {
+          "n": "तेरी आराधना ले तन मन धन",
+          "r": "teree aaraadhanaa le tan man dhan",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,36 +72,25 @@
       "label": "Verse 3",
       "lines": [
         {
+          "n": "हे पवित्र आत्मा हो धन्यवाद",
+          "r": "he pavitr aatmaa ho dhanyavaad",
+          "e": ""
+        },
+        {
+          "n": "हो तेरी स्तुति आराधना",
+          "r": "ho teree stuti aaraadhanaa",
+          "e": ""
+        },
+        {
           "n": "करता समर्पण आत्मा और जीवन",
-          "r": "",
+          "r": "karataa samarpan aatmaa aur jeevan",
           "e": ""
         },
         {
           "n": "तेरी आराधना ले तन मन धन",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "मेरे मसिहा हो धन्यवाद … हो तेरी स्तुति",
-          "r": "",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "हे पवित्र आत्मा हो धन्यवाद … हो तेरी स्तुति",
-          "r": "",
-          "e": ""
+          "r": "teree aaraadhanaa le tan man dhan",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -101,7 +122,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

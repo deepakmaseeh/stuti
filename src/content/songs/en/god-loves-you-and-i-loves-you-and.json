@@ -21,33 +21,42 @@
           "n": "God loves you and I loves you and",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "that’s the way it should be",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "I may be very sad, you may be very sad",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "that’s not the way it should be",
+          "n": "God loves you and I love youAnd that's the way it should be;Don't you know thatGod loves you and I love youAnd that's the way it should beI can be happy and you can be happyAnd",
           "r": "",
           "e": ""
         },
         {
-          "n": "We must love others like sisters and",
+          "n": "that’s the way it should be;Don’t you know thatI can be happy and you can be happyAnd that’s the way it should beYou may be very sad, I may be very sadBut that's not the way it",
           "r": "",
           "e": ""
         },
         {
-          "n": "brothers like that’s the way it should be",
+          "n": "should be;Don't you know thatGod loves you and I love youAnd that's the way it should beI can be loving and you can be lovingAnd that’s the way it should be;Don’t you know thatI",
           "r": "",
-          "e": "",
-          "x": 2
+          "e": ""
+        },
+        {
+          "n": "can be loving and you can be lovingAnd that’s the way it should beI can be caring and you can be caringAnd that’s the way it should be;Don’t you know thatI can be caring and you",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "can be caringAnd that’s the way it should beI can be joyful and you can be joyfulAnd that’s the way it should be;Don’t you know thatI can be joyful and you can be joyfulAnd that’s",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "the way it should beGod loves you and I love youAnd that's the way it should be;Don’t you know thatGod loves you and I love youAnd that's the way it should be.",
+          "r": "",
+          "e": ""
         }
       ]
     }

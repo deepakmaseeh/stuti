@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "संभाल प्रभुजी जीवन के हर पल में",
-    "roman": "",
+    "roman": "sanbhaal prabhujee jeevan ke har pal men",
     "en": ""
   },
   "aliases": [],
@@ -19,58 +19,92 @@
       "lines": [
         {
           "n": "संभाल प्रभुजी जीवन के हर पल में,",
-          "r": "",
-          "e": ""
+          "r": "sanbhaal prabhujee jeevan ke har pal men,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "अभी तक हमको संभाला तू ने, आगे भी अगुवाई कर।",
-          "r": "",
-          "e": ""
+          "r": "abhee tak hamako sanbhaalaa too ne, aage bhee aguvaaee kar.",
+          "e": "",
+          "x": 2
         },
         {
           "n": "संभाल प्रभुजी जीवन के हर पल में,",
-          "r": "",
+          "r": "sanbhaal prabhujee jeevan ke har pal men,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "जैसे मुर्गी बच्चों को, पंखों तले छिपाती",
-          "r": "",
-          "e": ""
+          "r": "jaise murgee bachchon ko, pankhon tale chhipaatee",
+          "e": "",
+          "x": 2
         },
         {
           "n": "वैसे ही तेरी छाया, शरण हो हमारी।",
-          "r": "",
-          "e": ""
-        },
+          "r": "vaise hee teree chhaayaa, sharan ho hamaaree.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "वादा यह तू ने किया, छोड़े न कभी मुझे,",
-          "r": "",
-          "e": ""
+          "r": "vaadaa yah too ne kiyaa, chho n kabhee mujhe,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "खींचा है रूप मेरा, हथेली पर अपने।",
-          "r": "",
-          "e": ""
-        },
+          "r": "kheenchaa hai roop meraa, hathelee par apane.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "सनातन के यहोवा, तू ही हमारा गढ़ है,",
-          "r": "",
-          "e": ""
+          "r": "sanaatan ke yahovaa, too hee hamaaraa g hai,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे वचन से हमारे, जीवन में ज्योति जले।",
-          "r": "",
-          "e": ""
-        },
+          "r": "tere vachan se hamaare, jeevan men jyoti jale.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "हे यीशु तेरा यह प्यार, वर्णन से है अपार,",
-          "r": "",
-          "e": ""
+          "r": "he yeeshu teraa yah pyaar, varnan se hai apaar,",
+          "e": "",
+          "x": 2
         },
         {
           "n": "हाथों से हाथ मिलाया, आसमानी बाप से हमको।",
-          "r": "",
-          "e": ""
+          "r": "haathon se haath milaayaa, aasamaanee baap se hamako.",
+          "e": "",
+          "x": 2
         }
       ]
     }
@@ -97,7 +131,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

@@ -20,18 +20,19 @@
         {
           "n": "I’ve got peace like a river",
           "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "I've got peace like a riverI've got peace like a riverI've got peace like a riverIn my soul",
+          "r": "",
           "e": "",
           "x": 2
-        },
-        {
-          "n": "I’ve got peace like a river in my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "soul",
-          "r": "",
-          "e": ""
         }
       ]
     },
@@ -40,20 +41,10 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "I’ve got joy like a fountain",
+          "n": "I've got love like an oceanI've got love like an oceanI've got love like an oceanIn my soul",
           "r": "",
           "e": "",
           "x": 2
-        },
-        {
-          "n": "I’ve got joy like a fountain in my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "soul",
-          "r": "",
-          "e": ""
         }
       ]
     },
@@ -62,18 +53,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "I’ve got love like an ocean",
+          "n": "I've got joy like a fountainI've got joy like a fountainI've got joy like a fountainIn my soul",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "I've got peace, love and joy like a riverI've got peace, love and joy like a riverI've got peace, love and joy like a riverIn my soul",
           "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "I’ve got love like an ocean in my",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "soul",
+          "n": "In my soul",
           "r": "",
           "e": ""
         }

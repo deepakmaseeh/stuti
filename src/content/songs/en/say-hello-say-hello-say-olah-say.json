@@ -21,6 +21,17 @@
           "n": "Say Hello, say Hello, Say Olah, Say",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Say Hello, say Hello, Say Olah, Say",
+          "r": "",
+          "e": ""
         },
         {
           "n": "Jambo, Bondiah, Aloha, Namasthe",
@@ -49,11 +60,6 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "Song 102",
-          "r": "",
-          "e": ""
-        },
-        {
           "n": "Its me, its me, it’s me alone",
           "r": "",
           "e": ""
@@ -69,12 +75,7 @@
           "e": ""
         },
         {
-          "n": "That is me alone standing in the need of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "prayer",
+          "n": "That is me alone standing in the need of prayer",
           "r": "",
           "e": ""
         },
@@ -84,12 +85,7 @@
           "e": ""
         },
         {
-          "n": "That is me alone standing in the need of",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "prayer",
+          "n": "That is me alone standing in the need of prayer",
           "r": "",
           "e": ""
         }

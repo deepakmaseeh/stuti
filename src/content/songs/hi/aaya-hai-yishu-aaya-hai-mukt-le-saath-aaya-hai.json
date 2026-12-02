@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "आया है यीशु आया है, मुक्त ले साथ आया है",
-    "roman": "",
+    "roman": "aayaa hai yeeshu aayaa hai, mukt le saath aayaa hai",
     "en": ""
   },
   "aliases": [],
@@ -19,88 +19,129 @@
       "lines": [
         {
           "n": "ओहो आया है यीशु आया है",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "मुक्त ले साथ आया है।",
-          "r": "",
+          "r": "oho aayaa hai yeeshu aayaa hai",
           "e": ""
         },
         {
+          "n": "मुक्त ले साथ आया है।",
+          "r": "mukt le saath aayaa hai.",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
           "n": "जंगल में मंगल दूत मिल गाते",
-          "r": "",
+          "r": "jangal men mangal doot mil gaate",
           "e": "",
           "x": 2
         },
         {
           "n": "जय जय हो प्रभु जय जय हो",
-          "r": "",
+          "r": "jay jay ho prabhu jay jay ho",
           "e": ""
         },
         {
           "n": "शान्ति मेल लाया है",
-          "r": "",
+          "r": "shaanti mel laayaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "ओहो आया.......",
-          "r": "",
+          "n": "ओहो आया....",
+          "r": "oho aayaa....",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
-          "n": "पूरब देश से चले मजूंसी, (2)तारे से देखो तारे से",
-          "r": "",
+          "n": "पूरब देश से चले मजूंसी, तारे से देखो तारे से",
+          "r": "poorab desh se chale majoonsee, taare se dekho taare se",
           "e": ""
         },
         {
           "n": "पता यीशु का पाया है",
-          "r": "",
+          "r": "pataa yeeshu kaa paayaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "ओहो आया.......",
-          "r": "",
+          "n": "ओहो आया....",
+          "r": "oho aayaa....",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "यरूशलेम जा पूछन लगे,",
-          "r": "",
+          "r": "yarooshalem jaa poochhan lage,",
           "e": "",
           "x": 2
         },
         {
           "n": "किस घर जी राजा किस घर जी",
-          "r": "",
+          "r": "kis ghar jee raajaa kis ghar jee",
           "e": ""
         },
         {
-          "n": "मुकत का राजा आया है(2)ओहो आया.......",
-          "r": "",
+          "n": "मुकत का राजा आया हैओहो आया....",
+          "r": "mukat kaa raajaa aayaa haioho aayaa....",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "देखन गडरिये चले रात में",
-          "r": "",
+          "r": "dekhan gadariye chale raat men",
           "e": "",
           "x": 2
         },
         {
           "n": "दूतों से सुनके दूतों से",
-          "r": "",
+          "r": "dooton se sunake dooton se",
           "e": ""
         },
         {
-          "n": "मसीह मरियम का जाया है(2)ओहो आया.......",
-          "r": "",
+          "n": "मसीह मरियम का जाया हैओहो आया....",
+          "r": "maseeh mariyam kaa jaayaa haioho aayaa....",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
+        {
+          "n": "दास सुना जब प्रेम मसीह का",
+          "r": "daas sunaa jab prem maseeh kaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तन मन से लोगों, तन मन से",
+          "r": "tan man se logon, tan man se",
           "e": ""
         },
         {
-          "n": "दास सुना जब प्रेम मसीह का (2)तन मन से लोगों, तन मन से",
-          "r": "",
+          "n": "शरण यीशु की आया है..ओहो आया....",
+          "r": "sharan yeeshu kee aayaa hai..oho aayaa....",
           "e": ""
         }
       ]
@@ -117,7 +158,8 @@
   "year": null,
   "bibleRefs": [],
   "tags": [
-    "tlbc"
+    "tlbc",
+    "Christmas"
   ],
   "rights": {
     "status": "licensed",
@@ -128,7 +170,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

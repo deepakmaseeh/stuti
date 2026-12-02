@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "घटते रहे जीवन में हम",
-    "roman": "",
+    "roman": "ghatate rahe jeevan men ham",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,8 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "घटते रहे जीवन में हम, तू बढ़ता जाए- तू बढ़ता जाए-4",
-          "r": "",
+          "n": "घटते रहे जीवन में हम, तू बढ़ता जाए तू बढ़ता जाए",
+          "r": "ghatate rahe jeevan men ham, too btaa jaae- too btaa jaae-",
           "e": ""
         }
       ]
@@ -29,8 +29,8 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "यीशु तू है सबका बादशाह, धरती तेरी तेरा आसमा-2",
-          "r": "",
+          "n": "यीशु तू है सबका बादशाह, धरती तेरी तेरा आसमा",
+          "r": "yeeshu too hai sabakaa baadashaah, dharatee teree teraa aasamaa-",
           "e": ""
         }
       ]
@@ -41,22 +41,22 @@
       "lines": [
         {
           "n": "तू नहीं चाहता कोई इंसान पाप में मरे",
-          "r": "",
+          "r": "too naheen chaahataa koee insaan paap men mare",
           "e": ""
         },
         {
-          "n": "नाश हो जाए, और सदा की आग में जले -2",
-          "r": "",
+          "n": "नाश हो जाए, और सदा की आग में जले",
+          "r": "naash ho jaae, aur sadaa kee aag men jale -",
           "e": ""
         },
         {
-          "n": "पर तेरे खून से हम सबके पाप हैं धुले-2",
-          "r": "",
+          "n": "पर तेरे खून से हम सबके पाप हैं धुले",
+          "r": "par tere khoon se ham sabake paap hain dhule-",
           "e": ""
         },
         {
-          "n": "येशु तेरे ही नाम से सब जीवन पाए-2 सब जीवन पाए-4",
-          "r": "",
+          "n": "येशु तेरे ही नाम से सब जीवन पाए सब जीवन पाए",
+          "r": "yeshu tere hee naam se sab jeevan paae- sab jeevan paae-",
           "e": ""
         }
       ]
@@ -67,22 +67,22 @@
       "lines": [
         {
           "n": "इस जमीन पर नहीं, न कोई आसमा तले",
-          "r": "",
+          "r": "is jameen par naheen, n koee aasamaa tale",
           "e": ""
         },
         {
-          "n": "रास्ता है तूही, जिसपर ये कारवां चलें-2",
-          "r": "",
+          "n": "रास्ता है तूही, जिसपर ये कारवां चलें",
+          "r": "raastaa hai toohee, jisapar ye kaaravaan chalen-",
           "e": ""
         },
         {
-          "n": "हैं नयी ज़िन्दगी तेरे सलीब के तले-2",
-          "r": "",
+          "n": "हैं नयी ज़िन्दगी तेरे सलीब के तले",
+          "r": "hain nayee ndagee tere saleeb ke tale-",
           "e": ""
         },
         {
-          "n": "इस ज़िन्दगी की राह पर हम चलते जाएँ-2 हम चलते जाएँ-4",
-          "r": "",
+          "n": "इस ज़िन्दगी की राह पर हम चलते जाएँ हम चलते जाएँ",
+          "r": "is ndagee kee raah par ham chalate jaaen- ham chalate jaaen-",
           "e": ""
         }
       ]
@@ -110,7 +110,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "missing",
+    "roman": "draft",
     "en": "missing"
   },
   "source": {

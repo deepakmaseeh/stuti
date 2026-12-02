@@ -21,6 +21,17 @@
           "n": "Do you love my Jesus?",
           "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "Do you love my Jesus?",
+          "r": "",
+          "e": ""
         },
         {
           "n": "I love him, I love him, I love him",
@@ -30,7 +41,8 @@
         {
           "n": "Aha … ha … ha",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "Praise for the father, praise for the son",
@@ -38,14 +50,10 @@
           "e": ""
         },
         {
-          "n": "Praise for the Holy Ghost I am born",
+          "n": "Praise for the Holy Ghost I am born again",
           "r": "",
-          "e": ""
-        },
-        {
-          "n": "again",
-          "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "Do you love my Jesus?",
@@ -60,7 +68,8 @@
         {
           "n": "Ahey… hey… hey",
           "r": "",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
