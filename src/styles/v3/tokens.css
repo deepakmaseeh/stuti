@@ -5,14 +5,16 @@
   --surface2: oklch(0.958 0.008 15);
   --line: oklch(0.91 0.012 15);
   --ink: oklch(0.25 0.02 15);
-  --muted: oklch(0.5 0.025 15);
+  --muted: oklch(0.46 0.03 15);
   --leather: oklch(0.36 0.11 15);
   --bar: oklch(0.26 0.075 15);
   --gold: oklch(0.8 0.12 82);
   --gold-soft: oklch(0.9 0.07 85);
-  --gold-ink: oklch(0.5 0.1 75);
+  --gold-ink: oklch(0.44 0.1 75);
   --ribbon: oklch(0.55 0.19 25);
   --ribbon-deep: oklch(0.43 0.17 22);
+  /* Text on tint / surface (WCAG); keep --ribbon for fills/borders */
+  --ribbon-ink: oklch(0.43 0.17 22);
   --ribbon-tint: oklch(0.955 0.03 20);
   --ok: oklch(0.55 0.09 175);
   --ok-tint: oklch(0.95 0.03 175);
@@ -34,7 +36,7 @@
   --surface2: oklch(0.3 0.038 18);
   --line: oklch(0.4 0.045 20);
   --ink: oklch(0.97 0.012 60);
-  --muted: oklch(0.8 0.03 40);
+  --muted: oklch(0.82 0.03 40);
   --leather: oklch(0.48 0.14 18);
   --bar: oklch(0.2 0.06 18);
   --gold: oklch(0.9 0.145 82);
@@ -42,6 +44,7 @@
   --gold-ink: oklch(0.88 0.13 82);
   --ribbon: oklch(0.55 0.19 25);
   --ribbon-deep: oklch(0.43 0.17 22);
+  --ribbon-ink: oklch(0.78 0.14 25);
   --ribbon-tint: oklch(0.3 0.08 22);
   --ok: oklch(0.8 0.12 175);
   --ok-tint: oklch(0.3 0.05 175);

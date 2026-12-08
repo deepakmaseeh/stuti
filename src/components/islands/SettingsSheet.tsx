@@ -9,11 +9,17 @@ import {
   ShieldCheck,
   Sun,
   Trash2,
+  Upload,
   X,
 } from 'lucide-preact';
 import { FLAGS } from '../../config/flags';
 import { readPrefs, setPrefs, type Prefs, type Theme } from '../../lib/prefs';
-import { clearRecentHistory, exportUserData, storage } from '../../lib/storage';
+import {
+  clearRecentHistory,
+  exportUserDataWithReports,
+  importUserData,
+  storage,
+} from '../../lib/storage';
 import { showToast } from '../../lib/toast';
 import { site } from '../../site.config';
 
@@ -324,19 +330,54 @@ export default function SettingsSheet({ books }: Props) {
                 class="btn-v3 sec"
                 style={{ flex: 1, minWidth: 140, justifyContent: 'center' }}
                 onClick={() => {
-                  const json = exportUserData();
-                  const blob = new Blob([json], { type: 'application/json' });
-                  const a = document.createElement('a');
-                  a.href = URL.createObjectURL(blob);
-                  a.download = `stuti-backup-${new Date().toISOString().slice(0, 10)}.json`;
-                  a.click();
-                  URL.revokeObjectURL(a.href);
-                  showToast('Data exported');
+                  void exportUserDataWithReports().then((json) => {
+                    const blob = new Blob([json], { type: 'application/json' });
+                    const a = document.createElement('a');
+                    a.href = URL.createObjectURL(blob);
+                    a.download = `stuti-backup-${new Date().toISOString().slice(0, 10)}.json`;
+                    a.click();
+                    URL.revokeObjectURL(a.href);
+                    showToast('Data exported');
+                  });
                 }}
               >
                 <Download size={16} strokeWidth={1.75} aria-hidden="true" />
                 Export data
               </button>
+              <label
+                class="btn-v3 sec"
+                style={{ flex: 1, minWidth: 140, justifyContent: 'center', cursor: 'pointer' }}
+              >
+                <Upload size={16} strokeWidth={1.75} aria-hidden="true" />
+                Import data
+                <input
+                  type="file"
+                  accept="application/json,.json"
+                  class="visually-hidden"
+                  onChange={(e) => {
+                    const file = e.currentTarget.files?.[0];
+                    e.currentTarget.value = '';
+                    if (!file) return;
+                    void file.text().then(async (text) => {
+                      const result = await importUserData(text);
+                      if (!result.ok) {
+                        showToast(
+                          result.reason === 'empty'
+                            ? 'That file has no Stuti data'
+                            : "That file isn't a Stuti backup",
+                        );
+                        return;
+                      }
+                      syncFromStorage();
+                      showToast(
+                        result.reports
+                          ? `Restored ${result.keys} keys · ${result.reports} queued reports`
+                          : `Restored ${result.keys} keys`,
+                      );
+                    });
+                  }}
+                />
+              </label>
             </div>
           </div>
 

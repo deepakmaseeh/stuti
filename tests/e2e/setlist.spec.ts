@@ -135,10 +135,10 @@ test.describe('home, settings, 404', () => {
 
   test('settings: theme and clear data with confirm', async ({ page }) => {
     await hydrated(page, '/settings/');
-    await page.getByRole('radio', { name: 'High contrast' }).check();
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'contrast');
+    await page.getByRole('button', { name: 'Dark', exact: true }).click();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await page.reload();
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'contrast');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await waitHydrated(page);
     await page.getByRole('button', { name: 'Clear my data' }).click();
     const dialog = page.getByRole('dialog', { name: 'Clear my data' });
@@ -149,15 +149,10 @@ test.describe('home, settings, 404', () => {
     ).toEqual([]);
   });
 
-  test('404 page offers search', async ({ page }) => {
+  test('404 page offers find-a-song', async ({ page }) => {
     const res = await page.goto('/no-such-page/');
     expect(res?.status()).toBe(404);
-    await page.getByRole('searchbox').fill('grace');
-    await page.getByRole('button', { name: 'Search' }).click();
-    await expect(page).toHaveURL(/\/search\/\?q=grace/);
-    await expect(page.getByTestId('results').getByRole('link').first()).toHaveAttribute(
-      'href',
-      '/song/en-amazing-grace/',
-    );
+    await page.getByRole('link', { name: 'Find a song' }).click();
+    await expect(page).toHaveURL(/\/search\//);
   });
 });

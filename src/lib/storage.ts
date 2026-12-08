@@ -174,23 +174,114 @@ export function clearRecentHistory(): void {
   }
 }
 
+export type UserDataBackup = {
+  app: 'stuti';
+  v: 1;
+  exportedAt: string;
+  /** localStorage keys prefixed with stuti: */
+  local: Record<string, unknown>;
+  /** Offline mistake reports from IndexedDB (optional). */
+  reportQueue?: unknown[];
+};
+
 export function exportUserData(): string {
-  const data: Record<string, unknown> = { exportedAt: new Date().toISOString() };
+  const local: Record<string, unknown> = {};
   try {
     for (const k of Object.keys(localStorage)) {
       if (!k.startsWith('stuti:')) continue;
       const raw = localStorage.getItem(k);
       if (raw == null) continue;
       try {
-        data[k] = JSON.parse(raw);
+        local[k] = JSON.parse(raw);
       } catch {
-        data[k] = raw;
+        local[k] = raw;
       }
     }
   } catch {
     /* ignore */
   }
-  return JSON.stringify(data, null, 2);
+  const payload: UserDataBackup = {
+    app: 'stuti',
+    v: 1,
+    exportedAt: new Date().toISOString(),
+    local,
+  };
+  return JSON.stringify(payload, null, 2);
+}
+
+/** Include queued reports when IndexedDB is available (Settings export). */
+export async function exportUserDataWithReports(): Promise<string> {
+  const base = JSON.parse(exportUserData()) as UserDataBackup;
+  try {
+    const { listQueuedReports } = await import('./report-queue');
+    base.reportQueue = await listQueuedReports();
+  } catch {
+    base.reportQueue = [];
+  }
+  return JSON.stringify(base, null, 2);
+}
+
+export type ImportUserDataResult =
+  | { ok: true; keys: number; reports: number }
+  | { ok: false; reason: 'invalid' | 'empty' };
+
+/** Restore a backup from Export data. Overwrites matching stuti: keys. */
+export async function importUserData(raw: string): Promise<ImportUserDataResult> {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    return { ok: false, reason: 'invalid' };
+  }
+  if (!parsed || typeof parsed !== 'object') return { ok: false, reason: 'invalid' };
+  const obj = parsed as Record<string, unknown>;
+
+  // Support both v1 envelope and legacy flat { exportedAt, "stuti:…": … }
+  let local: Record<string, unknown> = {};
+  if (obj.app === 'stuti' && obj.local && typeof obj.local === 'object') {
+    local = obj.local as Record<string, unknown>;
+  } else {
+    for (const [k, v] of Object.entries(obj)) {
+      if (k.startsWith('stuti:')) local[k] = v;
+    }
+  }
+  const keys = Object.keys(local).filter((k) => k.startsWith('stuti:'));
+  if (!keys.length && !Array.isArray(obj.reportQueue)) return { ok: false, reason: 'empty' };
+
+  try {
+    for (const k of keys) {
+      const v = local[k];
+      localStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v));
+    }
+  } catch {
+    return { ok: false, reason: 'invalid' };
+  }
+
+  let reports = 0;
+  if (Array.isArray(obj.reportQueue) && obj.reportQueue.length) {
+    try {
+      const { enqueueReport } = await import('./report-queue');
+      for (const row of obj.reportQueue) {
+        if (!row || typeof row !== 'object') continue;
+        const r = row as { id?: string };
+        if (!r.id) continue;
+        await enqueueReport(row as Parameters<typeof enqueueReport>[0]);
+        reports++;
+      }
+    } catch {
+      /* IDB unavailable */
+    }
+  }
+
+  try {
+    applyPrefs();
+    dispatchEvent(new Event('stuti:prefs'));
+    dispatchEvent(new Event('stuti:set-changed'));
+    dispatchEvent(new CustomEvent('stuti:mylists:changed'));
+  } catch {
+    /* */
+  }
+  return { ok: true, keys: keys.length, reports };
 }
 
 export function clearAllData(): void {

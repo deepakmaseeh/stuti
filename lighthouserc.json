@@ -2,7 +2,7 @@
   "ci": {
     "collect": {
       "staticDistDir": "./dist",
-      "url": ["/", "/search/", "/song/ta-yesuve-en-thunai/", "/set/"],
+      "url": ["/", "/search/", "/song/hi-aadi-aur-ant-tu-hi-hai/", "/sets/", "/books/tlbc/"],
       "numberOfRuns": 3,
       "settings": { "formFactor": "mobile" }
     },

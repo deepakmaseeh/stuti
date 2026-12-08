@@ -176,7 +176,7 @@
 }
 
 .v3 .bottom-nav__item[aria-current='page'] {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   background: transparent;
 }
 
@@ -189,7 +189,7 @@
 }
 
 .v3 .bottom-nav__item[aria-current='page'] svg {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 /* ---- v3 shared primitives ---- */
@@ -262,7 +262,7 @@
 }
 
 .v3 .link-v3 {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   font: 600 14px var(--font-sans);
   background: none;
   border: 0;
@@ -398,7 +398,7 @@
 
 .v3 .seg3 button.on {
   background: var(--surface);
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   box-shadow: 0 1px 3px oklch(0.2 0.05 15 / 0.15);
 }
 
@@ -563,7 +563,7 @@
 
 .v3 .sunday .btn-v3.w {
   background: #fff;
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 .v3 .sunday .btn-v3.o {
@@ -573,7 +573,7 @@
 
 .v3 .btn-v3.ghost {
   background: transparent;
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   padding: 0 8px;
 }
 
@@ -669,7 +669,7 @@
   font: 700 12px var(--font-sans);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   background: var(--ribbon-tint);
   border-radius: 6px;
   padding: 2px 6px;
@@ -907,7 +907,7 @@ html:not([data-desktop]) .desktop-main {
   font: 700 12px / 1.2 var(--font-sans);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   margin-bottom: 4px;
 }
 
@@ -929,7 +929,7 @@ html:not([data-desktop]) .desktop-main {
 }
 
 .v3 .chorus-marker {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   font: 600 14px var(--font-sans);
 }
 
@@ -964,7 +964,7 @@ html:not([data-desktop]) .desktop-main {
 }
 
 .v3 .shead.target .nm {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 .v3 .shead .rule {
@@ -1142,7 +1142,7 @@ html:not([data-desktop]) .desktop-main {
 
 .v3 .toc a:hover {
   background: var(--ribbon-tint);
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   border-color: var(--ribbon-tint);
 }
 
@@ -1206,7 +1206,7 @@ html:not([data-desktop]) .desktop-main {
 
 .v3 .contact-card__value {
   font: 600 15px / 1.3 var(--font-sans);
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   word-break: break-word;
 }
 
@@ -1223,7 +1223,7 @@ html:not([data-desktop]) .desktop-main {
   padding: 4px 12px;
   border-radius: 999px;
   background: var(--surface2);
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   font: 600 14px / 1.2 var(--font-sans);
   text-decoration: none;
 }
@@ -1289,7 +1289,7 @@ html:not([data-desktop]) .desktop-main {
 .v3 .map-preview__cta {
   margin-top: 4px;
   font: 600 14px / 1.3 var(--font-sans);
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 /* ---- Phase 6: Admin UI ---- */
@@ -1479,7 +1479,7 @@ html:not([data-desktop]) .desktop-main {
 
 .v3 .pillx.new {
   background: var(--ribbon-tint);
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 .v3 .pillx.ok {
@@ -1549,7 +1549,7 @@ html:not([data-desktop]) .desktop-main {
 .v3 .stc .ty {
   font: 700 11px var(--font-sans);
   letter-spacing: 0.14em;
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   text-transform: uppercase;
   margin-bottom: 2px;
 }
@@ -1803,7 +1803,7 @@ html:not([data-desktop]) .desktop-main {
 }
 
 .btn-icon-v3--danger {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 .btn-icon-v3--danger:hover {
@@ -1865,7 +1865,7 @@ html:not([data-desktop]) .desktop-main {
 }
 
 .dropdown-item--danger {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 .dropdown-item--danger:hover {
@@ -2003,7 +2003,7 @@ html:not([data-desktop]) .desktop-main {
 }
 
 .mylist-song-row .remove-song-btn:hover {
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
   background: var(--ribbon-tint);
 }
 
@@ -2174,7 +2174,7 @@ html:not([data-desktop]) .desktop-main {
   height: 40px;
   border-radius: 12px;
   background: var(--surface);
-  color: var(--ribbon);
+  color: var(--ribbon-ink);
 }
 
 @media (max-width: 420px) {

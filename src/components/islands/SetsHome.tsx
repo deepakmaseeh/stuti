@@ -304,9 +304,10 @@ export default function SetsHome() {
           const list = createCustomList(decoded.title, decoded.description, decoded.songIds);
           setTab('mylists');
           showToast(`Imported "${list.title}" with ${list.songIds.length} songs!`);
-          // Clean URL
-          window.history.replaceState({}, '', window.location.pathname);
+        } else {
+          showToast("That share link isn't a valid list");
         }
+        window.history.replaceState({}, '', window.location.pathname);
       }
     }
 

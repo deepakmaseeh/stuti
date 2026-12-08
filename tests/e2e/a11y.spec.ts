@@ -5,11 +5,10 @@ import { waitHydrated } from './helpers';
 const PAGES = [
   '/',
   '/search/',
-  '/search/?tab=songs',
   '/song/hi-aaj-fasi-majhdhar-main/',
   '/song/en-amazing-grace/',
   '/b/tlbc/1/',
-  '/set/',
+  '/sets/',
   '/books/',
   '/books/tlbc/',
   '/downloads/',
@@ -41,7 +40,7 @@ test.describe('accessibility (axe)', () => {
     });
   }
 
-  for (const theme of ['dark', 'contrast'] as const) {
+  for (const theme of ['light', 'dark'] as const) {
     for (const path of ['/', '/song/hi-aadi-aur-ant-tu-hi-hai/', '/search/']) {
       test(`${theme} theme ${path}`, async ({ page }) => {
         await page.addInitScript(
@@ -50,10 +49,21 @@ test.describe('accessibility (axe)', () => {
         );
         await page.goto(path);
         await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
+        await expect(page.locator('html')).toHaveAttribute('data-scheme', theme);
         expect(await seriousViolations(page)).toEqual([]);
       });
     }
   }
+
+  test('legacy contrast pref applies as dark', async ({ page }) => {
+    await page.addInitScript(() =>
+      localStorage.setItem('stuti:prefs', JSON.stringify({ theme: 'contrast' })),
+    );
+    await page.goto('/');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(page.locator('html')).toHaveAttribute('data-scheme', 'dark');
+    expect(await seriousViolations(page)).toEqual([]);
+  });
 
   test('report sheet open', async ({ page }) => {
     await page.goto('/song/hi-aadi-aur-ant-tu-hi-hai/');

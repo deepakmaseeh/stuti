@@ -76,7 +76,7 @@
   /* Same deep red as light — not the washed coral */
   --ribbon: oklch(0.55 0.19 25);
   --ribbon-deep: oklch(0.43 0.17 22);
-  --ribbon-ink: oklch(0.72 0.17 25);
+  --ribbon-ink: oklch(0.78 0.14 25);
   --ribbon-tint: oklch(0.3 0.08 22);
   --chorus-bg: oklch(0.28 0.06 20);
   --ok-ink: oklch(0.8 0.12 175);

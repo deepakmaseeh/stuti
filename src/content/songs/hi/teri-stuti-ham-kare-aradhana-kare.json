@@ -4,6 +4,10 @@
     {
       "book": "TLBC",
       "number": "196"
+    },
+    {
+      "book": "TLBC",
+      "number": "416"
     }
   ],
   "title": {
@@ -11,7 +15,11 @@
     "roman": "teree stuti ham karen aaraadhanaa karen",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरी स्तूति हम करें आराधना करें",
+    "teree stooti hm kren aaradhna kren",
+    "Teri stuti main karu"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -102,7 +110,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -154,6 +162,22 @@
       "start": 0,
       "kind": "lyric",
       "title": "Karte Hai Teri Hum Stuthi - करते हैं तेरी हम स्तुति",
+      "status": "ok",
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "youtubeId": "txqk48HV55Y",
+      "start": 0,
+      "kind": "lyric",
+      "title": "तेेरी स्तुति हम करें, आराधना करें//Christian Hindi Song// #hellisreal #christiansong",
+      "status": "ok",
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "youtubeId": "XsVYtqdVjB4",
+      "start": 0,
+      "kind": "lyric",
+      "title": "New song|| Karu main teri Stuti ||Pallavi shradha ||Aradhna song 2021",
       "status": "ok",
       "checkedAt": "2026-11-28"
     }
