@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { t } from '../../i18n';
+import { preferredServiceTime } from '../../lib/prefs';
 import {
   createSet,
   defaultDateForService,
@@ -45,7 +46,7 @@ export default function NewSetDialog({
 }) {
   const [service, setService] = useState<ServiceType>('sunday_morning');
   const [date, setDate] = useState(() => initialDate || defaultDateForService('sunday_morning'));
-  const [time, setTime] = useState('10:00');
+  const [time, setTime] = useState(() => preferredServiceTime());
   const [title, setTitle] = useState(() => serviceLabel('sunday_morning'));
   const [leader, setLeader] = useState('');
   const [useTemplate, setUseTemplate] = useState(true);
@@ -65,7 +66,7 @@ export default function NewSetDialog({
   const pickTemplate = (id: TemplateId) => {
     setService(id);
     const tpl = TEMPLATES.find((x) => x.id === id)!;
-    setTime(tpl.time);
+    setTime(id === 'sunday_morning' ? preferredServiceTime() : tpl.time);
     setDate(defaultDateForService(id));
     setTitle(serviceLabel(id));
     setUseTemplate(true);

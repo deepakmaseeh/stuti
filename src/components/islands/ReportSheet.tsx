@@ -177,7 +177,7 @@ export default function ReportSheet({
     setNote('');
     if (result === 'ok') showToast('Thanks, sent to the Stuti editors');
     else if (result === 'queued') showToast("Saved. It'll send when you're back online.");
-    else showToast('Could not send — saved for later');
+    else showToast('Could not send. Check your connection and try again.');
   };
 
   return (

@@ -120,15 +120,22 @@ export default function SettingsSheet({ books }: Props) {
   const mbText = savedBytes > 0 ? `${(savedBytes / (1024 * 1024)).toFixed(1)} MB` : '0 MB';
 
   const togglePersist = async () => {
-    const nextVal = !persistOn;
-    if (nextVal && navigator.storage?.persist) {
-      try {
-        await navigator.storage.persist();
-      } catch {
-        // ignore if unsupported
-      }
+    if (persistOn) {
+      patch({ persist: false });
+      return;
     }
-    patch({ persist: nextVal });
+    if (!navigator.storage?.persist) {
+      showToast('Not supported on this browser');
+      return;
+    }
+    try {
+      const granted = await navigator.storage.persist();
+      patch({ persist: granted });
+      if (granted) showToast('Downloads will stay when storage is low');
+      else showToast('Browser denied keeping downloads safe');
+    } catch {
+      showToast('Could not enable persistent storage');
+    }
   };
 
   return (

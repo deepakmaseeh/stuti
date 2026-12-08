@@ -1,5 +1,7 @@
 /** Theme / layout prefs (STUTI_MASTER_SPEC §3). Survives ClientRouter swaps. */
 
+import { site } from '../site.config';
+
 export const PREFS_KEY = 'stuti:prefs';
 
 export type Theme = 'system' | 'light' | 'dark';
@@ -12,6 +14,7 @@ export type Prefs = {
   lastBookId?: string;
   lastTab?: string;
   langFilter?: string;
+  /** @deprecated MiniSearch word-search removed (MASTER letter-browse only). */
   searchLangs?: string[];
   musician?: boolean;
   churchName?: string;
@@ -19,6 +22,18 @@ export type Prefs = {
   persist?: boolean;
   v?: number;
 };
+
+/** Church label for OOS / PPT / Present headers (falls back to app name). */
+export function churchLabel(p: Prefs = typeof localStorage !== 'undefined' ? readPrefs() : {}): string {
+  const name = p.churchName?.trim();
+  return name || site.name;
+}
+
+/** Default service clock from Settings (HH:MM). */
+export function preferredServiceTime(p: Prefs = typeof localStorage !== 'undefined' ? readPrefs() : {}): string {
+  const t = p.serviceTime?.trim();
+  return t && /^\d{1,2}:\d{2}$/.test(t) ? t : '10:00';
+}
 
 const THEME_COLOR: Record<'light' | 'dark', string> = {
   light: '#4a1820',

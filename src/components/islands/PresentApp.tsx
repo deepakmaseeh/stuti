@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import type { BookBundle, BookBundleSong } from '../../lib/book-bundle';
 import { decodeSet } from '../../lib/setlist';
+import { churchLabel } from '../../lib/prefs';
 import { loadNumbers } from '../../lib/search';
 import { LANG_TAG } from '../../lib/scripts';
 import type { Lang } from '../../lib/schema';
@@ -20,7 +21,6 @@ import {
   type BuiltSlide,
   type RunSheetSong,
 } from '../../lib/sets/runsheet';
-import { site } from '../../site.config';
 
 type PresentTheme = 'leather' | 'black' | 'white';
 const THEME_KEY = 'stuti:presentTheme';
@@ -113,7 +113,7 @@ export default function PresentApp() {
           const sheet = buildRunSheet(worship, map);
           const built = buildSlides(sheet, {
             set: worship,
-            church: site.name,
+            church: churchLabel(),
             layers: { n: true, r: true, e: false },
           });
           if (!built.length) throw new Error('empty');
@@ -137,7 +137,7 @@ export default function PresentApp() {
           updatedAt: new Date().toISOString(),
         };
         const sheet = buildRunSheet(fake, { [songId]: bundleToRunSong(songId, song) });
-        const built = buildSlides(sheet, { set: fake, church: site.name });
+        const built = buildSlides(sheet, { set: fake, church: churchLabel() });
         setSlides(built);
         setI(Math.min(Math.max(0, start), built.length - 1));
       } catch {

@@ -3,6 +3,7 @@ import { ChevronDown, ChevronLeft, X } from 'lucide-preact';
 import { t } from '../../i18n';
 import type { BrowseIndex } from '../../lib/browse';
 import { LANG_NATIVE } from '../../lib/scripts';
+import { readPrefs, setPrefs } from '../../lib/prefs';
 import { loadMeta, type Hit, type MetaRow } from '../../lib/search';
 import { pushRecentLetter, storage } from '../../lib/storage';
 import { site } from '../../site.config';
@@ -70,12 +71,21 @@ export default function LetterBrowser({
 }: Props) {
   const fromHash = !onSelect ? readHash() : {};
   const saved = typeof sessionStorage !== 'undefined' ? readSession() : {};
+  const churchBook = (() => {
+    try {
+      const id = readPrefs().lastBookId;
+      if (!id) return undefined;
+      return books.some((b) => b.id.toUpperCase() === id.toUpperCase()) ? id : undefined;
+    } catch {
+      return undefined;
+    }
+  })();
   // Letter search is the main path: start on a language so the alphabet shows immediately.
   const [lang, setLang] = useState<Script | null>(
     fromHash.lang ?? saved.lang ?? site.languages[0] ?? 'hi',
   );
   const [letter, setLetter] = useState<string | null>(fromHash.letter ?? saved.letter ?? null);
-  const [book, setBook] = useState(fromHash.book ?? saved.book ?? 'all');
+  const [book, setBook] = useState(fromHash.book ?? saved.book ?? churchBook ?? 'all');
   const [topic, setTopic] = useState(fromHash.topic ?? saved.topic ?? 'all');
   const [browse, setBrowse] = useState<BrowseIndex | null>(null);
   const [topicMap, setTopicMap] = useState<Record<string, string[]>>({});
@@ -248,6 +258,7 @@ export default function LetterBrowser({
       if (b) {
         setLang(b.lang as Script);
         setLetter(null);
+        setPrefs({ lastBookId: b.id });
       }
     }
   };

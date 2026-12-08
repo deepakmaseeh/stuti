@@ -1,3 +1,4 @@
+import { churchLabel } from '../lib/prefs';
 import type { WorshipSet } from '../lib/sets';
 import { serviceLabel } from '../lib/sets';
 import {
@@ -93,7 +94,7 @@ export default function OrderOfService({
       <article id="oosSheet" class={copyClass(copy)}>
         <header class="oos-h">
           <div>
-            <div class="ch">{site.name}</div>
+            <div class="ch">{churchLabel()}</div>
             <h1>Order of Service</h1>
             <div class="sv">
               {set.title} · {copyLabel(copy)}

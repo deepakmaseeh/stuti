@@ -12,8 +12,8 @@ import {
   type BuiltSlide,
   type RunSheetSong,
 } from '../../lib/sets/runsheet';
+import { churchLabel } from '../../lib/prefs';
 import { showToast } from '../../lib/toast';
-import { site } from '../../site.config';
 
 function bundleToRunSong(id: string, song: BookBundleSong): RunSheetSong {
   return {
@@ -81,7 +81,7 @@ export default function SlidesPreviewApp() {
           setSlides(
             buildSlides(sheet, {
               set: tempSet,
-              church: site.name,
+              church: churchLabel(),
               layers: { n: true, r: true, e: false },
             }),
           );
@@ -126,6 +126,7 @@ export default function SlidesPreviewApp() {
           );
 
           const sheet = buildRunSheet(set, runMap);
+          const church = churchLabel();
           setSlides(
             buildSlides(sheet, {
               set: {
@@ -134,9 +135,9 @@ export default function SlidesPreviewApp() {
                 time: set.time,
                 service: set.service,
                 rows: set.rows,
-                church: site.name,
+                church,
               },
-              church: site.name,
+              church,
               layers: { n: true, r: true, e: false },
             }),
           );

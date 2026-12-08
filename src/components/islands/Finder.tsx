@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { site } from '../../site.config';
 import LetterBrowser from './LetterBrowser';
-import type { BookChip } from './Keypad';
+import type { BookChip } from '../../lib/book-chip';
 
 /** Desktop finder pane: same letter browser as Search tab (MASTER §6). */
 export default function Finder({ books }: { books: BookChip[]; currentId?: string }) {

@@ -2,6 +2,7 @@
  * Set PowerPoint export via buildSlides() (C32–C38).
  */
 import type { BookBundleSong } from '../book-bundle';
+import { churchLabel } from '../prefs';
 import type { WorshipSet } from '../sets';
 import {
   buildRunSheet,
@@ -11,7 +12,6 @@ import {
   slugTitle,
   type RunSheetSong,
 } from '../sets/runsheet';
-import { site } from '../../site.config';
 
 function scriptFont(script: string): string {
   if (script === 'en') return 'Segoe UI';
@@ -46,6 +46,7 @@ export async function downloadSetPptx(
     if (song) map[id] = bundleToRunSong(id, song);
   }
   const sheet = buildRunSheet(set, map);
+  const church = churchLabel();
   const slides = buildSlides(sheet, {
     set: {
       title: set.title,
@@ -53,9 +54,9 @@ export async function downloadSetPptx(
       time: set.time,
       service: set.service,
       rows: set.rows,
-      church: site.name,
+      church,
     },
-    church: site.name,
+    church,
     layers: opts.layers ?? { n: true, r: true, e: false },
   });
 
@@ -71,7 +72,7 @@ export async function downloadSetPptx(
     objects: [
       {
         text: {
-          text: site.name,
+          text: church,
           options: {
             x: 0.4,
             y: 7.0,

@@ -2,7 +2,7 @@ import { useEffect } from 'preact/hooks';
 import { loadNumbers, lookupNumber } from '../../lib/search';
 import { songUrl } from '../../lib/songs';
 import LetterBrowser from './LetterBrowser';
-import type { BookChip } from './Keypad';
+import type { BookChip } from '../../lib/book-chip';
 
 /** Search = language → letter → songs only (MASTER §6). No text box / number keypad / extra tabs. */
 export default function SearchTabs({ books }: { books: BookChip[] }) {

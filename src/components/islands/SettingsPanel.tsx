@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { t } from '../../i18n';
-import { LANG_LABEL, LANG_NATIVE, LANG_TAG } from '../../lib/scripts';
+import { LANG_TAG } from '../../lib/scripts';
 import type { Lang } from '../../lib/schema';
 import { decodeSet, encodeSet, getDraft, getSavedSets, saveSet, type SetList } from '../../lib/setlist';
 import {
@@ -50,12 +50,6 @@ export default function SettingsPanel({ languages, samples }: Props) {
     const layers = { ...p.layers, [k]: !p.layers[k] };
     if (!layers.n && !layers.r && !layers.e) return;
     save({ layers });
-  };
-
-  const toggleLang = (l: Lang) => {
-    const has = p.searchLangs.includes(l);
-    const next = has ? p.searchLangs.filter((x) => x !== l) : [...p.searchLangs, l];
-    if (next.length) save({ searchLangs: next });
   };
 
   const exportSets = () => {
@@ -167,22 +161,6 @@ export default function SettingsPanel({ languages, samples }: Props) {
           <input type="checkbox" checked={p.keepAwake} onChange={() => save({ keepAwake: !p.keepAwake })} />
           <span>{t('settings.keepAwake')}</span>
         </label>
-      </section>
-
-      <section class="settings__group" aria-labelledby="s-search">
-        <h2 class="group-title" id="s-search">
-          {t('settings.search')}
-        </h2>
-        <fieldset class="fieldset">
-          <legend>{t('settings.searchLangs')}</legend>
-          {languages.map((l) => (
-            <label class="check">
-              <input type="checkbox" checked={p.searchLangs.includes(l)} onChange={() => toggleLang(l)} />
-              <span lang={LANG_TAG.n[l]}>{LANG_NATIVE[l]}</span>
-              {l !== 'en' && <span class="muted"> · {LANG_LABEL[l]}</span>}
-            </label>
-          ))}
-        </fieldset>
       </section>
 
       <section class="settings__group" aria-labelledby="s-data">

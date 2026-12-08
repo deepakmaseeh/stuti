@@ -74,12 +74,12 @@ export async function removeQueuedReport(id: string): Promise<void> {
   db.close();
 }
 
-/** POST to Worker /api/report. Falls back to formUrl / never opens GitHub for users. */
+/** POST to Worker /api/report. Never opens GitHub for users. */
 export async function submitReport(
   r: MistakeReport,
   endpoint = '/api/report',
 ): Promise<'ok' | 'queued' | 'error'> {
-  if (!navigator.onLine) {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
     await enqueueReport(r);
     return 'queued';
   }
@@ -93,10 +93,14 @@ export async function submitReport(
       await removeQueuedReport(r.id).catch(() => {});
       return 'ok';
     }
-    // Worker not configured yet — queue and succeed locally
-    if (res.status === 404 || res.status === 502) {
+    // Infra / not configured yet — keep locally and retry when online
+    if (res.status === 404 || res.status === 502 || res.status === 503 || res.status === 429) {
       await enqueueReport(r);
       return 'queued';
+    }
+    // Client / auth rejection — do not pretend success
+    if (res.status >= 400 && res.status < 500) {
+      return 'error';
     }
     await enqueueReport(r);
     return 'queued';
