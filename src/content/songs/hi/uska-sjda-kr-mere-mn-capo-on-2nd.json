@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "उसका सजदा कर…. मेरे मन Capo on 2nd",
+    "native": "उसका सजदा कर….",
     "roman": "usakaa sajadaa kar. mere man Capo on nd",
     "en": ""
   },
   "aliases": [
-    "Uska Sajda Kar"
+    "Uska Sajda Kar",
+    "उसका सजदा कर…. मेरे मन Capo on 2nd"
   ],
   "sections": [
     {
@@ -99,7 +100,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

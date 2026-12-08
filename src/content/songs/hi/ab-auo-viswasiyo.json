@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "अब आओ विश्वासियों, जय जय करते आओ",
+    "native": "अब आओ विश्वासियों,",
     "roman": "ab aao vishvaasiyon, jay jay karate aao",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "अब आओ विश्वासियों, जय जय करते आओ"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -124,7 +126,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरे नाम के लिए, जिए हम, तेरे नाम के लिए, मरे हम",
+    "native": "तेरे नाम के लिए, जिए हम, ते",
     "roman": "tere naam ke lie, jie ham, tere naam ke lie, mare ham",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरे नाम के लिए, जिए हम, तेरे नाम के लिए, मरे हम"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -87,7 +89,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

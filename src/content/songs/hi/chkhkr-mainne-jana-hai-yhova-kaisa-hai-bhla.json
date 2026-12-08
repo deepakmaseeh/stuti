@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "चखकर मैंने जाना है, यहोवा कैसा है भला",
+    "native": "चखकर मैंने जाना है,",
     "roman": "chakhakar mainne jaanaa hai, yahovaa kaisaa hai bhalaa",
     "en": ""
   },
   "aliases": [
-    "Chakkar maine jana hai yahowa kaisa hai bhala"
+    "Chakkar maine jana hai yahowa kaisa hai bhala",
+    "चखकर मैंने जाना है, यहोवा कैसा है भला"
   ],
   "sections": [
     {
@@ -102,7 +103,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

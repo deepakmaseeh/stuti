@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "मन तो प्रभु का मन्दिर है, तन अपना दान करो",
+    "native": "मन तो प्रभु का मन्दिर है,",
     "roman": "man to prabhu kaa mandir hai, tan apanaa daan karo",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "मन तो प्रभु का मन्दिर है, तन अपना दान करो"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -108,7 +110,7 @@
     "Bhajan"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

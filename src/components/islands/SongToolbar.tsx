@@ -3,8 +3,8 @@ import {
   AArrowDown,
   AArrowUp,
   CirclePlay,
+  FileDown,
   FileText,
-  Info,
   ListChecks,
   ListPlus,
   Presentation,
@@ -44,7 +44,6 @@ import Sheet from './Sheet';
 import VideoSheet from './VideoSheet';
 
 type LayerState = 'missing' | 'draft' | 'reviewed';
-type LayerKey = 'n' | 'r' | 'e';
 
 export type SongToolbarProps = {
   snapshot: SongSnapshot;
@@ -64,11 +63,15 @@ function applyHtml(prefs: Prefs) {
   h.dataset.layout = prefs.layout === 'columns' ? 'columns' : 'stacked';
 }
 
+/** Native layer always on for Indic songs; English prefs kept from Settings when set. */
+function withNativeOn(layers: Prefs['layers'], isEnglish: boolean): Prefs['layers'] {
+  if (isEnglish) return layers;
+  return { ...layers, n: true };
+}
+
 export default function SongToolbar({
   snapshot,
   isEnglish,
-  nativeLabel,
-  nativeLang,
   layers,
   share,
   books,
@@ -83,11 +86,7 @@ export default function SongToolbar({
   const [videoOpen, setVideoOpen] = useState(false);
   const [ready, setReady] = useState(false);
 
-  const available: LayerKey[] = [
-    'n',
-    ...(layers.r !== 'missing' ? (['r'] as const) : []),
-    ...(layers.e !== 'missing' ? (['e'] as const) : []),
-  ];
+  const hasRoman = !isEnglish && layers.r !== 'missing';
 
   const save = (patch: Partial<Prefs>) => {
     const next = updatePrefs(patch);
@@ -98,7 +97,13 @@ export default function SongToolbar({
   useEffect(() => {
     hydrateSets();
     const stored = storage.prefs.get();
-    setPrefs(stored);
+    const layersFixed = withNativeOn(stored.layers, isEnglish);
+    const next =
+      layersFixed.n !== stored.layers.n
+        ? updatePrefs({ layers: layersFixed })
+        : stored;
+    setPrefs(next);
+    applyHtml(next);
     const syncInSet = () => {
       setInSet(isSongInActive(snapshot.id));
       setActiveSet(getActiveSet());
@@ -133,7 +138,7 @@ export default function SongToolbar({
       removeEventListener('scroll', onScroll);
       document.body.classList.remove('nav-hidden');
     };
-  }, [snapshot.id]);
+  }, [snapshot.id, isEnglish]);
 
   useEffect(() => {
     const onPpt = () => void exportPpt();
@@ -141,10 +146,11 @@ export default function SongToolbar({
     return () => removeEventListener('stuti:song-ppt', onPpt);
   }, [prefs.layers]);
 
-  const toggleLayer = (k: LayerKey) => {
-    const next = { ...prefs.layers, [k]: !prefs.layers[k] };
-    if (!available.some((a) => next[a])) return;
-    save({ layers: next });
+  const toggleRoman = () => {
+    if (!hasRoman) return;
+    save({
+      layers: withNativeOn({ ...prefs.layers, r: !prefs.layers.r }, isEnglish),
+    });
   };
 
   const toggleAwake = async () => {
@@ -210,12 +216,6 @@ export default function SongToolbar({
     return title.length > 18 ? `${title.slice(0, 16)}…` : title;
   };
 
-  const chips: { key: LayerKey; label: string; lang?: string; state?: LayerState }[] = [
-    { key: 'n', label: nativeLabel, lang: nativeLang },
-    ...(layers.r !== 'missing' ? [{ key: 'r' as const, label: t('song.roman'), state: layers.r }] : []),
-    ...(layers.e !== 'missing' ? [{ key: 'e' as const, label: t('song.english'), state: layers.e }] : []),
-  ];
-
   const exportPpt = async () => {
     showToast(t('desktop.preparingPpt'));
     try {
@@ -233,24 +233,25 @@ export default function SongToolbar({
     }
   };
 
+  const romanOn = Boolean(prefs.layers.r);
+
   return (
-    <div class={ready ? 'toolbar toolbar--ready' : 'toolbar'}>
-      {!isEnglish && chips.length > 1 && (
-        <div class="chips" role="group" aria-label={t('song.layers')}>
-          {chips.map((c) => (
-            <button
-              type="button"
-              class="chip"
-              aria-pressed={prefs.layers[c.key] ? 'true' : 'false'}
-              onClick={() => toggleLayer(c.key)}
-            >
-              <span lang={c.lang}>{c.label}</span>
-              {c.state === 'draft' && <span class="pill pill--warn">{t('song.draft')}</span>}
-            </button>
-          ))}
-        </div>
-      )}
+    <div class={ready ? 'toolbar toolbar--compact toolbar--ready' : 'toolbar toolbar--compact'}>
       <div class="tools tools--icons">
+        {hasRoman ? (
+          <button
+            type="button"
+            class={romanOn ? 'tool tool--roman tool--on' : 'tool tool--roman'}
+            aria-pressed={romanOn ? 'true' : 'false'}
+            aria-label={t('song.roman')}
+            title={t('song.roman')}
+            data-feature="roman"
+            onClick={toggleRoman}
+          >
+            <span>{t('song.roman')}</span>
+            {layers.r === 'draft' && <span class="pill pill--warn">{t('song.draft')}</span>}
+          </button>
+        ) : null}
         <button
           type="button"
           class="tool tool--icon"
@@ -273,12 +274,17 @@ export default function SongToolbar({
         </button>
         <button
           type="button"
-          class={awake ? 'tool tool--icon tool--on tool-keep-awake' : 'tool tool--icon tool-keep-awake'}
+          class={
+            awake
+              ? 'tool tool--icon tool--desktop-extra tool--on tool-keep-awake'
+              : 'tool tool--icon tool--desktop-extra tool-keep-awake'
+          }
           aria-pressed={awake ? 'true' : 'false'}
           aria-label={awake ? t('song.screenOn') : t('song.keepAwake')}
           title={supported ? (awake ? t('song.screenOn') : t('song.keepAwake')) : t('song.wakeUnsupported')}
           disabled={!supported}
           onClick={toggleAwake}
+          data-feature="keep-awake"
         >
           <Sun size={22} strokeWidth={1.75} aria-hidden="true" />
         </button>
@@ -368,17 +374,8 @@ export default function SongToolbar({
           title="PowerPoint slides"
           data-feature="ppt"
         >
-          <Presentation size={20} strokeWidth={1.75} aria-hidden="true" />
+          <FileDown size={20} strokeWidth={1.75} aria-hidden="true" />
         </a>
-        <button
-          type="button"
-          class="tool tool--desktop-extra"
-          aria-label="Song info"
-          title="Song info"
-          onClick={() => dispatchEvent(new Event('stuti:open-song-info'))}
-        >
-          <Info size={20} strokeWidth={1.75} aria-hidden="true" />
-        </button>
       </div>
       {!supported && (
         <p class="tools__note">

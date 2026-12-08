@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "हे यहोवा हे बल मेरे, सदा हैं सच्चे मार्ग तेरे",
+    "native": "हे यहोवा हे बल मेरे,",
     "roman": "he yahovaa he bal mere, sadaa hain sachche maarg tere",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "हे यहोवा हे बल मेरे, सदा हैं सच्चे मार्ग तेरे"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -160,7 +162,7 @@
     "Prayer"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

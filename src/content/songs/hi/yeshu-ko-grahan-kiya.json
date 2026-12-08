@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु को ग्रहण किया, मैं ईश्वर का पुत्र हुआ",
+    "native": "यीशु को ग्रहण किया,",
     "roman": "yeeshu ko grahan kiyaa, main eeshvar kaa putr huaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "यीशु को ग्रहण किया, मैं ईश्वर का पुत्र हुआ"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -126,7 +128,7 @@
     "Testimony"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

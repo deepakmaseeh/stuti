@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "भजने आये हैं प्रभु जी आत्मा सच्चाई से तुझको",
+    "native": "भजने आये हैं प्रभु जी",
     "roman": "bhajane aaye hain prabhu jee aatmaa sachchaaee se tujhako",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "भजने आये हैं प्रभु जी आत्मा सच्चाई से तुझको"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -114,7 +116,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

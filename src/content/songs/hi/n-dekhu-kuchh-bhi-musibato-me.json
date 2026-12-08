@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "न देखु कुछ भी मुसीबतो में, आशा मेरे जीवन के हर पल में",
+    "native": "न देखु कुछ भी मुसीबतो में,",
     "roman": "n dekhu kuchh bhee museebato men, aashaa mere jeevan ke har pal men",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "न देखु कुछ भी मुसीबतो में, आशा मेरे जीवन के हर पल में"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -101,7 +103,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

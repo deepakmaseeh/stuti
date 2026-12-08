@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "मैं तुझको पसंद आऊं, मैं तेरे दिल को भाऊं,",
+    "native": "मैं तुझको पसंद आऊं,",
     "roman": "main tujhako pasand aaoon, main tere dil ko bhaaoon,",
     "en": ""
   },
   "aliases": [
-    "Aisa mujhko bana"
+    "Aisa mujhko bana",
+    "मैं तुझको पसंद आऊं, मैं तेरे दिल को भाऊं,"
   ],
   "sections": [
     {
@@ -150,7 +151,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

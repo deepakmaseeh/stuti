@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "ना तो बल से ना शक्ति से, पर तेरी आत्मा के द्वारा",
+    "native": "ना तो बल से ना शक्ति से,",
     "roman": "naa to bal se naa shakti se, par teree aatmaa ke dvaaraa",
     "en": ""
   },
   "aliases": [
-    "Na toh Bal Se Na Shakti Se"
+    "Na toh Bal Se Na Shakti Se",
+    "ना तो बल से ना शक्ति से, पर तेरी आत्मा के द्वारा"
   ],
   "sections": [
     {
@@ -86,7 +87,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "हे सारी पृथ्वी के लोगों, यहोवा की स्तुति तुम करो,",
+    "native": "हे सारी पृथ्वी के लोगों,",
     "roman": "he saaree prithvee ke logon, yahovaa kee stuti tum karo,",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "हे सारी पृथ्वी के लोगों, यहोवा की स्तुति तुम करो,"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -130,7 +132,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

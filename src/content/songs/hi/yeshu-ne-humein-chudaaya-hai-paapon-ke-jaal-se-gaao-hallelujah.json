@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु ने हमें छुड़ाया है पापों के जाल से (गाओ हल्लेलूयाह)",
+    "native": "यीशु ने हमें छुड़ाया है",
     "roman": "yeeshu ne hamen chhuyaa hai paapon ke jaal se gaao hallelooyaah",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "यीशु ने हमें छुड़ाया है पापों के जाल से (गाओ हल्लेलूयाह)"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -114,7 +116,7 @@
     "Chorus"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

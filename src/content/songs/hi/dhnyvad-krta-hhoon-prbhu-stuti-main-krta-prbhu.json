@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "धन्यवाद करता ह हूँ प्रभु … सतुति मैं करता प्रभु",
+    "native": "धन्यवाद करता ह हूँ प्रभु …",
     "roman": "dhanyavaad karataa h hoon prabhu satuti main karataa prabhu",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "धन्यवाद करता ह हूँ प्रभु … सतुति मैं करता प्रभु"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -129,7 +131,7 @@
     "ccf-88"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#88",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

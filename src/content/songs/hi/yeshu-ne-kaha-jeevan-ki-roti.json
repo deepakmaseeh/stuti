@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु ने कहा, जीवन की रोटी, जीवन की रोटी मैं ही हूँ",
+    "native": "यीशु ने कहा, जीवन की रोटी,",
     "roman": "yeeshu ne kahaa, jeevan kee rotee, jeevan kee rotee main hee hoon",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "यीशु ने कहा, जीवन की रोटी, जीवन की रोटी मैं ही हूँ"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -95,7 +97,7 @@
     "Commitment and Calling"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

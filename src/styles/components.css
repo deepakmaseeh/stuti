@@ -364,6 +364,9 @@
   font-size: var(--text-sm);
   margin-top: var(--s1);
 }
+.song__subtitle.visually-hidden {
+  margin: 0;
+}
 .song-meta {
   display: grid;
   gap: var(--s2);

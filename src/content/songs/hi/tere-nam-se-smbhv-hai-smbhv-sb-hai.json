@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरे नाम से सम्भव है… सम्भव सब है",
+    "native": "तेरे नाम से सम्भव है…",
     "roman": "tere naam se sambhav hai sambhav sab hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरे नाम से सम्भव है… सम्भव सब है"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -167,7 +169,7 @@
     "ccf-87"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#87",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

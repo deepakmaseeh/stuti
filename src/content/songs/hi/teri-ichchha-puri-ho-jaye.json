@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरी इच्छा पूरी हो जाये, हाथों में तेरे जीवन है ये",
+    "native": "तेरी इच्छा पूरी हो जाये,",
     "roman": "teree ichchhaa pooree ho jaaye, haathon men tere jeevan hai ye",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरी इच्छा पूरी हो जाये, हाथों में तेरे जीवन है ये"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -92,7 +94,7 @@
     "Chorus"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

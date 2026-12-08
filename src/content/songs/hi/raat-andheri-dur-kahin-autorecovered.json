@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "रात अंधेरी दूर कहीं, एक दीप सुहाना जले",
+    "native": "रात अंधेरी दूर कहीं,",
     "roman": "raat andheree door kaheen, ek deep suhaanaa jale",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "रात अंधेरी दूर कहीं, एक दीप सुहाना जले"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -112,7 +114,7 @@
     "Christmas"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

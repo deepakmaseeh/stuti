@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तुम याद करो सब भक्तों, तुम याद करो सब भक्तों",
+    "native": "तुम याद करो सब भक्तों,",
     "roman": "tum yaad karo sab bhakton, tum yaad karo sab bhakton",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तुम याद करो सब भक्तों, तुम याद करो सब भक्तों"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -119,7 +121,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

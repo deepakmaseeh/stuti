@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "ह्रदय की गहराइयों से, करते हैं आराधना",
+    "native": "ह्रदय की गहराइयों से,",
     "roman": "hraday kee gaharaaiyon se, karate hain aaraadhanaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "ह्रदय की गहराइयों से, करते हैं आराधना"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -118,7 +120,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

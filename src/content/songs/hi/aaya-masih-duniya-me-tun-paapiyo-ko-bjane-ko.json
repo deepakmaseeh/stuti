@@ -11,11 +11,13 @@
     }
   ],
   "title": {
-    "native": "आया मसीह दुनियाँ में तू पपियों को बचाने को",
+    "native": "आया मसीह दुनियाँ में तू",
     "roman": "aayaa maseeh duniyaan men too papiyon ko bachaane ko",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "आया मसीह दुनियाँ में तू पपियों को बचाने को"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -142,7 +144,7 @@
     "christmas"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

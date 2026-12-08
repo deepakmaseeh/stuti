@@ -129,4 +129,32 @@ describe('buildSlides + normalise', () => {
     expect(parseRepeatMarker('hello (2)')).toEqual({ t: 'hello', x: 2 });
     expect(normaliseLyricText('- foo')).toBe('foo');
   });
+
+  it('custom slides inherit set slideTheme unless overridden', () => {
+    const sheet = buildRunSheet(
+      {
+        title: 'Sunday',
+        date: '2026-11-22',
+        service: 'sunday_morning',
+        slideTheme: { bg: 'maroon', textScale: 'large' },
+        rows: [
+          { k: 'slide', id: 'sl1', style: 'text', title: 'Welcome', body: 'Hello' },
+          { k: 'slide', id: 'sl2', style: 'text', title: 'Dark', bg: 'black', textScale: 'small' },
+        ],
+      },
+      {},
+    );
+    const slides = buildSlides(sheet, {
+      set: {
+        title: 'Sunday',
+        date: '2026-11-22',
+        service: 'sunday_morning',
+        slideTheme: { bg: 'maroon', textScale: 'large' },
+        rows: [],
+      },
+    });
+    const customs = slides.filter((s) => s.kind === 'custom');
+    expect(customs[0]).toMatchObject({ bg: 'maroon', textScale: 'large', title: 'Welcome' });
+    expect(customs[1]).toMatchObject({ bg: 'black', textScale: 'small', title: 'Dark' });
+  });
 });

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "थोड़ा समय है बाकी, सेवा अभी है काफी",
+    "native": "थोड़ा समय है बाकी,",
     "roman": "thoraa samay hai baakee, sevaa abhee hai kaaphee",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "थोड़ा समय है बाकी, सेवा अभी है काफी"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -145,7 +147,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु है सच्चा गड़रिया, उसकी हम भेडे़ं हैं",
+    "native": "यीशु है सच्चा गड़रिया,",
     "roman": "yeeshu hai sachchaa griyaa, usakee ham bheden hain",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "यीशु है सच्चा गड़रिया, उसकी हम भेडे़ं हैं"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -113,7 +115,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

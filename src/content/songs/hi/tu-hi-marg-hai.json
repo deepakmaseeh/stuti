@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तू ही मार्ग है, तू ही सत्य है; तू ही जीवन है, मेरे प्रभु",
+    "native": "तू ही मार्ग है, तू ही सत्य है;",
     "roman": "too hee maarg hai, too hee saty hai too hee jeevan hai, mere prabhu",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तू ही मार्ग है, तू ही सत्य है; तू ही जीवन है, मेरे प्रभु"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -98,7 +100,7 @@
     "Chorus"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

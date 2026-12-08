@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "अपनों को तो इस दुनिया में सब प्यार करते है",
+    "native": "अपनों को तो इस दुनिया में",
     "roman": "apanon ko to is duniyaa men sab pyaar karate hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "अपनों को तो इस दुनिया में सब प्यार करते है"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -126,7 +128,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

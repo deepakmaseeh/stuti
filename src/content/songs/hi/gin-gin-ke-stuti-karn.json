@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "गिन-गिन के स्तुति करुँ, बेशुमार तेरे दानों के लिए",
+    "native": "गिन-गिन के स्तुति करुँ,",
     "roman": "gin-gin ke stuti karun, beshumaar tere daanon ke lie",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "गिन-गिन के स्तुति करुँ, बेशुमार तेरे दानों के लिए"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -102,7 +104,7 @@
     "ccf-38"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरे सिवा… दुनिया में मेरा… कोई नही है सहारा",
+    "native": "तेरे सिवा… दुनिया में मेरा…",
     "roman": "tere sivaa duniyaa men meraa koee nahee hai sahaaraa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरे सिवा… दुनिया में मेरा… कोई नही है सहारा"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -86,7 +88,7 @@
     "ccf-7"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#7",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

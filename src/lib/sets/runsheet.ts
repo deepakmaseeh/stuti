@@ -19,7 +19,10 @@ export type RunSheetSong = {
   minutes?: number;
 };
 
-export type RunSheetSet = Pick<WorshipSetV21, 'title' | 'date' | 'time' | 'service' | 'leader' | 'preacher' | 'notes' | 'rows'> & {
+export type RunSheetSet = Pick<
+  WorshipSetV21,
+  'title' | 'date' | 'time' | 'service' | 'leader' | 'preacher' | 'notes' | 'rows' | 'slideTheme'
+> & {
   id?: string;
   church?: string;
 };
@@ -145,7 +148,14 @@ export type BuiltSlide =
   | { kind: 'title'; title: string; sub: string }
   | { kind: 'section'; label: string }
   | { kind: 'item'; title: string; sub: string; type: string }
-  | { kind: 'custom'; style: SlideStyle; title: string; body: string }
+  | {
+      kind: 'custom';
+      style: SlideStyle;
+      title: string;
+      body: string;
+      bg?: 'leather' | 'black' | 'white' | 'maroon';
+      textScale?: 'small' | 'medium' | 'large';
+    }
   | { kind: 'note'; book: string; no: string; stanza: string; text: string; next: string }
   | {
       kind: 'lyrics';
@@ -262,11 +272,15 @@ export function buildSlides(
         continue;
       }
       if (entry.k === 'slide') {
+        const bg = entry.bg ?? opts.set.slideTheme?.bg;
+        const textScale = entry.textScale ?? opts.set.slideTheme?.textScale;
         slides.push({
           kind: 'custom',
           style: entry.style,
           title: entry.title ?? '',
           body: entry.body ?? '',
+          ...(bg ? { bg } : {}),
+          ...(textScale ? { textScale } : {}),
         });
         fi++;
         continue;

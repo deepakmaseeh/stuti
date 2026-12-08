@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "यहोवा चरवाह है मेरा… मुझे कोई घटी नही है",
+    "native": "यहोवा चरवाह है मेरा…",
     "roman": "yahovaa charavaah hai meraa mujhe koee ghatee nahee hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "यहोवा चरवाह है मेरा… मुझे कोई घटी नही है"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -118,7 +120,7 @@
     "ccf-50"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#50",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

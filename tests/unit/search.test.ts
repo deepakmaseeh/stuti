@@ -73,7 +73,7 @@ describe('F2 word search acceptance', () => {
 describe('generated files', () => {
   it('meta rows carry title, roman, lang and badge', () => {
     expect(out.meta['hi-aadi-aur-ant-tu-hi-hai']?.slice(0, 4)).toEqual([
-      'आदि और अन्त तू ही है अल्फा और ओमेगा तू ही है',
+      'आदि और अन्त तू ही है',
       'aadi aur ant too hee hai alphaa aur omegaa too hee hai',
       'hi',
       'TLBC 1',

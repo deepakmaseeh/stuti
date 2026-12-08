@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "मंै आता हूँ तेरे पास… प्राभूु येशु मेरा मसीह",
+    "native": "मंै आता हूँ तेरे पास…",
     "roman": "man aataa hoon tere paas praabhoo yeshu meraa maseeh",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "मंै आता हूँ तेरे पास… प्राभूु येशु मेरा मसीह"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -108,7 +110,7 @@
     "ccf-8"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#8",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

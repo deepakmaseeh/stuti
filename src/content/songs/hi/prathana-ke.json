@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "प्रार्थना के सुनने वाले प्रभु, प्रार्थना की चाहत",
+    "native": "प्रार्थना के सुनने वाले प्रभु,",
     "roman": "praarthanaa ke sunane vaale prabhu, praarthanaa kee chaahat",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "प्रार्थना के सुनने वाले प्रभु, प्रार्थना की चाहत"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -104,7 +106,7 @@
     "Prayer"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

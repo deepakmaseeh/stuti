@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तुझसा इस जहां में और कोई है नहीं, तुझ बिन आसरा मेरा है ना कहीं।",
+    "native": "तुझसा इस जहां में और कोई है नहीं,",
     "roman": "tujhasaa is jahaan men aur koee hai naheen, tujh bin aasaraa meraa hai naa kaheen.",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तुझसा इस जहां में और कोई है नहीं, तुझ बिन आसरा मेरा है ना कहीं।"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -89,7 +91,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

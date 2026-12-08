@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "आया है यीशु आया है, मुक्त ले साथ आया है",
+    "native": "आया है यीशु आया है,",
     "roman": "aayaa hai yeeshu aayaa hai, mukt le saath aayaa hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "आया है यीशु आया है, मुक्त ले साथ आया है"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -162,7 +164,7 @@
     "Christmas"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु",
+    "native": "पवित्र मुझे बना दे प्रभु,",
     "roman": "pavitr mujhe banaa de prabhu, shuddh mujhe kar de prabhu",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "पवित्र मुझे बना दे प्रभु, शुद्ध मुझे कर दे प्रभु"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -141,7 +143,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

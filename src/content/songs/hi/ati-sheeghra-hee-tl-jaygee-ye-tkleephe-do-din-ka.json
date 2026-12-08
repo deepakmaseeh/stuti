@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "अति शीघ्रा ही टल जायगी…ये तकलीफे दो दिन का",
+    "native": "अति शीघ्रा ही टल जायगी…",
     "roman": "ati sheeghraa hee tal jaayageeye takaleephe do din kaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "अति शीघ्रा ही टल जायगी…ये तकलीफे दो दिन का"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -161,7 +163,7 @@
     "ccf-86"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#86",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

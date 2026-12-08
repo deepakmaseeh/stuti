@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "महिमा तेरी धरती पर फ़ैल जाए- तेरा राज्य आये",
+    "native": "महिमा तेरी धरती पर फ़ैल जाए-",
     "roman": "mahimaa teree dharatee par l jaae- teraa raajy aaye",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "महिमा तेरी धरती पर फ़ैल जाए- तेरा राज्य आये"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -146,7 +148,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

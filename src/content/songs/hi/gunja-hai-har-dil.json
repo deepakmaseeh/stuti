@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "गुन्जी है हर दिल में, कोई प्यारी सी एक धुन",
+    "native": "गुन्जी है हर दिल में,",
     "roman": "gunjee hai har dil men, koee pyaaree see ek dhun",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "गुन्जी है हर दिल में, कोई प्यारी सी एक धुन"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -131,7 +133,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

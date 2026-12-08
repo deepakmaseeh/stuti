@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "जिंदा खुदा है तू, जिंदा रहेगा तू, जिंदा खुदा है हमारा",
+    "native": "जिंदा खुदा है तू, जिंदा रहेगा तू,",
     "roman": "jindaa khudaa hai too, jindaa rahegaa too, jindaa khudaa hai hamaaraa",
     "en": ""
   },
   "aliases": [
-    "Zinda Khuda hai hamara"
+    "Zinda Khuda hai hamara",
+    "जिंदा खुदा है तू, जिंदा रहेगा तू, जिंदा खुदा है हमारा"
   ],
   "sections": [
     {
@@ -167,7 +168,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

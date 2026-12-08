@@ -11,11 +11,13 @@
     }
   ],
   "title": {
-    "native": "चरनी में देखो पैदा हुआ है, मरियम का राजदुलारा --",
+    "native": "चरनी में देखो पैदा हुआ है,",
     "roman": "charanee men dekho paidaa huaa hai, mariyam kaa raajadulaaraa --",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "चरनी में देखो पैदा हुआ है, मरियम का राजदुलारा --"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -121,7 +123,7 @@
     "christmas"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

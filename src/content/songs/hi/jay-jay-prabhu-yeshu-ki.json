@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "जय जय प्रभु यीशु की जय जय प्रभु यीशु की",
+    "native": "जय, जय प्रभु यीशु की जय,",
     "roman": "jay jay prabhu yeeshu kee jay jay prabhu yeeshu kee",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "जय जय प्रभु यीशु की जय जय प्रभु यीशु की"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -64,7 +66,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

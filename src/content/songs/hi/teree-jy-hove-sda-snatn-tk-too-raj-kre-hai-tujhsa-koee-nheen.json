@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरी जय होवे सदा, सनातन तक तू राज करे, है तुझसा कोई नहीं।",
+    "native": "तेरी जय होवे सदा,",
     "roman": "teree jay hove sadaa, sanaatan tak too raaj kare, hai tujhasaa koee naheen.",
     "en": ""
   },
   "aliases": [
-    "Teri Jay Hove Sada"
+    "Teri Jay Hove Sada",
+    "तेरी जय होवे सदा, सनातन तक तू राज करे, है तुझसा कोई नहीं।"
   ],
   "sections": [
     {
@@ -122,7 +123,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

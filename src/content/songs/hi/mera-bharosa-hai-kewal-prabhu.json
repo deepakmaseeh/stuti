@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "मेरा भरोसा है केवल प्रभु, वह ही मेरा बल मेरी ढ़ाल",
+    "native": "मेरा भरोसा है केवल प्रभु,",
     "roman": "meraa bharosaa hai keval prabhu, vah hee meraa bal meree rhaal",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "मेरा भरोसा है केवल प्रभु, वह ही मेरा बल मेरी ढ़ाल"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -106,7 +108,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

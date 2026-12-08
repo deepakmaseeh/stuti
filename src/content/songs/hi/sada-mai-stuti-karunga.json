@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "सदा मैं स्तुति करुंगा, सदा मैं सेवा करुंगा",
+    "native": "सदा मैं स्तुति करुंगा,",
     "roman": "sadaa main stuti karungaa, sadaa main sevaa karungaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "सदा मैं स्तुति करुंगा, सदा मैं सेवा करुंगा"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -117,7 +119,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

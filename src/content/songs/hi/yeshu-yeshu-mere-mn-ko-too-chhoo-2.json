@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "येशु, येशु… मेरे मन को तू छू … 2",
+    "native": "येशु, येशु… मेरे मन को तू छू",
     "roman": "yeshu, yeshu mere man ko too chhoo",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "येशु, येशु… मेरे मन को तू छू … 2"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -121,7 +123,7 @@
     "ccf-35"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#35",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

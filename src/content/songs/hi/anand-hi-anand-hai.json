@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "आनन्द ही आनन्द है, मेरे यीशु के चरणों में",
+    "native": "आनन्द ही आनन्द है,",
     "roman": "aanand hee aanand hai, mere yeeshu ke charanon men",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "आनन्द ही आनन्द है, मेरे यीशु के चरणों में"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -102,7 +104,7 @@
     "Youth"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

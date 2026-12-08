@@ -7,9 +7,10 @@ test.describe('present mode', () => {
   test('opens a song, advances, blanks, toggles layers, exits', async ({ page }) => {
     await page.goto('/present/?song=hi-aadi-aur-ant-tu-hi-hai');
     await expect(page.locator('.present__stage')).toBeVisible({ timeout: 15_000 });
-    await expect(page.locator('.present__sec')).toHaveText('Verse 1');
+    await expect(page.locator('.present__sec')).toHaveText(/TITLE|VERSE|CHORUS/i);
+    const first = ((await page.locator('.present__sec').textContent()) ?? '').trim();
     await page.keyboard.press('PageDown');
-    await expect(page.locator('.present__sec')).toHaveText('Chorus');
+    await expect(page.locator('.present__sec')).not.toHaveText(first);
     await page.keyboard.press('b');
     await expect(page.locator('.present.is-blank')).toBeVisible();
     await page.keyboard.press('b');
@@ -18,10 +19,10 @@ test.describe('present mode', () => {
     await expect(page).not.toHaveURL(/\/present\//);
   });
 
-  test('Present from song header', async ({ page }) => {
+  test('Present from song toolbar', async ({ page }) => {
     await page.goto('/song/hi-aadi-aur-ant-tu-hi-hai/');
     await waitHydrated(page);
-    await page.locator('.song-present').click();
+    await page.locator('.toolbar [data-feature="present"]').click();
     await expect(page).toHaveURL(/\/present\/\?song=hi-aadi-aur-ant-tu-hi-hai/);
     await expect(page.locator('.present__stage')).toBeVisible({ timeout: 15_000 });
   });

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तारीफ, तारीफ, तारीफ, मिल के करो सारे तारीफ",
+    "native": "तारीफ, तारीफ, तारीफ,",
     "roman": "taareeph, taareeph, taareeph, mil ke karo saare taareeph",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तारीफ, तारीफ, तारीफ, मिल के करो सारे तारीफ"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -119,7 +121,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

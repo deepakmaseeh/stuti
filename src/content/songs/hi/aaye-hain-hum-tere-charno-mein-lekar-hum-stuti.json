@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "आये है हम तेरे चरणों में लेकर हम स्तुति",
+    "native": "आये है हम तेरे चरणों में",
     "roman": "aaye hai ham tere charanon men lekar ham stuti",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "आये है हम तेरे चरणों में लेकर हम स्तुति"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -110,7 +112,7 @@
     "ccf-1"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

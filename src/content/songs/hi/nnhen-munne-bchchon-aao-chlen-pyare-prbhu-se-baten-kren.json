@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "नन्हें मुन्ने बच्चों आओ चलें, प्यारे प्रभु से बातें करें,",
+    "native": "नन्हें मुन्ने बच्चों आओ चलें,",
     "roman": "nanhen munne bachchon aao chalen, pyaare prabhu se baaten karen,",
     "en": ""
   },
   "aliases": [
-    "Nanhe munne bachche aao chale"
+    "Nanhe munne bachche aao chale",
+    "नन्हें मुन्ने बच्चों आओ चलें, प्यारे प्रभु से बातें करें,"
   ],
   "sections": [
     {
@@ -117,7 +118,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

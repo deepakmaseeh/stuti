@@ -37,40 +37,60 @@ test.describe('song page', () => {
     await expect(page.locator('.line .n[lang="hi"]').first()).toBeVisible();
     await expect(page.locator('.chorus-marker').first()).toBeVisible();
     await expect(page.locator('.sec--chorus')).toHaveCount(1);
+    await expect(page.locator('.song__subtitle.visually-hidden')).toHaveCount(1);
   });
 
-  test('layer toggles persist across reload', async ({ page }) => {
+  test('Roman toggle persists across reload; native stays on', async ({ page }) => {
+    await page.addInitScript(() => {
+      if (localStorage.getItem('stuti:prefs')) return;
+      localStorage.setItem(
+        'stuti:prefs',
+        JSON.stringify({ layers: { n: true, r: true, e: false }, size: 2, theme: 'system' }),
+      );
+    });
     await gotoHydrated(page, HI);
     const tools = page.locator('.toolbar');
     const roman = tools.getByRole('button', { name: 'Roman' });
-    const english = tools.getByRole('button', { name: /^English/ });
     await expect(roman).toHaveAttribute('aria-pressed', 'true');
-    await expect(english).toHaveAttribute('aria-pressed', 'false');
+    await expect(tools.getByRole('button', { name: 'हिन्दी' })).toHaveCount(0);
+    await expect(tools.getByRole('button', { name: /^English/ })).toHaveCount(0);
 
-    await english.click();
     await roman.click();
-    await expect(english).toHaveAttribute('aria-pressed', 'true');
     await expect(roman).toHaveAttribute('aria-pressed', 'false');
+    await expect(page.locator('html')).toHaveAttribute('data-layers', 'n');
 
     await page.reload();
-    await expect(page.locator('html')).toHaveAttribute('data-layers', 'n e');
-    await expect(tools.getByRole('button', { name: /^English/ })).toHaveAttribute('aria-pressed', 'true');
+    await waitHydrated(page);
+    await expect(page.locator('html')).toHaveAttribute('data-layers', 'n');
+    await expect(tools.getByRole('button', { name: 'Roman' })).toHaveAttribute('aria-pressed', 'false');
+    await expect(page.locator('.line .n').first()).toBeVisible();
   });
 
-  test('at least one layer always stays on', async ({ page }) => {
+  test('native layer stays on when Roman is off', async ({ page }) => {
+    await page.addInitScript(() => {
+      if (localStorage.getItem('stuti:prefs')) return;
+      localStorage.setItem(
+        'stuti:prefs',
+        JSON.stringify({ layers: { n: true, r: true, e: false }, size: 2, theme: 'system' }),
+      );
+    });
     await gotoHydrated(page, HI);
     const tools = page.locator('.toolbar');
     const roman = tools.getByRole('button', { name: 'Roman' });
     await roman.click();
     await expect(roman).toHaveAttribute('aria-pressed', 'false');
-    const native = tools.getByRole('button', { name: 'हिन्दी' });
-    await native.click();
-    await expect(native).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('html')).toHaveAttribute('data-layers', 'n');
+    await expect(page.locator('.line .n').first()).toBeVisible();
   });
 
   test('A+ to the maximum size: no overlapping lines, no horizontal scroll', async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem(
+        'stuti:prefs',
+        JSON.stringify({ layers: { n: true, r: true, e: true }, size: 0, theme: 'system' }),
+      );
+    });
     await gotoHydrated(page, HI);
-    await page.locator('.toolbar').getByRole('button', { name: /^English/ }).click();
     const larger = page.getByRole('button', { name: 'Larger text' });
     while (await larger.isEnabled()) await larger.click();
     await expect(page.locator('html')).toHaveAttribute('data-size', '5');
@@ -102,13 +122,18 @@ test.describe('song page', () => {
     await expect(page).toHaveURL(/\/song\/hi-aaj-fasi-majhdhar-main\/\?from=tlbc$/);
   });
 
-  test('toolbar tools and Present show on mobile', async ({ page }) => {
+  test('compact toolbar: Present in-row; Share/PPT only via ⋮ on mobile', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
     await gotoHydrated(page, HI);
-    const tools = page.locator('.toolbar .tools');
+    const tools = page.locator('.toolbar--compact .tools');
+    await expect(tools.getByRole('button', { name: 'Roman' })).toBeVisible();
     await expect(tools.getByRole('button', { name: 'Smaller text' })).toBeVisible();
-    await expect(tools.getByRole('button', { name: /Add set|In set/ })).toBeVisible();
-    await expect(tools.getByRole('button', { name: 'Share' })).toBeVisible();
-    await expect(page.locator('.song-present')).toBeVisible();
-    await expect(page.locator('.song-present')).toHaveAttribute('href', /\/present\/\?song=/);
+    await expect(tools.locator('[data-feature="add-to-set"]')).toBeVisible();
+    await expect(tools.locator('[data-feature="present"]')).toBeVisible();
+    await expect(tools.locator('[data-feature="present"]')).toHaveAttribute('href', /\/present\/\?song=/);
+    await expect(tools.locator('[data-feature="share"]')).toBeHidden();
+    await expect(tools.locator('[data-feature="ppt"]')).toBeHidden();
+    await expect(tools.locator('[data-feature="pdf"]')).toBeHidden();
+    await expect(tools.locator('[data-feature="keep-awake"]')).toBeHidden();
   });
 });

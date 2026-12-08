@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "राजा यीशु के योद्धाओं तुम हो जाओ तैयार",
+    "native": "राजा यीशु के योद्धाओं",
     "roman": "raajaa yeeshu ke yoddhaaon tum ho jaao taiyaar",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "राजा यीशु के योद्धाओं तुम हो जाओ तैयार"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -105,7 +107,7 @@
     "Christian Faith and Hope"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

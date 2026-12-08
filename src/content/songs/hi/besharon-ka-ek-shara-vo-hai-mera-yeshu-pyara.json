@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "बेसहारों का एक सहारा… वो है मेरा येशु प्यारा",
+    "native": "बेसहारों का एक सहारा…",
     "roman": "besahaaron kaa ek sahaaraa vo hai meraa yeshu pyaaraa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "बेसहारों का एक सहारा… वो है मेरा येशु प्यारा"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -104,7 +106,7 @@
     "ccf-32"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#32",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

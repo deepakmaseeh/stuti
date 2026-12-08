@@ -11,11 +11,13 @@
     }
   ],
   "title": {
-    "native": "बैतलहम के ऐ छोटे कस्बे, तुझे खामोशी में सोते",
+    "native": "बैतलहम के ऐ छोटे कस्बे,",
     "roman": "baitalaham ke ai chhote kasbe, tujhe khaamoshee men sote",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "बैतलहम के ऐ छोटे कस्बे, तुझे खामोशी में सोते"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -121,7 +123,7 @@
     "christmas"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

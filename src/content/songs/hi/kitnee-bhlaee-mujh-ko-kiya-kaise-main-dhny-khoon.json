@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "कितनी भलाई मुझ को किया … कैसे मैं धन्य कहूँ",
+    "native": "कितनी भलाई मुझ को किया …",
     "roman": "kitanee bhalaaee mujh ko kiyaa kaise main dhany kahoon",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "कितनी भलाई मुझ को किया … कैसे मैं धन्य कहूँ"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -118,7 +120,7 @@
     "ccf-83"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#83",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

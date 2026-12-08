@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "महिमा से तू जो भरा हुआ, ज्योति में सदा रहने वाला",
+    "native": "महिमा से तू जो भरा हुआ,",
     "roman": "mahimaa se too jo bharaa huaa, jyoti men sadaa rahane vaalaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "महिमा से तू जो भरा हुआ, ज्योति में सदा रहने वाला"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -159,7 +161,7 @@
     "Gospel"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

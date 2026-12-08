@@ -20,7 +20,8 @@ import {
   type ServiceType,
   type WorshipSet,
 } from '../../lib/sets';
-import type { SlideRow, SlideStyle, SongRow, VerseNote } from '../../lib/sets/schema';
+import type { SlideBg, SlideRow, SlideStyle, SlideTextScale, SongRow, VerseNote } from '../../lib/sets/schema';
+import { SLIDE_BG_LABEL, SLIDE_SCALE_LABEL } from '../../lib/sets/slide-theme';
 import { isParseAddHit, parseAdd } from '../../lib/sets/parseAdd';
 import { readPrefs } from '../../lib/prefs';
 import { showToast } from '../../lib/toast';
@@ -30,6 +31,8 @@ import Sheet from './Sheet';
 import SongsPicker from './SongsPicker';
 
 const KEY_CHIPS = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'] as const;
+const SLIDE_BGS: SlideBg[] = ['leather', 'black', 'white', 'maroon'];
+const SLIDE_SCALES: SlideTextScale[] = ['small', 'medium', 'large'];
 const SERVICES: ServiceType[] = [
   'sunday_morning',
   'sunday_evening',
@@ -94,6 +97,8 @@ export default function SetEditorV2() {
   const [slideStyle, setSlideStyle] = useState<SlideStyle>('text');
   const [slideTitle, setSlideTitle] = useState('');
   const [slideBody, setSlideBody] = useState('');
+  const [slideBg, setSlideBg] = useState<SlideBg | ''>('');
+  const [slideScale, setSlideScale] = useState<SlideTextScale | ''>('');
   const [noteSt, setNoteSt] = useState('v1');
   const [noteText, setNoteText] = useState('');
   const [noteMode, setNoteMode] = useState<'inline' | 'slide'>('inline');
@@ -275,6 +280,48 @@ export default function SetEditorV2() {
             </button>
           </div>
         </label>
+
+        <div class="form" style={{ marginTop: 8 }}>
+          <span class="field__label">Slide look (custom slides)</span>
+          <div class="chips" role="group" aria-label="Slide background">
+            {SLIDE_BGS.map((bg) => (
+              <button
+                key={bg}
+                type="button"
+                class={(set.slideTheme?.bg ?? 'leather') === bg ? 'chip on' : 'chip'}
+                onClick={() =>
+                  patch(set.id, {
+                    slideTheme: {
+                      bg,
+                      textScale: set.slideTheme?.textScale ?? 'medium',
+                    },
+                  })
+                }
+              >
+                {SLIDE_BG_LABEL[bg]}
+              </button>
+            ))}
+          </div>
+          <div class="chips" role="group" aria-label="Slide text size" style={{ marginTop: 6 }}>
+            {SLIDE_SCALES.map((sc) => (
+              <button
+                key={sc}
+                type="button"
+                class={(set.slideTheme?.textScale ?? 'medium') === sc ? 'chip on' : 'chip'}
+                onClick={() =>
+                  patch(set.id, {
+                    slideTheme: {
+                      bg: set.slideTheme?.bg ?? 'leather',
+                      textScale: sc,
+                    },
+                  })
+                }
+              >
+                {SLIDE_SCALE_LABEL[sc]}
+              </button>
+            ))}
+          </div>
+        </div>
 
         <div class="set-editor-v2__meta-row">
           <label class="field">
@@ -1069,6 +1116,46 @@ export default function SetEditorV2() {
               </label>
             </>
           ) : null}
+          <span class="field__label">Background (optional override)</span>
+          <div class="chips" role="group" aria-label="This slide background">
+            <button
+              type="button"
+              class={slideBg === '' ? 'chip on' : 'chip'}
+              onClick={() => setSlideBg('')}
+            >
+              Set default
+            </button>
+            {SLIDE_BGS.map((bg) => (
+              <button
+                key={bg}
+                type="button"
+                class={slideBg === bg ? 'chip on' : 'chip'}
+                onClick={() => setSlideBg(bg)}
+              >
+                {SLIDE_BG_LABEL[bg]}
+              </button>
+            ))}
+          </div>
+          <span class="field__label">Text size</span>
+          <div class="chips" role="group" aria-label="This slide text size">
+            <button
+              type="button"
+              class={slideScale === '' ? 'chip on' : 'chip'}
+              onClick={() => setSlideScale('')}
+            >
+              Set default
+            </button>
+            {SLIDE_SCALES.map((sc) => (
+              <button
+                key={sc}
+                type="button"
+                class={slideScale === sc ? 'chip on' : 'chip'}
+                onClick={() => setSlideScale(sc)}
+              >
+                {SLIDE_SCALE_LABEL[sc]}
+              </button>
+            ))}
+          </div>
           <div class="form__actions">
             <button
               type="button"
@@ -1080,6 +1167,8 @@ export default function SetEditorV2() {
                   style: slideStyle,
                   ...(slideTitle.trim() ? { title: slideTitle.trim() } : {}),
                   ...(slideBody.trim() ? { body: slideBody.trim() } : {}),
+                  ...(slideBg ? { bg: slideBg } : {}),
+                  ...(slideScale ? { textScale: slideScale } : {}),
                 };
                 const rows = [...set.rows];
                 if (slideAfterIdx !== null && slideAfterIdx >= 0 && slideAfterIdx < rows.length) {
@@ -1089,6 +1178,10 @@ export default function SetEditorV2() {
                 }
                 patch(set.id, { rows });
                 setSlideOpen(false);
+                setSlideTitle('');
+                setSlideBody('');
+                setSlideBg('');
+                setSlideScale('');
                 flashSaved();
               }}
             >

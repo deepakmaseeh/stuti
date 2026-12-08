@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "पावन है वो प्रभु हमारा, उसकी जय जयकार करो",
+    "native": "पावन है वो प्रभु हमारा,",
     "roman": "paavan hai vo prabhu hamaaraa, usakee jay jayakaar karo",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "पावन है वो प्रभु हमारा, उसकी जय जयकार करो"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -117,7 +119,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "कीस्सी भी काल में… कीस्सी भी समय मंे",
+    "native": "कीस्सी भी काल में…",
     "roman": "keessee bhee kaal men keessee bhee samay man",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "कीस्सी भी काल में… कीस्सी भी समय मंे"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -139,7 +141,7 @@
     "ccf-101"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#101",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "मैंने दिल लगी कर ली, तेरे साथ ए नासरी, मन से महोब्बत कर ली, तेरे साथ ए नासरी",
+    "native": "मैंने दिल लगी कर ली, तेरे साथ ए नासरी",
     "roman": "mainne dil lagee kar lee, tere saath e naasaree, man se mahobbat kar lee, tere saath e naasaree",
     "en": ""
   },
   "aliases": [
-    "Maine dil lagi karli"
+    "Maine dil lagi karli",
+    "मैंने दिल लगी कर ली, तेरे साथ ए नासरी, मन से महोब्बत कर ली, तेरे साथ ए नासरी"
   ],
   "sections": [
     {
@@ -109,7 +110,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

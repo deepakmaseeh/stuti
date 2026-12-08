@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "उठाते है तेरा नाम॥तेरी स्तुति करते हुए",
+    "native": "उठाते है तेरा नाम॥",
     "roman": "uthaate hai teraa naam.teree stuti karate hue",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "उठाते है तेरा नाम॥तेरी स्तुति करते हुए"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -92,7 +94,7 @@
     "ccf-10"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#10",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

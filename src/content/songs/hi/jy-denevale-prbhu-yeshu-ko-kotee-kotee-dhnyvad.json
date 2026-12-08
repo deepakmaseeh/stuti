@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "जय देनेवाले प्रभु येशु को…कोटी, कोटी धन्यवाद",
+    "native": "जय देनेवाले प्रभु येशु को…",
     "roman": "jay denevaale prabhu yeshu kokotee, kotee dhanyavaad",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "जय देनेवाले प्रभु येशु को…कोटी, कोटी धन्यवाद"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -103,7 +105,7 @@
     "ccf-6"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#6",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

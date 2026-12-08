@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तन मन और धन उसे दो अपने यीशु को सब कुछ दो",
+    "native": "तन मन और धन उसे दो",
     "roman": "tan man aur dhan use do apane yeeshu ko sab kuchh do",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तन मन और धन उसे दो अपने यीशु को सब कुछ दो"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -111,7 +113,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

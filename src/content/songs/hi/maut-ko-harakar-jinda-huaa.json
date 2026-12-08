@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "मौत को हरा कर जिंदा हुआ, जिंदा हुआ है मसीह",
+    "native": "मौत को हरा कर जिंदा हुआ,",
     "roman": "maut ko haraa kar jindaa huaa, jindaa huaa hai maseeh",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "मौत को हरा कर जिंदा हुआ, जिंदा हुआ है मसीह"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -136,7 +138,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

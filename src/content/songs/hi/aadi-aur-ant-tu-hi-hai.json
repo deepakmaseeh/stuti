@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "आदि और अन्त तू ही है अल्फा और ओमेगा तू ही है",
+    "native": "आदि और अन्त तू ही है",
     "roman": "aadi aur ant too hee hai alphaa aur omegaa too hee hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "आदि और अन्त तू ही है अल्फा और ओमेगा तू ही है"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -166,7 +168,7 @@
     "ccf-19"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

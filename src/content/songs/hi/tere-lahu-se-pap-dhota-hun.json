@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरे लहू से पाप धोता हूँ तू बढ़ता जा मैं कम होता हूँ",
+    "native": "तेरे लहू से पाप धोता हूँ",
     "roman": "tere lahoo se paap dhotaa hoon too btaa jaa main kam hotaa hoon",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरे लहू से पाप धोता हूँ तू बढ़ता जा मैं कम होता हूँ"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -128,7 +130,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

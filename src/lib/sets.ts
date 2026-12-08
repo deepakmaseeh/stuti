@@ -95,6 +95,7 @@ function toPersisted(set: WorshipSet): WorshipSetV21 {
     ...(set.leader ? { leader: set.leader } : {}),
     ...(set.preacher ? { preacher: set.preacher } : {}),
     ...(set.notes ? { notes: set.notes } : {}),
+    ...(set.slideTheme ? { slideTheme: set.slideTheme } : {}),
     rows: rows.slice(0, MAX_SET_ITEMS),
     updatedAt: Date.parse(set.updatedAt) || Date.now(),
     createdAt: Date.parse(set.createdAt) || Date.now(),

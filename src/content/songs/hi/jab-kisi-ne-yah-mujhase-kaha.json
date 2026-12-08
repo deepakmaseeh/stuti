@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "जब किसी ने यह मुझसे कहा, चलो प्रभु के घर को चले",
+    "native": "जब किसी ने यह मुझसे कहा,",
     "roman": "jab kisee ne yah mujhase kahaa, chalo prabhu ke ghar ko chale",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "जब किसी ने यह मुझसे कहा, चलो प्रभु के घर को चले"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -172,7 +174,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तुम जगत की ज्योति हो, तुम धरा के नमक भी हो",
+    "native": "तुम जगत की ज्योति हो,",
     "roman": "tum jagat kee jyoti ho, tum dharaa ke namak bhee ho",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तुम जगत की ज्योति हो, तुम धरा के नमक भी हो"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -114,7 +116,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "जी उठा, यीशु जी उठा, यीशु जी उठा, हाँ जी उठा है",
+    "native": "जी उठा, यीशु जी उठा,",
     "roman": "jee uthaa, yeeshu jee uthaa, yeeshu jee uthaa, haan jee uthaa hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "जी उठा, यीशु जी उठा, यीशु जी उठा, हाँ जी उठा है"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -176,7 +178,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

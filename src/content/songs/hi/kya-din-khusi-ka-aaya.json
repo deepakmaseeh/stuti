@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "क्या दिन खुशी का आया, रहमत का बादल छाया",
+    "native": "क्या दिन खुशी का आया,",
     "roman": "kyaa din khushee kaa aayaa, rahamat kaa baadal chhaayaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "क्या दिन खुशी का आया, रहमत का बादल छाया"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -113,7 +115,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

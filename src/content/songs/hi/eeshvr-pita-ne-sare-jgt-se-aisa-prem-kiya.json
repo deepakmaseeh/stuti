@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "ईश्वर पिता ने सारे जगत से, ऐसा प्रेम किया",
+    "native": "ईश्वर पिता ने सारे जगत से,",
     "roman": "eeshvar pitaa ne saare jagat se, aisaa prem kiyaa",
     "en": ""
   },
   "aliases": [
-    "Ishwar pita ne sare jagat se"
+    "Ishwar pita ne sare jagat se",
+    "ईश्वर पिता ने सारे जगत से, ऐसा प्रेम किया"
   ],
   "sections": [
     {
@@ -102,7 +103,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

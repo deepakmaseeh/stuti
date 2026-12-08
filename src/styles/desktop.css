@@ -647,6 +647,10 @@ html[data-desktop] .song-header__search {
   gap: 1rem;
   text-align: center;
 }
+.present--maroon {
+  background: #2e1418;
+  color: #f7f2ea;
+}
 .present--black {
   background: #000;
   color: #fff;

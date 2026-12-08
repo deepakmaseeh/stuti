@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह;",
+    "native": "जिस नाम में है ज़िन्दगी,",
     "roman": "jis naam men hai zindagee, vo naam hai yeeshu maseeh",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह;"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -156,7 +158,7 @@
     "Chorus"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

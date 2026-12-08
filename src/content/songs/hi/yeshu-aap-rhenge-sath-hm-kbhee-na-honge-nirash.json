@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "येशु आप रहेंगे साथ… हम कभी ना होंगे निराश",
+    "native": "येशु आप रहेंगे साथ…",
     "roman": "yeshu aap rahenge saath ham kabhee naa honge niraash",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "येशु आप रहेंगे साथ… हम कभी ना होंगे निराश"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -123,7 +125,7 @@
     "ccf-3"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#3",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

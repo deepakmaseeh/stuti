@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "राजाओं का राजा है, वो प्रभुओं का प्रभु है",
+    "native": "राजाओं का राजा है,",
     "roman": "raajaaon kaa raajaa hai, vo prabhuon kaa prabhu hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "राजाओं का राजा है, वो प्रभुओं का प्रभु है"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -99,7 +101,7 @@
     "ccf-33"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

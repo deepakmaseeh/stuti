@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "देखो तारा, देखो तारा, देखो पूरब में चमका एक तारा,",
+    "native": "देखो तारा, देखो तारा,",
     "roman": "dekho taaraa, dekho taaraa, dekho poorab men chamakaa ek taaraa,",
     "en": ""
   },
   "aliases": [
-    "Dekho tara dekho tara"
+    "Dekho tara dekho tara",
+    "देखो तारा, देखो तारा, देखो पूरब में चमका एक तारा,"
   ],
   "sections": [
     {
@@ -127,7 +128,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

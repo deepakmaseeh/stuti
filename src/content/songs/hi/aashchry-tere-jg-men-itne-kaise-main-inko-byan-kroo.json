@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "आश्चर्य तेरे जग में इतने, कैसे मैं इनको बयान करू",
+    "native": "आश्चर्य तेरे जग में इतने,",
     "roman": "aashchary tere jag men itane, kaise main inako bayaan karoo",
     "en": ""
   },
   "aliases": [
-    "Ashcharya Tere Jag Me Itne Kaise Mai Inko Bayaan Karun"
+    "Ashcharya Tere Jag Me Itne Kaise Mai Inko Bayaan Karun",
+    "आश्चर्य तेरे जग में इतने, कैसे मैं इनको बयान करू"
   ],
   "sections": [
     {
@@ -92,7 +93,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

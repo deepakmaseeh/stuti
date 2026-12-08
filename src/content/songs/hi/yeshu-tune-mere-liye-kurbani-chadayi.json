@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु तू  ने मेरे लिए कुर्बानी चढ़ाई।",
+    "native": "यीशु तू ने मेरे लिए कुर्बानी चढ़ाई।",
     "roman": "yeeshu too ne mere lie kurbaanee charhaaee.",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "यीशु तू  ने मेरे लिए कुर्बानी चढ़ाई।"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -130,7 +132,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

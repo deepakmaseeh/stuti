@@ -127,7 +127,7 @@ const videos = Array.isArray(song.media)
     </h1>
     {
       subtitle && (
-        <p class="song__subtitle" lang="en">
+        <p class="song__subtitle visually-hidden" lang="en">
           {subtitle}
         </p>
       )
@@ -181,14 +181,8 @@ const videos = Array.isArray(song.media)
       client:load
       info={{
         id: song.id,
-        title: song.title.native,
         book: primary.book,
         number: String(primary.number),
-        numbers: song.numbers.map((n) => ({ book: n.book, number: String(n.number) })),
-        author: song.author.name,
-        year: song.year,
-        bibleRefs: song.bibleRefs,
-        rightsStatus: song.rights.status,
         share: { title: song.title.native, text: lines[0]?.n ?? '', url },
       }}
     />

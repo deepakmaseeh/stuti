@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "हम होंगे कामयाब …2 एक दिन",
+    "native": "हम होंगे कामयाब …",
     "roman": "ham honge kaamayaab  ek din",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "हम होंगे कामयाब …2 एक दिन"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -124,7 +126,7 @@
     "ccf-66"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#66",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

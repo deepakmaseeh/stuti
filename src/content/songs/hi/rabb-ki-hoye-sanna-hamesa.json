@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "रब्ब की होवे सना हमेशा, रब्ब की होवे सना।",
+    "native": "रब्ब की होवे सना हमेशा,",
     "roman": "rabb kee hove sanaa hameshaa, rabb kee hove sanaa.",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "रब्ब की होवे सना हमेशा, रब्ब की होवे सना।"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -178,7 +180,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

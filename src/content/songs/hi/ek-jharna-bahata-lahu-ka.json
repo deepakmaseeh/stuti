@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "एक झरना बहता लहु का, प्रभु यीशु की देह से",
+    "native": "एक झरना बहता लहु का,",
     "roman": "ek jharanaa bahataa lahu kaa, prabhu yeeshu kee deh se",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "एक झरना बहता लहु का, प्रभु यीशु की देह से"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -106,7 +108,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

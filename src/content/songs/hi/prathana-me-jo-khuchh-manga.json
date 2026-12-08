@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "प्रार्थना में जो कुछ माँगा, पूरा किया अरमान",
+    "native": "प्रार्थना में जो कुछ माँगा,",
     "roman": "praarthanaa men jo kuchh maangaa, pooraa kiyaa aramaan",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "प्रार्थना में जो कुछ माँगा, पूरा किया अरमान"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -100,7 +102,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

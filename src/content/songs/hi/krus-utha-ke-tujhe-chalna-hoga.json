@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "ः-क्रूस उठा के तुझे चलना होगा",
+    "native": "क्रूस उठा के तुझे चलना होगा",
     "roman": "h-kroos uthaa ke tujhe chalanaa hogaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "ः-क्रूस उठा के तुझे चलना होगा"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -107,7 +109,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

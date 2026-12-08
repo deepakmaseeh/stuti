@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "मसीह बिना जीना बेकार है, वही मेरे जीवन का आधार है,",
+    "native": "मसीह बिना जीना बेकार है,",
     "roman": "maseeh binaa jeenaa bekaar hai, vahee mere jeevan kaa aadhaar hai,",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "मसीह बिना जीना बेकार है, वही मेरे जीवन का आधार है,"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -109,7 +111,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

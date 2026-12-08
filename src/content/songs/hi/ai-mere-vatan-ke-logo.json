@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "ऐ मेरे वतन के लोगों, तुम खूब लगा लो नारा",
+    "native": "ऐ मेरे वतन के लोगों,",
     "roman": "ai mere vatan ke logon, tum khoob lagaa lo naaraa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "ऐ मेरे वतन के लोगों, तुम खूब लगा लो नारा"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -230,7 +232,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

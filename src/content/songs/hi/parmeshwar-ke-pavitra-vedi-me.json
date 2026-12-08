@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "परमेश्वर की पवित्र वेदी में, अपने जीवन को मैं चढ़ाता हूँ",
+    "native": "परमेश्वर की पवित्र वेदी में,",
     "roman": "parameshvar kee pavitr vedee men, apane jeevan ko main chtaa hoon",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "परमेश्वर की पवित्र वेदी में, अपने जीवन को मैं चढ़ाता हूँ"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -111,7 +113,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

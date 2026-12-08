@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "परमेश्वर पिता परमेश्वर तू ही है राजा हमारे जीवन का",
+    "native": "परमेश्वर पिता परमेश्वर तू ही है",
     "roman": "parameshvar pitaa parameshvar too hee hai raajaa hamaare jeevan kaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "परमेश्वर पिता परमेश्वर तू ही है राजा हमारे जीवन का"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -92,7 +94,7 @@
     "Chorus"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

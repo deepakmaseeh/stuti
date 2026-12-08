@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "मैं मेरा घर और मेरा घराना, नित यहोवा की स्तुति करू",
+    "native": "मैं मेरा घर और मेरा घराना,",
     "roman": "main meraa ghar aur meraa gharaanaa, nit yahovaa kee stuti karoo",
     "en": ""
   },
   "aliases": [
-    "Ebenezere"
+    "Ebenezere",
+    "मैं मेरा घर और मेरा घराना, नित यहोवा की स्तुति करू"
   ],
   "sections": [
     {
@@ -126,7 +127,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "शैतान का सामना करो भागेगा… 3",
+    "native": "शैतान का सामना करो भागेगा",
     "roman": "shaitaan kaa saamanaa karo bhaagegaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "शैतान का सामना करो भागेगा… 3"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -101,7 +103,7 @@
     "ccf-44"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#44",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

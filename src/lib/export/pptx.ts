@@ -12,6 +12,7 @@ import {
   slugTitle,
   type RunSheetSong,
 } from '../sets/runsheet';
+import { SLIDE_BG_HEX, SLIDE_TEXT_SCALE } from '../sets/slide-theme';
 
 function scriptFont(script: string): string {
   if (script === 'en') return 'Segoe UI';
@@ -54,6 +55,7 @@ export async function downloadSetPptx(
       time: set.time,
       service: set.service,
       rows: set.rows,
+      ...(set.slideTheme ? { slideTheme: set.slideTheme } : {}),
       church,
     },
     church,
@@ -162,6 +164,13 @@ export async function downloadSetPptx(
         });
       }
     } else if (s.kind === 'custom') {
+      if (s.bg) {
+        sl.background = { color: SLIDE_BG_HEX[s.bg] };
+      }
+      const mul = s.textScale ? SLIDE_TEXT_SCALE[s.textScale] : 1;
+      const lightFg = s.bg === 'white';
+      const titleColor = lightFg ? '5C4A1E' : 'E9C46A';
+      const bodyColor = lightFg ? '111111' : 'F7F2EA';
       if (s.style !== 'blank') {
         if (s.title) {
           sl.addText(s.title, {
@@ -171,9 +180,9 @@ export async function downloadSetPptx(
             h: 0.9,
             align: 'center',
             fontFace: s.style === 'verse' ? 'Domine' : 'Segoe UI',
-            fontSize: s.style === 'verse' ? 24 : 36,
+            fontSize: Math.round((s.style === 'verse' ? 24 : 36) * mul),
             bold: true,
-            color: 'E9C46A',
+            color: titleColor,
           });
         }
         if (s.body) {
@@ -186,8 +195,8 @@ export async function downloadSetPptx(
             valign: 'middle',
             italic: s.style === 'verse',
             fontFace: 'Segoe UI',
-            fontSize: 26,
-            color: 'F7F2EA',
+            fontSize: Math.round(26 * mul),
+            color: bodyColor,
             lineSpacingMultiple: 1.3,
           });
         }

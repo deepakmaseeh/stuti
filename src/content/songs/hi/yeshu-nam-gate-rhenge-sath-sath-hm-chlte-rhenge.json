@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "येशु नाम गाते रहेंगे… साथ साथ हम चलते रहेंगे",
+    "native": "येशु नाम गाते रहेंगे…",
     "roman": "yeshu naam gaate rahenge saath saath ham chalate rahenge",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "येशु नाम गाते रहेंगे… साथ साथ हम चलते रहेंगे"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -115,7 +117,7 @@
     "ccf-28"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#28",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

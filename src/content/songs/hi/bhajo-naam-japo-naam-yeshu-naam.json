@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "भजो नाम, जप्पो नाम; प्यारा नाम, यीशु नाम",
+    "native": "भजो नाम, जप्पो नाम;",
     "roman": "bhajo naam, jappo naam pyaaraa naam, yeeshu naam",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "भजो नाम, जप्पो नाम; प्यारा नाम, यीशु नाम"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -109,7 +111,7 @@
     "Youth"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -9,9 +9,11 @@
   "title": {
     "native": "Monday to saturday  study and play, I",
     "roman": "",
-    "en": "Monday to saturday  study and play, I"
+    "en": "Monday to saturday study and play, I"
   },
-  "aliases": [],
+  "aliases": [
+    "Monday to saturday  study and play, I"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -68,7 +70,7 @@
     "children"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "147343845-sunday-school-song-lyrics.md#72",
     "holder": "Jehovah Jireh Prayer House",

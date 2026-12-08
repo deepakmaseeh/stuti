@@ -21,6 +21,7 @@ import {
   type BuiltSlide,
   type RunSheetSong,
 } from '../../lib/sets/runsheet';
+import { presentThemeClass, SLIDE_TEXT_SCALE } from '../../lib/sets/slide-theme';
 
 type PresentTheme = 'leather' | 'black' | 'white';
 const THEME_KEY = 'stuti:presentTheme';
@@ -118,6 +119,8 @@ export default function PresentApp() {
           });
           if (!built.length) throw new Error('empty');
           setSlides(built);
+          const seed = worship.slideTheme?.bg;
+          if (seed) setTheme(presentThemeClass(seed));
           setI(Math.min(Math.max(0, start), built.length - 1));
           return;
         }
@@ -249,10 +252,15 @@ export default function PresentApp() {
   if (!slide) return <div class="present present--loading">{t('desktop.loading')}</div>;
 
   const overlay = blank ? ' is-blank' : whiteout ? ' is-whiteout' : '';
+  const customBg = slide.kind === 'custom' ? slide.bg : undefined;
+  const activeTheme = customBg ? presentThemeClass(customBg) : theme;
+  const customScale =
+    slide.kind === 'custom' && slide.textScale ? SLIDE_TEXT_SCALE[slide.textScale] : 1;
+  const stageScale = scale * customScale;
 
   return (
     <div
-      class={`present present--${theme}${overlay}${hideChrome ? ' is-chrome-hidden' : ''}`}
+      class={`present present--${activeTheme}${customBg === 'maroon' ? ' present--maroon' : ''}${overlay}${hideChrome ? ' is-chrome-hidden' : ''}`}
       onClick={() => {
         setI((n) => Math.min(n + 1, slides.length - 1));
         setBlank(false);
@@ -283,7 +291,7 @@ export default function PresentApp() {
           {t('desktop.exitPresent')}
         </a>
       </div>
-      <div class="present__stage" style={{ transform: `scale(${scale})` }}>
+      <div class="present__stage" style={{ transform: `scale(${stageScale})` }}>
         {slide.kind === 'title' ? (
           <>
             <p class="present__line">

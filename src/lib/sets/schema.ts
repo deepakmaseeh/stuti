@@ -58,6 +58,19 @@ export const ItemRow = z.object({
 export const SlideStyle = z.enum(['text', 'verse', 'announce', 'blank']);
 export type SlideStyle = z.infer<typeof SlideStyle>;
 
+/** Brand solids for Present / PPT (fixed 16:9). */
+export const SlideBg = z.enum(['leather', 'black', 'white', 'maroon']);
+export type SlideBg = z.infer<typeof SlideBg>;
+
+export const SlideTextScale = z.enum(['small', 'medium', 'large']);
+export type SlideTextScale = z.infer<typeof SlideTextScale>;
+
+export const SlideTheme = z.object({
+  bg: SlideBg.default('leather'),
+  textScale: SlideTextScale.default('medium'),
+});
+export type SlideTheme = z.infer<typeof SlideTheme>;
+
 export const SlideRow = z.object({
   k: z.literal('slide'),
   id: z.string().min(1),
@@ -65,6 +78,8 @@ export const SlideRow = z.object({
   title: z.string().max(120).optional(),
   body: z.string().max(1200).optional(),
   minutes: z.number().positive().optional(),
+  bg: SlideBg.optional(),
+  textScale: SlideTextScale.optional(),
 });
 export type SlideRow = z.infer<typeof SlideRow>;
 
@@ -84,6 +99,8 @@ export const WorshipSetV21 = z.object({
   leader: z.string().max(80).optional(),
   preacher: z.string().max(80).optional(),
   notes: z.string().max(2000).optional(),
+  /** Default look for custom slides (and Present theme seed). */
+  slideTheme: SlideTheme.optional(),
   rows: z.array(SetRow),
   updatedAt: z.number(),
   createdAt: z.number().optional(),
@@ -215,6 +232,21 @@ function coerceRow(raw: unknown): SetRow | null {
       ...(typeof o.minutes === 'number' ? { minutes: o.minutes } : {}),
     };
   }
+  if (o.k === 'slide' || o.kind === 'slide') {
+    const styleParsed = SlideStyle.safeParse(o.style ?? 'text');
+    const bgParsed = SlideBg.safeParse(o.bg);
+    const scaleParsed = SlideTextScale.safeParse(o.textScale);
+    return {
+      k: 'slide',
+      id: String(o.id ?? o.uid ?? newId()),
+      style: styleParsed.success ? styleParsed.data : 'text',
+      ...(typeof o.title === 'string' ? { title: o.title.slice(0, 120) } : {}),
+      ...(typeof o.body === 'string' ? { body: o.body.slice(0, 1200) } : {}),
+      ...(typeof o.minutes === 'number' ? { minutes: o.minutes } : {}),
+      ...(bgParsed.success ? { bg: bgParsed.data } : {}),
+      ...(scaleParsed.success ? { textScale: scaleParsed.data } : {}),
+    };
+  }
   return null;
 }
 
@@ -313,6 +345,9 @@ export function migrateSet(raw: unknown, fallbackId = newId()): WorshipSetV21 {
     rows = o.items.map(legacyItemToRow);
   }
 
+  const rawTheme = (o as { slideTheme?: unknown }).slideTheme;
+  const themeParsed = SlideTheme.safeParse(rawTheme);
+
   const set: WorshipSetV21 = {
     v: 2.1,
     id: typeof o.id === 'string' && o.id ? o.id : fallbackId,
@@ -323,6 +358,7 @@ export function migrateSet(raw: unknown, fallbackId = newId()): WorshipSetV21 {
     ...(typeof o.leader === 'string' && o.leader ? { leader: o.leader.slice(0, 80) } : {}),
     ...(typeof o.preacher === 'string' && o.preacher ? { preacher: o.preacher.slice(0, 80) } : {}),
     ...(typeof o.notes === 'string' && o.notes ? { notes: o.notes.slice(0, 2000) } : {}),
+    ...(themeParsed.success ? { slideTheme: themeParsed.data } : {}),
     rows,
     updatedAt,
     createdAt,
@@ -357,6 +393,7 @@ export type BridgedWorshipSet = {
   leader?: string;
   preacher?: string;
   notes?: string;
+  slideTheme?: SlideTheme;
   rows: SetRow[];
   /** @deprecated prefer rows — kept for existing islands during 4d migration */
   items: ReturnType<typeof rowsToLegacyItems>;
@@ -377,6 +414,7 @@ export function bridgeSet(set: WorshipSetV21): BridgedWorshipSet {
     ...(set.leader ? { leader: set.leader } : {}),
     ...(set.preacher ? { preacher: set.preacher } : {}),
     ...(set.notes ? { notes: set.notes } : {}),
+    ...(set.slideTheme ? { slideTheme: set.slideTheme } : {}),
     rows: set.rows,
     items: rowsToLegacyItems(set.rows),
     createdAt: new Date(set.createdAt ?? set.updatedAt).toISOString(),

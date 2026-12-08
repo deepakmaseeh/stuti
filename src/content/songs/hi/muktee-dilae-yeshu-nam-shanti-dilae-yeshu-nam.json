@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "मुक्ती दिलाए येशु नाम… शांति दिलाए येशु नाम",
+    "native": "मुक्ती दिलाए येशु नाम…",
     "roman": "muktee dilaae yeshu naam shaanti dilaae yeshu naam",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "मुक्ती दिलाए येशु नाम… शांति दिलाए येशु नाम"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -158,7 +160,7 @@
     "ccf-58"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#58",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरी आराधना करूँ, तेरी आराधना करूँ",
+    "native": "तेरी आराधना करूँ,",
     "roman": "teree aaraadhanaa karoon, teree aaraadhanaa karoon",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरी आराधना करूँ, तेरी आराधना करूँ"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -173,7 +175,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

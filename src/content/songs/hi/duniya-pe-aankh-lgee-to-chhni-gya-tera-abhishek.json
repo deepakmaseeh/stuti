@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "दुनिया पे आंख लगी तो… छनि गया तेरा अभिषेक",
+    "native": "दुनिया पे आंख लगी तो…",
     "roman": "duniyaa pe aankh lagee to chhani gayaa teraa abhishek",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "दुनिया पे आंख लगी तो… छनि गया तेरा अभिषेक"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -115,7 +117,7 @@
     "ccf-95"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#95",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

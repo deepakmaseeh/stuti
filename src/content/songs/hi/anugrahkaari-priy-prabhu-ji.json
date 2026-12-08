@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "अनुग्रहकारी प्रिय प्रभु जी तेरी शरण में हम आते हैं",
+    "native": "अनुग्रहकारी प्रिय प्रभु जी",
     "roman": "anugrahakaaree priy prabhu jee teree sharan men ham aate hain",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "अनुग्रहकारी प्रिय प्रभु जी तेरी शरण में हम आते हैं"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -93,7 +95,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

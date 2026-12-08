@@ -849,17 +849,65 @@ html:not([data-desktop]) .desktop-main {
   color: var(--gold);
 }
 
-.v3 .tools--icons {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+/* One-row song chrome: Roman + icons (mobile-first) */
+.v3 .toolbar--compact {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
   gap: 6px;
-  overflow: visible;
+  margin: 6px 0 10px;
+}
+
+.v3 .toolbar--compact .tools--icons {
+  display: flex;
+  flex: 1;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.v3 .toolbar--compact .tools--icons::-webkit-scrollbar {
+  display: none;
+}
+
+/* Drop video on the narrowest phones so Roman + core tools stay on one row */
+@media (max-width: 359px) {
+  .v3 .toolbar--compact .tool--icon[data-guide='video'],
+  .v3 .toolbar--compact .tool--icon[aria-label='No video yet'] {
+    display: none;
+  }
+}
+
+.v3 .toolbar--compact .tool--roman {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 44px;
+  min-height: 44px;
+  height: 44px;
+  padding: 0 8px;
+  gap: 4px;
+  flex-direction: row;
+  font: 600 12px / 1 var(--font-sans);
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+.v3 .toolbar--compact .tool--roman .pill {
+  margin: 0;
+  font-size: 10px;
 }
 
 .v3 .tools--icons .tool--icon {
-  width: 100%;
-  min-width: 0;
+  flex: 1 1 0;
+  width: auto;
+  max-width: 44px;
+  min-width: 36px;
   min-height: 44px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -868,6 +916,16 @@ html:not([data-desktop]) .desktop-main {
 }
 .v3 .tools--icons .tool--desktop-extra {
   display: none;
+}
+
+.v3 .song {
+  padding-top: 8px;
+}
+
+.v3 .song__title {
+  font-size: 1.3125rem;
+  line-height: 1.35;
+  margin: 0 0 2px;
 }
 
 .v3 .report-link {
@@ -2418,6 +2476,13 @@ html:not([data-desktop]) .desktop-main {
     user-select: none;
   }
 
+  html[data-desktop] .v3 .desktop-main .toolbar--compact {
+    flex-direction: column;
+    gap: 10px;
+    margin: 12px 0 18px;
+  }
+
+  html[data-desktop] .v3 .desktop-main .toolbar--compact .tools--icons,
   html[data-desktop] .v3 .desktop-main .tools--icons {
     display: flex;
     flex-wrap: wrap;
@@ -2425,12 +2490,19 @@ html:not([data-desktop]) .desktop-main {
     gap: 8px;
     max-width: 680px;
     margin-inline: auto;
+    overflow: visible;
+  }
+
+  html[data-desktop] .v3 .desktop-main .tools--icons .tool--roman {
+    max-width: none;
   }
 
   html[data-desktop] .v3 .desktop-main .tools--icons .tool--icon,
   html[data-desktop] .v3 .desktop-main .tools--icons .tool--desktop-extra {
+    flex: 0 0 auto;
     width: 44px;
     height: 44px;
+    max-width: 44px;
     min-width: 44px;
     min-height: 44px;
     display: inline-flex;
@@ -2438,6 +2510,10 @@ html:not([data-desktop]) .desktop-main {
     justify-content: center;
     border-radius: 12px;
     text-decoration: none;
+  }
+
+  html[data-desktop] .v3 .desktop-main .song__title {
+    font-size: 1.5625rem;
   }
 
   html[data-video-open='1'] .desktop-set {

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "येशु है सच्चा गडरिया… हम उसके भेडे है",
+    "native": "येशु है सच्चा गडरिया…",
     "roman": "yeshu hai sachchaa gadariyaa ham usake bhede hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "येशु है सच्चा गडरिया… हम उसके भेडे है"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -101,7 +103,7 @@
     "ccf-71"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#71",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

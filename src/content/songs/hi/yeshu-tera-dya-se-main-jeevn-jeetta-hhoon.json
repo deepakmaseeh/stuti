@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "येशु तेरा दया से… मैं जीवन जीत्ता हहूँ",
+    "native": "येशु तेरा दया से…",
     "roman": "yeshu teraa dayaa se main jeevan jeettaa hahoon",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "येशु तेरा दया से… मैं जीवन जीत्ता हहूँ"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -118,7 +120,7 @@
     "ccf-103"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#103",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

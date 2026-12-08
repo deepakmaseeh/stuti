@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "स्वर्ग एसी सुंदर जगा… मेरा यीशु रहता वहाँ",
+    "native": "स्वर्ग एसी सुंदर जगा…",
     "roman": "svarg esee sundar jagaa meraa yeeshu rahataa vahaan",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "स्वर्ग एसी सुंदर जगा… मेरा यीशु रहता वहाँ"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -82,7 +84,7 @@
     "ccf-79"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#79",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

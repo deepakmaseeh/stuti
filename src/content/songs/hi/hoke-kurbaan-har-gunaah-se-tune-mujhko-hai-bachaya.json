@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "होके कुर्बान हर गुनाह से तूने मुझको है बचाया",
+    "native": "होके कुर्बान हर गुनाह से",
     "roman": "hoke kurbaan har gunaah se toone mujhako hai bachaayaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "होके कुर्बान हर गुनाह से तूने मुझको है बचाया"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -100,7 +102,7 @@
     "Christian Faith and Hope"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

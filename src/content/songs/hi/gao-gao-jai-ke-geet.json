@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "गाओ गाओ, जय के गीत गाओ ताली बजा के तुम गाओ",
+    "native": "गाओ गाओ, जय के गीत गाओ",
     "roman": "gaao gaao, jay ke geet gaao taalee bajaa ke tum gaao",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "गाओ गाओ, जय के गीत गाओ ताली बजा के तुम गाओ"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -119,7 +121,7 @@
     "Easter"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

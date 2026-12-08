@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "करता हूँ मैं तेरी चिंता… तू क्यों चिंता करता है",
+    "native": "करता हूँ मैं तेरी चिंता…",
     "roman": "karataa hoon main teree chintaa too kyon chintaa karataa hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "करता हूँ मैं तेरी चिंता… तू क्यों चिंता करता है"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -134,7 +136,7 @@
     "ccf-23"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#23",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

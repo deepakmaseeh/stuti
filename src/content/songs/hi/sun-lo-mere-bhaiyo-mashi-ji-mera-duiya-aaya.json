@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "सुन लो मेरे भाईयों मसीह जी मेरा दुनियाँ में आया",
+    "native": "सुन लो मेरे भाईयों मसीह जी",
     "roman": "sun lo mere bhaaeeyon maseeh jee meraa duniyaan men aayaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "सुन लो मेरे भाईयों मसीह जी मेरा दुनियाँ में आया"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -143,7 +145,7 @@
     "Christmas"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

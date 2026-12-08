@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु कैसा दोस्त प्यारा, पाप और दुख उठाने को,",
+    "native": "यीशु कैसा दोस्त प्यारा,",
     "roman": "yeeshu kaisaa dost pyaaraa, paap aur dukh uthaane ko,",
     "en": ""
   },
   "aliases": [
-    "Yeshu Kaisa dost pyar"
+    "Yeshu Kaisa dost pyar",
+    "यीशु कैसा दोस्त प्यारा, पाप और दुख उठाने को,"
   ],
   "sections": [
     {
@@ -112,7 +113,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

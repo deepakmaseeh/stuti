@@ -7,7 +7,7 @@ test.describe('v3 Phase 3: Song page', () => {
     });
   });
 
-  test('Song page hides author/licence below lyrics, opens Song info via ⋮, and submits report via /api/report', async ({
+  test('Song page hides author/licence, has no Song info, and submits report via /api/report', async ({
     page,
   }) => {
     await page.setViewportSize({ width: 390, height: 844 });
@@ -19,16 +19,14 @@ test.describe('v3 Phase 3: Song page', () => {
     // ×2 chip rendered
     await expect(page.locator('.lyrics .repeat').first()).toBeVisible();
 
-    // ⋮ More menu opens Song info
+    // ⋮ More menu has Share/PDF/PPT but no Song info / rights
     await page.locator('[data-open-song-more]').click();
     const more = page.getByRole('dialog', { name: 'Song options' });
     await expect(more).toBeVisible();
-    await more.getByRole('button', { name: 'Song info' }).click();
-
-    const info = page.getByRole('dialog', { name: 'Song info' });
-    await expect(info).toBeVisible();
-    await expect(info.getByText('Rights')).toBeVisible();
-    await info.getByRole('button', { name: 'Close' }).click();
+    await expect(more.getByText('Share song')).toBeVisible();
+    await expect(more.getByText('Song info')).toHaveCount(0);
+    await expect(more.getByText('Rights')).toHaveCount(0);
+    await more.getByRole('button', { name: 'Close' }).click();
 
     // Open Report via link under lyrics (B7.9)
     await page.route('**/api/report', async (route) => {

@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु मेरा चरवाहा, मैं उसका गुण गाता हूं,छोटी उसकी भेड़ उसके पीछे जाता हूं।",
+    "native": "यीशु मेरा चरवाहा, मैं उसका गुण गाता हूं",
     "roman": "yeeshu meraa charavaahaa, main usakaa gun gaataa hoon,chhotee usakee bhe usake peechhe jaataa hoon.",
     "en": ""
   },
   "aliases": [
-    "Yeshu mera charwaha mein uska gun gata hun"
+    "Yeshu mera charwaha mein uska gun gata hun",
+    "यीशु मेरा चरवाहा, मैं उसका गुण गाता हूं,छोटी उसकी भेड़ उसके पीछे जाता हूं।"
   ],
   "sections": [
     {
@@ -133,7 +134,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

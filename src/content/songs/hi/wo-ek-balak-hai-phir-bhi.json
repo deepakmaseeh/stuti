@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "वो एक बालक है फिर भी लेकिन, अजीब हस्ती बना हुआ है",
+    "native": "वो एक बालक है फिर भी लेकिन,",
     "roman": "vo ek baalak hai phir bhee lekin, ajeeb hastee banaa huaa hai",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "वो एक बालक है फिर भी लेकिन, अजीब हस्ती बना हुआ है"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -141,7 +143,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "मिलकर हम सन्ना तेरी गाते, सारे जहाँ को सुनाते",
+    "native": "मिलकर हम सन्ना तेरी गाते,",
     "roman": "milakar ham sannaa teree gaate, saare jahaan ko sunaate",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "मिलकर हम सन्ना तेरी गाते, सारे जहाँ को सुनाते"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -133,7 +135,7 @@
     "Praise-Adoration"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

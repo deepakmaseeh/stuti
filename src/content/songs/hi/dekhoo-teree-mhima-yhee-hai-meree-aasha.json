@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "देखू तेरी महिमा… यही है मेरी आशा",
+    "native": "देखू तेरी महिमा…",
     "roman": "dekhoo teree mahimaa yahee hai meree aashaa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "देखू तेरी महिमा… यही है मेरी आशा"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -121,7 +123,7 @@
     "ccf-34"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#34",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

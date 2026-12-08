@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "चाहे घोर अंधेरो ने हो मुझे घेरा, सूनी राहों पर हू मैं अकेला -",
+    "native": "चाहे घोर अंधेरो ने हो मुझे घेरा,",
     "roman": "chaahe ghor andhero ne ho mujhe gheraa, soonee raahon par hoo main akelaa -",
     "en": ""
   },
   "aliases": [
-    "Chahe Ghor Andhero Ne Ho"
+    "Chahe Ghor Andhero Ne Ho",
+    "चाहे घोर अंधेरो ने हो मुझे घेरा, सूनी राहों पर हू मैं अकेला -"
   ],
   "sections": [
     {
@@ -85,7 +86,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

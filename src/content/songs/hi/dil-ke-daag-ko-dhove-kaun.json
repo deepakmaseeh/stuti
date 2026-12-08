@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "दिल के दाग को धोवे कौन, लहू जो कि क्रूस से जारी",
+    "native": "दिल के दाग को धोवे कौन,",
     "roman": "dil ke daag ko dhove kaun, lahoo jo ki kroos se jaaree",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "दिल के दाग को धोवे कौन, लहू जो कि क्रूस से जारी"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -126,7 +128,7 @@
     "Good Friday"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

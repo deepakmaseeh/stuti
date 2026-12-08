@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "यीशु के पीछे कौन हो लेगा? अपनी सलीब कौन उठाएगा?",
+    "native": "यीशु के पीछे कौन हो लेगा?",
     "roman": "yeeshu ke peechhe kaun ho legaa? apanee saleeb kaun uthaaegaa?",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "यीशु के पीछे कौन हो लेगा? अपनी सलीब कौन उठाएगा?"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -124,7 +126,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

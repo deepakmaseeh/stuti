@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "धन्यवाद स्तुति गायें…हम अपने प्रभु की स्तुति गायें",
+    "native": "धन्यवाद स्तुति गायें…",
     "roman": "dhanyavaad stuti gaayenham apane prabhu kee stuti gaayen",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "धन्यवाद स्तुति गायें…हम अपने प्रभु की स्तुति गायें"
+  ],
   "sections": [
     {
       "type": "verse",
@@ -128,7 +130,7 @@
     "ccf-25"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Church licensed collection for Stuti",
     "evidence": "ccf-hindi-song-book.md#25",
     "holder": "The Lucknow Baptist Church / CCF Ambernath",

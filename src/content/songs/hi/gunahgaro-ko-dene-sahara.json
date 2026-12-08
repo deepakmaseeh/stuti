@@ -11,11 +11,13 @@
     }
   ],
   "title": {
-    "native": "गुनहगारों को देने सहारा, आया चरनी में तारणहारा;",
+    "native": "गुनहगारों को देने सहारा,",
     "roman": "gunahagaaron ko dene sahaaraa, aayaa charanee men taaranahaaraa",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "गुनहगारों को देने सहारा, आया चरनी में तारणहारा;"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -66,7 +68,7 @@
     "Christmas"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

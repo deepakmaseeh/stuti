@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "शाहों का शाह है तु खुदा तेरा न कोई मुकाबला तेरा ही तख़्त रहे, सबसे ऊँचा",
+    "native": "शाहों का शाह है तु खुदा तेरा",
     "roman": "shaahon kaa shaah hai tu khudaa teraa n koee mukaabalaa teraa hee tt rahe, sabase oonchaa",
     "en": ""
   },
   "aliases": [
-    "Hazaro zubane gaye"
+    "Hazaro zubane gaye",
+    "शाहों का शाह है तु खुदा तेरा न कोई मुकाबला तेरा ही तख़्त रहे, सबसे ऊँचा"
   ],
   "sections": [
     {
@@ -102,7 +103,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

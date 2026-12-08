@@ -7,12 +7,13 @@
     }
   ],
   "title": {
-    "native": "राहो में कांटे अगर हो, रुकना नहीं, चलते जाना",
+    "native": "राहो में कांटे अगर हो,",
     "roman": "raaho men kaante agar ho, rukanaa naheen, chalate jaanaa",
     "en": ""
   },
   "aliases": [
-    "Raho mein kaante agar ho"
+    "Raho mein kaante agar ho",
+    "राहो में कांटे अगर हो, रुकना नहीं, चलते जाना"
   ],
   "sections": [
     {
@@ -111,7 +112,7 @@
     "imported-zip"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "Song.zip church lyric sheet",
     "holder": "The Lucknow Baptist Church",

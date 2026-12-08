@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "कोई तुम्हें बुला रहा, एक नज़र तो मोड़ लो",
+    "native": "कोई तुम्हें बुला रहा,",
     "roman": "koee tumhen bulaa rahaa, ek nr to mo lo",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "कोई तुम्हें बुला रहा, एक नज़र तो मोड़ लो"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -114,7 +116,7 @@
     "tlbc"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",

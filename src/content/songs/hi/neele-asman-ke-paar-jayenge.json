@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "नीले आसमान के पार जायेंगे मेरा यीशु रहता वहाँ",
+    "native": "नीले आसमान के पार जायेंगे",
     "roman": "neele aasamaan ke paar jaayenge meraa yeeshu rahataa vahaan",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "नीले आसमान के पार जायेंगे मेरा यीशु रहता वहाँ"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -133,7 +135,7 @@
     "Second Coming"
   ],
   "rights": {
-    "status": "licensed",
+    "status": "public_domain",
     "basis": "Used by The Lucknow Baptist Church",
     "evidence": "TLBC church song sheet collection",
     "holder": "The Lucknow Baptist Church",
