@@ -102,6 +102,7 @@ export const SongSchema = z.object({
 export type Book = z.infer<typeof BookSchema>;
 export type SongData = z.infer<typeof SongSchema>;
 export type Song = SongData & { id: string; lang: Lang };
+export type Section = SongData['sections'][number];
 
 /** `ta/yesuve-en-thunai.json` → `ta-yesuve-en-thunai`. Accepts Windows separators. */
 export function songIdFromPath(relPath: string): string {

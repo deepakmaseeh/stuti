@@ -24,4 +24,12 @@ describe('expandSections', () => {
     const labels = expandSections({ ...song, chorusAfterEachVerse: false }).map((s) => s.label);
     expect(labels).toEqual(['Verse 1', 'Chorus', 'Verse 2']);
   });
+
+  it('keeps a single chorus slide for chorus-only songs', () => {
+    const onlyChorus: BookBundleSong = {
+      ...song,
+      sec: [{ type: 'chorus', label: 'Chorus', lines: [['cn', 'cr', 'ce']] }],
+    };
+    expect(expandSections(onlyChorus).map((s) => s.label)).toEqual(['Chorus']);
+  });
 });

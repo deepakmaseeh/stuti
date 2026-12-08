@@ -283,7 +283,9 @@ function main() {
       },
       aliases: item.roman ? [item.roman] : [],
       sections: item.sections,
-      display: { chorusAfterEachVerse: false },
+      display: {
+        chorusAfterEachVerse: item.sections.some((s) => s.type === 'chorus' || s.type === 'refrain'),
+      },
       author: { name: 'Unknown', born: null, died: null },
       composer: null,
       tune: null,

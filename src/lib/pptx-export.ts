@@ -8,6 +8,7 @@ type SlideSec = { label: string; lines: [string, string, string][] };
 export function expandSections(song: BookBundleSong): SlideSec[] {
   const chorus = song.sec.find((s) => s.type === 'chorus' || s.type === 'refrain');
   const out: SlideSec[] = [];
+  let injectedAfterVerse = false;
   for (const sec of song.sec) {
     const isChorus = sec.type === 'chorus' || sec.type === 'refrain';
     // With the flag, the chorus JSON block is the template only — inject after each verse
@@ -16,7 +17,12 @@ export function expandSections(song: BookBundleSong): SlideSec[] {
     out.push({ label: sec.label, lines: sec.lines });
     if (song.chorusAfterEachVerse && chorus && sec.type === 'verse') {
       out.push({ label: chorus.label, lines: chorus.lines });
+      injectedAfterVerse = true;
     }
+  }
+  // Chorus-only songs: keep a single chorus slide instead of an empty deck.
+  if (song.chorusAfterEachVerse && chorus && !injectedAfterVerse && out.length === 0) {
+    out.push({ label: chorus.label, lines: chorus.lines });
   }
   return out;
 }

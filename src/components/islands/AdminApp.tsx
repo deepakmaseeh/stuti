@@ -81,7 +81,9 @@ function buildSongJson(opts: {
           ...(l.x ? { x: l.x } : {}),
         })),
       })),
-      display: { chorusAfterEachVerse: false },
+      display: {
+        chorusAfterEachVerse: opts.stanzas.some((z) => z.type === 'chorus' || z.type === 'refrain'),
+      },
       author: { name: 'Unknown', born: null, died: null },
       composer: null,
       tune: null,

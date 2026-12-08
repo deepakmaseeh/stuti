@@ -64,10 +64,10 @@ song_fields: &song_fields
     name: display
     widget: object
     fields:
-      - label: "Show '↻ Chorus' after each verse"
+      - label: "Show '↻ Chorus' after each verse (lyrics marker; full chorus in PPT/Present)"
         name: chorusAfterEachVerse
         widget: boolean
-        default: false
+        default: true
   - label: Author
     name: author
     widget: object

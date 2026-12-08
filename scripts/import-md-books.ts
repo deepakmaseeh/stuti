@@ -113,7 +113,9 @@ function songPayload(opts: {
     },
     aliases: [],
     sections: opts.sections,
-    display: { chorusAfterEachVerse: false },
+    display: {
+      chorusAfterEachVerse: opts.sections.some((s) => s.type === 'chorus' || s.type === 'refrain'),
+    },
     author: { name: 'Unknown', born: null, died: null },
     composer: null,
     tune: null,
