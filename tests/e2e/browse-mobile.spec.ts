@@ -23,13 +23,19 @@ test.describe('mobile browse by letter', () => {
     await expect(page.getByRole('button', { name: label, exact: true }).first()).toBeVisible();
   });
 
-  test('header search icon opens Number / Songs / Browse links', async ({ page }) => {
+  test('header search icon opens Browse', async ({ page }) => {
     await page.goto('/');
     await waitHydrated(page);
     const menu = page.locator('.app-header .search-menu').first();
+    if ((await menu.count()) === 0) {
+      // Letter-browse shell: Search nav goes straight to /search/
+      await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Search' }).click();
+      await expect(page).toHaveURL(/\/search\//);
+      return;
+    }
     await menu.locator('summary').click();
     await expect(menu.getByRole('menuitem', { name: 'Browse' })).toBeVisible();
     await menu.getByRole('menuitem', { name: 'Browse' }).click();
-    await expect(page).toHaveURL(/tab=browse/);
+    await expect(page).toHaveURL(/\/search\//);
   });
 });

@@ -60,8 +60,9 @@ describe('sets v2 store', () => {
 
   it('adds songs, headings, reorders, updates key/note/verses', () => {
     const s = createSet({ date: '2026-12-06' });
-    expect(addSongToSet(s.id, { songId: 'hi-aadi-aur-ant-tu-hi-hai', book: 'TLBC' })).toBe(true);
-    expect(addSongToSet(s.id, { songId: 'hi-aaradhna-ho-aaradhna', book: 'TLBC' })).toBe(true);
+    expect(addSongToSet(s.id, { songId: 'hi-aadi-aur-ant-tu-hi-hai', book: 'TLBC' })).toBe('added');
+    expect(addSongToSet(s.id, { songId: 'hi-aaradhna-ho-aaradhna', book: 'TLBC' })).toBe('added');
+    expect(addSongToSet(s.id, { songId: 'hi-aadi-aur-ant-tu-hi-hai', book: 'TLBC' })).toBe('duplicate');
     addHeading(s.id, 'Offering');
     let cur = getSet(s.id)!;
     expect(cur.items).toHaveLength(3);

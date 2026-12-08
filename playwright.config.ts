@@ -4,6 +4,9 @@ const PORT = 4321;
 // `wrangler pages dev` serves dist/ with public/_headers applied like Cloudflare Pages.
 const PAGES_PORT = 8788;
 
+/** Specs for removed Number/Songs-list UI (MASTER: letter-browse only). Kept for history. */
+const OBSOLETE_SEARCH = /number-search\.spec|songs-list\.spec/;
+
 export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: true,
@@ -18,12 +21,16 @@ export default defineConfig({
   projects: [
     {
       name: 'pixel5',
-      testIgnore: /admin\.spec|responsive\.spec|desktop-|columns\.spec|present\.spec|export\.spec/,
+      testIgnore: new RegExp(
+        `admin\\.spec|responsive\\.spec|desktop-|columns\\.spec|present\\.spec|export\\.spec|${OBSOLETE_SEARCH.source}`,
+      ),
       use: { ...devices['Pixel 5'] },
     },
     {
       name: 'iphone12',
-      testIgnore: /admin\.spec|responsive\.spec|desktop-|columns\.spec|present\.spec|export\.spec/,
+      testIgnore: new RegExp(
+        `admin\\.spec|responsive\\.spec|desktop-|columns\\.spec|present\\.spec|export\\.spec|${OBSOLETE_SEARCH.source}`,
+      ),
       use: { ...devices['iPhone 12'], browserName: 'chromium', defaultBrowserType: 'chromium' },
     },
     // Desktop add-on + responsive only. Mobile projects already cover search/song/set/offline/a11y.

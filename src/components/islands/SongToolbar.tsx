@@ -164,10 +164,19 @@ export default function SongToolbar({
   const addToSet = (set: WorshipSet) => {
     const book = bookForAdd();
     setActive(set.id);
-    if (!addSongToSet(set.id, { songId: snapshot.id, ...(book ? { book } : {}) })) {
+    const result = addSongToSet(set.id, { songId: snapshot.id, ...(book ? { book } : {}) });
+    if (result === 'full') {
       showToast(t('set.fullToast'));
       return;
     }
+    if (result === 'duplicate') {
+      setInSet(true);
+      setActiveSet(getActiveSet());
+      setPickOpen(false);
+      showToast(t('set.alreadyInToast'));
+      return;
+    }
+    if (result !== 'added') return;
     setInSet(true);
     setActiveSet(getActiveSet());
     setPickOpen(false);

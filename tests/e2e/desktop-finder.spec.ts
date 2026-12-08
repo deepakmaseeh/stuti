@@ -4,18 +4,7 @@ import { waitDesktopPanes } from './helpers';
 test.describe('desktop finder', () => {
   test.use({ viewport: { width: 1440, height: 900 } });
 
-  test('keyboard digits open a song; Finder stays mounted', async ({ page }) => {
-    await page.goto('/');
-    await waitDesktopPanes(page);
-    await page.locator('.finder [role="tab"]', { hasText: 'Number' }).click();
-    const keypad = page.locator('.finder .keypad-panel');
-    await expect(keypad.locator('.chip').first()).toBeVisible({ timeout: 15_000 });
-    await keypad.getByRole('button', { name: '1', exact: true }).click();
-    await expect(keypad.locator('.num-display__match.is-match')).toBeVisible({ timeout: 15_000 });
-    await keypad.getByRole('button', { name: 'Open' }).click();
-    await expect(page).toHaveURL(/\/song\/hi-aadi-aur-ant-tu-hi-hai\//, { timeout: 15_000 });
-    await expect(page.locator('.finder')).toBeVisible();
-  });
+  // Number keypad removed (MASTER: letter-browse only). Cover Browse path instead.
 
   test('Browse हिन्दी / letter works on desktop', async ({ page }) => {
     await page.goto('/song/hi-aadi-aur-ant-tu-hi-hai/');

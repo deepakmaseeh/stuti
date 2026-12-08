@@ -477,15 +477,18 @@ export function insertIndexForSection(items: WorshipSetItem[], headingUid: strin
   return end;
 }
 
+/** Outcome of adding a song to a worship set (honest for toast UI). */
+export type AddSongToSetResult = 'added' | 'duplicate' | 'full' | 'missing';
+
 export function addSongToSet(
   setId: string,
   song: { songId: string; book?: string; note?: string; key?: string },
   opts?: { afterHeadingUid?: string | null },
-): boolean {
+): AddSongToSetResult {
   const set = getSet(setId);
-  if (!set) return false;
-  if (set.items.some((x) => x.kind === 'song' && x.songId === song.songId)) return true;
-  if (set.items.length >= MAX_SET_ITEMS) return false;
+  if (!set) return 'missing';
+  if (set.items.some((x) => x.kind === 'song' && x.songId === song.songId)) return 'duplicate';
+  if (set.items.length >= MAX_SET_ITEMS) return 'full';
   const item: SetSongItem = {
     kind: 'song',
     uid: uid(),
@@ -508,10 +511,10 @@ export function addSongToSet(
     ...(song.note ? { note: song.note } : {}),
   });
   updateSet(setId, { items, rows });
-  return true;
+  return 'added';
 }
 
-export function addSongToActive(song: { songId: string; book?: string }): boolean {
+export function addSongToActive(song: { songId: string; book?: string }): AddSongToSetResult {
   let active = getActiveSet();
   if (!active) {
     active = createSet({ makeActive: true });

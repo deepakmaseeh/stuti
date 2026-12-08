@@ -3,7 +3,7 @@ import { t } from '../../i18n';
 import { storage } from '../../lib/storage';
 
 const STEPS = [
-  { titleKey: 'tour.step1Title', bodyKey: 'tour.step1Body', href: '/search/?tab=number' },
+  { titleKey: 'tour.step1Title', bodyKey: 'tour.step1Body', href: '/search/' },
   { titleKey: 'tour.step2Title', bodyKey: 'tour.step2Body', href: '/sets/' },
   { titleKey: 'tour.step3Title', bodyKey: 'tour.step3Body', href: '/downloads/' },
 ] as const;

@@ -211,8 +211,18 @@ export default function SetEditorV2() {
         kept.push(tok.raw);
         continue;
       }
-      if (!addSongToSet(set.id, { songId, book: tok.book }, { afterHeadingUid: section })) {
+      const result = addSongToSet(set.id, { songId, book: tok.book }, { afterHeadingUid: section });
+      if (result === 'full') {
         showToast(t('set.fullToast'));
+        kept.push(tok.raw);
+        continue;
+      }
+      if (result === 'duplicate') {
+        showToast(t('set.alreadyInToast'));
+        continue;
+      }
+      if (result !== 'added') {
+        misses.push(tok.raw);
         kept.push(tok.raw);
         continue;
       }
@@ -994,10 +1004,20 @@ export default function SetEditorV2() {
         excludeIds={songs.map((s) => s.songId)}
         allowMulti
         onPick={(song) => {
-          if (!addSongToSet(set.id, { songId: song.songId, book: song.book }, { afterHeadingUid: effectiveTarget })) {
+          const result = addSongToSet(
+            set.id,
+            { songId: song.songId, book: song.book },
+            { afterHeadingUid: effectiveTarget },
+          );
+          if (result === 'full') {
             showToast(t('set.fullToast'));
             return false;
           }
+          if (result === 'duplicate') {
+            showToast(t('set.alreadyInToast'));
+            return false;
+          }
+          if (result !== 'added') return false;
           flashSaved();
           showToast(t('set.addedToToast', { title: `${song.badge}: ${song.title}` }));
           return true;
