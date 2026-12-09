@@ -72,10 +72,20 @@ export function applyPrefs(root: HTMLElement = document.documentElement, p: Pref
   if (meta) meta.setAttribute('content', THEME_COLOR[scheme]);
 }
 
-export function setPrefs(patch: Partial<Prefs>): Prefs {
-  const next = { ...readPrefs(), ...patch };
-  localStorage.setItem(PREFS_KEY, JSON.stringify(next));
-  applyPrefs(document.documentElement, next);
-  dispatchEvent(new CustomEvent('stuti:prefs', { detail: next }));
+/** Single LocalStorage write path for preferences (used by Settings and storage.updatePrefs). */
+export function writePrefsObject(next: Prefs): Prefs {
+  try {
+    localStorage.setItem(PREFS_KEY, JSON.stringify(next));
+  } catch {
+    /* private / quota */
+  }
+  if (typeof document !== 'undefined') {
+    applyPrefs(document.documentElement, next);
+    dispatchEvent(new CustomEvent('stuti:prefs', { detail: next }));
+  }
   return next;
+}
+
+export function setPrefs(patch: Partial<Prefs>): Prefs {
+  return writePrefsObject({ ...readPrefs(), ...patch });
 }

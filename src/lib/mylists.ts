@@ -1,8 +1,10 @@
 /**
  * My Lists — Persistent church song lists and custom user songbooks.
- * Stored in localStorage under `stuti:mylists:v1`.
+ * Dual-writes to localStorage (`stuti:mylists:v1`) and IndexedDB workspace.
  * Supports WhatsApp text formatting and URL encoding for instant sharing.
  */
+
+import { ensureWorkspace, persistMyLists } from './db';
 
 export type CustomSongList = {
   id: string;
@@ -18,6 +20,7 @@ export const MY_LISTS_KEY = 'stuti:mylists:v1';
 export function getMyLists(): CustomSongList[] {
   if (typeof localStorage === 'undefined') return [];
   try {
+    void ensureWorkspace();
     const raw = localStorage.getItem(MY_LISTS_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
@@ -31,6 +34,7 @@ export function saveMyLists(lists: CustomSongList[]): void {
   if (typeof localStorage === 'undefined') return;
   try {
     localStorage.setItem(MY_LISTS_KEY, JSON.stringify(lists));
+    persistMyLists(lists);
     window.dispatchEvent(new CustomEvent('stuti:mylists:changed', { detail: lists }));
   } catch {}
 }

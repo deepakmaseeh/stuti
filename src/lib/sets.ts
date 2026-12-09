@@ -8,6 +8,7 @@ import { decodeSet as decodeV1Set, encodeSet as encodeV1Set, formatSetDate, next
 
 export { nextSunday, formatSetDate };
 import type { SetList } from './storage';
+import { ensureWorkspace, persistSetsBag } from './db';
 import {
   bridgeSet,
   legacyItemsToRows,
@@ -238,16 +239,18 @@ function ensureSetsChannel(): BroadcastChannel | undefined {
 }
 
 function writeStore(store: SetsStore): void {
+  const persisted = {
+    v: 2.1 as const,
+    ...(store.activeId ? { activeId: store.activeId } : {}),
+    sets: store.sets.map(toPersisted),
+  };
   try {
-    const persisted = {
-      v: 2.1 as const,
-      ...(store.activeId ? { activeId: store.activeId } : {}),
-      sets: store.sets.map(toPersisted),
-    };
     localStorage.setItem(SETS_KEY, JSON.stringify(persisted));
   } catch {
     /* quota / private */
   }
+  // IndexedDB primary mirror (async); LocalStorage retained until migration proven.
+  persistSetsBag(persisted);
   broadcast();
 }
 
@@ -348,6 +351,7 @@ export function hydrateSets(): SetsStore {
   const store = loadStore();
   setsSignal.value = store;
   hydrated = true;
+  void ensureWorkspace();
   return store;
 }
 

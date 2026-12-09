@@ -1,5 +1,15 @@
 import { site } from '../site.config';
-import { applyPrefs } from './prefs';
+import {
+  clearWorkspaceStores,
+  ensureWorkspace,
+  exportWorkspaceBackup,
+  importWorkspaceBackup,
+  persistFavourites,
+  persistRecent,
+  persistRecentLetters,
+  previewBackup,
+} from './db';
+import { applyPrefs, writePrefsObject } from './prefs';
 
 export type Theme = 'system' | 'light' | 'dark';
 /** Song layer arrangement on wide screens; stacked is always used below desktop. */
@@ -67,6 +77,23 @@ function write(key: string, value: unknown): void {
   } catch {
     // private mode or quota: keep working without persistence
   }
+  // Mirror substantial user data into IndexedDB workspace.
+  if (key === 'favs' && value && typeof value === 'object' && Array.isArray((value as { items?: unknown }).items)) {
+    persistFavourites((value as { items: Array<{ id: string; title: string; lang: string; badge: string }> }).items);
+  } else if (key === 'recent' && value && typeof value === 'object' && Array.isArray((value as { items?: unknown }).items)) {
+    persistRecent(
+      (value as { items: Array<{ id: string; title: string; lang: string; badge: string; at: string }> }).items,
+    );
+  } else if (
+    key === 'recentLetters' &&
+    value &&
+    typeof value === 'object' &&
+    Array.isArray((value as { items?: unknown }).items)
+  ) {
+    persistRecentLetters(
+      (value as { items: Array<{ script: string; letter: string; at: string }> }).items,
+    );
+  }
 }
 
 const isObj = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
@@ -125,12 +152,9 @@ export const storage = {
 };
 
 export function updatePrefs(patch: Partial<Prefs>): Prefs {
-  const next = { ...storage.prefs.get(), ...patch };
-  storage.prefs.set(next);
-  if (typeof document !== 'undefined') {
-    applyPrefs(document.documentElement, next);
-    dispatchEvent(new CustomEvent('stuti:prefs', { detail: next }));
-  }
+  const next = { ...storage.prefs.get(), ...patch, v: 1 as const };
+  // One authoritative prefs write (prefs.writePrefsObject) — avoids duplicate paths.
+  writePrefsObject(next);
   return next;
 }
 
@@ -166,6 +190,8 @@ export function clearRecentHistory(): void {
   try {
     localStorage.removeItem('stuti:recent');
     localStorage.removeItem('stuti:recentLetters');
+    persistRecent([]);
+    persistRecentLetters([]);
     if (typeof window !== 'undefined') {
       dispatchEvent(new Event('stuti:recent-cleared'));
     }
@@ -209,24 +235,37 @@ export function exportUserData(): string {
   return JSON.stringify(payload, null, 2);
 }
 
-/** Include queued reports when IndexedDB is available (Settings export). */
+/** Include workspace IndexedDB + queued reports (Settings export). Prefers v2. */
 export async function exportUserDataWithReports(): Promise<string> {
-  const base = JSON.parse(exportUserData()) as UserDataBackup;
   try {
-    const { listQueuedReports } = await import('./report-queue');
-    base.reportQueue = await listQueuedReports();
+    await ensureWorkspace();
+    return await exportWorkspaceBackup();
   } catch {
-    base.reportQueue = [];
+    const base = JSON.parse(exportUserData()) as UserDataBackup;
+    try {
+      const { listQueuedReports } = await import('./report-queue');
+      base.reportQueue = await listQueuedReports();
+    } catch {
+      base.reportQueue = [];
+    }
+    return JSON.stringify(base, null, 2);
   }
-  return JSON.stringify(base, null, 2);
 }
 
 export type ImportUserDataResult =
   | { ok: true; keys: number; reports: number }
   | { ok: false; reason: 'invalid' | 'empty' };
 
-/** Restore a backup from Export data. Overwrites matching stuti: keys. */
+/** Restore a backup from Export data. Supports v1 localStorage and v2 workspace. */
 export async function importUserData(raw: string): Promise<ImportUserDataResult> {
+  const preview = previewBackup(raw);
+  if (preview.reason === 'incompatible') return { ok: false, reason: 'invalid' };
+  if (preview.version >= 2 || preview.sets > 0 || preview.mylists > 0) {
+    const result = await importWorkspaceBackup(raw);
+    if (!result.ok) return { ok: false, reason: result.reason === 'incompatible' ? 'invalid' : result.reason };
+    return { ok: true, keys: result.keys, reports: result.reports };
+  }
+
   let parsed: unknown;
   try {
     parsed = JSON.parse(raw);
@@ -274,6 +313,14 @@ export async function importUserData(raw: string): Promise<ImportUserDataResult>
   }
 
   try {
+    await ensureWorkspace();
+    const { migrateLocalStorageToWorkspace } = await import('./db/migrate');
+    await migrateLocalStorageToWorkspace({ force: true });
+  } catch {
+    /* workspace optional */
+  }
+
+  try {
     applyPrefs();
     dispatchEvent(new Event('stuti:prefs'));
     dispatchEvent(new Event('stuti:set-changed'));
@@ -292,4 +339,5 @@ export function clearAllData(): void {
   } catch {
     /* ignore */
   }
+  void clearWorkspaceStores().catch(() => {});
 }
