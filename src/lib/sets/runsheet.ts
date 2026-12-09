@@ -153,8 +153,10 @@ export type BuiltSlide =
       style: SlideStyle;
       title: string;
       body: string;
+      secondary?: string;
       bg?: 'leather' | 'black' | 'white' | 'maroon';
       textScale?: 'small' | 'medium' | 'large';
+      align?: 'left' | 'center';
     }
   | { kind: 'note'; book: string; no: string; stanza: string; text: string; next: string }
   | {
@@ -274,13 +276,16 @@ export function buildSlides(
       if (entry.k === 'slide') {
         const bg = entry.bg ?? opts.set.slideTheme?.bg;
         const textScale = entry.textScale ?? opts.set.slideTheme?.textScale;
+        const align = entry.align ?? opts.set.slideTheme?.align;
         slides.push({
           kind: 'custom',
           style: entry.style,
           title: entry.title ?? '',
           body: entry.body ?? '',
+          ...(entry.secondary ? { secondary: entry.secondary } : {}),
           ...(bg ? { bg } : {}),
           ...(textScale ? { textScale } : {}),
+          ...(align ? { align } : {}),
         });
         fi++;
         continue;

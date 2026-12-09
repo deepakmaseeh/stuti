@@ -320,7 +320,10 @@ export default function PresentApp() {
           </>
         ) : null}
         {slide.kind === 'custom' && slide.style !== 'blank' ? (
-          <>
+          <div
+            class={`present__custom${slide.align === 'left' ? ' is-left' : ''}`}
+            style={slide.align === 'left' ? { textAlign: 'left' } : undefined}
+          >
             {slide.title ? (
               <p class="present__line">
                 <span class="present__n">{slide.title}</span>
@@ -331,7 +334,12 @@ export default function PresentApp() {
                 <span class="present__r">{slide.body}</span>
               </p>
             ) : null}
-          </>
+            {slide.secondary ? (
+              <p class="present__line">
+                <span class="present__r">{slide.secondary}</span>
+              </p>
+            ) : null}
+          </div>
         ) : null}
         {slide.kind === 'note' ? (
           <>

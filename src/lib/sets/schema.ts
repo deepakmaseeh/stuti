@@ -65,9 +65,15 @@ export type SlideBg = z.infer<typeof SlideBg>;
 export const SlideTextScale = z.enum(['small', 'medium', 'large']);
 export type SlideTextScale = z.infer<typeof SlideTextScale>;
 
+export const SlideAlign = z.enum(['left', 'center']);
+export type SlideAlign = z.infer<typeof SlideAlign>;
+
 export const SlideTheme = z.object({
   bg: SlideBg.default('leather'),
   textScale: SlideTextScale.default('medium'),
+  align: SlideAlign.default('center').optional(),
+  /** Relative line height for body text (1–1.8). */
+  lineHeight: z.number().min(1).max(1.8).optional(),
 });
 export type SlideTheme = z.infer<typeof SlideTheme>;
 
@@ -77,9 +83,12 @@ export const SlideRow = z.object({
   style: SlideStyle,
   title: z.string().max(120).optional(),
   body: z.string().max(1200).optional(),
+  /** Scripture reference or secondary line. */
+  secondary: z.string().max(200).optional(),
   minutes: z.number().positive().optional(),
   bg: SlideBg.optional(),
   textScale: SlideTextScale.optional(),
+  align: SlideAlign.optional(),
 });
 export type SlideRow = z.infer<typeof SlideRow>;
 
@@ -236,15 +245,18 @@ function coerceRow(raw: unknown): SetRow | null {
     const styleParsed = SlideStyle.safeParse(o.style ?? 'text');
     const bgParsed = SlideBg.safeParse(o.bg);
     const scaleParsed = SlideTextScale.safeParse(o.textScale);
+    const alignParsed = SlideAlign.safeParse(o.align);
     return {
       k: 'slide',
       id: String(o.id ?? o.uid ?? newId()),
       style: styleParsed.success ? styleParsed.data : 'text',
       ...(typeof o.title === 'string' ? { title: o.title.slice(0, 120) } : {}),
       ...(typeof o.body === 'string' ? { body: o.body.slice(0, 1200) } : {}),
+      ...(typeof o.secondary === 'string' ? { secondary: o.secondary.slice(0, 200) } : {}),
       ...(typeof o.minutes === 'number' ? { minutes: o.minutes } : {}),
       ...(bgParsed.success ? { bg: bgParsed.data } : {}),
       ...(scaleParsed.success ? { textScale: scaleParsed.data } : {}),
+      ...(alignParsed.success ? { align: alignParsed.data } : {}),
     };
   }
   return null;

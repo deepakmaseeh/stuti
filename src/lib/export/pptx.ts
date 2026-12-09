@@ -12,7 +12,7 @@ import {
   slugTitle,
   type RunSheetSong,
 } from '../sets/runsheet';
-import { SLIDE_BG_HEX, SLIDE_TEXT_SCALE } from '../sets/slide-theme';
+import { resolveSlideLook } from '../sets/slide-theme';
 
 function scriptFont(script: string): string {
   if (script === 'en') return 'Segoe UI';
@@ -164,40 +164,53 @@ export async function downloadSetPptx(
         });
       }
     } else if (s.kind === 'custom') {
-      if (s.bg) {
-        sl.background = { color: SLIDE_BG_HEX[s.bg] };
-      }
-      const mul = s.textScale ? SLIDE_TEXT_SCALE[s.textScale] : 1;
-      const lightFg = s.bg === 'white';
-      const titleColor = lightFg ? '5C4A1E' : 'E9C46A';
-      const bodyColor = lightFg ? '111111' : 'F7F2EA';
+      const look = resolveSlideLook(set.slideTheme, {
+        bg: s.bg,
+        textScale: s.textScale,
+        align: s.align,
+      });
+      sl.background = { color: look.bgHex };
+      const mul = look.scaleMul;
+      const align = look.align;
       if (s.style !== 'blank') {
         if (s.title) {
           sl.addText(s.title, {
             x: 0.8,
-            y: s.body ? 1.8 : 2.9,
+            y: s.body || s.secondary ? 1.6 : 2.9,
             w: 11.7,
             h: 0.9,
-            align: 'center',
+            align,
             fontFace: s.style === 'verse' ? 'Domine' : 'Segoe UI',
             fontSize: Math.round((s.style === 'verse' ? 24 : 36) * mul),
             bold: true,
-            color: titleColor,
+            color: look.titleColor,
           });
         }
         if (s.body) {
           sl.addText(s.body, {
             x: 0.8,
-            y: s.title ? 2.9 : 2.1,
+            y: s.title ? 2.7 : 2.1,
             w: 11.7,
-            h: 2.8,
-            align: 'center',
+            h: s.secondary ? 2.4 : 2.8,
+            align,
             valign: 'middle',
             italic: s.style === 'verse',
             fontFace: 'Segoe UI',
             fontSize: Math.round(26 * mul),
-            color: bodyColor,
-            lineSpacingMultiple: 1.3,
+            color: look.bodyColor,
+            lineSpacingMultiple: look.lineHeight,
+          });
+        }
+        if (s.secondary) {
+          sl.addText(s.secondary, {
+            x: 0.8,
+            y: 5.4,
+            w: 11.7,
+            h: 0.5,
+            align,
+            fontFace: 'Segoe UI',
+            fontSize: Math.round(18 * mul),
+            color: look.mutedColor,
           });
         }
       }

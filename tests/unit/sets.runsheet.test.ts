@@ -138,8 +138,17 @@ describe('buildSlides + normalise', () => {
         service: 'sunday_morning',
         slideTheme: { bg: 'maroon', textScale: 'large' },
         rows: [
-          { k: 'slide', id: 'sl1', style: 'text', title: 'Welcome', body: 'Hello' },
-          { k: 'slide', id: 'sl2', style: 'text', title: 'Dark', bg: 'black', textScale: 'small' },
+          {
+            k: 'slide',
+            id: 'sl1',
+            style: 'text',
+            title: 'Welcome',
+            body: 'Hello',
+            secondary: 'Grace Church',
+            align: 'left',
+          },
+          { k: 'slide', id: 'sl2', style: 'blank' },
+          { k: 'slide', id: 'sl3', style: 'text', title: 'Dark', bg: 'black', textScale: 'small' },
         ],
       },
       {},
@@ -149,12 +158,19 @@ describe('buildSlides + normalise', () => {
         title: 'Sunday',
         date: '2026-11-22',
         service: 'sunday_morning',
-        slideTheme: { bg: 'maroon', textScale: 'large' },
+        slideTheme: { bg: 'maroon', textScale: 'large', align: 'center' },
         rows: [],
       },
     });
     const customs = slides.filter((s) => s.kind === 'custom');
-    expect(customs[0]).toMatchObject({ bg: 'maroon', textScale: 'large', title: 'Welcome' });
-    expect(customs[1]).toMatchObject({ bg: 'black', textScale: 'small', title: 'Dark' });
+    expect(customs[0]).toMatchObject({
+      bg: 'maroon',
+      textScale: 'large',
+      title: 'Welcome',
+      secondary: 'Grace Church',
+      align: 'left',
+    });
+    expect(customs[1]).toMatchObject({ style: 'blank' });
+    expect(customs[2]).toMatchObject({ bg: 'black', textScale: 'small', title: 'Dark' });
   });
 });

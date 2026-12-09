@@ -20,9 +20,25 @@ import {
   type ServiceType,
   type WorshipSet,
 } from '../../lib/sets';
-import type { SlideBg, SlideRow, SlideStyle, SlideTextScale, SongRow, VerseNote } from '../../lib/sets/schema';
-import { SLIDE_BG_LABEL, SLIDE_SCALE_LABEL } from '../../lib/sets/slide-theme';
+import type {
+  SlideAlign,
+  SlideBg,
+  SlideRow,
+  SlideStyle,
+  SlideTextScale,
+  SlideTheme,
+  SongRow,
+  VerseNote,
+} from '../../lib/sets/schema';
+import {
+  BUILTIN_SLIDE_THEMES,
+  resolveSlideLook,
+  SLIDE_BG_LABEL,
+  SLIDE_SCALE_LABEL,
+  slideLookCssVars,
+} from '../../lib/sets/slide-theme';
 import { isParseAddHit, parseAdd } from '../../lib/sets/parseAdd';
+import { readEditorUi, writeEditorUi } from '../../lib/editor-ui';
 import { readPrefs } from '../../lib/prefs';
 import { showToast } from '../../lib/toast';
 import { site } from '../../site.config';
@@ -33,6 +49,17 @@ import SongsPicker from './SongsPicker';
 const KEY_CHIPS = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'] as const;
 const SLIDE_BGS: SlideBg[] = ['leather', 'black', 'white', 'maroon'];
 const SLIDE_SCALES: SlideTextScale[] = ['small', 'medium', 'large'];
+
+function mergeTheme(prev: SlideTheme | undefined, patch: Partial<SlideTheme>): SlideTheme {
+  return {
+    bg: patch.bg ?? prev?.bg ?? 'leather',
+    textScale: patch.textScale ?? prev?.textScale ?? 'medium',
+    align: patch.align ?? prev?.align ?? 'center',
+    ...(patch.lineHeight != null || prev?.lineHeight != null
+      ? { lineHeight: patch.lineHeight ?? prev?.lineHeight }
+      : {}),
+  };
+}
 const SERVICES: ServiceType[] = [
   'sunday_morning',
   'sunday_evening',
@@ -99,6 +126,12 @@ export default function SetEditorV2() {
   const [slideBody, setSlideBody] = useState('');
   const [slideBg, setSlideBg] = useState<SlideBg | ''>('');
   const [slideScale, setSlideScale] = useState<SlideTextScale | ''>('');
+  const [slideAlign, setSlideAlign] = useState<SlideAlign | ''>('');
+  const [slideSecondary, setSlideSecondary] = useState('');
+  const [collapseDetails, setCollapseDetails] = useState(false);
+  const [collapseMeta, setCollapseMeta] = useState(false);
+  const [collapseToc, setCollapseToc] = useState(false);
+  const [tocWidth, setTocWidth] = useState(200);
   const [noteSt, setNoteSt] = useState('v1');
   const [noteText, setNoteText] = useState('');
   const [noteMode, setNoteMode] = useState<'inline' | 'slide'>('inline');
@@ -110,6 +143,11 @@ export default function SetEditorV2() {
   useEffect(() => {
     const syncPrefs = () => setMusician(Boolean(readPrefs().musician));
     syncPrefs();
+    const ui = readEditorUi();
+    setCollapseDetails(Boolean(ui.collapseDetails));
+    setCollapseMeta(Boolean(ui.collapseMeta));
+    setCollapseToc(Boolean(ui.collapseToc));
+    setTocWidth(ui.tocWidth ?? 200);
     addEventListener('stuti:prefs', syncPrefs);
     return () => removeEventListener('stuti:prefs', syncPrefs);
   }, []);
@@ -241,8 +279,13 @@ export default function SetEditorV2() {
     else if (added) showToast(t('set.addedToast'));
   };
 
+  const showTocRail = headings.length > 0 && !collapseToc;
+
   return (
-    <div class="set-editor-v2">
+    <div
+      class={`set-editor-v2${showTocRail ? ' has-toc' : ''}${collapseMeta ? ' meta-collapsed' : ''}`}
+      style={showTocRail ? ({ '--set-toc-w': `${tocWidth}px` } as Record<string, string>) : undefined}
+    >
       <header class="set-editor-v2__head">
         <div class="set-editor-v2__nav">
           <a href="/sets/" class="set-editor-v2__back">
@@ -251,9 +294,26 @@ export default function SetEditorV2() {
             </Icon>
             <span>{t('sets.back')}</span>
           </a>
-          <span class={savedFlash ? 'set-editor-v2__saved is-on' : 'set-editor-v2__saved'} aria-live="polite">
-            {savedFlash ? t('set.savedFlash') : t('set.autosave')}
-          </span>
+          <div class="set-editor-v2__nav-tools">
+            {headings.length > 0 ? (
+              <button
+                type="button"
+                class="btn-v3 sec set-editor-v2__rail-toggle"
+                aria-pressed={!collapseToc}
+                aria-label={collapseToc ? 'Show sections' : 'Hide sections'}
+                onClick={() => {
+                  const next = !collapseToc;
+                  setCollapseToc(next);
+                  writeEditorUi({ collapseToc: next });
+                }}
+              >
+                {collapseToc ? 'Sections' : 'Hide sections'}
+              </button>
+            ) : null}
+            <span class={savedFlash ? 'set-editor-v2__saved is-on' : 'set-editor-v2__saved'} aria-live="polite">
+              {savedFlash ? t('set.savedFlash') : t('set.autosave')}
+            </span>
+          </div>
         </div>
 
         <label class="field">
@@ -281,102 +341,178 @@ export default function SetEditorV2() {
           </div>
         </label>
 
-        <div class="form" style={{ marginTop: 8 }}>
-          <span class="field__label">Slide look (custom slides)</span>
-          <div class="chips" role="group" aria-label="Slide background">
-            {SLIDE_BGS.map((bg) => (
-              <button
-                key={bg}
-                type="button"
-                class={(set.slideTheme?.bg ?? 'leather') === bg ? 'chip on' : 'chip'}
-                onClick={() =>
-                  patch(set.id, {
-                    slideTheme: {
-                      bg,
-                      textScale: set.slideTheme?.textScale ?? 'medium',
-                    },
-                  })
-                }
-              >
-                {SLIDE_BG_LABEL[bg]}
-              </button>
-            ))}
+        <div class={`form set-editor-v2__details${collapseDetails ? ' is-collapsed' : ''}`} style={{ marginTop: 8 }}>
+          <div class="set-editor-v2__details-head">
+            <span class="field__label">Slide Studio</span>
+            <button
+              type="button"
+              class="btn-v3 sec"
+              style={{ padding: '4px 10px', fontSize: 13 }}
+              aria-expanded={!collapseDetails}
+              onClick={() => {
+                const next = !collapseDetails;
+                setCollapseDetails(next);
+                writeEditorUi({ collapseDetails: next });
+              }}
+            >
+              {collapseDetails ? 'Expand' : 'Collapse'}
+            </button>
           </div>
-          <div class="chips" role="group" aria-label="Slide text size" style={{ marginTop: 6 }}>
-            {SLIDE_SCALES.map((sc) => (
-              <button
-                key={sc}
-                type="button"
-                class={(set.slideTheme?.textScale ?? 'medium') === sc ? 'chip on' : 'chip'}
-                onClick={() =>
-                  patch(set.id, {
-                    slideTheme: {
-                      bg: set.slideTheme?.bg ?? 'leather',
-                      textScale: sc,
-                    },
-                  })
-                }
-              >
-                {SLIDE_SCALE_LABEL[sc]}
-              </button>
-            ))}
-          </div>
+          {!collapseDetails ? (
+            <>
+              <span class="field__label">Theme presets</span>
+              <div class="chips" role="group" aria-label="Built-in slide themes">
+                {BUILTIN_SLIDE_THEMES.map((preset) => (
+                  <button
+                    key={preset.id}
+                    type="button"
+                    class={
+                      (set.slideTheme?.bg ?? 'leather') === preset.theme.bg &&
+                      (set.slideTheme?.textScale ?? 'medium') === preset.theme.textScale
+                        ? 'chip on'
+                        : 'chip'
+                    }
+                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, preset.theme) })}
+                  >
+                    {preset.name}
+                  </button>
+                ))}
+              </div>
+              <span class="field__label">Background</span>
+              <div class="chips" role="group" aria-label="Slide background">
+                {SLIDE_BGS.map((bg) => (
+                  <button
+                    key={bg}
+                    type="button"
+                    class={(set.slideTheme?.bg ?? 'leather') === bg ? 'chip on' : 'chip'}
+                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { bg }) })}
+                  >
+                    {SLIDE_BG_LABEL[bg]}
+                  </button>
+                ))}
+              </div>
+              <div class="chips" role="group" aria-label="Slide text size" style={{ marginTop: 6 }}>
+                {SLIDE_SCALES.map((sc) => (
+                  <button
+                    key={sc}
+                    type="button"
+                    class={(set.slideTheme?.textScale ?? 'medium') === sc ? 'chip on' : 'chip'}
+                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { textScale: sc }) })}
+                  >
+                    {SLIDE_SCALE_LABEL[sc]}
+                  </button>
+                ))}
+              </div>
+              <div class="chips" role="group" aria-label="Slide text alignment" style={{ marginTop: 6 }}>
+                {(['center', 'left'] as SlideAlign[]).map((al) => (
+                  <button
+                    key={al}
+                    type="button"
+                    class={(set.slideTheme?.align ?? 'center') === al ? 'chip on' : 'chip'}
+                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { align: al }) })}
+                  >
+                    {al === 'center' ? 'Centre' : 'Left'}
+                  </button>
+                ))}
+              </div>
+              {(() => {
+                const look = resolveSlideLook(set.slideTheme);
+                const vars = slideLookCssVars(look);
+                return (
+                  <div
+                    class="set-editor-v2__slide-preview"
+                    style={vars}
+                    aria-hidden="true"
+                  >
+                    <div class="set-editor-v2__slide-preview-inner">
+                      <strong>Sample title</strong>
+                      <p>हिन्दी · Roman · English preview</p>
+                    </div>
+                  </div>
+                );
+              })()}
+            </>
+          ) : null}
         </div>
 
-        <div class="set-editor-v2__meta-row">
-          <label class="field">
-            <span class="field__label">{t('set.date')}</span>
-            <input
-              class="field__input"
-              type="date"
-              value={set.date}
-              lang="en-IN"
-              onClick={(e) => {
-                try {
-                  (e.currentTarget as HTMLInputElement & { showPicker?: () => void }).showPicker?.();
-                } catch {
-                  /* unsupported */
-                }
+        <div class="set-editor-v2__meta-wrap">
+          <div class="set-editor-v2__details-head">
+            <span class="field__label">
+              {set.date}
+              {set.time ? ` · ${set.time}` : ''} · {serviceLabel(set.service)}
+              {set.leader ? ` · ${set.leader}` : ''}
+            </span>
+            <button
+              type="button"
+              class="btn-v3 sec"
+              style={{ padding: '4px 10px', fontSize: 13 }}
+              aria-expanded={!collapseMeta}
+              onClick={() => {
+                const next = !collapseMeta;
+                setCollapseMeta(next);
+                writeEditorUi({ collapseMeta: next });
               }}
-              onInput={(e) => patch(set.id, { date: e.currentTarget.value })}
-            />
-          </label>
-          <label class="field">
-            <span class="field__label">{t('set.time')}</span>
-            <input
-              class="field__input"
-              type="time"
-              value={set.time ?? ''}
-              onInput={(e) => patch(set.id, { time: e.currentTarget.value || undefined })}
-            />
-          </label>
-          <label class="field">
-            <span class="field__label">{t('set.service')}</span>
-            <select
-              class="field__input"
-              value={set.service}
-              onChange={(e) => patch(set.id, { service: e.currentTarget.value as ServiceType })}
             >
-              {SERVICES.map((s) => (
-                <option value={s} key={s}>
-                  {serviceLabel(s)}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label class="field">
-            <span class="field__label">{t('set.leader')}</span>
-            <input
-              class="field__input"
-              type="text"
-              maxLength={80}
-              value={set.leader ?? ''}
-              onInput={(e) => {
-                const leader = e.currentTarget.value.slice(0, 80);
-                patch(set.id, { leader: leader || undefined });
-              }}
-            />
-          </label>
+              {collapseMeta ? 'Edit details' : 'Hide details'}
+            </button>
+          </div>
+          {!collapseMeta ? (
+            <div class="set-editor-v2__meta-row">
+              <label class="field">
+                <span class="field__label">{t('set.date')}</span>
+                <input
+                  class="field__input"
+                  type="date"
+                  value={set.date}
+                  lang="en-IN"
+                  onClick={(e) => {
+                    try {
+                      (e.currentTarget as HTMLInputElement & { showPicker?: () => void }).showPicker?.();
+                    } catch {
+                      /* unsupported */
+                    }
+                  }}
+                  onInput={(e) => patch(set.id, { date: e.currentTarget.value })}
+                />
+              </label>
+              <label class="field">
+                <span class="field__label">{t('set.time')}</span>
+                <input
+                  class="field__input"
+                  type="time"
+                  value={set.time ?? ''}
+                  onInput={(e) => patch(set.id, { time: e.currentTarget.value || undefined })}
+                />
+              </label>
+              <label class="field">
+                <span class="field__label">{t('set.service')}</span>
+                <select
+                  class="field__input"
+                  value={set.service}
+                  onChange={(e) => patch(set.id, { service: e.currentTarget.value as ServiceType })}
+                >
+                  {SERVICES.map((s) => (
+                    <option value={s} key={s}>
+                      {serviceLabel(s)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label class="field">
+                <span class="field__label">{t('set.leader')}</span>
+                <input
+                  class="field__input"
+                  type="text"
+                  maxLength={80}
+                  value={set.leader ?? ''}
+                  onInput={(e) => {
+                    const leader = e.currentTarget.value.slice(0, 80);
+                    patch(set.id, { leader: leader || undefined });
+                  }}
+                />
+              </label>
+            </div>
+          ) : null}
         </div>
       </header>
 
@@ -488,6 +624,44 @@ export default function SetEditorV2() {
       <div class="visually-hidden" aria-live="polite">
         {liveMsg}
       </div>
+      <div class="set-editor-v2__workspace">
+        {showTocRail ? (
+          <aside class="set-editor-v2__toc" aria-label="Sections">
+            <div class="set-editor-v2__toc-head">
+              <span class="field__label">Sections</span>
+              <input
+                class="set-editor-v2__toc-resize"
+                type="range"
+                min={160}
+                max={280}
+                step={8}
+                value={tocWidth}
+                aria-label="Section panel width"
+                onInput={(e) => {
+                  const w = Number(e.currentTarget.value);
+                  setTocWidth(w);
+                  writeEditorUi({ tocWidth: w });
+                }}
+              />
+            </div>
+            <nav class="set-editor-v2__toc-list">
+              {headings.map((h) => (
+                <button
+                  key={h.uid}
+                  type="button"
+                  class={effectiveTarget === h.uid ? 'set-editor-v2__toc-item is-on' : 'set-editor-v2__toc-item'}
+                  onClick={() => {
+                    setTargetHeading(h.uid);
+                    document.getElementById(`row-${h.uid}`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+                  }}
+                >
+                  {h.text}
+                </button>
+              ))}
+            </nav>
+          </aside>
+        ) : null}
+        <div class="set-editor-v2__main">
       <ol class="set-editor-v2__list">
         {set.rows.map((r, idx) => {
           const nextIsHeading =
@@ -504,6 +678,7 @@ export default function SetEditorV2() {
             const isRenaming = renamingUid === r.id;
             return (
               <li
+                id={`row-${r.id}`}
                 class={`shead${isTarget ? ' target' : ''}`}
                 key={r.id}
                 draggable
@@ -955,6 +1130,8 @@ export default function SetEditorV2() {
       </ol>
 
       {set.items.length === 0 ? <p class="muted set-editor-v2__empty">{t('set.empty')}</p> : null}
+        </div>
+      </div>
 
       <div class="set-editor-v2__spacer" aria-hidden="true" />
 
@@ -1114,8 +1291,35 @@ export default function SetEditorV2() {
                   onInput={(e) => setSlideBody(e.currentTarget.value)}
                 />
               </label>
+              <label class="field">
+                <span class="field__label">Secondary line (optional)</span>
+                <input
+                  class="field__input"
+                  type="text"
+                  maxLength={200}
+                  value={slideSecondary}
+                  placeholder="Attribution, cue, or note"
+                  onInput={(e) => setSlideSecondary(e.currentTarget.value)}
+                />
+              </label>
             </>
           ) : null}
+          <span class="field__label">Alignment</span>
+          <div class="chips" role="group" aria-label="This slide alignment">
+            <button type="button" class={slideAlign === '' ? 'chip on' : 'chip'} onClick={() => setSlideAlign('')}>
+              Set default
+            </button>
+            {(['center', 'left'] as SlideAlign[]).map((al) => (
+              <button
+                key={al}
+                type="button"
+                class={slideAlign === al ? 'chip on' : 'chip'}
+                onClick={() => setSlideAlign(al)}
+              >
+                {al === 'center' ? 'Centre' : 'Left'}
+              </button>
+            ))}
+          </div>
           <span class="field__label">Background (optional override)</span>
           <div class="chips" role="group" aria-label="This slide background">
             <button
@@ -1167,8 +1371,10 @@ export default function SetEditorV2() {
                   style: slideStyle,
                   ...(slideTitle.trim() ? { title: slideTitle.trim() } : {}),
                   ...(slideBody.trim() ? { body: slideBody.trim() } : {}),
+                  ...(slideSecondary.trim() ? { secondary: slideSecondary.trim() } : {}),
                   ...(slideBg ? { bg: slideBg } : {}),
                   ...(slideScale ? { textScale: slideScale } : {}),
+                  ...(slideAlign ? { align: slideAlign } : {}),
                 };
                 const rows = [...set.rows];
                 if (slideAfterIdx !== null && slideAfterIdx >= 0 && slideAfterIdx < rows.length) {
@@ -1180,8 +1386,10 @@ export default function SetEditorV2() {
                 setSlideOpen(false);
                 setSlideTitle('');
                 setSlideBody('');
+                setSlideSecondary('');
                 setSlideBg('');
                 setSlideScale('');
+                setSlideAlign('');
                 flashSaved();
               }}
             >
