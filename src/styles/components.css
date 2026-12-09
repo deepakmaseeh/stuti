@@ -1793,19 +1793,11 @@ select.field__input { appearance: none; background-image: linear-gradient(45deg,
   flex-wrap: wrap;
   justify-content: flex-end;
 }
-.set-editor-v2__rail-toggle {
-  display: none;
-  padding: 4px 10px;
-  font-size: 13px;
-}
 .set-editor-v2__workspace {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--s4);
   align-items: start;
-}
-.set-editor-v2__toc {
-  display: none;
 }
 .set-editor-v2__main {
   min-width: 0;
@@ -1992,55 +1984,7 @@ select.field__input { appearance: none; background-image: linear-gradient(45deg,
   gap: var(--s3);
   margin: var(--s3) 0 var(--s4);
 }
-.set-editor-v2__toc-head {
-  display: flex;
-  flex-direction: column;
-  gap: var(--s2);
-  margin-bottom: var(--s3);
-}
-.set-editor-v2__toc-resize {
-  width: 100%;
-  accent-color: var(--ribbon);
-}
-.set-editor-v2__toc-list {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-.set-editor-v2__toc-item {
-  text-align: left;
-  border: 1px solid var(--line);
-  background: var(--card);
-  color: var(--ink);
-  border-radius: var(--r-sm);
-  padding: 8px 10px;
-  font-size: var(--text-sm);
-  font-weight: 600;
-  cursor: pointer;
-}
-.set-editor-v2__toc-item.is-on {
-  border-color: var(--ribbon);
-  background: color-mix(in oklab, var(--ribbon) 12%, var(--card));
-  color: var(--ribbon-ink);
-}
 @media (min-width: 1100px) {
-  .set-editor-v2__rail-toggle {
-    display: inline-flex;
-  }
-  .set-editor-v2.has-toc .set-editor-v2__workspace {
-    grid-template-columns: var(--set-toc-w, 200px) minmax(0, 1fr);
-  }
-  .set-editor-v2.has-toc .set-editor-v2__toc {
-    display: block;
-    position: sticky;
-    top: 0.75rem;
-    max-height: calc(100dvh - 8rem);
-    overflow: auto;
-    padding: var(--s3);
-    border: 1px solid var(--line);
-    border-radius: var(--r-md);
-    background: color-mix(in oklab, var(--card) 85%, var(--page));
-  }
   .set-editor-v2__slide-preview {
     max-width: 28rem;
   }

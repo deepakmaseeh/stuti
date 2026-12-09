@@ -131,8 +131,6 @@ export default function SetEditorV2() {
   const [slideSecondary, setSlideSecondary] = useState('');
   const [collapseDetails, setCollapseDetails] = useState(false);
   const [collapseMeta, setCollapseMeta] = useState(false);
-  const [collapseToc, setCollapseToc] = useState(false);
-  const [tocWidth, setTocWidth] = useState(200);
   const [bgSwatchOpen, setBgSwatchOpen] = useState(false);
   const [noteSt, setNoteSt] = useState('v1');
   const [noteText, setNoteText] = useState('');
@@ -148,8 +146,6 @@ export default function SetEditorV2() {
     const ui = readEditorUi();
     setCollapseDetails(Boolean(ui.collapseDetails));
     setCollapseMeta(Boolean(ui.collapseMeta));
-    setCollapseToc(Boolean(ui.collapseToc));
-    setTocWidth(ui.tocWidth ?? 200);
     addEventListener('stuti:prefs', syncPrefs);
     return () => removeEventListener('stuti:prefs', syncPrefs);
   }, []);
@@ -281,13 +277,8 @@ export default function SetEditorV2() {
     else if (added) showToast(t('set.addedToast'));
   };
 
-  const showTocRail = headings.length > 0 && !collapseToc;
-
   return (
-    <div
-      class={`set-editor-v2${showTocRail ? ' has-toc' : ''}${collapseMeta ? ' meta-collapsed' : ''}`}
-      style={showTocRail ? ({ '--set-toc-w': `${tocWidth}px` } as Record<string, string>) : undefined}
-    >
+    <div class={`set-editor-v2${collapseMeta ? ' meta-collapsed' : ''}`}>
       <header class="set-editor-v2__head">
         <div class="set-editor-v2__nav">
           <a href="/sets/" class="set-editor-v2__back">
@@ -297,21 +288,6 @@ export default function SetEditorV2() {
             <span>{t('sets.back')}</span>
           </a>
           <div class="set-editor-v2__nav-tools">
-            {headings.length > 0 ? (
-              <button
-                type="button"
-                class="btn-v3 sec set-editor-v2__rail-toggle"
-                aria-pressed={!collapseToc}
-                aria-label={collapseToc ? 'Show sections' : 'Hide sections'}
-                onClick={() => {
-                  const next = !collapseToc;
-                  setCollapseToc(next);
-                  writeEditorUi({ collapseToc: next });
-                }}
-              >
-                {collapseToc ? 'Sections' : 'Hide sections'}
-              </button>
-            ) : null}
             <span class={savedFlash ? 'set-editor-v2__saved is-on' : 'set-editor-v2__saved'} aria-live="polite">
               {savedFlash ? t('set.savedFlash') : t('set.autosave')}
             </span>
@@ -658,42 +634,6 @@ export default function SetEditorV2() {
         {liveMsg}
       </div>
       <div class="set-editor-v2__workspace">
-        {showTocRail ? (
-          <aside class="set-editor-v2__toc" aria-label="Sections">
-            <div class="set-editor-v2__toc-head">
-              <span class="field__label">Sections</span>
-              <input
-                class="set-editor-v2__toc-resize"
-                type="range"
-                min={160}
-                max={280}
-                step={8}
-                value={tocWidth}
-                aria-label="Section panel width"
-                onInput={(e) => {
-                  const w = Number(e.currentTarget.value);
-                  setTocWidth(w);
-                  writeEditorUi({ tocWidth: w });
-                }}
-              />
-            </div>
-            <nav class="set-editor-v2__toc-list">
-              {headings.map((h) => (
-                <button
-                  key={h.uid}
-                  type="button"
-                  class={effectiveTarget === h.uid ? 'set-editor-v2__toc-item is-on' : 'set-editor-v2__toc-item'}
-                  onClick={() => {
-                    setTargetHeading(h.uid);
-                    document.getElementById(`row-${h.uid}`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-                  }}
-                >
-                  {h.text}
-                </button>
-              ))}
-            </nav>
-          </aside>
-        ) : null}
         <div class="set-editor-v2__main">
       <ol class="set-editor-v2__list">
         {set.rows.map((r, idx) => {
