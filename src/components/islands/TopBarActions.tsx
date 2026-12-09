@@ -21,8 +21,13 @@ export default function TopBarActions() {
 
   const count = active ? songItems(active).length : 0;
   const shortTitle = active?.title
-    ? active.title.length > 28
-      ? `${active.title.slice(0, 26)}…`
+    ? active.title.length > 22
+      ? `${active.title.slice(0, 20)}…`
+      : active.title
+    : '';
+  const compactTitle = active?.title
+    ? active.title.length > 14
+      ? `${active.title.slice(0, 12)}…`
       : active.title
     : '';
 
@@ -39,15 +44,20 @@ export default function TopBarActions() {
         {active ? (
           <>
             <ListMusic size={16} strokeWidth={1.75} aria-hidden="true" />
-            <b>{shortTitle}</b>
-            <span>
+            <b class="topbar__setpill-title">{shortTitle}</b>
+            <b class="topbar__setpill-title topbar__setpill-title--compact">{compactTitle}</b>
+            <span class="topbar__setpill-count">
               · {count} {count === 1 ? 'song' : 'songs'}
+            </span>
+            <span class="topbar__setpill-count topbar__setpill-count--compact" aria-hidden="true">
+              {count}
             </span>
           </>
         ) : (
           <>
             <Plus size={16} strokeWidth={1.75} aria-hidden="true" />
-            <span>Plan Sunday</span>
+            <span class="topbar__setpill-plan">Plan Sunday</span>
+            <span class="topbar__setpill-plan topbar__setpill-plan--compact">Plan</span>
           </>
         )}
       </button>

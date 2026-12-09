@@ -2,7 +2,7 @@
 import { t } from '../i18n';
 
 interface Props {
-  active?: 'home' | 'search' | 'set' | 'sets' | 'offline';
+  active?: 'home' | 'search' | 'set' | 'sets' | 'lists' | 'offline';
 }
 const { active } = Astro.props;
 const current = active === 'set' ? 'sets' : active;
@@ -25,6 +25,13 @@ const items = [
     href: '/sets/',
     label: t('nav.sets'),
     icon: 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01',
+  },
+  {
+    key: 'lists',
+    href: '/lists/',
+    label: t('nav.lists'),
+    /* Bookmark — distinct from Sets (bullet list) */
+    icon: 'M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z',
   },
   { key: 'offline', href: '/downloads/', label: t('nav.offline'), icon: 'M12 3v12m0 0-5-5m5 5 5-5M5 21h14' },
 ] as const;

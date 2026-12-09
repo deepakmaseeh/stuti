@@ -2,7 +2,16 @@
  * Single source for Order of Service, Present, and PPT slide order.
  * @see STUTI_UI_CORRECTIONS_v1.4.md §4
  */
-import type { BridgedWorshipSet, ItemRow, SetRow, SlideRow, SlideStyle, SongRow, WorshipSetV21 } from './schema';
+import type {
+  BridgedWorshipSet,
+  ItemRow,
+  SetRow,
+  SlideBg,
+  SlideRow,
+  SlideStyle,
+  SongRow,
+  WorshipSetV21,
+} from './schema';
 
 export type RunSheetSong = {
   id: string;
@@ -73,7 +82,7 @@ export function parseRepeatMarker(raw: string): { t: string; x: number } {
   return { t, x };
 }
 
-function stanzaId(sec: RunSheetSong['sections'][number], index: number): string {
+function preferredStanzaId(sec: RunSheetSong['sections'][number], index: number): string {
   if (sec.id) return sec.id;
   if (sec.type === 'chorus' || sec.type === 'refrain') return 'c';
   if (sec.type === 'verse') {
@@ -84,10 +93,32 @@ function stanzaId(sec: RunSheetSong['sections'][number], index: number): string 
   return `s${index + 1}`;
 }
 
+/**
+ * Stable unique ids per section. Duplicate labels (e.g. two "Verse 1") get
+ * `#index` suffixes so Present/PPT do not collapse onto the first match.
+ */
+export function assignStanzaIds(
+  sections: RunSheetSong['sections'] | null | undefined,
+): string[] {
+  if (!sections?.length) return [];
+  const seen = new Set<string>();
+  return sections.map((sec, index) => {
+    const base = preferredStanzaId(sec, index);
+    if (base === 'c' || !seen.has(base)) {
+      seen.add(base);
+      return base;
+    }
+    const unique = `${base}#${index}`;
+    seen.add(unique);
+    return unique;
+  });
+}
+
 /** Chorus after each verse; leading chorus kept if the hymn opens with it. */
 export function autoSequence(song: RunSheetSong | null | undefined): string[] {
   if (!song?.sections?.length) return [];
-  const indexed = song.sections.map((s, i) => ({ ...s, _id: stanzaId(s, i), _i: i }));
+  const ids = assignStanzaIds(song.sections);
+  const indexed = song.sections.map((s, i) => ({ ...s, _id: ids[i]!, _i: i }));
   const verses = indexed.filter((s) => s.type === 'verse');
   const chorus = indexed.find((s) => s.type === 'chorus' || s.type === 'refrain');
   if (!chorus) return verses.map((v) => v._id);
@@ -154,7 +185,7 @@ export type BuiltSlide =
       title: string;
       body: string;
       secondary?: string;
-      bg?: 'leather' | 'black' | 'white' | 'maroon';
+      bg?: SlideBg;
       textScale?: 'small' | 'medium' | 'large';
       align?: 'left' | 'center';
     }
@@ -182,8 +213,12 @@ function chunkLines<T>(lines: T[], size = MAX_LINES): T[][] {
 }
 
 function findStanza(song: RunSheetSong, id: string) {
-  const idx = song.sections.findIndex((s, i) => stanzaId(s, i) === id);
+  const ids = assignStanzaIds(song.sections);
+  const idx = ids.indexOf(id);
   if (idx >= 0) return song.sections[idx]!;
+  // Legacy / stored seq without collision suffix
+  const bareIdx = song.sections.findIndex((s, i) => preferredStanzaId(s, i) === id);
+  if (bareIdx >= 0) return song.sections[bareIdx]!;
   if (id === 'c') return song.sections.find((s) => s.type === 'chorus' || s.type === 'refrain');
   const vm = id.match(/^v(\d+)$/i);
   if (vm) {

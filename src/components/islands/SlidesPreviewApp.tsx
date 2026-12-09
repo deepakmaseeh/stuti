@@ -262,10 +262,7 @@ export default function SlidesPreviewApp() {
       </div>
 
       {slides?.length ? (
-        <div
-          class="slides-preview__bar"
-          style={{ position: 'sticky', bottom: 0, zIndex: 10, flexWrap: 'wrap' }}
-        >
+        <div class="slides-preview__bar">
           <a class="btn btn--ghost" href={presentHref}>
             <MonitorPlay size={18} strokeWidth={1.75} aria-hidden="true" />
             <span>Present</span>

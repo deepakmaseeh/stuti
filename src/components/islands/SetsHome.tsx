@@ -20,11 +20,8 @@ import { showToast } from '../../lib/toast';
 import NewSetDialog from './NewSetDialog';
 import SetsCalendar from './SetsCalendar';
 import ShareSheet from './ShareSheet';
-import MyListsView from './MyListsView';
-import { decodeListShare, createCustomList } from '../../lib/mylists';
-import { BookMarked, X } from 'lucide-preact';
 
-type Tab = 'list' | 'mylists' | 'calendar';
+type Tab = 'list' | 'calendar';
 
 function dateParts(iso: string) {
   const [y, m, d] = iso.split('-').map(Number);
@@ -264,9 +261,6 @@ export default function SetsHome() {
   const [shareSet, setShareSet] = useState<WorshipSet | null>(null);
   const [openId, setOpenId] = useState<string | null>(null);
   const [meta, setMeta] = useState<Record<string, MetaRow> | null>(null);
-  const [createListDialog, setCreateListDialog] = useState(false);
-  const [newListTitle, setNewListTitle] = useState('');
-  const [newListDesc, setNewListDesc] = useState('');
   const [month, setMonth] = useState(() => {
     const n = new Date();
     return { y: n.getFullYear(), m: n.getMonth() };
@@ -277,37 +271,23 @@ export default function SetsHome() {
     setDialog(true);
   };
 
-  const handleCreateListSubmit = (e: Event) => {
-    e.preventDefault();
-    if (!newListTitle.trim()) return;
-    const created = createCustomList(newListTitle, newListDesc);
-    setNewListTitle('');
-    setNewListDesc('');
-    setCreateListDialog(false);
-    setTab('mylists');
-    showToast(`Created "${created.title}"`);
-  };
-
   useEffect(() => {
     hydrateSets();
     const refresh = () => setSets(getSets());
     refresh();
     loadMeta().then(setMeta).catch(() => {});
 
-    // Check for ?import_list= in URL
+    // Old My List URLs → dedicated /lists/ page
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
       const code = params.get('import_list');
       if (code) {
-        const decoded = decodeListShare(code);
-        if (decoded) {
-          const list = createCustomList(decoded.title, decoded.description, decoded.songIds);
-          setTab('mylists');
-          showToast(`Imported "${list.title}" with ${list.songIds.length} songs!`);
-        } else {
-          showToast("That share link isn't a valid list");
-        }
-        window.history.replaceState({}, '', window.location.pathname);
+        location.replace(`/lists/?import_list=${encodeURIComponent(code)}`);
+        return;
+      }
+      if (params.get('tab') === 'mylists') {
+        location.replace('/lists/');
+        return;
       }
     }
 
@@ -339,32 +319,19 @@ export default function SetsHome() {
       <header class="sets-home__head">
         <h1>{t('sets.title')}</h1>
         <div class="sets-home__toolbar">
-          {tab === 'mylists' ? (
+          <button type="button" class="btn btn--primary" onClick={() => openNewSet()}>
+            <Plus size={18} strokeWidth={1.75} aria-hidden="true" /> {t('set.newSet')}
+          </button>
+          {tab === 'list' ? (
             <button
               type="button"
-              class="btn btn--primary"
-              onClick={() => setCreateListDialog(true)}
+              class="btn btn--secondary"
+              onClick={useLastWeek}
+              disabled={!past.length}
+              title={!past.length ? t('set.noPast') : undefined}
             >
-              <Plus size={18} strokeWidth={1.75} aria-hidden="true" />
-              <span>New list</span>
+              {t('set.copyLastSunday')}
             </button>
-          ) : tab === 'list' || tab === 'calendar' ? (
-            <>
-              <button type="button" class="btn btn--primary" onClick={() => openNewSet()}>
-                <Plus size={18} strokeWidth={1.75} aria-hidden="true" /> {t('set.newSet')}
-              </button>
-              {tab === 'list' ? (
-                <button
-                  type="button"
-                  class="btn btn--secondary"
-                  onClick={useLastWeek}
-                  disabled={!past.length}
-                  title={!past.length ? t('set.noPast') : undefined}
-                >
-                  {t('set.copyLastSunday')}
-                </button>
-              ) : null}
-            </>
           ) : null}
         </div>
         <div class="sets-home__tabs" role="tablist">
@@ -386,21 +353,10 @@ export default function SetsHome() {
           >
             Calendar
           </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'mylists'}
-            class={tab === 'mylists' ? 'is-active' : undefined}
-            onClick={() => setTab('mylists')}
-          >
-            My list
-          </button>
         </div>
       </header>
 
-      {tab === 'mylists' ? (
-        <MyListsView meta={meta} />
-      ) : tab === 'calendar' ? (
+      {tab === 'calendar' ? (
         <SetsCalendar
           year={month.y}
           month={month.m}
@@ -490,49 +446,6 @@ export default function SetsHome() {
           )}
           onClose={() => setShareSet(null)}
         />
-      ) : null}
-
-      {/* Quick Create Custom Song List Dialog */}
-      {createListDialog ? (
-        <div class="modal-backdrop" onClick={() => setCreateListDialog(false)}>
-          <div class="modal-card" onClick={(e) => e.stopPropagation()}>
-            <div class="modal-head">
-              <h3>Create Custom Church Songbook</h3>
-              <button type="button" class="btn-close" onClick={() => setCreateListDialog(false)}>
-                <X size={20} />
-              </button>
-            </div>
-            <form onSubmit={handleCreateListSubmit}>
-              <div class="form-group">
-                <label>List Title (e.g. Sunday Regulars, Choir Songs)</label>
-                <input
-                  type="text"
-                  placeholder="Church Song List Title"
-                  required
-                  value={newListTitle}
-                  onInput={(e) => setNewListTitle((e.target as HTMLInputElement).value)}
-                />
-              </div>
-              <div class="form-group">
-                <label>Description / Church Note</label>
-                <textarea
-                  placeholder="Regular songs for weekly church gatherings..."
-                  rows={2}
-                  value={newListDesc}
-                  onInput={(e) => setNewListDesc((e.target as HTMLTextAreaElement).value)}
-                />
-              </div>
-              <div class="modal-foot">
-                <button type="button" class="abtn" onClick={() => setCreateListDialog(false)}>
-                  Cancel
-                </button>
-                <button type="submit" class="abtn pri">
-                  Create List
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
       ) : null}
     </div>
   );

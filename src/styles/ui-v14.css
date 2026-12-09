@@ -61,11 +61,13 @@
   max-width: 220px;
   cursor: pointer;
 }
-.topbar__setpill b {
+.topbar__setpill b,
+.topbar__setpill-title {
   color: var(--gold);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+  min-width: 0;
 }
 .topbar__setpill-dot {
   width: 8px;
@@ -73,6 +75,33 @@
   border-radius: 50%;
   background: var(--ok);
   flex: none;
+}
+.topbar__setpill-title--compact,
+.topbar__setpill-count--compact,
+.topbar__setpill-plan--compact {
+  display: none;
+}
+/* Split desktop: shorten the active-set chip so Lists/Offline stay visible */
+@media (min-width: 900px) and (max-width: 1279.98px) {
+  .topbar__setpill {
+    max-width: 148px;
+    gap: 6px;
+    padding: 6px 10px;
+  }
+  .topbar__setpill-title,
+  .topbar__setpill-count,
+  .topbar__setpill-plan {
+    display: none;
+  }
+  .topbar__setpill-title--compact,
+  .topbar__setpill-count--compact,
+  .topbar__setpill-plan--compact {
+    display: inline;
+  }
+  .topbar__setpill-count--compact {
+    font-variant-numeric: tabular-nums;
+    opacity: 0.9;
+  }
 }
 .topbar__nav-link[aria-current='page'] {
   background: color-mix(in oklch, var(--leather) 88%, black);

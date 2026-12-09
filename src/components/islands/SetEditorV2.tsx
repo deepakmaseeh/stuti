@@ -31,8 +31,9 @@ import type {
   VerseNote,
 } from '../../lib/sets/schema';
 import {
-  BUILTIN_SLIDE_THEMES,
+  ALL_SLIDE_BGS,
   resolveSlideLook,
+  SLIDE_BG_HEX,
   SLIDE_BG_LABEL,
   SLIDE_SCALE_LABEL,
   slideLookCssVars,
@@ -47,7 +48,7 @@ import Sheet from './Sheet';
 import SongsPicker from './SongsPicker';
 
 const KEY_CHIPS = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'] as const;
-const SLIDE_BGS: SlideBg[] = ['leather', 'black', 'white', 'maroon'];
+const SLIDE_BGS: SlideBg[] = ALL_SLIDE_BGS;
 const SLIDE_SCALES: SlideTextScale[] = ['small', 'medium', 'large'];
 
 function mergeTheme(prev: SlideTheme | undefined, patch: Partial<SlideTheme>): SlideTheme {
@@ -132,6 +133,7 @@ export default function SetEditorV2() {
   const [collapseMeta, setCollapseMeta] = useState(false);
   const [collapseToc, setCollapseToc] = useState(false);
   const [tocWidth, setTocWidth] = useState(200);
+  const [bgSwatchOpen, setBgSwatchOpen] = useState(false);
   const [noteSt, setNoteSt] = useState('v1');
   const [noteText, setNoteText] = useState('');
   const [noteMode, setNoteMode] = useState<'inline' | 'slide'>('inline');
@@ -360,60 +362,91 @@ export default function SetEditorV2() {
           </div>
           {!collapseDetails ? (
             <>
-              <span class="field__label">Theme presets</span>
-              <div class="chips" role="group" aria-label="Built-in slide themes">
-                {BUILTIN_SLIDE_THEMES.map((preset) => (
-                  <button
-                    key={preset.id}
-                    type="button"
-                    class={
-                      (set.slideTheme?.bg ?? 'leather') === preset.theme.bg &&
-                      (set.slideTheme?.textScale ?? 'medium') === preset.theme.textScale
-                        ? 'chip on'
-                        : 'chip'
-                    }
-                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, preset.theme) })}
-                  >
-                    {preset.name}
-                  </button>
-                ))}
+              <div class="set-editor-v2__studio-row">
+                <div class="field set-editor-v2__swatch-field">
+                  <span class="field__label">Color</span>
+                  <div class="set-editor-v2__swatch-wrap">
+                    <button
+                      type="button"
+                      class="set-editor-v2__swatch-btn"
+                      aria-expanded={bgSwatchOpen}
+                      aria-haspopup="listbox"
+                      title={SLIDE_BG_LABEL[set.slideTheme?.bg ?? 'leather']}
+                      onClick={() => setBgSwatchOpen((v) => !v)}
+                    >
+                      <span
+                        class="set-editor-v2__swatch-chip"
+                        style={{ background: `#${SLIDE_BG_HEX[set.slideTheme?.bg ?? 'leather']}` }}
+                        aria-hidden="true"
+                      />
+                      <span>{SLIDE_BG_LABEL[set.slideTheme?.bg ?? 'leather']}</span>
+                    </button>
+                    {bgSwatchOpen ? (
+                      <div class="set-editor-v2__swatch-pop" role="listbox" aria-label="Slide background">
+                        {SLIDE_BGS.map((bg) => (
+                          <button
+                            key={bg}
+                            type="button"
+                            role="option"
+                            aria-selected={(set.slideTheme?.bg ?? 'leather') === bg}
+                            class={
+                              (set.slideTheme?.bg ?? 'leather') === bg
+                                ? 'set-editor-v2__swatch-option is-on'
+                                : 'set-editor-v2__swatch-option'
+                            }
+                            onClick={() => {
+                              patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { bg }) });
+                              setBgSwatchOpen(false);
+                            }}
+                          >
+                            <span
+                              class="set-editor-v2__swatch-chip"
+                              style={{ background: `#${SLIDE_BG_HEX[bg]}` }}
+                              aria-hidden="true"
+                            />
+                            <span>{SLIDE_BG_LABEL[bg]}</span>
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
+                </div>
+                <div class="field set-editor-v2__size-field">
+                  <span class="field__label">Size</span>
+                  <div class="set-editor-v2__size-roller" role="group" aria-label="Slide text size">
+                    {SLIDE_SCALES.map((sc) => (
+                      <button
+                        key={sc}
+                        type="button"
+                        class={
+                          (set.slideTheme?.textScale ?? 'medium') === sc
+                            ? 'set-editor-v2__size-opt is-on'
+                            : 'set-editor-v2__size-opt'
+                        }
+                        onClick={() =>
+                          patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { textScale: sc }) })
+                        }
+                      >
+                        {SLIDE_SCALE_LABEL[sc]}
+                      </button>
+                    ))}
+                  </div>
+                </div>
               </div>
-              <span class="field__label">Background</span>
-              <div class="chips" role="group" aria-label="Slide background">
-                {SLIDE_BGS.map((bg) => (
-                  <button
-                    key={bg}
-                    type="button"
-                    class={(set.slideTheme?.bg ?? 'leather') === bg ? 'chip on' : 'chip'}
-                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { bg }) })}
-                  >
-                    {SLIDE_BG_LABEL[bg]}
-                  </button>
-                ))}
-              </div>
-              <div class="chips" role="group" aria-label="Slide text size" style={{ marginTop: 6 }}>
-                {SLIDE_SCALES.map((sc) => (
-                  <button
-                    key={sc}
-                    type="button"
-                    class={(set.slideTheme?.textScale ?? 'medium') === sc ? 'chip on' : 'chip'}
-                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { textScale: sc }) })}
-                  >
-                    {SLIDE_SCALE_LABEL[sc]}
-                  </button>
-                ))}
-              </div>
-              <div class="chips" role="group" aria-label="Slide text alignment" style={{ marginTop: 6 }}>
-                {(['center', 'left'] as SlideAlign[]).map((al) => (
-                  <button
-                    key={al}
-                    type="button"
-                    class={(set.slideTheme?.align ?? 'center') === al ? 'chip on' : 'chip'}
-                    onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { align: al }) })}
-                  >
-                    {al === 'center' ? 'Centre' : 'Left'}
-                  </button>
-                ))}
+              <div class="field">
+                <span class="field__label">Align</span>
+                <div class="chips" role="group" aria-label="Slide text alignment">
+                  {(['center', 'left'] as SlideAlign[]).map((al) => (
+                    <button
+                      key={al}
+                      type="button"
+                      class={(set.slideTheme?.align ?? 'center') === al ? 'chip on' : 'chip'}
+                      onClick={() => patch(set.id, { slideTheme: mergeTheme(set.slideTheme, { align: al }) })}
+                    >
+                      {al === 'center' ? 'Centre' : 'Left'}
+                    </button>
+                  ))}
+                </div>
               </div>
               {(() => {
                 const look = resolveSlideLook(set.slideTheme);
@@ -1174,49 +1207,51 @@ export default function SetEditorV2() {
             <path d="m8.6 13.4 6.7 3.9M15.3 6.7l-6.7 3.9" />
           </Icon>
         </button>
-        <button
-          type="button"
-          class={moreOpen ? 'btn btn--secondary btn--icon is-on' : 'btn btn--secondary btn--icon'}
-          aria-label={t('set.more')}
-          aria-expanded={moreOpen}
-          title={t('set.more')}
-          onClick={() => setMoreOpen((v) => !v)}
-        >
-          <Icon>
-            <circle cx="12" cy="6" r="1.25" fill="currentColor" stroke="none" />
-            <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none" />
-            <circle cx="12" cy="18" r="1.25" fill="currentColor" stroke="none" />
-          </Icon>
-        </button>
-      </div>
-
-      {moreOpen ? (
-        <div class="set-editor-v2__more">
+        <div class="set-editor-v2__more-wrap">
           <button
             type="button"
-            class="btn btn--ghost"
-            onClick={() => {
-              const copy = duplicateSet(set.id);
-              setMoreOpen(false);
-              if (copy) location.href = `/sets/edit/?id=${encodeURIComponent(copy.id)}`;
-            }}
+            class={moreOpen ? 'btn btn--secondary btn--icon is-on' : 'btn btn--secondary btn--icon'}
+            aria-label={t('set.more')}
+            aria-expanded={moreOpen}
+            title={t('set.more')}
+            onClick={() => setMoreOpen((v) => !v)}
           >
-            Duplicate
+            <Icon>
+              <circle cx="12" cy="6" r="1.25" fill="currentColor" stroke="none" />
+              <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none" />
+              <circle cx="12" cy="18" r="1.25" fill="currentColor" stroke="none" />
+            </Icon>
           </button>
-          <label class="btn btn--ghost">
-            Change date
-            <input
-              type="date"
-              class="visually-hidden"
-              value={set.date}
-              onChange={(e) => {
-                patch(set.id, { date: e.currentTarget.value });
-                setMoreOpen(false);
-              }}
-            />
-          </label>
+          {moreOpen ? (
+            <div class="set-editor-v2__more" role="menu">
+              <button
+                type="button"
+                class="btn btn--ghost"
+                role="menuitem"
+                onClick={() => {
+                  const copy = duplicateSet(set.id);
+                  setMoreOpen(false);
+                  if (copy) location.href = `/sets/edit/?id=${encodeURIComponent(copy.id)}`;
+                }}
+              >
+                Duplicate
+              </button>
+              <label class="btn btn--ghost">
+                Change date
+                <input
+                  type="date"
+                  class="visually-hidden"
+                  value={set.date}
+                  onChange={(e) => {
+                    patch(set.id, { date: e.currentTarget.value });
+                    setMoreOpen(false);
+                  }}
+                />
+              </label>
+            </div>
+          ) : null}
         </div>
-      ) : null}
+      </div>
 
       {shareOpen ? (
         <ShareSheet open set={set} titles={titles} onClose={() => setShareOpen(false)} />

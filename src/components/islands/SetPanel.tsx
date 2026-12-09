@@ -74,6 +74,7 @@ export default function SetPanel({ currentId = '' }: { currentId?: string }) {
   for (const s of songs) {
     if (meta?.[s.songId]) titles[s.songId] = meta[s.songId]![0];
   }
+
   const badgeFor = (songId: string, book?: string) => {
     const row = meta?.[songId];
     if (!row) return book ?? '';
@@ -165,16 +166,16 @@ export default function SetPanel({ currentId = '' }: { currentId?: string }) {
             <FileText size={22} strokeWidth={1.75} aria-hidden="true" />
             <span>PDF</span>
           </a>
-          <button
-            type="button"
+          <a
             class="set-panel__tile"
+            href={songs.length ? `/slides/?set=${encodeURIComponent(active.id)}` : undefined}
+            aria-disabled={!songs.length}
             data-feature="ppt"
-            onClick={() => setShareOpen(true)}
-            title="PowerPoint & share"
+            title="Open slides / PowerPoint"
           >
             <Presentation size={22} strokeWidth={1.75} aria-hidden="true" />
             <span>PPT</span>
-          </button>
+          </a>
           <button
             type="button"
             class="set-panel__tile"

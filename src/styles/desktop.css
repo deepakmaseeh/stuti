@@ -655,20 +655,34 @@ html[data-desktop] .song-header__search {
   gap: 1rem;
   text-align: center;
 }
+/* Themed Present — colours come from --slide-* (resolveSlideLook) */
+.present--themed {
+  background: var(--slide-bg, #3d2418);
+  color: var(--slide-body, #f7f2ea);
+}
+.present--themed .present__sec,
+.present--themed .present__badge,
+.present--themed .present__exit {
+  color: var(--slide-title, #e9c46a);
+}
+.present--themed .present__r,
+.present--themed .present__e {
+  color: var(--slide-muted, #c9b8a0);
+}
 .present--maroon {
   background: #2e1418;
   color: #f7f2ea;
 }
 .present--black {
-  background: #000;
-  color: #fff;
+  background: var(--slide-bg, #000);
+  color: var(--slide-body, #fff);
 }
 .present--black .present__r {
   color: #e8c547;
 }
 .present--white {
-  background: #fff;
-  color: #111;
+  background: var(--slide-bg, #fff);
+  color: var(--slide-body, #111);
 }
 .present--white .present__r {
   color: #5c4a1e;

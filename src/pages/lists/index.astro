@@ -1,0 +1,19 @@
+---
+import AppShell from '../../components/AppShell.astro';
+import ListsHome from '../../components/islands/ListsHome';
+import { site } from '../../site.config';
+import { t } from '../../i18n';
+---
+
+<AppShell
+  title={`${t('nav.lists')} | ${site.name}`}
+  description="Save custom church song lists on this device and share them offline."
+  active="lists"
+>
+  <noscript>
+    <p class="notice">
+      {t('search.noJs')} <a href="/books/">{t('books.title')}</a>
+    </p>
+  </noscript>
+  <ListsHome client:load />
+</AppShell>

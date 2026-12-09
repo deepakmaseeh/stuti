@@ -59,7 +59,18 @@ export const SlideStyle = z.enum(['text', 'verse', 'announce', 'blank']);
 export type SlideStyle = z.infer<typeof SlideStyle>;
 
 /** Brand solids for Present / PPT (fixed 16:9). */
-export const SlideBg = z.enum(['leather', 'black', 'white', 'maroon']);
+export const SlideBg = z.enum([
+  'leather',
+  'maroon',
+  'burgundy',
+  'navy',
+  'forest',
+  'slate',
+  'charcoal',
+  'black',
+  'cream',
+  'white',
+]);
 export type SlideBg = z.infer<typeof SlideBg>;
 
 export const SlideTextScale = z.enum(['small', 'medium', 'large']);

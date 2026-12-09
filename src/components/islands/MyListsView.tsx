@@ -30,6 +30,7 @@ import {
   updateCustomList,
   type CustomSongList,
 } from '../../lib/mylists';
+import { menuPlacement, type MenuPlacement } from '../../lib/menu-placement';
 import { copyText, shareLink } from '../../lib/share';
 import { whatsappShareUrl } from '../../lib/whatsapp-text';
 import { showToast } from '../../lib/toast';
@@ -49,8 +50,9 @@ export default function MyListsView({
 }: {
   meta: Record<string, MetaRow> | null;
 }) {
-  const [lists, setLists] = useState<CustomSongList[]>(() => getMyLists());
-  const [expandedId, setExpandedId] = useState<string | null>(() => lists[0]?.id ?? null);
+  const [ready, setReady] = useState(false);
+  const [lists, setLists] = useState<CustomSongList[]>([]);
+  const [expandedId, setExpandedId] = useState<string | null>(null);
   const [createOpen, setCreateOpen] = useState(false);
   const [newTitle, setNewTitle] = useState('');
   const [newDesc, setNewDesc] = useState('');
@@ -58,7 +60,9 @@ export default function MyListsView({
   const [editList, setEditList] = useState<CustomSongList | null>(null);
   const [pickingListId, setPickingListId] = useState<string | null>(null);
   const [menuOpenId, setMenuOpenId] = useState<string | null>(null);
+  const [menuPlace, setMenuPlace] = useState<MenuPlacement>('down');
   const [songMenuKey, setSongMenuKey] = useState<string | null>(null);
+  const [songMenuPlace, setSongMenuPlace] = useState<MenuPlacement>('down');
   const [canNativeShare, setCanNativeShare] = useState(false);
   const [exporting, setExporting] = useState(false);
 
@@ -67,6 +71,10 @@ export default function MyListsView({
   }, []);
 
   useEffect(() => {
+    const next = getMyLists();
+    setLists(next);
+    setExpandedId((cur) => cur ?? next[0]?.id ?? null);
+    setReady(true);
     const handler = () => setLists(getMyLists());
     window.addEventListener('stuti:mylists:changed', handler);
     return () => window.removeEventListener('stuti:mylists:changed', handler);
@@ -152,6 +160,16 @@ export default function MyListsView({
 
   const currentPickingList = lists.find((l) => l.id === pickingListId);
 
+  if (!ready) {
+    return (
+      <div class="mylists-page">
+        <p class="empty-hint" style={{ marginTop: 24 }}>
+          Loading lists…
+        </p>
+      </div>
+    );
+  }
+
   return (
     <div class="mylists-page">
       {lists.length === 0 ? (
@@ -211,13 +229,25 @@ export default function MyListsView({
                         onClick={(e) => {
                           e.stopPropagation();
                           setSongMenuKey(null);
-                          setMenuOpenId(isMenuOpen ? null : list.id);
+                          if (isMenuOpen) {
+                            setMenuOpenId(null);
+                            return;
+                          }
+                          setMenuPlace(menuPlacement(e.currentTarget.getBoundingClientRect()));
+                          setMenuOpenId(list.id);
                         }}
                       >
                         <EllipsisVertical size={17} />
                       </button>
                       {isMenuOpen ? (
-                        <div class="mylist-dropdown-menu" onClick={(e) => e.stopPropagation()}>
+                        <div
+                          class={
+                            menuPlace === 'up'
+                              ? 'mylist-dropdown-menu mylist-dropdown-menu--up'
+                              : 'mylist-dropdown-menu'
+                          }
+                          onClick={(e) => e.stopPropagation()}
+                        >
                           <button
                             type="button"
                             class="dropdown-item"
@@ -316,14 +346,25 @@ export default function MyListsView({
                                   onClick={(e) => {
                                     e.stopPropagation();
                                     setMenuOpenId(null);
-                                    setSongMenuKey(songOpen ? null : songKey);
+                                    if (songOpen) {
+                                      setSongMenuKey(null);
+                                      return;
+                                    }
+                                    setSongMenuPlace(
+                                      menuPlacement(e.currentTarget.getBoundingClientRect()),
+                                    );
+                                    setSongMenuKey(songKey);
                                   }}
                                 >
                                   <EllipsisVertical size={16} />
                                 </button>
                                 {songOpen ? (
                                   <div
-                                    class="mylist-dropdown-menu mylist-dropdown-menu--song"
+                                    class={
+                                      songMenuPlace === 'up'
+                                        ? 'mylist-dropdown-menu mylist-dropdown-menu--song mylist-dropdown-menu--up'
+                                        : 'mylist-dropdown-menu mylist-dropdown-menu--song'
+                                    }
                                     onClick={(e) => e.stopPropagation()}
                                   >
                                     <a class="dropdown-item" href={`/song/${id}/`}>
@@ -489,7 +530,8 @@ export default function MyListsView({
               </button>
             </div>
             <p class="muted" style={{ fontSize: 14, marginBottom: 12 }}>
-              Share, copy, or export this list for your team.
+              Offline share link (works without cloud). Longer lists make a longer link — nothing is
+              uploaded automatically.
             </p>
             <div class="share-options-grid share-options-grid--tiles">
               <a

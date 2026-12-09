@@ -177,7 +177,7 @@ function songLabel(meta: ListMeta | Record<string, unknown>, id: string): { name
 
 export function listImportUrl(list: CustomSongList, siteUrl = 'https://stutisong.in'): string {
   const code = encodeListShare(list);
-  return `${siteUrl}/sets/?import_list=${encodeURIComponent(code)}`;
+  return `${siteUrl}/lists/?import_list=${encodeURIComponent(code)}`;
 }
 
 /** Plain numbered song list (for copy / print header). */

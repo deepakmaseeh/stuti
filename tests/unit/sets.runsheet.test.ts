@@ -46,6 +46,17 @@ describe('autoSequence', () => {
       }),
     ).toEqual(['v1', 'v2']);
   });
+
+  it('keeps duplicate Verse labels as distinct sequence ids', () => {
+    const dup: RunSheetSong = {
+      ...songA,
+      sections: [
+        { type: 'verse', label: 'Verse 1', lines: [{ n: 'Line A' }] },
+        { type: 'verse', label: 'Verse 1', lines: [{ n: 'Line B' }, { n: 'Line C' }] },
+      ],
+    };
+    expect(autoSequence(dup)).toEqual(['v1', 'v1#1']);
+  });
 });
 
 describe('buildRunSheet', () => {
