@@ -2,15 +2,16 @@ import type { ComponentChildren } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import {
   CalendarPlus,
-  Check,
   FileText,
   Link,
+  Link2,
   MonitorPlay,
   Presentation,
   Printer,
   QrCode,
   Share2,
 } from 'lucide-preact';
+import { FLAGS } from '../../config/flags';
 import { t } from '../../i18n';
 import type { BookBundle, BookBundleSong } from '../../lib/book-bundle';
 import { downloadIcs } from '../../lib/ics';
@@ -27,6 +28,22 @@ import { showToast } from '../../lib/toast';
 import { worshipSetWhatsAppText, whatsappShareUrl } from '../../lib/whatsapp-text';
 import { site } from '../../site.config';
 import Sheet from './Sheet';
+
+/** True when product flag is on, or local Worker responds without short_link_disabled. */
+async function probeShortLinkAvailable(): Promise<boolean> {
+  if (FLAGS.shortLinkShare) return true;
+  try {
+    const res = await fetch('/api/share', {
+      method: 'GET',
+      headers: { Accept: 'application/json' },
+    });
+    const data: unknown = await res.json().catch(() => null);
+    if (!data || typeof data !== 'object') return false;
+    return (data as { error?: string }).error !== 'short_link_disabled';
+  } catch {
+    return false;
+  }
+}
 
 type Props = {
   open: boolean;
@@ -65,6 +82,8 @@ export default function ShareSheet({ open, onClose, set, titles = {} }: Props) {
   const [qrFull, setQrFull] = useState(false);
   const [building, setBuilding] = useState(false);
   const [canNativeShare, setCanNativeShare] = useState(false);
+  const [shortLinkOk, setShortLinkOk] = useState(false);
+  const [shortBusy, setShortBusy] = useState(false);
 
   const code = encodeWorshipSet(set);
   const shareUrl = setShareUrl(code);
@@ -77,6 +96,17 @@ export default function ShareSheet({ open, onClose, set, titles = {} }: Props) {
   useEffect(() => {
     setCanNativeShare(typeof navigator !== 'undefined' && !!navigator.share);
   }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    let alive = true;
+    void probeShortLinkAvailable().then((ok) => {
+      if (alive) setShortLinkOk(ok);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -127,6 +157,33 @@ export default function ShareSheet({ open, onClose, set, titles = {} }: Props) {
       showToast(t('desktop.previewError'));
     } finally {
       setBuilding(false);
+    }
+  };
+
+  /** Explicit confirm only — never auto-upload; payload is the encoded share snapshot. */
+  const createShortLink = async () => {
+    if (shortBusy || !shortLinkOk) return;
+    if (!window.confirm(t('set.shortLinkConfirm'))) return;
+    setShortBusy(true);
+    showToast(t('set.shortLinkBusy'));
+    try {
+      const res = await fetch('/api/share', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ payload: code }),
+      });
+      const data = (await res.json().catch(() => null)) as
+        | { ok?: boolean; url?: string; error?: string }
+        | null;
+      if (!res.ok || !data?.ok || !data.url) {
+        showToast(t('set.shortLinkFail'));
+        return;
+      }
+      await copyText(data.url, t('set.shortLinkDone'));
+    } catch {
+      showToast(t('set.shortLinkFail'));
+    } finally {
+      setShortBusy(false);
     }
   };
 
@@ -190,7 +247,11 @@ export default function ShareSheet({ open, onClose, set, titles = {} }: Props) {
           {imgSrc ? <img src={imgSrc} width={140} height={140} alt="" /> : <QrCode size={48} />}
         </button>
         <p class="share-sheet__scan muted">Scan to follow this set</p>
-        {shareUrl.length > MAX_SHARE_URL ? <p class="notice">{t('set.tooLong')}</p> : null}
+        {shareUrl.length > MAX_SHARE_URL ? (
+          <p class="notice">
+            {t('set.tooLong')}
+          </p>
+        ) : null}
 
         <div class="share-sheet__tiles">
           <Tile label="WhatsApp" href={whatsappShareUrl(waText)} external>
@@ -207,6 +268,15 @@ export default function ShareSheet({ open, onClose, set, titles = {} }: Props) {
           >
             <Link size={24} strokeWidth={1.75} />
           </Tile>
+          {shortLinkOk ? (
+            <Tile
+              label={t('set.shortLink')}
+              disabled={shortBusy}
+              onClick={() => void createShortLink()}
+            >
+              <Link2 size={24} strokeWidth={1.75} />
+            </Tile>
+          ) : null}
           {canNativeShare ? (
             <Tile
               label="Share…"

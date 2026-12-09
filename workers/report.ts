@@ -1,6 +1,8 @@
 /** Cloudflare Worker: static assets + POST /api/report → Google Form → Sheet. */
 
-export interface Env {
+import { handleShareApi, type ShareEnv } from './share-d1';
+
+export interface Env extends ShareEnv {
   ASSETS: Fetcher;
   /** e.g. https://docs.google.com/forms/d/e/XXXX/formResponse */
   GOOGLE_FORM_ACTION_URL?: string;
@@ -223,6 +225,9 @@ export default {
     const url = new URL(request.url);
     const allow = env.APP_ORIGIN || 'https://stutisong.in';
     const origin = request.headers.get('Origin');
+
+    const shareRes = await handleShareApi(request, env, url);
+    if (shareRes) return shareRes;
 
     if (url.pathname.startsWith('/api/admin')) {
       // Password login/logout — no prior auth required (free alternative to Zero Trust).

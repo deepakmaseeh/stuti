@@ -19,6 +19,9 @@ __pycache__/
 .env.*
 !.env.example
 
+# Wrangler local secrets/vars (copy .dev.vars.example → .dev.vars)
+.dev.vars
+
 # test output
 test-results/
 playwright-report/

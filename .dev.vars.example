@@ -1,0 +1,5 @@
+# Copy to .dev.vars (gitignored) for local `wrangler dev` only.
+# Production wrangler.toml keeps SHARE_D1_ENABLED=false — do not flip that for deploy.
+
+SHARE_D1_ENABLED=true
+# Optional: APP_ORIGIN=http://127.0.0.1:8787

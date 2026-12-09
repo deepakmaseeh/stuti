@@ -9,4 +9,10 @@ export const FLAGS = {
   shareSheet: true, // icon share sheet (Phase 4)
   videos: true, // video button + sheet (Phase 5)
   admin: true, // Settings → Editor sign-in → /admin/
+  /**
+   * Optional Cloudflare D1 short-link sharing.
+   * Must stay false in production until a remote D1 database is explicitly approved.
+   * Local Worker can enable via env SHARE_D1_ENABLED=true with local D1 only.
+   */
+  shortLinkShare: false,
 } as const;
