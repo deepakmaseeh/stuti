@@ -14,6 +14,7 @@ import {
 } from 'lucide-preact';
 import { FLAGS } from '../../config/flags';
 import { readPrefs, setPrefs, type Prefs, type Theme } from '../../lib/prefs';
+import { previewBackup } from '../../lib/db';
 import {
   clearRecentHistory,
   exportUserDataWithReports,
@@ -161,9 +162,9 @@ export default function SettingsSheet({ books }: Props) {
           </button>
         </div>
         <div class="sb">
-          {/* 1. Theme */}
+          {/* 1. Appearance */}
           <div class="grp" style={{ marginTop: 4 }}>
-            <span class="lbl">Theme</span>
+            <span class="lbl">Appearance</span>
             <div class="seg3" role="group" aria-label="Theme" data-feature="theme">
               {THEMES.map(([id, label, Icon]) => (
                 <button
@@ -202,9 +203,9 @@ export default function SettingsSheet({ books }: Props) {
             </div>
           </div>
 
-          {/* 3. Songs */}
+          {/* 3. Reading */}
           <div class="grp">
-            <span class="lbl">Songs</span>
+            <span class="lbl">Reading</span>
             <div class="setrow">
               <span>Our church uses</span>
               <div class="v3-sel" style={{ width: 136 }}>
@@ -309,9 +310,13 @@ export default function SettingsSheet({ books }: Props) {
             </div>
           </div>
 
-          {/* 6. Data & backup */}
+          {/* 6. Local data & privacy */}
           <div class="grp">
-            <span class="lbl">Data &amp; backup</span>
+            <span class="lbl">Local data &amp; privacy</span>
+            <p class="muted" style={{ margin: '0 0 8px', fontSize: 13, lineHeight: 1.4 }}>
+              Worship Sets, My Lists and favourites stay on this device. Nothing is uploaded unless you
+              share a set or submit a report.
+            </p>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <button
                 type="button"
@@ -359,6 +364,17 @@ export default function SettingsSheet({ books }: Props) {
                     e.currentTarget.value = '';
                     if (!file) return;
                     void file.text().then(async (text) => {
+                      const preview = previewBackup(text);
+                      if (!preview.compatible) {
+                        showToast(
+                          preview.reason === 'empty'
+                            ? 'That file has no Stuti data'
+                            : preview.reason === 'incompatible'
+                              ? 'That backup version is too new for this app'
+                              : "That file isn't a Stuti backup",
+                        );
+                        return;
+                      }
                       const result = await importUserData(text);
                       if (!result.ok) {
                         showToast(
@@ -369,11 +385,13 @@ export default function SettingsSheet({ books }: Props) {
                         return;
                       }
                       syncFromStorage();
-                      showToast(
-                        result.reports
-                          ? `Restored ${result.keys} keys · ${result.reports} queued reports`
-                          : `Restored ${result.keys} keys`,
-                      );
+                      const parts = [
+                        `${result.keys} keys`,
+                        preview.sets ? `${preview.sets} sets` : '',
+                        preview.mylists ? `${preview.mylists} lists` : '',
+                        result.reports ? `${result.reports} reports` : '',
+                      ].filter(Boolean);
+                      showToast(`Restored ${parts.join(' · ')}`);
                     });
                   }}
                 />

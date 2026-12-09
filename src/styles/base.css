@@ -150,10 +150,17 @@ a {
   width: 100%;
   max-width: min(480px, 100%);
   margin-inline: auto;
-  padding-inline: max(var(--s4), env(safe-area-inset-left, 0px))
-    max(var(--s4), env(safe-area-inset-right, 0px));
+  padding-inline: max(var(--s3), env(safe-area-inset-left, 0px))
+    max(var(--s3), env(safe-area-inset-right, 0px));
   box-sizing: border-box;
   min-width: 0;
+}
+@media (min-width: 900px) {
+  .app-column {
+    max-width: min(52rem, 100%);
+    padding-inline: max(var(--s5), env(safe-area-inset-left, 0px))
+      max(var(--s5), env(safe-area-inset-right, 0px));
+  }
 }
 .desktop-shell,
 .desktop-main {

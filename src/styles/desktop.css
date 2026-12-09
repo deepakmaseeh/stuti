@@ -571,12 +571,20 @@ html[data-desktop] .song-header__search {
   text-decoration: none;
   font-weight: 600;
 }
+.present__custom.is-left,
+.present__custom.is-left .present__line {
+  text-align: left;
+  align-self: stretch;
+  width: min(92vw, 56rem);
+}
 .present__stage {
   flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  min-height: 0;
+  padding-inline: clamp(0.75rem, 3vw, 2rem);
   text-align: center;
   padding: 2rem 8vw;
   gap: 1.5rem;
