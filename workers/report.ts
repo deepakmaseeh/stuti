@@ -1,9 +1,23 @@
 /** Cloudflare Worker: static assets + POST /api/report → Google Form → Sheet. */
 
+import {
+  ADMIN_COOKIE,
+  BODY_LIMITS,
+  adminCookieHeader,
+  isAllowedAdminOrigin,
+  mintAdminSessionToken,
+  parseCookie,
+  readJsonLimited,
+  timingSafeEqual,
+  verifyAdminSessionToken,
+} from './admin-auth';
 import { handleShareApi, type ShareEnv } from './share-d1';
 
+/** Minimal Cloudflare bindings typing (avoids @cloudflare/workers-types in app tsconfig). */
+type AssetFetcher = { fetch: (request: Request) => Promise<Response> };
+
 export interface Env extends ShareEnv {
-  ASSETS: Fetcher;
+  ASSETS: AssetFetcher;
   /** e.g. https://docs.google.com/forms/d/e/XXXX/formResponse */
   GOOGLE_FORM_ACTION_URL?: string;
   /**
@@ -29,38 +43,6 @@ export interface Env extends ShareEnv {
   REPORT_LIMIT?: { limit: (opts: { key: string }) => Promise<{ success: boolean }> };
 }
 
-const ADMIN_COOKIE = 'stuti_admin';
-const ADMIN_COOKIE_MAX_AGE = 60 * 60 * 24 * 30; // 30 days
-
-async function sha256Hex(text: string): Promise<string> {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
-  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
-}
-
-async function adminSessionToken(password: string): Promise<string> {
-  return sha256Hex(`stuti-admin-v1|${password}`);
-}
-
-function parseCookie(header: string | null): Record<string, string> {
-  const out: Record<string, string> = {};
-  if (!header) return out;
-  for (const part of header.split(';')) {
-    const i = part.indexOf('=');
-    if (i < 0) continue;
-    const k = part.slice(0, i).trim();
-    const v = part.slice(i + 1).trim();
-    if (k) out[k] = decodeURIComponent(v);
-  }
-  return out;
-}
-
-function adminCookieHeader(token: string, clear = false): string {
-  if (clear) {
-    return `${ADMIN_COOKIE}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`;
-  }
-  return `${ADMIN_COOKIE}=${encodeURIComponent(token)}; Path=/; Max-Age=${ADMIN_COOKIE_MAX_AGE}; HttpOnly; Secure; SameSite=Lax`;
-}
-
 type AdminAuth =
   | { ok: true; label: string; via: 'access' | 'password' }
   | { ok: false };
@@ -76,15 +58,16 @@ async function authorizeAdmin(request: Request, env: Env): Promise<AdminAuth> {
   }
 
   if (env.ADMIN_PASSWORD) {
-    const expected = await adminSessionToken(env.ADMIN_PASSWORD);
     const cookies = parseCookie(request.headers.get('Cookie'));
-    if (cookies[ADMIN_COOKIE] === expected) {
+    const cookieToken = cookies[ADMIN_COOKIE] ?? '';
+    if (await verifyAdminSessionToken(env.ADMIN_PASSWORD, cookieToken)) {
       return { ok: true, label: 'editor (password)', via: 'password' };
     }
+    // Bearer: accept session tokens only — never the raw admin password.
     const auth = request.headers.get('Authorization')?.trim();
     if (auth?.toLowerCase().startsWith('bearer ')) {
       const bearer = auth.slice(7).trim();
-      if (bearer === env.ADMIN_PASSWORD || bearer === expected) {
+      if (await verifyAdminSessionToken(env.ADMIN_PASSWORD, bearer)) {
         return { ok: true, label: 'editor (password)', via: 'password' };
       }
     }
@@ -232,27 +215,40 @@ export default {
     if (url.pathname.startsWith('/api/admin')) {
       // Password login/logout — no prior auth required (free alternative to Zero Trust).
       if (url.pathname === '/api/admin/login' && request.method === 'POST') {
+        if (!isAllowedAdminOrigin(request, allow)) {
+          return Response.json({ ok: false, error: 'bad_origin' }, { status: 403 });
+        }
         if (!env.ADMIN_PASSWORD) {
           return Response.json(
             { ok: false, error: 'password_not_configured', hint: 'npx wrangler secret put ADMIN_PASSWORD' },
             { status: 503 },
           );
         }
-        let body: { password?: string } = {};
-        try {
-          body = (await request.json()) as { password?: string };
-        } catch {
-          return Response.json({ ok: false, error: 'bad_json' }, { status: 400 });
+        const parsed = await readJsonLimited<{ password?: string }>(request, BODY_LIMITS.login);
+        if (!parsed.ok) {
+          return Response.json(
+            { ok: false, error: parsed.error === 'too_large' ? 'too_large' : 'bad_json' },
+            { status: parsed.error === 'too_large' ? 413 : 400 },
+          );
         }
-        if (!body.password || body.password !== env.ADMIN_PASSWORD) {
+        const password = parsed.value.password ?? '';
+        // Length-hiding compare via SHA-256 then timing-safe hex equality.
+        const [got, expect] = await Promise.all([
+          crypto.subtle.digest('SHA-256', new TextEncoder().encode(password)),
+          crypto.subtle.digest('SHA-256', new TextEncoder().encode(env.ADMIN_PASSWORD)),
+        ]);
+        const toHex = (buf: ArrayBuffer) =>
+          [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+        if (!password || !timingSafeEqual(toHex(got), toHex(expect))) {
           return Response.json({ ok: false, error: 'bad_password' }, { status: 401 });
         }
-        const token = await adminSessionToken(env.ADMIN_PASSWORD);
+        const token = await mintAdminSessionToken(env.ADMIN_PASSWORD);
         return new Response(JSON.stringify({ ok: true, email: 'editor (password)', role: 'editor' }), {
           status: 200,
           headers: {
             'content-type': 'application/json',
             'set-cookie': adminCookieHeader(token),
+            'cache-control': 'no-store',
           },
         });
       }
@@ -262,6 +258,7 @@ export default {
           headers: {
             'content-type': 'application/json',
             'set-cookie': adminCookieHeader('', true),
+            'cache-control': 'no-store',
           },
         });
       }
@@ -326,13 +323,26 @@ export default {
         });
       }
       if (url.pathname === '/api/admin/oembed' && request.method === 'POST') {
-        let payload: { url?: string } = {};
-        try {
-          payload = (await request.json()) as { url?: string };
-        } catch {
-          return Response.json({ ok: false, error: 'bad_json' }, { status: 400 });
+        const parsed = await readJsonLimited<{ url?: string }>(request, BODY_LIMITS.default);
+        if (!parsed.ok) {
+          return Response.json(
+            { ok: false, error: parsed.error === 'too_large' ? 'too_large' : 'bad_json' },
+            { status: parsed.error === 'too_large' ? 413 : 400 },
+          );
         }
-        if (!payload.url) return Response.json({ ok: false, error: 'missing_url' }, { status: 400 });
+        const payload = parsed.value;
+        if (!payload.url || typeof payload.url !== 'string') {
+          return Response.json({ ok: false, error: 'missing_url' }, { status: 400 });
+        }
+        let yt: URL;
+        try {
+          yt = new URL(payload.url);
+        } catch {
+          return Response.json({ ok: false, error: 'bad_url' }, { status: 400 });
+        }
+        if (!['www.youtube.com', 'youtube.com', 'youtu.be', 'm.youtube.com'].includes(yt.hostname)) {
+          return Response.json({ ok: false, error: 'bad_host' }, { status: 400 });
+        }
         const oembed = await fetch(
           `https://www.youtube.com/oembed?url=${encodeURIComponent(payload.url)}&format=json`,
         );
@@ -345,16 +355,18 @@ export default {
             { status: 503 },
           );
         }
-        let payload: {
+        const parsed = await readJsonLimited<{
           path?: string;
           content?: unknown;
           message?: string;
-        } = {};
-        try {
-          payload = (await request.json()) as typeof payload;
-        } catch {
-          return Response.json({ ok: false, error: 'bad_json' }, { status: 400 });
+        }>(request, BODY_LIMITS.publish);
+        if (!parsed.ok) {
+          return Response.json(
+            { ok: false, error: parsed.error === 'too_large' ? 'too_large' : 'bad_json' },
+            { status: parsed.error === 'too_large' ? 413 : 400 },
+          );
         }
+        const payload = parsed.value;
         const relPath = String(payload.path ?? '').replace(/^\/+/, '');
         if (!relPath.startsWith('src/content/songs/') || !relPath.endsWith('.json')) {
           return Response.json({ ok: false, error: 'bad_path' }, { status: 400 });
@@ -444,15 +456,17 @@ export default {
         }
       }
 
-      let body: ReportBody;
-      try {
-        body = (await request.json()) as ReportBody;
-      } catch {
+      const parsedBody = await readJsonLimited<ReportBody>(request, BODY_LIMITS.default);
+      if (!parsedBody.ok) {
         return Response.json(
-          { ok: false, error: 'bad_json' },
-          { status: 400, headers: corsHeaders(origin, allow) },
+          { ok: false, error: parsedBody.error === 'too_large' ? 'too_large' : 'bad_json' },
+          {
+            status: parsedBody.error === 'too_large' ? 413 : 400,
+            headers: corsHeaders(origin, allow),
+          },
         );
       }
+      const body = parsedBody.value;
 
       if (typeof body.website === 'string' && body.website.trim() !== '') {
         return Response.json({ ok: true }, { status: 200, headers: corsHeaders(origin, allow) });
