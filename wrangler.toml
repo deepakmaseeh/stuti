@@ -23,14 +23,6 @@ simple = { limit = 20, period = 60 }
 [vars]
 APP_ORIGIN = "https://stutisong.in"
 # Optional short-link sharing via D1 — keep false until a remote DB is explicitly approved.
+# No [[d1_databases]] here: a placeholder database_id breaks `wrangler deploy`.
+# Local D1 smoke uses wrangler.local.toml (+ .dev.vars). Do NOT create remote D1 without approval.
 SHARE_D1_ENABLED = "false"
-
-# Local D1 for `wrangler dev` only. Placeholder database_id is NOT a real remote DB —
-# production stays safe because SHARE_D1_ENABLED=false above (override only via .dev.vars).
-# Do NOT run `wrangler d1 create` or `migrations apply --remote` without explicit approval.
-[[d1_databases]]
-binding = "SHARE_DB"
-database_name = "stuti-shares-local"
-database_id = "00000000-0000-0000-0000-000000000000"
-migrations_dir = "migrations/d1"
-preview_database_id = "local-stuti-shares"

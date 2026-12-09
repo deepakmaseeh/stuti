@@ -31,8 +31,9 @@ Migration from LocalStorage keys (`stuti:sets:v2`, `stuti:mylists:v1`, `stuti:fa
 ### Local developer setup
 
 1. Copy `.dev.vars.example` → `.dev.vars` (gitignored) so `SHARE_D1_ENABLED=true` for local Worker only.
-2. `wrangler.toml` already binds local D1 `stuti-shares-local` with a placeholder `database_id` and `preview_database_id`. Production `[vars] SHARE_D1_ENABLED` stays `"false"`.
+2. Use **`wrangler.local.toml`** for local D1 (placeholder `database_id`). Production `wrangler.toml` has **no** D1 binding and `SHARE_D1_ENABLED=false` so deploy stays safe.
 3. Apply migrations locally only:
-   `npx wrangler d1 migrations apply stuti-shares-local --local`
-4. Run `npx wrangler dev` (after `npm run build` if you need assets). Share sheet can offer “Create short link” after confirm when the Worker probe succeeds.
-5. Do **not** run `wrangler d1 create`, `--remote` migrate, or deploy without explicit approval.
+   `npx wrangler d1 migrations apply stuti-shares-local --local --config wrangler.local.toml`
+4. Run local Worker (after `npm run build` if you need assets):
+   `npx wrangler dev --local --config wrangler.local.toml`
+5. Do **not** run `wrangler d1 create`, `--remote` migrate, or flip production `SHARE_D1_ENABLED` without explicit approval.
