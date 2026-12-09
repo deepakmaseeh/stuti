@@ -16,9 +16,9 @@ Encoded Worship Set share URLs can exceed ~1800 characters and break in chat app
 
 ## Local enablement (this branch)
 
-- `[[d1_databases]]` uses placeholder `database_id` + `preview_database_id = "local-stuti-shares"` for Wrangler local SQLite.
+- Local D1 lives in `wrangler.local.toml` (placeholder `database_id` + `preview_database_id`). Production `wrangler.toml` has **no** D1 binding (placeholder IDs break deploy).
 - `.dev.vars.example` documents `SHARE_D1_ENABLED=true` for local override; production `[vars]` stay false.
-- Apply: `npx wrangler d1 migrations apply stuti-shares-local --local` only.
+- Apply: `npx wrangler d1 migrations apply stuti-shares-local --local --config wrangler.local.toml` only.
 
 ## Consequences
 
