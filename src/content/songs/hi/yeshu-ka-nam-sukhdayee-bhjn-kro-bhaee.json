@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "येशु का नाम सुखदायी भजन करो भाई",
@@ -32,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "ये जीवन है माटी का पुतला",
@@ -54,7 +54,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "ये जीवन है फूलों का माला",
@@ -76,7 +76,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "ये जीवन है चंदन की लकडी",
@@ -98,7 +98,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "ये जीवन है कागज की टुकडा",
@@ -120,7 +120,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तोरे सिवा जाऊँ कहाँ,",
@@ -23,8 +23,8 @@
           "e": ""
         },
         {
-          "n": "पाऊँ तझु जाऊँ जहाँ",
-          "r": "paaoon tajhu jaaoon jahaan --",
+          "n": "पाऊँ तझु जाऊँ जहाँ --",
+          "r": "",
           "e": "",
           "x": 4
         }
@@ -142,7 +142,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -163,7 +163,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

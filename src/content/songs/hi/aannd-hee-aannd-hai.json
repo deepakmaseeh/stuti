@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "आनंद ही आनंद है",
@@ -32,10 +32,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "पाप मेरा क्षमा हुआ श्राप मेरा निकल गया",
+          "n": "पाप मेरा क्षमा हुआ… श्राप मेरा निकल गया",
           "r": "paap meraa kshamaa huaa shraap meraa nikal gayaa",
           "e": ""
         },
@@ -46,7 +46,7 @@
           "x": 2
         },
         {
-          "n": "नया जीवन येशु में कॄपा जीवन येशु में",
+          "n": "नया जीवन येशु में… कॄपा जीवन येशु में",
           "r": "nayaa jeevan yeshu men kpaa jeevan yeshu men",
           "e": ""
         },
@@ -60,10 +60,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "बाजे के शब्द में दुतों की सेना में",
+          "n": "बाजे के शब्द में… दुतों की सेना में",
           "r": "baaje ke shabd men duton kee senaa men",
           "e": ""
         },
@@ -88,10 +88,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "सर्वशक्तिमान येशु विजय का दाता",
+          "n": "सर्वशक्तिमान येशु… विजय का दाता",
           "r": "sarvashaktimaan yeshu vijay kaa daataa",
           "e": ""
         },
@@ -102,7 +102,7 @@
           "x": 2
         },
         {
-          "n": "एक कंठ से हम होसन्ना गाकर",
+          "n": "एक कंठ से हम… होसन्ना गाकर",
           "r": "ek kanth se ham hosannaa gaakar",
           "e": ""
         },
@@ -116,7 +116,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

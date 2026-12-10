@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "नमूना बनो युवा समय में,",
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "चाल से चलन से नमूना बनो,युवा समय में",
@@ -47,7 +47,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "प्रार्थना करने में नमूना बनो,युवा समय में",
@@ -59,7 +59,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "संगती करने में नमूना बनो,युवा समय में",
@@ -71,7 +71,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "वचन पढ़ने में नमूना बनो युवा समय में",
@@ -83,7 +83,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

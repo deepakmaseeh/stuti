@@ -14,16 +14,17 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "महिमा, महिमा हो तेरी",
           "r": "mahimaa, mahimaa ho teree",
-          "e": ""
+          "e": "",
+          "x": 4
         },
         {
-          "n": "येशु तेरी महिमा करता हूँ मैं सर्वदा",
+          "n": "येशु तेरी महिमा… करता हूँ मैं सर्वदा",
           "r": "yeshu teree mahimaa karataa hoon main sarvadaa",
           "e": "",
           "x": 2
@@ -32,10 +33,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरे लिए जिऊँगा तेरे लिए मरूँगा",
+          "n": "तेरे लिए जिऊँगा… तेरे लिए मरूँगा",
           "r": "tere lie jioongaa tere lie maroongaa",
           "e": ""
         },
@@ -53,16 +54,17 @@
         {
           "n": "महिमा, महिमा हो तेरी",
           "r": "mahimaa, mahimaa ho teree",
-          "e": ""
+          "e": "",
+          "x": 4
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "तेरे मार खाने से तेरे गाडे जाने से",
+          "n": "तेरे मार खाने से… तेरे गाडे जाने से",
           "r": "tere maar khaane se tere gaade jaane se",
           "e": ""
         },
@@ -73,25 +75,27 @@
           "x": 2
         },
         {
-          "n": "सबका हुआ है उद्धार सबको मिली है नई ज्ींदगी",
+          "n": "सबका हुआ है उद्धार… सबको मिली है नई ज्ींदगी",
           "r": "sabakaa huaa hai uddhaar sabako milee hai naee jndagee",
           "e": ""
         },
         {
           "n": "महिमा, महिमा हो तेरी",
           "r": "mahimaa, mahimaa ho teree",
-          "e": ""
+          "e": "",
+          "x": 4
         },
         {
-          "n": "येशु तेरी महिमा करता हूँ मैं सर्वदा",
+          "n": "येशु तेरी महिमा… करता हूँ मैं सर्वदा",
           "r": "yeshu teree mahimaa karataa hoon main sarvadaa",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -71,12 +71,24 @@
           "n": "हम भी चलें उसका वंदन करें, आओ तन मन धन अर्पण करें",
           "r": "ham bhee chalen usakaa vandan karen, aao tan man dhan arpan karen",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
-          "n": "अब आओ विश्वासियों जयजय करते आओअब आओ हम चलें बेथलहम कोचरनी में देखो महिमा का राजाअब आओ हम सराहें ख्रीष्ट प्रभु को",
+          "n": "अब आओ विश्वासियों जय-जय करते आओअब आओ हम चलें बेथलहम कोचरनी में देखो महिमा का राजाअब आओ हम सराहें ख्रीष्ट प्रभु को",
           "r": "ab aao vishvaasiyon jay-jay karate aaoab aao ham chalen bethalaham kocharanee men dekho mahimaa kaa raajaaab aao ham saraahen khreesht prabhu ko",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "आओ मिलकर उसको सराहें, उसकी महिमा में गीत गाये",
           "r": "aao milakar usako saraahen, usakee mahimaa men geet gaaye",
@@ -88,22 +100,6 @@
           "r": "jag kaa vo hai taaranahaaraa, hai vo hamaaraa yeeshu",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "आओ हम भी चलें उसका वंदन करें,हम भी चलें उसका वंदन करें",
-          "r": "aao ham bhee chalen usakaa vandan karen,ham bhee chalen usakaa vandan karen",
-          "e": ""
-        },
-        {
-          "n": "हम भी चलें उसका वंदन करें, आओ तन मन धन अर्पण करें",
-          "r": "ham bhee chalen usakaa vandan karen, aao tan man dhan arpan karen",
-          "e": ""
         }
       ]
     }

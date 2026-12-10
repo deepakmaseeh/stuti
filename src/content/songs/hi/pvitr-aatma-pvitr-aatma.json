@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "पवित्र आत्मा, पवित्र आत्मा",
@@ -50,8 +50,8 @@
           "e": ""
         },
         {
-          "n": "यीशु तेरे लियेमैं सर झुकाता हूँ",
-          "r": "yeeshu tere liye-main sar jhukaataa hoon",
+          "n": "यीशु तेरे लिये-3मैं सर झुकाता हूँ",
+          "r": "",
           "e": ""
         },
         {
@@ -63,7 +63,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -88,7 +88,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

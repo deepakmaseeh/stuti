@@ -14,11 +14,11 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "येशु अपने पास है तो गायेंगे",
+          "n": "येशु अपने पास है तो… गायेंगे",
           "r": "yeshu apane paas hai to gaayenge",
           "e": ""
         },
@@ -32,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "गायेंगे, गायेंगे, गायेंगे",
@@ -49,7 +49,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "येशु का है सहारा॥ अब दूर नही किनारा",
@@ -57,12 +57,12 @@
           "e": ""
         },
         {
-          "n": "डरते ना लहरो से हम आगे खडी बाहारे",
+          "n": "डरते ना लहरो से हम… आगे खडी बाहारे",
           "r": "darate naa laharo se ham aage khadee baahaare",
           "e": ""
         },
         {
-          "n": "स्वागत करे उजीयारे जो नीकले अंधेरो से हम",
+          "n": "स्वागत करे उजीयारे… जो नीकले अंधेरो से हम",
           "r": "svaagat kare ujeeyaare jo neekale andhero se ham",
           "e": ""
         }
@@ -70,20 +70,20 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "ये चंद्रमा वो तारे ये जीव जन्तु न्यारे",
+          "n": "ये चंद्रमा वो तारे… ये जीव जन्तु न्यारे",
           "r": "ye chandramaa vo taare ye jeev jantu nyaare",
           "e": ""
         },
         {
-          "n": "वो रंग जिंदगी के सारेयेशु ने इन्हे बनाया और",
+          "n": "वो रंग जिंदगी के सारे…येशु ने इन्हे बनाया… और",
           "r": "vo rang jindagee ke saareyeshu ne inhe banaayaa aur",
           "e": ""
         },
         {
-          "n": "प्रेम से सजाया वो देखो नजारे प्यारे",
+          "n": "प्रेम से सजाया… वो देखो नजारे प्यारे",
           "r": "prem se sajaayaa vo dekho najaare pyaare",
           "e": ""
         }
@@ -91,7 +91,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

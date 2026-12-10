@@ -24,7 +24,7 @@
         },
         {
           "n": "उस परमेश्वर की, प्रजा हैं हम",
-          "r": "us parameshvar kee, prajaa hain ham",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -41,7 +41,7 @@
         },
         {
           "n": "छोड़ेगा न कभी, हमारा हाथ",
-          "r": "chhogaa n kabhee, hamaaraa haath",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -58,30 +58,13 @@
         },
         {
           "n": "वो ही, आदर के योग्य परमेश्वर हमारा है स्वामी",
-          "r": "vo hee, aadar ke yogy parameshvar hamaaraa hai svaamee",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "सनातन से जो, सनातन तक है",
-          "r": "sanaatan se jo, sanaatan tak hai",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "आओ उसकी स्तुति करें एक साथ",
-          "r": "aao usakee stuti karen ek saath",
-          "e": ""
-        },
-        {
-          "n": "छोड़ेगा न कभी, हमारा हाथ",
-          "r": "chhogaa n kabhee, hamaaraa haath",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -110,7 +93,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

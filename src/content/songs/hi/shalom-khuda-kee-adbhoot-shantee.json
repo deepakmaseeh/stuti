@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "शालोम खुदा की अद्भूत शांती",
@@ -41,7 +41,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "थोडे ही समय की कष्टी यहाँ",
@@ -59,15 +59,20 @@
           "e": ""
         },
         {
-          "n": "हमको प्रातीफल वही वह देगा शालोम",
-          "r": "hamako praateephal vahee vah degaa shaalom",
+          "n": "हमको प्रातीफल वही वह देगा",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "शालोम",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "यहोवा जो मेरे हरदम साथ है",
@@ -85,15 +90,20 @@
           "e": ""
         },
         {
-          "n": "हरदम मैं तेरी आराधना करू शालोम",
-          "r": "haradam main teree aaraadhanaa karoo shaalom",
+          "n": "हरदम मैं तेरी आराधना करू",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "शालोम",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "न चाहीये मुझे संसार की क्षान",
@@ -119,7 +129,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -145,7 +155,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "टूटकर बिखरने न देगा मुझे यीशु मसीह का प्यार",
@@ -26,7 +26,7 @@
         },
         {
           "n": "जिसने अकेला न छोड़ा मुझे कैसा अनोखा प्यार",
-          "r": "jisane akelaa n chho mujhe kaisaa anokhaa pyaar",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -37,7 +37,7 @@
         },
         {
           "n": "मेरे आँखों के आंसू को पोंछेगा वो बाहों में लेगा मुझे",
-          "r": "mere aankhon ke aansoo ko ponchhegaa vo baahon men legaa mujhe",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -45,7 +45,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मेरी निर्बलता में मेरी सामर्थ यीशु मसीह का प्यार",
@@ -66,7 +66,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -91,7 +91,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

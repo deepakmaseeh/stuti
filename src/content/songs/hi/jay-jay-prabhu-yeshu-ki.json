@@ -20,28 +20,58 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "जय जय प्रभु येशु की..हमको बचाने आया जगत मेउसकी स्तुति करो..हा हा हा हल्लेलुयाहहो हो हो हो सन्नाला ला ला ला ला लाहल्लेलुयाह आमीन",
-          "r": "jay jay prabhu yeshu kee..hamako bachaane aayaa jagat meusakee stuti karo..haa - haa - haa - halleluyaahaho - ho - ho - ho sannaalaa - laa - laa - laa - laa - laahalleluyaah aameen",
-          "e": ""
+          "n": "जय, जय प्रभु येशु की",
+          "r": "",
+          "e": "",
+          "x": 2
         },
+        {
+          "n": "हमको बचाने आया जगत मेउसकी स्तुति करो……..(2)हा - हा - हा - हल्लेलुयाहहो - हो - हो - हो सन्नाला - ला - ला - ला - ला - लाहल्लेलुयाह आमीन",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "खून की धरा बहती सूली सेजिसमे धुले सब पापधोलो अब तुम अपने ह्रदय कोउसमे रहे न दाग",
           "r": "VERSE  verse khoon kee dharaa bahatee soolee sejisame dhule sab paapadholo ab tum apane hraday kousame rahe n daag",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "ग्रहण करो तुम आज येशु कोप्रेम की बहती धारउसको बना लो खेवन हारानाव लगा लो पार",
           "r": "VERSE  verse grahan karo tum aaj yeshu koprem kee bahatee dhaarausako banaa lo khevan haaraanaav lagaa lo paar",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "वापस आता मेरा प्रभुजीले जाएगा साथआशा मेरी अबतो यही हैचलो तुम मेरे साथ",
           "r": "VERSE  verse vaapas aataa meraa prabhujeele jaaegaa saathaaashaa meree abato yahee haichalo tum mere saath",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "हरदम होंगे साथ येशु केख़ुशी और शांति आरामआएगा वो लेने तुम्हे भीरहना तुम तैयार",
           "r": "VERSE  verse haradam honge saath yeshu kekhushee aur shaanti aaraamaaaegaa vo lene tumhe bheerahanaa tum taiyaar",
@@ -74,7 +104,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

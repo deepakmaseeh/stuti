@@ -14,11 +14,11 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "उतर आउतर आउतर आ",
+          "n": "उतर आ…उतर आ…उतर आ",
           "r": "utar aautar aautar aa",
           "e": ""
         },
@@ -28,7 +28,7 @@
           "e": ""
         },
         {
-          "n": "उतर आउतर आ",
+          "n": "उतर आ…उतर आ",
           "r": "utar aautar aa",
           "e": ""
         }
@@ -36,7 +36,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "आसमानी खुशी से भर दे मुझको",
@@ -45,21 +45,21 @@
           "x": 2
         },
         {
-          "n": "गीत नया दिल में ला...",
-          "r": "geet nayaa dil men laa... utaar aa",
+          "n": "गीत नया दिल में ला",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "उतार आ",
-          "r": "a",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "अमॄत जल प्रभु मुझको पिला दे",
@@ -72,18 +72,24 @@
           "e": ""
         },
         {
-          "n": "चश्मा बनके उतर आ ...उतार आ",
-          "r": "chashmaa banake utar aa ...utaar aa",
+          "n": "चश्मा बनके उतर आ",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "उतार आ",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "आसमानी रोटी॥ मुझको खिला दे",
+          "n": "आसमानी रोटी॥| मुझको खिला दे",
           "r": "aasamaanee rotee. mujhako khilaa de",
           "e": ""
         },
@@ -93,15 +99,21 @@
           "e": ""
         },
         {
-          "n": "भरपूर जीवन दिला ...उतार आ",
-          "r": "bharapoor jeevan dilaa ...utaar aa",
+          "n": "भरपूर जीवन दिला",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "उतार आ",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "पाक रूह आ मेरे दिल के अंदर",
@@ -114,21 +126,21 @@
           "e": ""
         },
         {
-          "n": "अपनी राह दिखा ...",
-          "r": "apanee raah dikhaa ... utaar aa",
+          "n": "अपनी राह दिखा",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "उतार आ",
-          "r": "a",
+          "r": "",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -154,7 +166,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

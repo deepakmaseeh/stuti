@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "नन्हें मुन्ने बच्चों आओ चलें, प्यारे प्रभु से बातें करें,",
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "छोटा प्यारा यीशु कभी न लड़ा,",
@@ -57,7 +57,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "कितनी अच्छी चीजें, वह देता हमें,",
@@ -79,7 +79,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "प्यार से बुलाता है, यीशु तुम्हें,",
@@ -101,7 +101,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

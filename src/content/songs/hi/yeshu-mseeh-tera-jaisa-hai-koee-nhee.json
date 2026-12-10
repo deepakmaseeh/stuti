@@ -14,27 +14,27 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "येशु मसीह देता खुशी करे महिमा उसकी",
-          "r": "yeshu maseeh detaa khushee kare mahimaa usakee",
+          "n": "येशु मसीह देता खुशी… करे महिमा उसकी",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "पैदा हुआ बना इनसान देखो भागा शैतान",
+          "n": "पैदा हुआ… बना इनसान… देखो भागा शैतान",
           "r": "paidaa huaa banaa inasaan dekho bhaagaa shaitaan",
           "e": ""
         },
         {
-          "n": "नारे लगाओजय गीत गाओशैतान हुआ परेशान",
+          "n": "नारे लगाओ…जय गीत गाओ…शैतान हुआ परेशान",
           "r": "naare lagaaojay geet gaaoshaitaan huaa pareshaan",
           "e": ""
         },
         {
-          "n": "ताली बजाओ नाचो गाओ देखो भागा शैतान",
+          "n": "ताली बजाओ… नाचो गाओ… देखो भागा शैतान",
           "r": "taalee bajaao naacho gaao dekho bhaagaa shaitaan",
           "e": ""
         }
@@ -42,16 +42,16 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "गिरनेवालों उठो चलो येशु बुलाता तुम्हे",
+          "n": "गिरनेवालों… उठो चलो… येशु बुलाता तुम्हे",
           "r": "giranevaalon utho chalo yeshu bulaataa tumhe",
           "e": ""
         },
         {
-          "n": "छोड दो डरनाअब क्या हैे मरना",
-          "r": "chhod do daranaaab kyaa hai maranaa",
+          "n": "छोड दो डरना…अब क्या हैे मरना",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -64,10 +64,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "झुक जायेगा आसमान एक दिन",
+          "n": "झुक जायेगा… आसमान एक दिन",
           "r": "jhuk jaayegaa aasamaan ek din",
           "e": ""
         },
@@ -78,7 +78,7 @@
         },
         {
           "n": "देखेगी दुनियाँ शान मसीह की",
-          "r": "dekhegee duniyaan shaan maseeh kee",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -91,7 +91,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -118,7 +118,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

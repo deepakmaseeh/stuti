@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मैंने ढूंढा ये सारा जहां, तेरे जैसा ना कोई मिला",
@@ -36,38 +36,58 @@
     },
     {
       "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "पापों का था कर्ज मुझपे जो भारी, दुखों में ज़िन्दगी गुजारी थी सारीमेरे गुनाहों से मुझको बचाने, तूने खुदा अपनी ज़िन्दगी थी वारी",
+          "r": "paapon kaa thaa karj mujhape jo bhaaree, dukhon men zindagee gujaaree thee saareemere gunaahon se mujhako bachaane, toone khudaa apanee zindagee thee vaaree...toone kar dee hai keemat adaa, tere ja",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तूने कर दी है कीमत अदा, तेरे जैसा न कोई मिला",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
       "label": "Verse 2",
       "lines": [
         {
-          "n": "पापों का था कर्ज मुझपे जो भारी, दुखों में ज़िन्दगी गुजारी थी सारीमेरे गुनाहों से मुझको बचाने, तूने खुदा अपनी ज़िन्दगी थी वारी...तूने कर दी है कीमत अदा, तेरे जैसा न कोई मिला",
-          "r": "paapon kaa thaa karj mujhape jo bhaaree, dukhon men zindagee gujaaree thee saareemere gunaahon se mujhako bachaane, toone khudaa apanee zindagee thee vaaree...toone kar dee hai keemat adaa, tere ja",
-          "e": ""
-        },
-        {
-          "n": "दुनिया के आगे दुहाई बहुत दी, आँसू के बिन न मिला मुझको कुछ भीतुझको मिला जब मैं तब तुझको जाना, तब तेरे आगे जो मैंने दुआ की...तूने सुन ली है मेरी दुआ, तेरे",
+          "n": "दुनिया के आगे दुहाई बहुत दी, आँसू के बिन न मिला मुझको कुछ भीतुझको मिला जब मैं तब तुझको जाना, तब तेरे आगे जो मैंने दुआ की",
           "r": "VERSE  verseduniyaa ke aage duhaaee bahut dee, aansoo ke bin n milaa mujhako kuchh bheetujhako milaa jab main tab tujhako jaanaa, tab tere aage jo mainne duaa kee...toone sun lee hai meree duaa,",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
-          "n": "जैसा न कोई मिला",
-          "r": "VERSE  verseduniyaa ke aage duhaaee bahut dee, aansoo ke bin n milaa mujhako kuchh bheetujhako milaa jab main tab tujhako jaanaa, tab tere aage jo mainne duaa kee...toone sun lee hai meree duaa,",
+          "n": "तूने सुन ली है मेरी दुआ, तेरे जैसा न कोई मिला",
+          "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "हसरत को पूरी तूने किया है, जो मैंने मांगा वो तूने दिया हैदेके सुकून मेरी ज़िंदगी को तूने, मेरा हर एक बोझ तूने लिया है...मेरी खुशियों की तू है वजह, तेरे जैसा",
+          "n": "हसरत को पूरी तूने किया है, जो मैंने मांगा वो तूने दिया हैदेके सुकून मेरी ज़िंदगी को तूने, मेरा हर एक बोझ तूने लिया है",
           "r": "VERSE  versehasarat ko pooree toone kiyaa hai, jo mainne maangaa vo toone diyaa haideke sukoon meree zindagee ko toone, meraa har ek bojh toone liyaa hai...meree khushiyon kee too hai vajah, ter",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
-          "n": "न कोई मिला",
-          "r": "VERSE  versehasarat ko pooree toone kiyaa hai, jo mainne maangaa vo toone diyaa haideke sukoon meree zindagee ko toone, meraa har ek bojh toone liyaa hai...meree khushiyon kee too hai vajah, ter",
+          "n": "मेरी खुशियों की तू है वजह, तेरे जैसा न कोई मिला",
+          "r": "",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -92,7 +112,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

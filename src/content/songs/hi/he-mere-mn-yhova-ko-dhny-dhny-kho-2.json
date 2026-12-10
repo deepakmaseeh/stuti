@@ -14,13 +14,14 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हे मेरे मन यहोवा को धन्य धन्य कहो",
           "r": "he mere man yahovaa ko dhany dhany kaho",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "जो कुछ भी मुझ में है यहोवा को धन्य धन्य कहे",
@@ -31,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "वही तेरे अधमों को क्षमा करता है",
@@ -44,7 +45,7 @@
           "e": ""
         },
         {
-          "n": "हालेलुयाह हालेलुया",
+          "n": "हालेलुयाह … हालेलुया",
           "r": "haaleluyaah haaleluyaa",
           "e": ""
         },
@@ -54,15 +55,15 @@
           "e": ""
         },
         {
-          "n": "नाश होने से बचाता है हे मेरे मन",
-          "r": "naash hone se bachaataa hai  he mere man",
+          "n": "नाश होने से बचाता है …2 … हे मेरे मन",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "सत्यनाश के गढ, गढ, से मुझे निकाला",
@@ -75,7 +76,7 @@
           "e": ""
         },
         {
-          "n": "हालेलुयाह हालेलुया",
+          "n": "हालेलुयाह … हालेलुया",
           "r": "haaleluyaah haaleluyaa",
           "e": ""
         },
@@ -85,15 +86,15 @@
           "e": ""
         },
         {
-          "n": "चट्टान पर खदा किया है हे मेरे मन",
-          "r": "chattaan par khadaa kiyaa hai  he mere man",
+          "n": "चट्टान पर खदा किया है … 2 … हे मेरे मन",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "हे यहोवा के दूतों उसको धन्य कहो",
@@ -111,7 +112,7 @@
           "e": ""
         },
         {
-          "n": "यहोवा को धन्य कहो हे मेरे मन",
+          "n": "यहोवा को धन्य कहो … हे मेरे मन",
           "r": "yahovaa ko dhany kaho he mere man",
           "e": ""
         }
@@ -119,7 +120,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -145,7 +146,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

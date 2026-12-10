@@ -14,11 +14,11 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "प्यार करूँगा और भी यीशु से",
+          "n": "प्यार करूँगा… और भी यीशु से",
           "r": "pyaar karoongaa aur bhee yeeshu se",
           "e": ""
         },
@@ -38,8 +38,35 @@
           "e": ""
         },
         {
-          "n": "आराधना आराधना",
+          "n": "आराधना … आराधना",
           "r": "aaraadhanaa aaraadhanaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "एबनेज्,ार हो … तु एबनेज्,ार हो",
+          "r": "ebanej,r ho tu ebanej,r ho",
+          "e": ""
+        },
+        {
+          "n": "अब तक तू सहारा मेरा … … पूरे मन से",
+          "r": "ab tak too sahaaraa meraa poore man se",
+          "e": ""
+        },
+        {
+          "n": "एलरोई … एलरोई",
+          "r": "elaroee elaroee",
+          "e": ""
+        },
+        {
+          "n": "याद किया धन्यवाद प्रभु … … पूरे मन से",
+          "r": "yaad kiyaa dhanyavaad prabhu poore man se",
           "e": ""
         }
       ]
@@ -49,38 +76,12 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "एबनेज्,ार हो तु एबनेज्,ार हो",
-          "r": "ebanej,r ho tu ebanej,r ho",
-          "e": ""
-        },
-        {
-          "n": "अब तक तू सहारा मेरा पूरे मन से",
-          "r": "ab tak too sahaaraa meraa poore man se",
-          "e": ""
-        },
-        {
-          "n": "एलरोई एलरोई",
-          "r": "elaroee elaroee",
-          "e": ""
-        },
-        {
-          "n": "याद किया धन्यवाद प्रभु पूरे मन से",
-          "r": "yaad kiyaa dhanyavaad prabhu poore man se",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "यहोवा राफा यहोवा राफा",
+          "n": "यहोवा राफा … यहोवा राफा",
           "r": "yahovaa raaphaa yahovaa raaphaa",
           "e": ""
         },
         {
-          "n": "चंगा किया धन्यवाद प्रभु पूरे मन से",
+          "n": "चंगा किया … धन्यवाद प्रभु … … पूरे मन से",
           "r": "changaa kiyaa dhanyavaad prabhu poore man se",
           "e": ""
         }
@@ -88,7 +89,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

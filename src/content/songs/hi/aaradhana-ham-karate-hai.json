@@ -19,12 +19,12 @@
       "lines": [
         {
           "n": "आराधना हम करते हैं, पूरे दिल और मन से, तेरी महिमा गाते हैं।",
-          "r": "aaraadhanaa ham karate hain, poore dil aur man se, teree mahimaa gaate hain.",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "और हम कहते हैं, दिल से कहते हैं और हम कहते हैं।",
+          "n": "और हम कहते हैं, दिल से कहते हैं; और हम कहते हैं।",
           "r": "aur ham kahate hain, dil se kahate hain aur ham kahate hain.",
           "e": ""
         }
@@ -35,8 +35,8 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "आ प्रभु यीशु आ, मुझमें हो तेरी महिमा",
-          "r": "aa prabhu yeeshu aa, mujhamen ho teree mahimaa",
+          "n": "आ प्रभु यीशु आ, मुझमें हो तेरी महिमा;",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -52,31 +52,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तेरी शरण में, हम आते है सारा आदर हम, तुझको देते हैं।",
+          "n": "तेरी शरण में, हम आते है; सारा आदर हम, तुझको देते हैं।",
           "r": "teree sharan men, ham aate hai saaraa aadar ham, tujhako dete hain.",
           "e": "",
           "x": 2
         },
         {
-          "n": "और हम कहते हैं, दिल से कहते हैं और हम कहते हैं।",
+          "n": "और हम कहते हैं, दिल से कहते हैं; और हम कहते हैं।",
           "r": "aur ham kahate hain, dil se kahate hain aur ham kahate hain.",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "आ प्रभु यीशु आ, मुझमें हो तेरी महिमा",
-          "r": "aa prabhu yeeshu aa, mujhamen ho teree mahimaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "मुझ में हो तेरी महिमा।",
-          "r": "mujh men ho teree mahimaa.",
           "e": ""
         }
       ]
@@ -105,7 +88,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

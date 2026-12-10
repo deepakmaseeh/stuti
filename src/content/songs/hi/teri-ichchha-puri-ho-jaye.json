@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तेरी इच्छा पूरी हो जाये",
@@ -26,7 +26,7 @@
         },
         {
           "n": "हाथों में तेरे जीवन है ये,",
-          "r": "haathon men tere jeevan hai ye,",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -34,7 +34,13 @@
           "n": "मैं मिट्टी हूँ तू है कुम्हार, मुझको उठा मुझको बना",
           "r": "main mittee hoon too hai kumhaar, mujhako uthaa mujhako banaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "अपनी मर्जी से मैं चलता रहा,",
           "r": "apanee marjee se main chalataa rahaa,",
@@ -47,7 +53,7 @@
         },
         {
           "n": "लेकिन प्रभु आज से मैं, अपने क्रूस को ले लेता हूं।",
-          "r": "lekin prabhu aaj se main, apane kroos ko le letaa hoon.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -58,9 +64,10 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मुश्किलो को सागर मेनैय्या मेरी डूब रहीखेवन हारे यीशू तू हैआता तेरे पास",
-          "r": "mushkilo ko saagar menaiyyaa meree doob raheekhevan haare yeeshoo too haiaataa tere paas",
-          "e": ""
+          "n": "मुश्किलो को सागर मेनैय्या मेरी डूब रहीखेवन हारे यीशू तू है, आता तेरे पास",
+          "r": "",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -69,15 +76,16 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जीवन मेरा तुम ही होसाथी मेरा तुम ही बनोमेरा आधार,मेरी चट्टानतुम ही तो थे,तुम ही रहो",
+          "n": "जीवन मेरा तुम ही होसाथी मेरा तुम ही बनोमेरा आधार,मेरी चट्टान, तुम ही तो थे,तुम ही रहो",
           "r": "jeevan meraa tum hee hosaathee meraa tum hee banomeraa aadhaar,meree chattaanatum hee to the,tum hee raho",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -102,7 +110,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

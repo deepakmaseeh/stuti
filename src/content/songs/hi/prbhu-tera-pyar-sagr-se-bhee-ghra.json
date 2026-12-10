@@ -14,26 +14,26 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "प्रभु तेरा प्यार सागर से भी गहरा",
+          "n": "प्रभु तेरा प्यार… सागर से भी गहरा",
           "r": "prabhu teraa pyaar saagar se bhee gaharaa",
           "e": ""
         },
         {
-          "n": "तू है महान आसमानो से भी ऊँचा",
+          "n": "तू है महान… आसमानो से भी ऊँचा",
           "r": "too hai mahaan aasamaano se bhee oonchaa",
           "e": ""
         },
         {
-          "n": "तेरे विचार सागर की रेत से ज्यादा",
+          "n": "तेरे विचार… सागर की रेत से ज्यादा",
           "r": "tere vichaar saagar kee ret se jyaadaa",
           "e": ""
         },
         {
-          "n": "प्रभु तेरा दिल सृष्टि से भी है बडा",
+          "n": "प्रभु तेरा दिल… सृष्टि से भी है बडा",
           "r": "prabhu teraa dil srishti se bhee hai badaa",
           "e": "",
           "x": 2
@@ -42,12 +42,13 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "प्रभु मैं तुझसे प्यार करूँ",
           "r": "prabhu main tujhase pyaar karoon",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरी आराधना मैं करूँ",
@@ -55,31 +56,26 @@
           "e": ""
         },
         {
-          "n": "आ रा ध ना",
+          "n": "आ… रा… ध… ना",
           "r": "aa raa dh naa",
           "e": ""
         },
         {
-          "n": "प्रभु तू ही है महान तू है महान",
+          "n": "प्रभु तू ही है महान… तू है महान",
           "r": "prabhu too hee hai mahaan too hai mahaan",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "सिर्फ तू और कोई नही",
           "r": "sirph too aur koee nahee",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

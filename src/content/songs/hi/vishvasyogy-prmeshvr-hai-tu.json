@@ -1,0 +1,131 @@
+{
+  "slug": "vishvasyogy-prmeshvr-hai-tu",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "448"
+    }
+  ],
+  "title": {
+    "native": "विश्वासयोग्य परमेश्वर है तु",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "विश्वासयोग्य परमेश्वर है",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "तुदेखा है",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "मैंने अपने जीवन मेंदुनिया बदलती है",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "तु न बदलताबंध आँखों से भी में करता भरोसा",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "इंसानों से तु वफादारसुनता दिल की हर इक पुकारबेहाली में रखता तु ध्यान, हालातों से तु शक्तिमान",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "जब तु मिला मिली रिहाई, दम थोड़े हर कठिनाईसंघ चले जैसे परछाई, जीते तु मेरी लड़ाई",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "रोशनी बनके जीवन में आयामेरी गुलामी से मुझको छुड़ायातोड़ा हर बंधन बेटा बनायाअपना हर वाधा तु ने निभाया",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "इंसानो",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "क्या कोई है?",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "इस जहाँ में, तुझ सा अज़ीमक्या कोई है?",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "इस जहाँ मेंजो हो तुझ सा भला",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": false
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "i_WakhnAvPg",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Wafadar [Live] at The Garden, Hyderabad | Bridge Music ft. Sam Alex Pasula",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

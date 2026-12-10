@@ -14,17 +14,38 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "येशु जिंदा हुआ आओ सबसे कहे",
+          "n": "येशु जिंदा हुआ… आओ सबसे कहे",
           "r": "yeshu jindaa huaa aao sabase kahe",
           "e": ""
         },
         {
-          "n": "आनंद,आनंद से नाचते गाते हुए",
+          "n": "आनंद,आनंद से… नाचते गाते हुए",
           "r": "aanand,aanand se naachate gaate hue",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "दुनिया में आया… लहु बहाया… मरा मेरे लिये",
+          "r": "duniyaa men aayaa lahu bahaayaa maraa mere liye",
+          "e": ""
+        },
+        {
+          "n": "तिसरे दिन जी उठा… शैतान पर… विजय हुआ",
+          "r": "tisare din jee uthaa shaitaan par vijay huaa",
+          "e": ""
+        },
+        {
+          "n": "बंधन को तोड दिया … यीशु जिंदा हुआ",
+          "r": "bandhan ko tod diyaa yeeshu jindaa huaa",
           "e": ""
         }
       ]
@@ -34,18 +55,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दुनिया में आया लहु बहाया मरा मेरे लिये",
-          "r": "duniyaa men aayaa lahu bahaayaa maraa mere liye",
+          "n": "जो कोई आये उद्धार पाये… येशु है दया सागर",
+          "r": "jo koee aaye uddhaar paaye yeshu hai dayaa saagar",
           "e": ""
         },
         {
-          "n": "तिसरे दिन जी उठा शैतान पर विजय हुआ",
-          "r": "tisare din jee uthaa shaitaan par vijay huaa",
+          "n": "हाथों से छुता… गले से लगाता",
+          "r": "haathon se chhutaa gale se lagaataa",
           "e": ""
         },
         {
-          "n": "बंधन को तोड दिया यीशु जिंदा हुआ",
-          "r": "bandhan ko tod diyaa yeeshu jindaa huaa",
+          "n": "खुशियों से है भरता… यीशु जिदा हुआ",
+          "r": "khushiyon se hai bharataa yeeshu jidaa huaa",
           "e": ""
         }
       ]
@@ -55,38 +76,17 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जो कोई आये उद्धार पाये येशु है दया सागर",
-          "r": "jo koee aaye uddhaar paaye yeshu hai dayaa saagar",
-          "e": ""
-        },
-        {
-          "n": "हाथों से छुता गले से लगाता",
-          "r": "haathon se chhutaa gale se lagaataa",
-          "e": ""
-        },
-        {
-          "n": "खुशियों से है भरता यीशु जिदा हुआ",
-          "r": "khushiyon se hai bharataa yeeshu jidaa huaa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "सोनेवालो उठो चलो येशु है आनेवाला",
+          "n": "सोनेवालो उठो चलो… येशु है आनेवाला",
           "r": "sonevaalo utho chalo yeshu hai aanevaalaa",
           "e": ""
         },
         {
-          "n": "तैयारी करो पवित्र बनो",
+          "n": "तैयारी करो… पवित्र बनो",
           "r": "taiyaaree karo pavitr bano",
           "e": ""
         },
         {
-          "n": "जाना है उसके साथ यीशु जिंदा हुआ",
+          "n": "जाना है उसके साथ… यीशु जिंदा हुआ",
           "r": "jaanaa hai usake saath yeeshu jindaa huaa",
           "e": ""
         }
@@ -94,7 +94,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

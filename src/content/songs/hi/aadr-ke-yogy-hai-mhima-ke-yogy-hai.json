@@ -14,27 +14,28 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आदर के योग्य है महिमा के योग्य है",
+          "n": "आदर के योग्य है… महिमा के योग्य है",
           "r": "aadar ke yogy hai mahimaa ke yogy hai",
           "e": ""
         },
         {
           "n": "स्तुति के योग्य है वो",
           "r": "stuti ke yogy hai vo",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "मेमने के खून से छुडाया मुझे",
+          "n": "मेमने के खून से… छुडाया मुझे",
           "r": "memane ke khoon se chhudaayaa mujhe",
           "e": ""
         },
@@ -47,23 +48,24 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "आदर के योग्य है महिमा के योग्य है",
+          "n": "आदर के योग्य है… महिमा के योग्य है",
           "r": "aadar ke yogy hai mahimaa ke yogy hai",
           "e": ""
         },
         {
           "n": "स्तुति के योग्य है वो",
           "r": "stuti ke yogy hai vo",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

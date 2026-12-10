@@ -28,8 +28,8 @@
           "e": ""
         },
         {
-          "n": "अंधकार हटाकर तेरी मोहब्बत, से मेरा दिल तूने भर दिया",
-          "r": "andhakaar hataakar 'teree mohabbat, se meraa dil toone bhar diyaa",
+          "n": "अंधकार हटाकर &apos;तेरी मोहब्बत, से मेरा दिल तूने भर दिया",
+          "r": "",
           "e": ""
         },
         {
@@ -103,23 +103,6 @@
           "e": ""
         }
       ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "हाल्लेलूयाह प्रभु तेरी स्तुति हो, हाल्लेलुयाह तू ने हराया मृत्युं को",
-          "r": "haallelooyaah prabhu teree stuti ho, haalleluyaah too ne haraayaa mrityun ko",
-          "e": ""
-        },
-        {
-          "n": "तूने तोड़ी हर जंजीर, तेरे नाम में रिहाई, यीशु मसीह तू है आशा मेरी",
-          "r": "toone toree har janjeer, tere naam men rihaaee, yeeshu maseeh too hai aashaa meree",
-          "e": "",
-          "x": 2
-        }
-      ]
     }
   ],
   "display": {
@@ -144,7 +127,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

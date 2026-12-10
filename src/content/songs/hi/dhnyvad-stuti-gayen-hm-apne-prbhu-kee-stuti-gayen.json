@@ -16,11 +16,11 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "धन्यवाद स्तुति गायेंहम अपने प्रभु की स्तुति गायें",
+          "n": "धन्यवाद स्तुति गायें…हम अपने प्रभु की स्तुति गायें",
           "r": "dhanyavaad stuti gaayenham apane prabhu kee stuti gaayen",
           "e": "",
           "x": 2
@@ -31,7 +31,7 @@
           "e": ""
         },
         {
-          "n": "मेरा येशु अच्छा है मेरे लिये पर्याप्त है",
+          "n": "मेरा येशु अच्छा है… मेरे लिये पर्याप्त है",
           "r": "meraa yeshu achchhaa hai mere liye paryaapt hai",
           "e": "",
           "x": 2
@@ -40,22 +40,56 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "येरीहो जैसी बाध आए तो अगुवाई येशु करेगा",
+          "n": "येरीहो जैसी बाध आए तो… अगुवाई येशु करेगा",
           "r": "yereeho jaisee baadh aae to aguvaaee yeshu karegaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "डरेंगे नही घबरायेंगे नही",
+          "n": "डरेंगे नही… घबरायेंगे नही",
           "r": "darenge nahee ghabaraayenge nahee",
           "e": ""
         },
         {
-          "n": "स्तुति से हम जय पायेंगे ..॥ धन्यवाद",
-          "r": "stuti se ham jay paayenge ... dhanyavaad",
+          "n": "स्तुति से हम जय पायेंगे",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "॥ धन्यवाद",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "लाल समुद्र जैसी आजमाइशें हो",
+          "r": "laal samudr jaisee aajamaaishen ho",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशु तेरे आगे चलेगा… विXवास से आगे बढो तुम",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "समुद्र में रास्ते खुलेगा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "॥ धन्यवाद",
+          "r": "",
           "e": ""
         }
       ]
@@ -65,54 +99,32 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "लाल समुद्र जैसी आजमाइशें हो",
-          "r": "laal samudr jaisee aajamaaishen ho",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "येशु तेरे आगे चलेगा विवास से आगे बढो तुम",
-          "r": "yeshu tere aage chalegaa viXvaas se aage badho tum",
-          "e": ""
-        },
-        {
-          "n": "समुद्र में रास्ते खुलेगा ..॥ धन्यवाद",
-          "r": "samudr men raaste khulegaa ... dhanyavaad",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "शरीर प्रााण और आत्मा भी॥",
           "r": "shareer praan aur aatmaa bhee.",
           "e": "",
           "x": 2
         },
         {
-          "n": "मुश्किल में पड जाये तो स्तुति गीतो को गाने से",
+          "n": "मुश्किल में पड जाये तो… स्तुति गीतो को गाने से",
           "r": "mushkil men pad jaaye to stuti geeto ko gaane se",
           "e": ""
         },
         {
-          "n": "प्रभु से सामर्थ मिलेगी ॥..",
-          "r": "prabhu se saamarth milegee ... dhanyavaad",
+          "n": "प्रभु से सामर्थ मिलेगी ॥",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "धन्यवाद",
-          "r": "a",
+          "r": "",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -138,7 +150,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

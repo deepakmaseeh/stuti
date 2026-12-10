@@ -16,16 +16,16 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "येशु तेरा दया से मैं जीवन जीत्ता हहूँ",
+          "n": "येशु तेरा दया से… मैं जीवन जीत्ता हहूँ",
           "r": "yeshu teraa dayaa se main jeevan jeettaa hahoon",
           "e": ""
         },
         {
-          "n": "येशु तेरी कॄपा से मैं आगे पड,ता हूँ",
+          "n": "येशु तेरी कॄपा से… मैं आगे पड,ता हूँ",
           "r": "yeshu teree kpaa se main aage pad,taa hoon",
           "e": "",
           "x": 2
@@ -34,10 +34,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "धन्यवाद धन्यवाद",
+          "n": "धन्यवाद… धन्यवाद",
           "r": "dhanyavaad dhanyavaad",
           "e": ""
         },
@@ -51,16 +51,33 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "फूलों में रंग तू निरालापंक्ष्ी को गाणा तूने सिखाया",
+          "n": "फूलों में रंग तू निराला…पंक्ष्ी को गाणा तूने सिखाया",
           "r": "phoolon men rang too niraalaapanksh ko gaanaa toone sikhaayaa",
           "e": ""
         },
         {
-          "n": "सागर से गहरा प्यार तेरा आसमानों से तू है ऊँचा",
+          "n": "सागर से गहरा प्यार तेरा… आसमानों से तू है ऊँचा",
           "r": "saagar se gaharaa pyaar teraa aasamaanon se too hai oonchaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "भोजन से तॄप्त करता… तन को कपड,ा से टपता",
+          "r": "bhojan se tpt karataa tan ko kapad, se tapataa",
+          "e": ""
+        },
+        {
+          "n": "मेरे सारे दुख दर्द को… ऋत्य में बदल देत्ता",
+          "r": "mere saare dukh dard ko rity men badal dettaa",
           "e": "",
           "x": 2
         }
@@ -71,29 +88,12 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "भोजन से तॄप्त करता तन को कपड,ा से टपता",
-          "r": "bhojan se tpt karataa tan ko kapad, se tapataa",
-          "e": ""
-        },
-        {
-          "n": "मेरे सारे दुख दर्द को ऋत्य में बदल देत्ता",
-          "r": "mere saare dukh dard ko rity men badal dettaa",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "तू है यहोवा शालोम शान्ति देनेवाला",
+          "n": "तू है यहोवा शालोम… शान्ति देनेवाला",
           "r": "too hai yahovaa shaalom shaanti denevaalaa",
           "e": ""
         },
         {
-          "n": "तू है यहोवा निस्सी जय हरदम देनेवाला",
+          "n": "तू है यहोवा निस्सी… जय हरदम देनेवाला",
           "r": "too hai yahovaa nissee jay haradam denevaalaa",
           "e": "",
           "x": 2
@@ -102,7 +102,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

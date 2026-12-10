@@ -17,18 +17,18 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "यीशु तेरे करीब आने से, ज़िन्दगी मेरी बदल गयी",
-          "r": "yeeshu tere kareeb aane se, ndagee meree badal gayee",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "तूने मुझे है बचाया,तूने मुझे सहलाया",
-          "r": "toone mujhe hai bachaayaa,toone mujhe sahalaayaa",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -44,7 +44,37 @@
         },
         {
           "n": "धन्यवाद, धन्यवाद, धन्यवाद, धन्यवाद",
-          "r": "dhanyavaad, dhanyavaad, dhanyavaad, dhanyavaad",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मैं जो पापों में डूबा हुआ था, और जो तुझसे दूर हुआ था",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तूने मुझे है छुड़ाया, अपनी राह पर चलाया",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं धन्यवाद करता रहूंगा, यीशु धन्यवाद करता रहूंगा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धन्यवाद, धन्यवाद, धन्यवाद, धन्यवाद",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -55,56 +85,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैं जो पापों में डूबा हुआ था, और जो तुझसे दूर हुआ था",
-          "r": "main jo paapon men doobaa huaa thaa, aur jo tujhase door huaa thaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तूने मुझे है छुड़ाया, अपनी राह पर चलाया",
-          "r": "toone mujhe hai chhuyaa, apanee raah par chalaayaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "मैं धन्यवाद करता रहूंगा, यीशु धन्यवाद करता रहूंगा",
-          "r": "main dhanyavaad karataa rahoongaa, yeeshu dhanyavaad karataa rahoongaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "धन्यवाद, धन्यवाद, धन्यवाद, धन्यवाद",
-          "r": "dhanyavaad, dhanyavaad, dhanyavaad, dhanyavaad",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "यीशु ने ऐसा प्रेम जताया, मुझको अपना बेटा बनाया",
-          "r": "yeeshu ne aisaa prem jataayaa, mujhako apanaa betaa banaayaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "अपना लहू बहाया, जीवन नया दिलाया",
-          "r": "apanaa lahoo bahaayaa, jeevan nayaa dilaayaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "मैं धन्यवाद करता रहूंगा, यीशु धन्यवाद करता रहूंगा",
-          "r": "main dhanyavaad karataa rahoongaa, yeeshu dhanyavaad karataa rahoongaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "धन्यवाद, धन्यवाद, धन्यवाद, धन्यवाद",
-          "r": "dhanyavaad, dhanyavaad, dhanyavaad, dhanyavaad",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -112,7 +112,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -137,7 +137,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हा॥ हा॥ कितना आनंद",
@@ -33,13 +33,29 @@
           "e": ""
         },
         {
-          "n": "अब सबको यहाँ ये करे हम बयाँ",
+          "n": "अब सबको यहाँ… ये करे हम बयाँ",
           "r": "ab sabako yahaan ye kare ham bayaan",
           "e": ""
         },
         {
-          "n": "कैसे ये फूल मन का खिला हा॥ हा॥",
+          "n": "कैसे ये फूल मन का खिला… हा॥ हा॥",
           "r": "kaise ye phool man kaa khilaa haa. haa.",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "स्वीकार हमको किया… और प्यार हमको दिया",
+          "r": "sveekaar hamako kiyaa aur pyaar hamako diyaa",
+          "e": ""
+        },
+        {
+          "n": "पापों की दरियाओं से… तूने पार हमको किया",
+          "r": "paapon kee dariyaaon se toone paar hamako kiyaa",
           "e": ""
         }
       ]
@@ -49,13 +65,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "स्वीकार हमको किया और प्यार हमको दिया",
-          "r": "sveekaar hamako kiyaa aur pyaar hamako diyaa",
+          "n": "हम तो भूले भटके थे… हमें सीधे रास्ते पे लाया",
+          "r": "ham to bhoole bhatake the hamen seedhe raaste pe laayaa",
           "e": ""
         },
         {
-          "n": "पापों की दरियाओं से तूने पार हमको किया",
-          "r": "paapon kee dariyaaon se toone paar hamako kiyaa",
+          "n": "सुख चैन चाहा था जो… प्रभु चरणों में हमने पाया",
+          "r": "sukh chain chaahaa thaa jo prabhu charanon men hamane paayaa",
           "e": ""
         }
       ]
@@ -65,28 +81,12 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "हम तो भूले भटके थे हमें सीधे रास्ते पे लाया",
-          "r": "ham to bhoole bhatake the hamen seedhe raaste pe laayaa",
-          "e": ""
-        },
-        {
-          "n": "सुख चैन चाहा था जो प्रभु चरणों में हमने पाया",
-          "r": "sukh chain chaahaa thaa jo prabhu charanon men hamane paayaa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "सुनके तेरे वचनों को जीवन सफल हो गया",
+          "n": "सुनके तेरे वचनों को… जीवन सफल हो गया",
           "r": "sunake tere vachanon ko jeevan saphal ho gayaa",
           "e": ""
         },
         {
-          "n": "जीना रहा इक तरफ मरना सरल हो गया",
+          "n": "जीना रहा इक तरफ… मरना सरल हो गया",
           "r": "jeenaa rahaa ik taraph maranaa saral ho gayaa",
           "e": ""
         }
@@ -94,7 +94,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

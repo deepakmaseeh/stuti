@@ -65,12 +65,13 @@
           "n": "नाम लेकर पुकारा मुझे, महिमा से मुझको भर दिया",
           "r": "naam lekar pukaaraa mujhe, mahimaa se mujhako bhar diyaa",
           "e": ""
-        },
-        {
-          "n": "करुणा भलाई....",
-          "r": "karunaa bhalaaee....",
-          "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "आदर और महिमा हो तेरी, तू ही हमारा खुदा",
           "r": "aadar aur mahimaa ho teree, too hee hamaaraa khudaa",
@@ -84,21 +85,6 @@
         {
           "n": "हम हाथ उठा कर गाएंगे, यीशु तेरा नाम रहे ऊंचा",
           "r": "ham haath uthaa kar gaaenge, yeeshu teraa naam rahe oonchaa",
-          "e": ""
-        },
-        {
-          "n": "करुणा भलाई तेरी, सदा रहेगी मुझ पर",
-          "r": "karunaa bhalaaee teree, sadaa rahegee mujh par",
-          "e": ""
-        },
-        {
-          "n": "तेरी विश्वासयोग्यता, देखुंगा मैं उम्र भर",
-          "r": "teree vishvaasayogyataa, dekhungaa main umr bhar",
-          "e": ""
-        },
-        {
-          "n": "मैं हाथ उठा कर गाऊंगा, यीशु तेरा नाम रहे ऊंचा",
-          "r": "main haath uthaa kar gaaoongaa, yeeshu teraa naam rahe oonchaa",
           "e": "",
           "x": 2
         }
@@ -131,7 +117,7 @@
     "en": "missing"
   },
   "source": {
-    "scan": "import:yeshu masih bharosa mera.docx",
+    "scan": "import:yeshu masih bharosa mera.docx|merge-song-docx-dupes",
     "page": null
   },
   "chords": "यीशु मसीह भरोसा मेरा\n\n              A             F#m            D           E     A\nयीशु मसीह भरोसा मेरा, तू ही सहारा है मेरा\n           A                   F#m            D      E         D\n         मुश्किल समय में तू ही दिलासा, साथ रहेगा तू सदा\n\n          A             F#m    A                 E\nकोरस:- करुणा भलाई तेरी, सदा रहेगी मुझ पर\n            D                  A      F#m         E\n         तेरी विश्वासयोग्यता, देखुंगा मैं उम्र भर\n          A                        D       E                       D\n         मैं हाथ उठा कर गाऊंगा, यीशु तेरा नाम रहे ऊंचा (2)\n\n           A         F#M             D            E       A\nमौत से है बचाया तूने, जीवन नया है दे दिया\nA           F#M     D                 E               A\nनाम लेकर पुकारा मुझे, महिमा से मुझको भर दिया\n A\nकरुणा भलाई......\n\n A                     E                     A\nआदर और महिमा हो तेरी, तू ही हमारा खुदा\n F#M                E     D                   A\nपूरी हो तेरी ही मर्जी, आए तेरा राज्य यहां\n A                  D      E                        A\nहम हाथ उठा कर गाएंगे, यीशु तेरा नाम रहे ऊंचा (2)\n\n        A          F#M   A                 E\n       करुणा भलाई तेरी, सदा रहेगी मुझ पर\n        D                  A    F#M            A\n       तेरी विश्वासयोग्यता, देखुंगा मैं उम्र भर\n          A                      D          E                      A\n       मैं हाथ उठा कर गाऊंगा, यीशु तेरा नाम रहे ऊंचा (2)\n                                                                        (E/51)\n                                                                                               The Lucknow Baptist Church Lucknow",

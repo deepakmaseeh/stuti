@@ -16,18 +16,18 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "तू प्यार का सागर सागर दया का तू है",
-          "r": "too pyaar kaa saagar saagar dayaa kaa too hai",
+          "n": "तू प्यार का सागर… सागर दया का तू है",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरे प्यार के सागर में हम तैरना चाहते है",
-          "r": "tere pyaar ke saagar men ham tairanaa chaahate hai",
+          "n": "तेरे प्यार के सागर में … हम तैरना चाहते है",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "गहराई मिले सागर की",
@@ -44,7 +44,7 @@
         },
         {
           "n": "ऊँचाई मिले आसमान की",
-          "r": "oonchaaee mile aasamaan kee",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -55,7 +55,7 @@
         },
         {
           "n": "गहराई तेरे प्यार की",
-          "r": "gaharaaee tere pyaar kee",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -63,7 +63,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "परमेश्वर होने पर भी तू",
@@ -72,7 +72,7 @@
         },
         {
           "n": "मानव रूप धारण किया",
-          "r": "maanav roop dhaaran kiyaa",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -83,7 +83,7 @@
         },
         {
           "n": "हमको दिवाना बनाया",
-          "r": "hamako divaanaa banaayaa",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -91,7 +91,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -115,7 +115,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

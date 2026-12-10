@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "उसने दाखरस और तेल उंडेला",
@@ -41,12 +41,13 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु, येशु येश मैंने उसे पा लिया",
+          "n": "येशु, येशु येश… मैंने उसे पा लिया",
           "r": "yeshu, yeshu yesh mainne use paa liyaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "मैंने येशु को पा लिया",
@@ -57,7 +58,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

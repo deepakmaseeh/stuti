@@ -16,17 +16,17 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "प्राार्थना में जो कुछ माँगा पूरा करो अरमान",
+          "n": "प्राार्थना में जो कुछ माँगा… पूरा करो अरमान",
           "r": "praarthanaa men jo kuchh maangaa pooraa karo aramaan",
           "e": "",
           "x": 2
         },
         {
-          "n": "सारी खताएँ मानता हूँ तेरा करू अब ध्यान",
+          "n": "सारी खताएँ मानता हूँ … तेरा करू अब ध्यान",
           "r": "saaree khataaen maanataa hoon teraa karoo ab dhyaan",
           "e": "",
           "x": 2
@@ -35,10 +35,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "दिल में धीमी आवाज आईअपने गुनाहों को मान",
+          "n": "दिल में धीमी आवाज आई…अपने गुनाहों को मान",
           "r": "dil men dheemee aavaaj aaeeapane gunaahon ko maan",
           "e": ""
         },
@@ -57,10 +57,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "ईमान लाए तुझ पे मसीहा आए तुम्हारे पास",
+          "n": "ईमान लाए तुझ पे मसीहा… आए तुम्हारे पास",
           "r": "eemaan laae tujh pe maseehaa aae tumhaare paas",
           "e": ""
         },
@@ -79,10 +79,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "जाना सभी को आखिर वहाँ पेहोगा जहाँ इन्साफ",
+          "n": "जाना सभी को आखिर वहाँ पे…होगा जहाँ इन्साफ",
           "r": "jaanaa sabhee ko aakhir vahaan pehogaa jahaan insaaph",
           "e": ""
         },
@@ -101,7 +101,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

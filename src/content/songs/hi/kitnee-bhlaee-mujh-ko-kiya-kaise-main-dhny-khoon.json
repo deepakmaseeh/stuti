@@ -16,11 +16,11 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "कितनी भलाई मुझ को किया कैसे मैं धन्य कहूँ",
+          "n": "कितनी भलाई मुझ को किया … कैसे मैं धन्य कहूँ",
           "r": "kitanee bhalaaee mujh ko kiyaa kaise main dhany kahoon",
           "e": ""
         },
@@ -30,9 +30,26 @@
           "e": ""
         },
         {
-          "n": "धन्य राजा धन्यवाद हो सदा तेरी",
-          "r": "dhany raajaa  dhanyavaad ho sadaa teree",
+          "n": "धन्य राजा… 2 धन्यवाद हो सदा तेरी",
+          "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "हाथों में थामकर… पुतली की नाई",
+          "r": "haathon men thaamakar putalee kee naaee",
+          "e": ""
+        },
+        {
+          "n": "रात और दिन को रक्षा किया",
+          "r": "raat aur din ko rakshaa kiyaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -41,14 +58,15 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हाथों में थामकर पुतली की नाई",
-          "r": "haathon men thaamakar putalee kee naaee",
+          "n": "दीनता में पड,ा था… दया से याद किया",
+          "r": "deenataa men pad, thaa dayaa se yaad kiyaa",
           "e": ""
         },
         {
-          "n": "रात और दिन को रक्षा किया",
-          "r": "raat aur din ko rakshaa kiyaa",
-          "e": ""
+          "n": "सदा मैं स्तुति करूँगा",
+          "r": "sadaa main stuti karoongaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -57,14 +75,15 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "दीनता में पड,ा था दया से याद किया",
-          "r": "deenataa men pad, thaa dayaa se yaad kiyaa",
+          "n": "पापों में डुबा था… आशा भी नही था",
+          "r": "paapon men dubaa thaa aashaa bhee nahee thaa",
           "e": ""
         },
         {
-          "n": "सदा मैं स्तुति करूँगा",
-          "r": "sadaa main stuti karoongaa",
-          "e": ""
+          "n": "मुझे रक्षा किया अनुग्रह से",
+          "r": "mujhe rakshaa kiyaa anugrah se",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -73,36 +92,21 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "पापों में डुबा था आशा भी नही था",
-          "r": "paapon men dubaa thaa aashaa bhee nahee thaa",
-          "e": ""
-        },
-        {
-          "n": "मुझे रक्षा किया अनुग्रह से",
-          "r": "mujhe rakshaa kiyaa anugrah se",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "जो कुछ तू ने मेरे लिए किया है",
+          "n": "जो कुछ तू ने … मेरे लिए किया है",
           "r": "jo kuchh too ne mere lie kiyaa hai",
           "e": ""
         },
         {
           "n": "कैसे मैं वर्णन करू",
           "r": "kaise main varnan karoo",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -128,7 +132,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

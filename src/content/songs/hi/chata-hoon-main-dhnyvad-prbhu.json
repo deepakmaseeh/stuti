@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "चढ़ाता हूँ मैं धन्यवाद प्रभु क्रूस के उस प्रेम के लिये,",
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "काँटों का ताज पहना तूने सिर पर, हाथ पाँव ठोंके क्रूस पर तेरे,",
@@ -53,7 +53,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "दुःख सहा तूने कि शांति मैं पाऊँ, क्रूस पर चढ़ा मेरे लिये,",
@@ -71,7 +71,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "देखता हूँ महिमित स्वर्ग मेरा, न पाया गुण से यह मेरे।",
@@ -89,7 +89,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

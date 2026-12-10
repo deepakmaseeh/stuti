@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "धन्यवाद येशुआ तेरा",
@@ -28,7 +28,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मेरी हर चाहत को, पूरा तूने है किया येशुआ",
@@ -44,7 +44,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "धन्यवाद येशुआ तेरा, धन्यवाद येशुआ",
@@ -55,7 +55,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "मेरी सोच से परे, आश्चर्य कामो से",
@@ -71,7 +71,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

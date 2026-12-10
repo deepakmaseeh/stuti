@@ -17,17 +17,17 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "उसका सजदा कर. मेरे मन, येशु नाम की स्तुति कर।",
+          "n": "उसका सजदा कर…. मेरे मन, येशु नाम की स्तुति कर।",
           "r": "usakaa sajadaa kar. mere man, yeshu naam kee stuti kar.",
           "e": ""
         },
         {
-          "n": "पहले से बढ़कर मेरे मन, येशु नाम की स्तुति कर।",
-          "r": "pahale se bkar mere man, yeshu naam kee stuti kar.",
+          "n": "पहले से बढ़कर … मेरे मन, येशु नाम की स्तुति कर।",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "सूर्य ऊगा एक नया दिन आया, फिर आया समय, तेरा गीत गाऊँ",
@@ -51,7 +51,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तू प्रेम का धनी और क्रोध में है धीमा, बड़ा है नाम तेरी बड़ी दया।",
@@ -67,7 +67,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "और जिस दिन मेरा बल घट जाएं, अंत हो करीब, सब थम जाएं।",
@@ -83,7 +83,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -108,7 +108,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

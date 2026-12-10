@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "प्रभु परमेश्वर राज करता",
@@ -31,7 +31,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मगन होवे आओं करे आराधना उसकी",
@@ -39,7 +39,7 @@
           "e": ""
         },
         {
-          "n": "आनन्द से करो ललकार आआ उसक शरण",
+          "n": "आनन्द से करो ललकार… आआ उसक शरण",
           "r": "aanand se karo lalakaar aaaa usak sharan",
           "e": ""
         }
@@ -47,25 +47,25 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "राजाओं का राजा जय हो जय हो",
+          "n": "राजाओं का राजा … जय हो जय हो",
           "r": "raajaaon kaa raajaa jay ho jay ho",
           "e": ""
         },
         {
-          "n": "प्रभुओं का प्रभु जय हो जय हो",
+          "n": "प्रभुओं का प्रभु … जय हो जय हो",
           "r": "prabhuon kaa prabhu jay ho jay ho",
           "e": ""
         },
         {
-          "n": "सदा तू रहता जय हो जय हो",
+          "n": "सदा तू रहता … जय हो जय हो",
           "r": "sadaa too rahataa jay ho jay ho",
           "e": ""
         },
         {
-          "n": "फिर से तू आता जय हो जय हो",
+          "n": "फिर से तू आता … जय हो जय हो",
           "r": "phir se too aataa jay ho jay ho",
           "e": ""
         }
@@ -73,7 +73,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "नरसिंगा फूकते हुए आआ सतुति करो",
@@ -89,7 +89,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "स्तुति आर गुणगान के साथ उसके द्वार चले",
@@ -105,7 +105,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "ऊँचे स्वर के झांझ के साथ उसकी स्तुति करो",
@@ -121,10 +121,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 7",
+      "label": "Verse 6",
       "lines": [
         {
-          "n": "प्रभु अपना सब से भला वह है करूणानिधान",
+          "n": "प्रभु अपना सब से भला… वह है करूणानिधान",
           "r": "prabhu apanaa sab se bhalaa vah hai karoonaanidhaan",
           "e": ""
         },
@@ -137,7 +137,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

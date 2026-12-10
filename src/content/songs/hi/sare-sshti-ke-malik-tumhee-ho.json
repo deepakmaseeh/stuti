@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "सारे सृष्टि के मालिक तुम्ही हो",
@@ -39,7 +39,7 @@
           "x": 2
         },
         {
-          "n": "हाहाहा॥हालेलुयाह",
+          "n": "हा…हा…हा॥हालेलुयाह",
           "r": "haahaahaa.haaleluyaah",
           "e": ""
         }
@@ -47,7 +47,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "सारे सृष्टि को तेरा सहारा",
@@ -74,7 +74,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "हम है तेरे हाथो की रचना",
@@ -101,7 +101,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "अब दूर नही है किनारा",
@@ -128,7 +128,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

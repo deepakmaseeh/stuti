@@ -16,18 +16,47 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "यीशु मिल गया मुझको यीशु मिल गया",
-          "r": "yeeshu mil gayaa mujhako yeeshu mil gayaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "तो जीवन में सब कुछ मिला",
-          "r": "to jeevan men sab kuchh milaa",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "भटक रहा था मैं, अंधेरी राह पर",
+          "r": "bhatak rahaa thaa main, andheree raah par",
+          "e": ""
+        },
+        {
+          "n": "तन्हा अकेला, जाता किधर?",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "खोजते मुझको यीशु चला आया",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "और जीवन में सब कुछ मिला",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -38,54 +67,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "भटक रहा था मैं, अंधेरी राह पर",
-          "r": "bhatak rahaa thaa main, andheree raah par",
-          "e": ""
-        },
-        {
-          "n": "तन्हा अकेला, जाता किधर?",
-          "r": "tanhaa akelaa, jaataa kidhar?",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "खोजते मुझको यीशु चला आया",
-          "r": "khojate mujhako yeeshu chalaa aayaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "और जीवन में सब कुछ मिला",
-          "r": "aur jeevan men sab kuchh milaa",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "सूली पे ले लिया, पापों को मेरे",
           "r": "soolee pe le liyaa, paapon ko mere",
           "e": ""
         },
         {
           "n": "जान दे दी बदले, जान के मेरे",
-          "r": "jaan de dee badale, jaan ke mere",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "तोड़े सारे बंधन आज़ाद है किया",
-          "r": "tore saare bandhan aazaad hai kiyaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "और जीने का मकसद मिला",
-          "r": "aur jeene kaa makasad milaa",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -93,7 +93,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -118,7 +118,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

@@ -16,22 +16,40 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "तेरे सिवा दुनिया में मेरा कोई नही है सहारा",
+          "n": "तेरे सिवा… दुनिया में मेरा… कोई नही है सहारा",
           "r": "tere sivaa duniyaa men meraa koee nahee hai sahaaraa",
           "e": ""
         },
         {
           "n": "कोई नही है सहारा",
           "r": "koee nahee hai sahaaraa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "कोई नही है हमारा",
           "r": "koee nahee hai hamaaraa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "सुख और दु:ख में… रहता है तू प्रभु",
+          "r": "sukh aur dukh men rahataa hai too prabhu",
+          "e": ""
+        },
+        {
+          "n": "बे सहारों का तू ही है सहारा… तू ही है सहारा",
+          "r": "be sahaaron kaa too hee hai sahaaraa too hee hai sahaaraa",
           "e": ""
         }
       ]
@@ -41,28 +59,12 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "सुख और दुख में रहता है तू प्रभु",
-          "r": "sukh aur dukh men rahataa hai too prabhu",
-          "e": ""
-        },
-        {
-          "n": "बे सहारों का तू ही है सहारा तू ही है सहारा",
-          "r": "be sahaaron kaa too hee hai sahaaraa too hee hai sahaaraa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "जीवन के पथ पर ले चल प्रभु तू",
+          "n": "जीवन के पथ पर… ले चल प्रभु तू",
           "r": "jeevan ke path par le chal prabhu too",
           "e": ""
         },
         {
-          "n": "तेरी राहों में मुझे चलना सिखादेचलना सिखादे",
+          "n": "तेरी राहों में मुझे चलना सिखादे…चलना सिखादे",
           "r": "teree raahon men mujhe chalanaa sikhaadechalanaa sikhaade",
           "e": ""
         }
@@ -70,7 +72,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "खुदको मैं देता हूँ, पूरे दिल से अर्पण करता हूँ",
@@ -45,7 +45,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "अनुग्रह दे तेरी आत्मा से, ताकी बना रहू मैं सर्वदा।",
@@ -68,7 +68,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "उद्धार की घोषणा करने, सामर्थ से मुझको तू भर दे प्रभु।",
@@ -91,7 +91,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

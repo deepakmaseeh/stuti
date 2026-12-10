@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 2",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "राहो में कांटे अगर हो, रुकना नहीं, चलते जाना",
@@ -40,7 +40,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "या आने दो तूफानआंधी आने दो,",
@@ -95,7 +95,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

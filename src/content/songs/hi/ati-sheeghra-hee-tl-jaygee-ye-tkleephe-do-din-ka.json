@@ -16,17 +16,17 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "अति शीघ्रा ही टल जायगीये तकलीफे दो दिन का",
+          "n": "अति शीघ्रा ही टल जायगी…ये तकलीफे दो दिन का",
           "r": "ati sheeghraa hee tal jaayageeye takaleephe do din kaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "ना होना निराश तू ना होना निराश",
+          "n": "ना होना निराश तू … ना होना निराश",
           "r": "naa honaa niraash too naa honaa niraash",
           "e": "",
           "x": 2
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "भीतरी मनुष्य के दिन ब दिन",
@@ -57,7 +57,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "अपरम्पार महिमा",
@@ -79,7 +79,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "देखी दुनिया से मोह नही",
@@ -93,7 +93,7 @@
           "x": 2
         },
         {
-          "n": "न होंगे निराश हम न होंगे निराश",
+          "n": "न होंगे निराश… हम न होंगे निराश",
           "r": "n honge niraash ham n honge niraash",
           "e": ""
         }
@@ -101,7 +101,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "यीशु की खातिर मरना पड,े",
@@ -123,7 +123,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "महाराजा यीशु आयेंगे",
@@ -145,7 +145,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

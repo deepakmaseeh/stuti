@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "देखे हैं तेरे, आश्चर्य के काम हमने,",
@@ -60,7 +60,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मैं क्या और मेरा घराना तेरे सामने",
@@ -96,15 +96,15 @@
           "e": ""
         },
         {
-          "n": "हासिल हूँ मैं तेरे प्यार का",
-          "r": "haasil hoon main tere pyaar kaa",
+          "n": "हासिल हूँ मैं तेरे प्यार का –2",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तुझसे ही पाया है, तेरे लिए ही यह सब",
@@ -134,15 +134,15 @@
           "e": ""
         },
         {
-          "n": "हासिल हूँ मैं तेरे प्यार का",
-          "r": "haasil hoon main tere pyaar kaa",
+          "n": "हासिल हूँ मैं तेरे प्यार का –2",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "तेरी सच्चाई है अबद तक, हा अबद तक",
@@ -155,15 +155,15 @@
           "e": ""
         },
         {
-          "n": "हासिल हूँ मैं तेरे प्यार का",
-          "r": "haasil hoon main tere pyaar kaa",
+          "n": "हासिल हूँ मैं तेरे प्यार का –2",
+          "r": "",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -188,7 +188,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

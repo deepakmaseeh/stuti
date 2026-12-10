@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "जी उठा, यीशु जी उठा, यीशु जी उठा, हाँ जी उठा है",
@@ -43,7 +43,7 @@
           "x": 4
         },
         {
-          "n": "जी उठा......",
+          "n": "जी उठा",
           "r": "jee uthaa......",
           "e": ""
         }
@@ -51,7 +51,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तीसरे दिन जब कब्र पे आयी,",
@@ -81,7 +81,7 @@
           "e": ""
         },
         {
-          "n": "मेरा यीशु ज़िंदा खुदा है । जी उठा...........",
+          "n": "मेरा यीशु ज़िंदा खुदा है । जी उठा",
           "r": "meraa yeeshu zindaa khudaa hai . jee uthaa...........",
           "e": ""
         }
@@ -89,7 +89,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "खून बहाया सब की खातिर,",
@@ -119,15 +119,15 @@
           "e": ""
         },
         {
-          "n": "मेरा यीशु ज़िंदा खुदा है। जी उठा...........",
-          "r": "meraa yeeshu zindaa khudaa hai. jee uthaa...........",
+          "n": "मेरा यीशु ज़िंदा खुदा है। जी उठा",
+          "r": "meraa yeeshu zindaa khudaa hai . jee uthaa...........",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "उसकी तम्मना मुक्त हो हर रूह,",
@@ -157,15 +157,15 @@
           "e": ""
         },
         {
-          "n": "मेरा यीशु ज़िंदा खुदा है। जी उठा...........",
-          "r": "meraa yeeshu zindaa khudaa hai. jee uthaa...........",
+          "n": "मेरा यीशु ज़िंदा खुदा है। जी उठा",
+          "r": "meraa yeeshu zindaa khudaa hai . jee uthaa...........",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

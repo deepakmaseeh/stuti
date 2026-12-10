@@ -14,16 +14,16 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आनंद उमंडता है आनंद उमंडता है",
+          "n": "आनंद उमंडता है… आनंद उमंडता है",
           "r": "aanand umandataa hai aanand umandataa hai",
           "e": ""
         },
         {
-          "n": "आनंद उमंडता है हाल्लेलुयाह",
+          "n": "आनंद उमंडता है… हाल्लेलुयाह",
           "r": "aanand umandataa hai haalleluyaah",
           "e": ""
         },
@@ -46,15 +46,15 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "राह छोडकर मै चल पडा पापों के राहो में मै चला",
+          "n": "राह छोडकर मै चल पडा… पापों के राहो में मै चला",
           "r": "raah chhodakar mai chal padaa paapon ke raaho men mai chalaa",
           "e": ""
         },
         {
-          "n": "फिर भी उसने संभाला मुझे आके बचाया",
+          "n": "फिर भी उसने संभाला… मुझे आके बचाया",
           "r": "phir bhee usane sanbhaalaa mujhe aake bachaayaa",
           "e": ""
         },
@@ -67,20 +67,20 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "पापों में रहनेवाला दो जग में चलनेवाला",
+          "n": "पापों में रहनेवाला… दो जग में चलनेवाला",
           "r": "paapon men rahanevaalaa do jag men chalanevaalaa",
           "e": ""
         },
         {
-          "n": "येशु के पास तुम आओमुक्ति को अपनाओ",
+          "n": "येशु के पास तुम आओ…मुक्ति को अपनाओ",
           "r": "yeshu ke paas tum aaomukti ko apanaao",
           "e": ""
         },
         {
-          "n": "उद्धार करता है अपना प्यारा है",
+          "n": "उद्धार करता है… अपना प्यारा है",
           "r": "uddhaar karataa hai apanaa pyaaraa hai",
           "e": ""
         }
@@ -88,7 +88,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

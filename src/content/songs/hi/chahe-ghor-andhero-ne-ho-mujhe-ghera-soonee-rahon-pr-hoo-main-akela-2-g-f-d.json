@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "चाहे घोर अंधेरो ने हो मुझे घेरा, सूनी राहों पर हू मैं अकेला",
@@ -41,11 +41,17 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "निराशाओं ने हो जब घेरा, उलझनों में पड़ा मन मेरा...मैं न डरूँगा, मैं न डरूँगा.",
-          "r": "niraashaaon ne ho jab gheraa, ulajhanon men paraa man meraa...main n daroongaa, main n daroongaa.",
+          "n": "निराशाओं ने हो जब घेरा, उलझनों में पड़ा मन मेरा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मैं न डरूँगा, मैं न डरूँगा",
+          "r": "",
           "e": ""
         },
         {
@@ -58,7 +64,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "असंभव कुछ भी नहींअसंभव कुछ भी नहीं, यीशु नाम मेंयीशु तू जो साथ है",
@@ -69,7 +75,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -94,7 +100,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

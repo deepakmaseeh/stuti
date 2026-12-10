@@ -14,12 +14,12 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तेरा लहू बड़ा कीमती है",
-          "r": "teraa lahoo b keematee hai",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -30,24 +30,24 @@
         },
         {
           "n": "जिससे हम पाते है छुटकारा",
-          "r": "jisase ham paate hai chhutakaaraa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरा लहू बड़ा कीमती है...",
-          "r": "teraa lahoo b keematee hai...",
+          "n": "तेरा लहू बड़ा कीमती है",
+          "r": "teraa lahoo b keematee hai",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तूने अपनी देह चढ़ाई है, क्रूस पर मुक्ति दिलाई है",
-          "r": "toone apanee deh chee hai, kroos par mukti dilaaee hai",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -57,19 +57,19 @@
           "e": ""
         },
         {
-          "n": "क्योंकि उस लहू में वो सामर्थ्य है.",
-          "r": "kyonki us lahoo men vo saamarthy hai.",
+          "n": "क्योंकि उस लहू में वो सामर्थ्य है",
+          "r": "kyonki us lahoo men vo saamarthy hai",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तूने वह लहू बहाया है, विश्वासियों को बचाया है",
-          "r": "toone vah lahoo bahaayaa hai, vishvaasiyon ko bachaayaa hai",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -82,7 +82,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -103,7 +103,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

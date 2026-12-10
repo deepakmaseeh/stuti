@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मैंने दिल लगी कर ली, तेरे साथ ए नासरी, मन से महोब्बत कर ली, तेरे साथ ए नासरी",
@@ -39,7 +39,7 @@
           "x": 2
         },
         {
-          "n": "मैंने दिललगी कर ली",
+          "n": "मैंने दिल-लगी कर ली",
           "r": "mainne dil-lagee kar lee",
           "e": ""
         }
@@ -47,7 +47,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तेरा नाम सबसे मीठा है, शहद से भी मीठा है",
@@ -70,7 +70,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तेरा हाथ मेरी डोर है, मेरा ना कोई ओर है",
@@ -93,7 +93,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

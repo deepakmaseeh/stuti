@@ -14,19 +14,41 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आवाज उठायेंगे हम साज बजायेंगे",
+          "n": "आवाज उठायेंगे… हम साज बजायेंगे",
           "r": "aavaaj uthaayenge ham saaj bajaayenge",
           "e": ""
         },
         {
-          "n": "हे येशु महान अपनायह गीत सुनायेंगे",
-          "r": "he yeshu mahaan apanaayah geet sunaayenge",
+          "n": "हे येशु महान अपना…यह गीत सुनायेंगे",
+          "r": "",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "संसार की सुन्दरता में…ये रूप जो तेरा ही",
+          "r": "sansaar kee sundarataa menye roop jo teraa hee",
+          "e": ""
+        },
+        {
+          "n": "इन चाँद सितारों में… है अक्स जो तेरा ही",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "महिमा की तेरी बाते… हम सबको बतायेंगे",
+          "r": "mahimaa kee teree baate ham sabako bataayenge",
+          "e": ""
         }
       ]
     },
@@ -35,19 +57,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "संसार की सुन्दरता मेंये रूप जो तेरा ही",
-          "r": "sansaar kee sundarataa menye roop jo teraa hee",
+          "n": "दिल तेरा खजाना है… एक पाक मोहब्बत का",
+          "r": "dil teraa khajaanaa hai ek paak mohabbat kaa",
           "e": ""
         },
         {
-          "n": "इन चाँद सितारों में है अक्स जो तेरा ही",
-          "r": "in chaand sitaaron men hai aks jo teraa hee",
+          "n": "यहाँ पा न सका कोई…सागर है तू उलफत का",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "महिमा की तेरी बाते हम सबको बतायेंगे",
-          "r": "mahimaa kee teree baate ham sabako bataayenge",
+          "n": "हम तेरी मोहब्बत से… दिल अपना सजायेंगे",
+          "r": "ham teree mohabbat se dil apanaa sajaayenge",
           "e": ""
         }
       ]
@@ -57,40 +79,18 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "दिल तेरा खजाना है एक पाक मोहब्बत का",
-          "r": "dil teraa khajaanaa hai ek paak mohabbat kaa",
-          "e": ""
-        },
-        {
-          "n": "यहाँ पा न सका कोईसागर है तू उलफत का",
-          "r": "yahaan paa n sakaa koeesaagar hai too ulaphat kaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "हम तेरी मोहब्बत से दिल अपना सजायेंगे",
-          "r": "ham teree mohabbat se dil apanaa sajaayenge",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "न देख सका हमको तू पाप के सागर में",
+          "n": "न देख सका हमको… तू पाप के सागर में",
           "r": "n dekh sakaa hamako too paap ke saagar men",
           "e": ""
         },
         {
-          "n": "और बन के मनुष्य आयाआकाश से सागर में",
-          "r": "aur ban ke manushy aayaaaakaash se saagar men",
+          "n": "और बन के मनुष्य आया…आकाश से सागर में",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "मुक्ति का तू दाता है दुनिया को बतायेंगे",
+          "n": "मुक्ति का तू दाता है… दुनिया को बतायेंगे",
           "r": "mukti kaa too daataa hai duniyaa ko bataayenge",
           "e": ""
         }
@@ -98,7 +98,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -124,7 +124,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

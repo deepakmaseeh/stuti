@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "पवित्र आत्मा आ॥पवित्र आत्मा आ॥",
@@ -37,11 +37,11 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "सिर्फ तेरे लिए॥येशु तेरे लिए",
-          "r": "sirph tere lie.yeshu tere lie",
+          "r": "",
           "e": "",
           "x": 3
         },
@@ -54,7 +54,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "घुटने टिकाकर॥ सर झुकाकर",
@@ -71,7 +71,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "सिर्फ तेरे लिए॥येशु तेरे लिए",
@@ -88,7 +88,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "येशु ही मार्ग है॥ येशु ही सत्य है",
@@ -105,11 +105,11 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "सिर्फ तेरे लिए॥येशु तेरे लिए",
-          "r": "sirph tere lie.yeshu tere lie",
+          "r": "",
           "e": "",
           "x": 3
         },
@@ -122,7 +122,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -148,7 +148,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

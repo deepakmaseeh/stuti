@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तेरा प्यार है महान तेरा प्यार महान,",
@@ -24,7 +24,7 @@
         },
         {
           "n": "मैं जो पहले मुर्दा था, तू ने डाली मुझ में जान",
-          "r": "main jo pahale murdaa thaa, too ne daalee mujh men jaan",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -32,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "क्यों न बोलूँ फिर, मैं तेरी, जय जयकार",
@@ -53,7 +53,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मेरी सूरत बिगड़ी थी, मेरा ये दिल था खाली",
@@ -62,7 +62,24 @@
         },
         {
           "n": "तू ने सींचा खून से, ताकि आए हरियाली।",
-          "r": "too ne seenchaa khoon se, taaki aae hariyaalee.",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "आयी जीवन में खुशी पायी अब्दी जिन्दगी",
+          "r": "aayee jeevan men khushee paayee abdee jindagee",
+          "e": ""
+        },
+        {
+          "n": "तू है ज़िन्दा साकिया तू ने यह है किया",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -73,30 +90,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "आयी जीवन में खुशी पायी अब्दी जिन्दगी",
-          "r": "aayee jeevan men khushee paayee abdee jindagee",
-          "e": ""
-        },
-        {
-          "n": "तू है ज़िन्दा साकिया तू ने यह है किया",
-          "r": "too hai ndaa saakiyaa too ne yah hai kiyaa",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "अपनी रुह से भर दिया, अपनी शक्ति मुझको दी",
           "r": "apanee ruh se bhar diyaa, apanee shakti mujhako dee",
           "e": ""
         },
         {
           "n": "ताकि दूँ मैं गवाही, तेरे जी उठने की।",
-          "r": "taaki doon main gavaahee, tere jee uthane kee.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -104,7 +104,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -129,7 +129,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

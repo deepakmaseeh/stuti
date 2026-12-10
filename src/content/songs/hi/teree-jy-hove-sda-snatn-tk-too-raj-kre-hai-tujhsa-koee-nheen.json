@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तेरी जय होवे सदा, सनातन तक तू राज करे, है तुझसा कोई नहीं,",
@@ -31,20 +31,20 @@
           "e": ""
         },
         {
-          "n": "घुटनो पे,. आते है, जय तेरी गाते है।",
-          "r": "ghutano pe,. aate hai, jay teree gaate hai.",
+          "n": "घुटनो पे,…. आते है, जय तेरी गाते है।",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "तू महान ...महान ...महान ...है",
-          "r": "too mahaan ...mahaan ...mahaan ...hai",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "है तुझसा कोई नहीं।",
-          "r": "hai tujhasaa koee naheen.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -52,17 +52,17 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "परमेश्वर है तू, जग उद्धार है तू, सृष्टि का रचियता खुदा मेरा तू",
-          "r": "parameshvar hai too, jag uddhaar hai too, srishti kaa rachiyataa khudaa meraa too",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "अल्फा है तू, ओमेगा भी तू, सारे मंडल का बादशाह है तू।",
-          "r": "alphaa hai too, omegaa bhee too, saare mandal kaa baadashaah hai too.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -70,17 +70,17 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "जिसने देखा, यीशु तेरी ओर, पायेगा शिफा, तुझसे वो",
-          "r": "jisane dekhaa, yeeshu teree or, paayegaa shiphaa, tujhase vo",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "यहोवा राफा, एलोहीम है तू, संग रहनेवाला खुदा है तू।",
-          "r": "yahovaa raaphaa, eloheem hai too, sang rahanevaalaa khudaa hai too.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -88,17 +88,17 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "तू महान ...महान ...महान ...है",
-          "r": "too mahaan ...mahaan ...mahaan ...hai",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "है तुझसा कोई नहीं।",
-          "r": "hai tujhasaa koee naheen.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -106,7 +106,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -131,7 +131,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

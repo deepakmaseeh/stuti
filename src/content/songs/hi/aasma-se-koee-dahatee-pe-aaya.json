@@ -1,0 +1,119 @@
+{
+  "slug": "aasma-se-koee-dahatee-pe-aaya",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "459"
+    },
+    {
+      "book": "XMAS",
+      "number": "13"
+    }
+  ],
+  "title": {
+    "native": "आसमा से कोई, दाहाती पे आया",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "आसमा से कोई, दाहाती पे आया दाहाती पे आयाफलक से खुदा ने, प्यार बरसया प्यार बरसया",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "प्यार से मशिहा ने सब को बुलायाज़िंदगी का बादशाह ज़िंदगी है लाया",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "उसके आने से, हर तरफ नूवर हुआपापो का अंधियारा, इस जहा से दूर हुआ",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशू के प्यार से, हर गम है दूर हुआउसने मिटाया है, मौत का भी साया",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "येशू के नाम से, मिलती है ज़िंदगीयेशू के नाम से, मिलती है हर ख़ुसी",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "येशू के नाम से, मिलती है सॅंटीयेशू नाम देता है, सबको सहारा",
+          "r": "",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": false
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx",
+    "christmas"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "BZh1tOEpucA",
+      "start": 0,
+      "kind": "lyric",
+      "title": "आसमा से कोई, दाहाती पे आया",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

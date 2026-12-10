@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "शून्य से लेकर॥तूने मुझे",
@@ -29,7 +29,7 @@
           "x": 2
         },
         {
-          "n": "प्रेम किया है अनंत प्रेम से मुझे",
+          "n": "प्रेम किया है… अनंत प्रेम से मुझे",
           "r": "prem kiyaa hai anant prem se mujhe",
           "e": ""
         },
@@ -42,7 +42,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "अनोखा प्यार है तेरा",
@@ -58,7 +58,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "जग मे आया येशु स्वर्ग छोडके",
@@ -84,7 +84,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "अन्न वस्त्र और सभी आशिषे",
@@ -110,7 +110,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

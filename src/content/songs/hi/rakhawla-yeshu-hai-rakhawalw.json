@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हर मुशीबत में सबको संभाला",
@@ -33,7 +33,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "हर मुशीबत में वो काम आया मुझे",
@@ -42,21 +42,21 @@
           "x": 2
         },
         {
-          "n": "मरते मरते यीशु ने बचाया मुझे",
+          "n": "मरते- मरते यीशु ने बचाया मुझे",
           "r": "marate- marate yeeshu ne bachaayaa mujhe",
           "e": "",
           "x": 2
         },
         {
-          "n": "रखवाला यीशु है रखवाला.",
-          "r": "rakhavaalaa yeeshu hai rakhavaalaa.",
+          "n": "रखवाला यीशु है रखवाला",
+          "r": "rakhavaalaa yeeshu hai rakhavaalaa",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "जब मसीहा का दीदार हो जायेगा",
@@ -79,7 +79,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "वो धरती का राजा वो सरकार है",
@@ -102,7 +102,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

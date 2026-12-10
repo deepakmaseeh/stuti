@@ -16,22 +16,22 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "दुनिया पे आंख लगी तो छनि गया तेरा अभिषेक",
+          "n": "दुनिया पे आंख लगी तो… छनि गया तेरा अभिषेक",
           "r": "duniyaa pe aankh lagee to chhani gayaa teraa abhishek",
           "e": ""
         },
         {
-          "n": "लोगो पर आस लगी तो हाय गया तेरा आभिषेक",
+          "n": "लोगो पर आस लगी तो… हाय गया तेरा आभिषेक",
           "r": "logo par aas lagee to haay gayaa teraa aabhishek",
           "e": "",
           "x": 2
         },
         {
-          "n": "तो सम्भाल तू सम्भाल",
+          "n": "तो सम्भाल… तू सम्भाल",
           "r": "to sambhaal too sambhaal",
           "e": ""
         },
@@ -45,17 +45,35 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "फंस न जाना अभिमान मेंवह गरीबी साथ लायेगा",
+          "n": "फंस न जाना अभिमान में…वह गरीबी साथ लायेगा",
           "r": "phans n jaanaa abhimaan menvah gareebee saath laayegaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "पड न जाना धन के मोह में तुझको पाताल में ले जायेगा",
+          "n": "पड न जाना धन के मोह में… तुझको पाताल में ले जायेगा",
           "r": "pad n jaanaa dhan ke moh men tujhako paataal men le jaayegaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "नाशवान दौलत से… अपने लिए मित्र बना ले",
+          "r": "naashavaan daulat se apane lie mitr banaa le",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जब तू स्चदेश जायेगा… तो स्वागत सम्मान पाएगा",
+          "r": "jab too schadesh jaayegaa to svaagat sammaan paaegaa",
           "e": "",
           "x": 2
         }
@@ -66,31 +84,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "नाशवान दौलत से अपने लिए मित्र बना ले",
-          "r": "naashavaan daulat se apane lie mitr banaa le",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "जब तू स्चदेश जायेगा तो स्वागत सम्मान पाएगा",
-          "r": "jab too schadesh jaayegaa to svaagat sammaan paaegaa",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "बुलाहट में बने रहो तो अभिषेक को बचा रखोगे",
+          "n": "बुलाहट में बने रहो तो… अभिषेक को बचा रखोगे",
           "r": "bulaahat men bane raho to abhishek ko bachaa rakhoge",
           "e": "",
           "x": 2
         },
         {
-          "n": "बुलाता जो वफादार है तुझे हर दिन सम्भालेगा",
+          "n": "बुलाता जो वफादार है… तुझे हर दिन सम्भालेगा",
           "r": "bulaataa jo vaphaadaar hai tujhe har din sambhaalegaa",
           "e": "",
           "x": 2
@@ -99,7 +99,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मैंने पहले से कह दई मसीह,",
@@ -32,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "स्वर्गलोक से चला फरिश्ता,",
@@ -51,7 +51,7 @@
           "e": ""
         },
         {
-          "n": "तेरा बेटा होगा रे.",
+          "n": "तेरा बेटा होगा रे",
           "r": "teraa betaa hogaa re.",
           "e": ""
         }
@@ -59,7 +59,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "ये सुनकर मरियम बोली",
@@ -78,7 +78,7 @@
           "e": ""
         },
         {
-          "n": "कैसा होगा रे.",
+          "n": "कैसा होगा रे",
           "r": "kaisaa hogaa re.",
           "e": ""
         }
@@ -86,7 +86,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "ये सुनकर के फरिश्ता बोला मैं",
@@ -105,7 +105,7 @@
           "e": ""
         },
         {
-          "n": "साया डाले रे...",
+          "n": "साया डाले रे",
           "r": "saayaa daale re...",
           "e": ""
         }
@@ -113,7 +113,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

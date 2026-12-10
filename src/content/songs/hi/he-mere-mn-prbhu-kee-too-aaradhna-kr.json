@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हे मेरे मन प्रभु की तू आराधना कर",
@@ -32,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "उपकर किये है तुझपर",
@@ -64,7 +64,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "जब जा रहा अंधकार से",
@@ -89,14 +89,14 @@
         },
         {
           "n": "हे मेरे मन प्रभु कि तू आराधना कर",
-          "r": "he mere man prabhu ki too aaraadhanaa kar",
+          "r": "he,mere man prabhu ki too aaraadhanaa kar",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -18,7 +18,7 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "विजयी हुआविजयी हुआ",
+          "n": "विजयी हुआ…विजयी हुआ",
           "r": "vijayee huaavijayee huaa",
           "e": ""
         },
@@ -46,40 +46,18 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "येशुने क्रुस पर शैतान के सिर को कुचल दिया",
+          "n": "येशुने क्रुस पर… शैतान के सिर को कुचल दिया",
           "r": "yeshune krus par shaitaan ke sir ko kuchal diyaa",
           "e": ""
         },
         {
-          "n": "मॄत्यु पर विजयी होकरहमे विजय जीवन दिया",
+          "n": "मॄत्यु पर विजयी होकर…हमे विजय जीवन दिया",
           "r": "mtyu par vijayee hokarhame vijay jeevan diyaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "हालेलुयाहहालेलुयाह",
-          "r": "haaleluyaahhaaleluyaah",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus 2",
-      "lines": [
-        {
-          "n": "शत्रुओं के हर एक शक्ती परअधिकार हमे दिया",
-          "r": "shatruon ke har ek shaktee paradhikaar hame diyaa",
-          "e": ""
-        },
-        {
-          "n": "येहोवा निस्सी हमारा है जय देनेवाला",
-          "r": "yehovaa nissee hamaaraa hai jay denevaalaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "हालेलुयाहहालेलुयाह",
+          "n": "हालेलुयाह…हालेलुयाह",
           "r": "haaleluyaahhaaleluyaah",
           "e": ""
         }

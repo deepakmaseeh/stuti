@@ -28,24 +28,48 @@
           "r": "gunahagaaron ko dene sahaaraa,aayaa charanee men taaranahaaraa.",
           "e": "",
           "x": 3
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "मैदानों में दूतों ने गाया,पैग़ाम ख़ुशी का सुनाया,मरियम की आँखों का तारा,आया चरनी में राजदुलारा।",
           "r": "VERSE  versemaidaanon men dooton ne gaayaa,paighaam khushee kaa sunaayaa,mariyam kee aankhon kaa taaraa,aayaa charanee men raajadulaaraa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "मैदानों में करते रखवाली,चमकी रोशनी ख़ूब निराली,पैदा हुआ है यीशु जलाली,मरियम की आँखों का तारा।",
           "r": "VERSE  versemaidaanon men karate rakhavaalee,chamakee roshanee khoob niraalee,paidaa huaa hai yeeshu jalaalee,mariyam kee aankhon kaa taaraa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "सोना, मुर्र, लोबान चढ़ाने,प्यारे मुंजी को शीश नवाने,राजाओं का रहबर तारा,आया चरनी में तारणहारा।",
           "r": "VERSE  versesonaa, murr, lobaan charhaane,pyaare munjee ko sheesh navaane,raajaaon kaa rahabar taaraa,aayaa charanee men taaranahaaraa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
-          "n": "हम भी आकर नज़रें चढ़ाएँ,दिल के दाग़ मसीह को दिखाएँ,भूखेप्यासों का वो ही सहारा,आया चरनी में तारणहारा।",
+          "n": "हम भी आकर नज़रें चढ़ाएँ,दिल के दाग़ मसीह को दिखाएँ,भूखे-प्यासों का वो ही सहारा,आया चरनी में तारणहारा।",
           "r": "VERSE  verseham bhee aakar nazaren charhaaen,dil ke daagh maseeh ko dikhaaen,bhookhe-pyaason kaa vo hee sahaaraa,aayaa charanee men taaranahaaraa.",
           "e": ""
         }

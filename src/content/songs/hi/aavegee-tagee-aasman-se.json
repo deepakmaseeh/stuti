@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "आवेगी ताज़गी आसमान से, भेजेगा जिसको मसीह",
@@ -36,7 +36,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "होवेगी बरकत की बारिश, होगी नई कूव्वत ज़रूर,",
@@ -52,7 +52,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "होवेगी बरकत की बारिश, काश अभी पावें हम सब,",
@@ -68,7 +68,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "होवेगी बरकत की बारिश, भेज उसे अभी, हाँ अब,",
@@ -84,7 +84,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

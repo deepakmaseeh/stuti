@@ -14,17 +14,36 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हर मुसीबत में मुझको संभाला",
           "r": "har museebat men mujhako sanbhaalaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "रखवाला येशु है रखवाला",
           "r": "rakhavaalaa yeshu hai rakhavaalaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "हर मुसीबत में वो काम आया मुझे",
+          "r": "har museebat men vo kaam aayaa mujhe",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मरते, मरते येशु ने बचाया मुझे …2 रखवाला",
+          "r": "",
           "e": ""
         }
       ]
@@ -34,13 +53,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हर मुसीबत में वो काम आया मुझे",
-          "r": "har museebat men vo kaam aayaa mujhe",
-          "e": ""
+          "n": "जब मसीहा का दीदार हो जायगा",
+          "r": "jab maseehaa kaa deedaar ho jaayagaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "मरते, मरते येशु ने बचाया मुझे रखवाला",
-          "r": "marate, marate yeshu ne bachaayaa mujhe  rakhavaalaa",
+          "n": "तेरा बिगडा हुआ काम बन जायेगा…2 रखवाला",
+          "r": "",
           "e": ""
         }
       ]
@@ -50,13 +70,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "जब मसीहा का दीदार हो जायगा",
-          "r": "jab maseehaa kaa deedaar ho jaayagaa",
-          "e": ""
+          "n": "वो धरती का राजा वो सरकार है",
+          "r": "vo dharatee kaa raajaa vo sarakaar hai",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरा बिगडा हुआ काम बन जायेगा रखवाला",
-          "r": "teraa bigadaa huaa kaam ban jaayegaa rakhavaalaa",
+          "n": "निराला मसीहा का दरबार है …2 रखवाला",
+          "r": "",
           "e": ""
         }
       ]
@@ -66,36 +87,21 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "वो धरती का राजा वो सरकार है",
-          "r": "vo dharatee kaa raajaa vo sarakaar hai",
-          "e": ""
-        },
-        {
-          "n": "निराला मसीहा का दरबार है रखवाला",
-          "r": "niraalaa maseehaa kaa darabaar hai  rakhavaalaa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
           "n": "मेरी कश्ती को फिर से किनारा मिला",
           "r": "meree kashtee ko phir se kinaaraa milaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
-          "n": "उसके नजरे काम का सहारा मिला रखवाला",
-          "r": "usake najare kaam kaa sahaaraa milaa rakhavaalaa",
+          "n": "उसके नजरे काम का सहारा मिला…2 रखवाला",
+          "r": "",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -121,7 +127,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

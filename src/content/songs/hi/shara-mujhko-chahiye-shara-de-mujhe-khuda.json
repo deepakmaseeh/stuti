@@ -1,0 +1,135 @@
+{
+  "slug": "shara-mujhko-chahiye-shara-de-mujhe-khuda",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "453"
+    }
+  ],
+  "title": {
+    "native": "सहारा मुझको चाहिये सहारा दे मुझे खुदा",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "सहारा मुझको चाहिये सहारा दे मुझे खुदासहारा मुझको चाहिये सहारा दे मुझे खुदामुझे संभाल मैं गिरामुझे संभाल मैं गिरासहारा मुझको चाहिये सहारा दे मुझे खुदा",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "यह बोझ जो गुनाहों का, मैं लेके आज चल रहायह बोझ जो गुनाहों का, मैं लेके आज चल रहाउठायेगा अगर कोई, वह तू ही तो है",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "ऐ खुदामुझे संभाल मैं गिरा, मुझे संभाल मैं गिरासहारा मुझको चाहिये सहारा दे मुझे खुदा",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "कठिन हैं",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "रासते बहुत, हर एक मोड़ पर खतरकठिन हैं",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "रासते बहुत, हर एक मोड़ पर खतरअँधेरे सायों को हटा, दिखादे मुझको अब सहरमुझे संभाल मैं गिरा, मुझे संभाल मैं गिरासहारा मुझको चाहिये सहारा दे मुझे खुदा",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "जहाँ के रासतो पे मैं, अकेले चल न पाऊँगाजहाँ के रासतो पे मैं, अकेले चल न पाऊँगाअगर जो चलना चाहूँ",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "भी, फिसल के गिर मैं जाऊँगामुझे संभाल मैं गिरा, मुझे संभाल मैं गिरासहारा मुझको चाहिये सहारा दे मुझे खुदा",
+          "r": "",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": false
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "aoY40UJfZVk",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Mera Sahara | The Worship Series S02 | Rex Media House© 2024.",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    },
+    {
+      "youtubeId": "G7GexyQ-EY0",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Jab Tera Na Ho Koi Sahara by Dayanidhi Rao",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

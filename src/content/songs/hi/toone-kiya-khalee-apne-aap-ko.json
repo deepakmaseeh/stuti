@@ -1,0 +1,137 @@
+{
+  "slug": "toone-kiya-khalee-apne-aap-ko",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "449"
+    }
+  ],
+  "title": {
+    "native": "तूने किया खाली अपने आप को",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "तूने किया खाली अपने आप कोछोड़ी सारी महिमा ।",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "होकर खुदा किया शुन्य अपने आप कोबना मनुष्य समान ।",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "बन गया दास समान",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मृत्यु सही, हाँ मृत्यु क्रूस कीऔर हुआ सबसे महान",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "तू राज करे, तू राज करेतू राज करे, सारी दुनिया पेघुटने टिके, सारे घुटने टिकेघुटने टिके, येशु नाम के लिए",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "आसमानों में है स्थिर तेरा सिंहासनपराक्रमी खुदा ।",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "महिमा से अब फैले तेरा शासनकदमों पे सारा जहां ।",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "सजदे में हर इंसान",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "वध जो हुआ, निरसदोष मेमनातेरा है साराधिकार",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "तू राज करे",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "कल आज और सर्वदा येशु तू ही है खुदा।",
+          "r": "",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": true
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "0T8NnR21s0Q",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Tu Raj Kare - JAAGOACOUSTIC [ OFFICIAL MUSIC VIDEO 4K ]",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

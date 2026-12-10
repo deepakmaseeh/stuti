@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तेरी आराधना करू तेरी आराधना करू",
@@ -31,7 +31,7 @@
         },
         {
           "n": "दया की याचना करू तेरी आराधना करू",
-          "r": "dayaa kee yaachanaa karoo teree aaraadhanaa karoo",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -39,7 +39,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तू ही महान सर्वशक्तिमान",
@@ -48,13 +48,13 @@
         },
         {
           "n": "तू ही है म्,ोरे जीवन का संगीत",
-          "r": "too hee hai m,re jeevan kaa sangeet",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "हृदय के तार॥ छेडे झन्कार",
-          "r": "hriday ke taar. chhede jhankaar",
+          "n": "हृदय के तार॥| छेडे झन्कार",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -82,7 +82,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "सृष्टि के हर एक कण, कण में",
@@ -91,18 +91,18 @@
         },
         {
           "n": "छाया है तेरी ही महिमा का राज",
-          "r": "chhaayaa hai teree hee mahimaa kaa raaj",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "पंक्षी भी करते है तेरी प्राशंसा",
-          "r": "pankshee bhee karate hai teree praashansaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "हर पल सुनाते है ॥आनंद का राग",
+          "n": "हर पल सुनाते है ॥|आनंद का राग",
           "r": "har pal sunaate hai .aanand kaa raag",
           "e": ""
         },
@@ -112,7 +112,7 @@
           "e": ""
         },
         {
-          "n": "हृदय से प्राार्थना करू॥",
+          "n": "हृदय से प्राार्थना करू॥|",
           "r": "hriday se praarthanaa karoo.",
           "e": ""
         }
@@ -120,7 +120,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "पतित जीवन में ज्योति जला दे",
@@ -129,13 +129,13 @@
         },
         {
           "n": "तुझपे लगी है आशा मेरी",
-          "r": "tujhape lagee hai aashaa meree",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "पापमय दम दूर हटा दे",
-          "r": "paapamay dam door hataa de",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -145,12 +145,12 @@
           "e": ""
         },
         {
-          "n": "जीवन के कठिन दुखी क्षणों में",
+          "n": "जीवन के कठिन दु:खी क्षणों में",
           "r": "jeevan ke kathin dukhee kshanon men",
           "e": ""
         },
         {
-          "n": "दॄढता से प्राार्थना करू॥",
+          "n": "दॄढता से प्राार्थना करू॥|",
           "r": "ddhataa se praarthanaa karoo.",
           "e": ""
         }
@@ -158,7 +158,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -183,7 +183,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

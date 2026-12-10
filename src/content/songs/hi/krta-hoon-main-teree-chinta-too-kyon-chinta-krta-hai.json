@@ -16,17 +16,17 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "करता हूँ मैं तेरी चिंता तू क्यों चिंता करता है",
+          "n": "करता हूँ मैं तेरी चिंता… तू क्यों चिंता करता है",
           "r": "karataa hoon main teree chintaa too kyon chintaa karataa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "आसुवोंकि खातिरों में हाथ न छोडुंगा तेरा",
+          "n": "आसुवोंकि खातिरों में… हाथ न छोडुंगा तेरा",
           "r": "aasuvonki khaatiron men haath n chhodungaa teraa",
           "e": "",
           "x": 2
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मेरी महिमा तु देखेगा",
@@ -54,8 +54,8 @@
           "e": ""
         },
         {
-          "n": "चलाऊंगा तुझे मैं मेरा कॄपा में ...",
-          "r": "chalaaoongaa tujhe main meraa kpaa men ...",
+          "n": "चलाऊंगा तुझे मैं मेरा कॄपा में",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -63,7 +63,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "सभी तुझको भूलेंगा तोभी",
@@ -91,7 +91,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "अब्रााहाम का मैं परमेश्वर हूँ",
@@ -118,7 +118,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -144,7 +144,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

@@ -16,11 +16,11 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "तेरे नाम से सम्भव है सम्भव सब है",
+          "n": "तेरे नाम से सम्भव है… सम्भव सब है",
           "r": "tere naam se sambhav hai sambhav sab hai",
           "e": ""
         },
@@ -31,13 +31,13 @@
           "x": 2
         },
         {
-          "n": "तुझ से होगा सब कुछ होगा",
+          "n": "तुझ से होगा… सब कुछ होगा",
           "r": "tujh se hogaa sab kuchh hogaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "असम्भव कुछ भी है नही तुझ से",
+          "n": "असम्भव कुछ भी है नही …तुझ से",
           "r": "asambhav kuchh bhee hai nahee tujh se",
           "e": "",
           "x": 2
@@ -46,7 +46,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तेरे वचन से तूफान रूक गया",
@@ -61,7 +61,7 @@
           "x": 2
         },
         {
-          "n": "तुझ से...",
+          "n": "तुझ से",
           "r": "tujh se...",
           "e": ""
         }
@@ -69,10 +69,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "तबिता मरी थी दुआ से जी उठी",
+          "n": "तबिता मरी थी… दुआ से जी उठी",
           "r": "tabitaa maree thee duaa se jee uthee",
           "e": "",
           "x": 2
@@ -84,7 +84,7 @@
           "x": 2
         },
         {
-          "n": "तुझ से...",
+          "n": "तुझ से",
           "r": "tujh se...",
           "e": ""
         }
@@ -92,7 +92,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "मछली के मूँह से सिक्का है मिला",
@@ -107,7 +107,7 @@
           "x": 2
         },
         {
-          "n": "तुझ से...",
+          "n": "तुझ से",
           "r": "tujh se...",
           "e": ""
         }
@@ -115,7 +115,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "पैरो हो खडा पौलुस ने जब कहा",
@@ -124,7 +124,7 @@
           "x": 2
         },
         {
-          "n": "लंगडा चल पडा लुस्त्रा नगर में",
+          "n": "लंगडा चल पडा… लुस्त्रा नगर में",
           "r": "langadaa chal padaa lustraa nagar men",
           "e": "",
           "x": 2
@@ -133,7 +133,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "जवान यूतुखुस भी नींद से गिर पडा",
@@ -151,7 +151,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

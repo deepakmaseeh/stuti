@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "आज मेरे दिल में ख़ुशी है, बात कोई ऐसी हुई है।",
@@ -40,7 +40,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "ख़ुशी मिलने लगी मुस्कुराने लगा,",
@@ -71,7 +71,7 @@
           "e": ""
         },
         {
-          "n": "यही तो है येशु की अब्दी ख़ुशी ।................... आया मसीह..........",
+          "n": "यही तो है येशु की अब्दी ख़ुशी ।................... आया मसीह",
           "r": "yahee to hai yeshu kee abdee shee .................... aayaa maseeh..........",
           "e": ""
         }
@@ -79,7 +79,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "हाथ रुकते नहीं पैर थकते नहीं,",
@@ -110,7 +110,7 @@
           "e": ""
         },
         {
-          "n": "हमें मिली, है आज नई रोशनी। ....................आया मसीह....",
+          "n": "हमें मिली, है आज नई रोशनी। ....................आया मसीह",
           "r": "hamen milee, hai aaj naee roshanee. ....................aayaa maseeh....",
           "e": ""
         }
@@ -118,7 +118,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

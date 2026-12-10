@@ -44,8 +44,8 @@
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 2",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मैं तो प्रभु के घर को चला।",
@@ -54,7 +54,7 @@
         },
         {
           "n": "मैं तो प्रभु के घर को चला",
-          "r": "main to prabhu ke ghar ko chalaa",
+          "r": "main to prabhu ke ghar ko chalaa.",
           "e": "",
           "x": 2
         }
@@ -62,10 +62,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "झूमझूमकर नाचते हुए,",
+          "n": "झूम-झूमकर नाचते हुए,",
           "r": "jhoom-jhoomakar naachate hue,",
           "e": ""
         },
@@ -82,12 +82,12 @@
         },
         {
           "n": "मेरे यीशु से मिलने चला",
-          "r": "mere yeeshu se milane chalaa",
+          "r": "mere yeeshu se milane chalaa,",
           "e": "",
           "x": 2
         },
         {
-          "n": "मैं तो प्रभु।",
+          "n": "(मैं तो प्रभु।)",
           "r": "main to prabhu.",
           "e": ""
         }
@@ -95,7 +95,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "हे भोर के तारों अब जाग उठो,",
@@ -115,12 +115,12 @@
         },
         {
           "n": "मेरे यीशु की प्रशंसा करो",
-          "r": "mere yeeshu kee prashansaa karo",
+          "r": "mere yeeshu kee prashansaa karo,",
           "e": "",
           "x": 2
         },
         {
-          "n": "मैं तो प्रभु।",
+          "n": "(मैं तो प्रभु।)",
           "r": "main to prabhu.",
           "e": ""
         }
@@ -128,7 +128,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "कब जाकर मैं देखुँ उसे,",
@@ -153,7 +153,7 @@
           "x": 2
         },
         {
-          "n": "मैं तो प्रभु।",
+          "n": "(मैं तो प्रभु।)",
           "r": "main to prabhu.",
           "e": ""
         }
@@ -161,7 +161,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

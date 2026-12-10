@@ -33,12 +33,18 @@
           "x": 2
         },
         {
-          "n": "यह खुशियाँ दिल में समाएं न, आज हमारी...",
+          "n": "यह खुशियाँ दिल में समाएं न, आज हमारी",
           "r": "yah khushiyaan dil men samaaen n, aaj hamaaree...",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
-          "n": "दूत मिले हैं मेषपाल से, खुशखबरी सुनाने को",
+          "n": "दूत मिले हैं मेषपाल से, खुशखबरी सुनाने को;",
           "r": "doot mile hain meshapaal se, khushakhabaree sunaane ko",
           "e": ""
         },
@@ -54,12 +60,18 @@
           "x": 2
         },
         {
-          "n": "यह खुशियाँ दिल में समाएं न, आज हमारी ...",
-          "r": "yah khushiyaan dil men samaaen n, aaj hamaaree ...",
+          "n": "यह खुशियाँ दिल में समाएं न, आज हमारी",
+          "r": "yah khushiyaan dil men samaaen n, aaj hamaaree...",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
-          "n": "कितना पावन है यह दिवस, जब पापी ईश्वर से मिले",
+          "n": "कितना पावन है यह दिवस, जब पापी ईश्वर से मिले;",
           "r": "kitanaa paavan hai yah divas, jab paapee eeshvar se mile",
           "e": ""
         },
@@ -75,7 +87,7 @@
           "x": 2
         },
         {
-          "n": "यह खुशियाँ दिल में समाएं न, आज हमारी...",
+          "n": "यह खुशियाँ दिल में समाएं न, आज हमारी",
           "r": "yah khushiyaan dil men samaaen n, aaj hamaaree...",
           "e": ""
         }

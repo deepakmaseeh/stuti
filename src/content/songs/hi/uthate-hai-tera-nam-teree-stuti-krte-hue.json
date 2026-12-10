@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "उठाते है तेरा नाम॥तेरी स्तुति करते हुए",
@@ -25,7 +25,7 @@
           "e": ""
         },
         {
-          "n": "घुटनों पर हम आकर करते है तुझसे प्राार्थना",
+          "n": "घुटनों पर हम आकर …करते है तुझसे प्राार्थना",
           "r": "ghutanon par ham aakar karate hai tujhase praarthanaa",
           "e": "",
           "x": 2
@@ -34,10 +34,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "मिलकर हम गाये प्रभु की स्तुति हो",
+          "n": "मिलकर हम गाये… प्रभु की स्तुति हो",
           "r": "milakar ham gaaye prabhu kee stuti ho",
           "e": ""
         },
@@ -47,7 +47,7 @@
           "e": ""
         },
         {
-          "n": "हाल्लेलुयाह हाल्लेलुयाह",
+          "n": "हाल्लेलुयाह… हाल्लेलुयाह",
           "r": "haalleluyaah haalleluyaah",
           "e": ""
         }
@@ -55,15 +55,15 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "आयेगा मेरा येशु हमे लेने एक दिन",
+          "n": "आयेगा मेरा येशु… हमे लेने एक दिन",
           "r": "aayegaa meraa yeshu hame lene ek din",
           "e": ""
         },
         {
-          "n": "जायेंगे हम उसके संगजहाँ पर होगा अनंत जीवन",
+          "n": "जायेंगे हम उसके संग…जहाँ पर होगा अनंत जीवन",
           "r": "jaayenge ham usake sangjahaan par hogaa anant jeevan",
           "e": ""
         },
@@ -76,7 +76,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

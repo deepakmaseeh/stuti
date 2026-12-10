@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "यीशु कैसा दोस्त प्यारा, पाप और दुख उठाने को,",
@@ -44,7 +44,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "क्या परीक्षा में हम पड़े, व्याकुलता भी हो हमें,",
@@ -70,7 +70,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "क्या हम दबतें भारी बोझ से, बल भी जाता सब रहा,",
@@ -83,7 +83,7 @@
           "e": ""
         },
         {
-          "n": "क्या अनाथ और मित्रहीन है, उससे जाके सब कहें,",
+          "n": "क्या अनाथ और मित्र-हीन है, उससे जाके सब कहें,",
           "r": "kyaa anaath aur mitr-heen hai, usase jaake sab kahen,",
           "e": ""
         },
@@ -96,7 +96,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

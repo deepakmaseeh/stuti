@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तू पवित्र पवित्र है, तू पवित्र पवित्र है",
@@ -29,9 +29,26 @@
         },
         {
           "n": "तू पवित्र पवित्र है",
-          "r": "too pavitr pavitr hai",
+          "r": "",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "तू सामर्थी भय योग्य है, तू स्वर्ग मे विराजमान है",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू सच्चा है प्रभु।",
+          "r": "too sachchaa hai prabhu. ..",
+          "e": ""
         }
       ]
     },
@@ -40,13 +57,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तू सामर्थी भय योग्य है, तू स्वर्ग मे विराजमान है",
-          "r": "too saamarthee bhay yogy hai, too svarg me viraajamaan hai",
+          "n": "तू करुणा निधान है प्रभु, तू अत्यंत महान है प्रभु",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "तू सच्चा है प्रभु। ..",
+          "n": "तू सच्चा है प्रभु।",
           "r": "too sachchaa hai prabhu. ..",
           "e": ""
         }
@@ -57,38 +74,21 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "तू करुणा निधान है प्रभु, तू अत्यंत महान है प्रभु",
-          "r": "too karunaa nidhaan hai prabhu, too atyant mahaan hai prabhu",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तू सच्चा है प्रभु।",
-          "r": "too sachchaa hai prabhu.",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "तू अधर्मों को क्षमा करता है, सारे पापों को क्षमा करता है",
-          "r": "too adharmon ko kshamaa karataa hai, saare paapon ko kshamaa karataa hai",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "तू सच्चा है प्रभु।",
-          "r": "too sachchaa hai prabhu.",
+          "r": "too sachchaa hai prabhu. ..",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -112,7 +112,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

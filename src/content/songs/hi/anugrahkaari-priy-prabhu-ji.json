@@ -20,7 +20,7 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "कोरस अनुग्रहकारी प्रिय प्रभुजी तेरी शरण में हम आते हैं",
+          "n": "कोरस:- अनुग्रहकारी प्रिय प्रभुजी तेरी शरण में हम आते हैं",
           "r": "koras- anugrahakaaree priy prabhujee teree sharan men ham aate hain",
           "e": ""
         },
@@ -65,7 +65,13 @@
           "r": "ham tere kadamon men chalate rahenge jeet hamaaree hogee aakhir jarur",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "सेवा यीशु से हमको मिली है, मिट्टी के बर्तन लेकिन खजाना है स्वर्ग का",
           "r": "sevaa yeeshu se hamako milee hai, mittee ke bartan lekin khajaanaa hai svarg kaa",
@@ -103,7 +109,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

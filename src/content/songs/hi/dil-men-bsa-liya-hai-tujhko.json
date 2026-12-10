@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "दिल में बसा लिया है तुझको",
@@ -26,7 +26,35 @@
         },
         {
           "n": "रूह में समा लिया है तुझको",
-          "r": "rooh men samaa liyaa hai tujhako",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरी तारीफ हो, तेरी तारीफ हो",
+          "r": "teree taareeph ho, teree taareeph ho",
+          "e": ""
+        },
+        {
+          "n": "तेरी तारीफ हो, ऐ यीशु",
+          "r": "teree taareeph ho, ai yeeshu",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मेरे लिए तू मरा, सूली पे था तू चढ़ा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु तू कैसा पिया, लहू से मोल लिया",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -47,14 +75,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मेरे लिए तू मरा, सूली पे था तू चढ़ा",
-          "r": "mere lie too maraa, soolee pe thaa too ch",
+          "n": "वंदना हो अब तेरी, आराधना हो अब तेरी",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "यीशु तू कैसा पिया, लहू से मोल लिया",
-          "r": "yeeshu too kaisaa piyaa, lahoo se mol liyaa",
+          "n": "आशा यही नासरी, पूजा करूं मैं तेरी",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -75,42 +103,14 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "वंदना हो अब तेरी, आराधना हो अब तेरी",
-          "r": "vandanaa ho ab teree, aaraadhanaa ho ab teree",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "आशा यही नासरी, पूजा करूं मैं तेरी",
-          "r": "aashaa yahee naasaree, poojaa karoon main teree",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तेरी तारीफ हो, तेरी तारीफ हो",
-          "r": "teree taareeph ho, teree taareeph ho",
-          "e": ""
-        },
-        {
-          "n": "तेरी तारीफ हो, ऐ यीशु",
-          "r": "teree taareeph ho, ai yeeshu",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "तू है सुकून मेरा, तू ही है मेरी शिफा",
-          "r": "too hai sukoon meraa, too hee hai meree shiphaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "जीवन बसर साथ हो, यही है मेरी दुआ",
-          "r": "jeevan basar saath ho, yahee hai meree duaa",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -128,7 +128,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -153,7 +153,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

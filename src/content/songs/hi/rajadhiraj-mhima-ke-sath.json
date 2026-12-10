@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "राजाधिराज, महिमा के साथ",
@@ -25,18 +25,18 @@
           "e": ""
         },
         {
-          "n": "आ रहा है मेघों पर होके सवार",
-          "r": "aa rahaa hai meghon par hoke savaar-",
+          "n": "आ रहा है मेघों पर होके सवार-2",
+          "r": "",
           "e": ""
         },
         {
-          "n": "मुसीबत निंदादुःखों का सिलसिला,",
+          "n": "मुसीबत निंदा-दुःखों का सिलसिला,",
           "r": "museebat nindaa-duhkhon kaa silasilaa,",
           "e": ""
         },
         {
-          "n": "खत्म होने का समय आ गया",
-          "r": "khatm hone kaa samay aa gayaa-",
+          "n": "खत्म होने का समय आ गया-2",
+          "r": "",
           "e": ""
         },
         {
@@ -45,18 +45,18 @@
           "e": ""
         },
         {
-          "n": "देखने का अब समय आ गया",
-          "r": "dekhane kaa ab samay aa gayaa-",
+          "n": "देखने का अब समय आ गया-2",
+          "r": "",
           "e": ""
         },
         {
-          "n": "सब दुःखों से परे अनंत वास में,",
+          "n": "सब दुःखों से परे – अनंत वास में,",
           "r": "sab duhkhon se pare anant vaas men,",
           "e": ""
         },
         {
-          "n": "ले जाने के लिये वो आ रहा है",
-          "r": "le jaane ke liye vo aa rahaa hai-",
+          "n": "ले जाने के लिये वो आ रहा है-2",
+          "r": "",
           "e": ""
         },
         {
@@ -65,15 +65,15 @@
           "e": ""
         },
         {
-          "n": "हम जाने वाले हैं, रहें हर पल तैयार",
-          "r": "ham jaane vaale hain, rahen har pal taiyaar-",
+          "n": "हम जाने वाले हैं, रहें हर पल तैयार-2",
+          "r": "",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -98,7 +98,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

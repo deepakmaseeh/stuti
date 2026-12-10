@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "नया जीवन होगा कैसा सुहाना,",
@@ -34,7 +34,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "दुनिया की ये शाम ढल जायेगी, कैसा सुहाना आलौकिक दिन होगा",
@@ -51,7 +51,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "यीशु महिमा की धूम मचेगी, कैसा निराला ईश्वरीय दिन होगा।",
@@ -68,7 +68,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "हाल्लेलुयाह हाल्लेलुयाह.... कैसा मनोरम आनंदमय दिन होगा।",
@@ -85,7 +85,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "नरसिंघा जब फुका जाएगा, हम सब के सब पल में बदल जायेंगे।",
@@ -102,7 +102,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

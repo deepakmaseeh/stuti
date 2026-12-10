@@ -1,0 +1,109 @@
+{
+  "slug": "hr-sval-ka-jvab-too",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "457"
+    }
+  ],
+  "title": {
+    "native": "हर सवाल का जवाब तू",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "हर सवाल का जवाब तू हर दर्द का ईलाज तूहर उम्मीद का आशा तूअंधेरो में उजाला तू",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "तू ही तू, तू ही तूयेशु तू ही तू,तू ही तू, तू ही तूमेरा सब कुछ तू ही तू",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "हर समय हर घडीसाथ न छोड़े वह कभीबात छोटी हो या बढ़ीदेगा येशु तुझे आज़ादी",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "कुछ नहीं चाहिए सिर्फ येशु काफी हैकुछ नहीं चाहिए मुझे येशु काफी है……….(3",
+          "r": "",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": true
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "qSKwCgMNK6U",
+      "start": 0,
+      "kind": "lyric",
+      "title": "TU HI TU (Official Video) // Blessy Simon ft. Merlyn Salvadi, Noble Emmanuel",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

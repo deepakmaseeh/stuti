@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मेरा यीशु मसीह जब दुनिया में था",
@@ -28,7 +28,7 @@
           "e": ""
         },
         {
-          "n": "कभी भीड को खिलाया कभी मुर्दो को जिलाया",
+          "n": "कभी भीड को खिलाया… कभी मुर्दो को जिलाया",
           "r": "kabhee bheed ko khilaayaa kabhee murdo ko jilaayaa",
           "e": ""
         },
@@ -39,7 +39,7 @@
           "x": 2
         },
         {
-          "n": "जय जयकार जय जयकार",
+          "n": "जय जयकार… जय जयकार",
           "r": "jay jayakaar jay jayakaar",
           "e": ""
         },
@@ -52,10 +52,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "भीड थी पांच हजार चेले थे बिलकुल लाचार",
+          "n": "भीड थी पांच हजार… चेले थे बिलकुल लाचार",
           "r": "bheed thee paanch hajaar chele the bilakul laachaar",
           "e": ""
         },
@@ -84,10 +84,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "चारा दिन का बदन आती उसमें से दुगंध",
+          "n": "चारा दिन का बदन… आती उसमें से दुगंध",
           "r": "chaaraa din kaa badan aatee usamen se dugandh",
           "e": ""
         },
@@ -116,7 +116,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

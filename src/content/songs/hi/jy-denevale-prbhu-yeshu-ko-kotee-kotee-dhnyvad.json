@@ -16,17 +16,17 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "जय देनेवाले प्रभु येशु कोकोटी,कोटी धन्यवाद",
+          "n": "जय देनेवाले प्रभु येशु को…कोटी,कोटी धन्यवाद",
           "r": "jay denevaale prabhu yeshu kokotee,kotee dhanyavaad",
           "e": ""
         },
         {
-          "n": "जीवन देनेवाले प्रभु येशु कोजीवन भर धन्यवाद",
-          "r": "jeevan denevaale prabhu yeshu kojeevan bhar dhanyavaad",
+          "n": "जीवन देनेवाले प्रभु येशु को…जीवन भर धन्यवाद",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -37,13 +37,31 @@
         },
         {
           "n": "आत्मा से भरकर गायेंगे",
-          "r": "aatmaa se bharakar gaayenge",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "येशु जीन्दा है वह आनेवाला है",
-          "r": "yeshu jeendaa hai vah aanevaalaa hai",
+          "n": "येशु जीन्दा है… वह आनेवाला है",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "शान्ति देनेवाले प्रभु येशु को…कोटी,कोटी धन्यवाद",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मुक्ति देनेवाले प्रभु येशु को… जीवन भर धन्यवाद",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -54,32 +72,14 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "शान्ति देनेवाले प्रभु येशु कोकोटी,कोटी धन्यवाद",
-          "r": "shaanti denevaale prabhu yeshu kokotee,kotee dhanyavaad",
+          "n": "छुटकारा देनेवाले प्रभु येशु को… कोटी,कोटी धन्यवाद",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "मुक्ति देनेवाले प्रभु येशु को जीवन भर धन्यवाद",
-          "r": "mukti denevaale prabhu yeshu ko jeevan bhar dhanyavaad",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "छुटकारा देनेवाले प्रभु येशु को कोटी,कोटी धन्यवाद",
-          "r": "chhutakaaraa denevaale prabhu yeshu ko kotee,kotee dhanyavaad",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "चंगा करनेवाले प्रभु येशु को जीवन भर धन्यवाद",
-          "r": "changaa karanevaale prabhu yeshu ko jeevan bhar dhanyavaad",
+          "n": "चंगा करनेवाले प्रभु येशु को… जीवन भर धन्यवाद",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -87,7 +87,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -113,7 +113,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

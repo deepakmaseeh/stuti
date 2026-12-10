@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "धन्य धन्य येशु को धन्य कहो",
@@ -31,7 +31,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "सेनाओं का यहोवा पवित्र है",
@@ -57,26 +57,52 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "पापों का क्षमा किया धन्य कहो",
+          "n": "पापों का क्षमा किया… धन्य कहो",
           "r": "paapon kaa kshamaa kiyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "श्रापों से छुडालीया धन्य कहो",
+          "n": "श्रापों से छुडालीया… धन्य कहो",
           "r": "shraapon se chhudaaleeyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "रोगों का चंगा किया धन्य कहो",
+          "n": "रोगों का चंगा किया… धन्य कहो",
           "r": "rogon kaa changaa kiyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "मधुर गीतों के साथ उस्से धन्य कहो",
+          "n": "मधुर गीतों के साथ उस्से… धन्य कहो",
           "r": "madhur geeton ke saath usse dhany kaho",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "परिक्षा में संभाला… धन्य कहो",
+          "r": "parikshaa men sanbhaalaa dhany kaho",
+          "e": ""
+        },
+        {
+          "n": "परिश्रम में विश्राम दिया… धन्य कहो",
+          "r": "parishram men vishraam diyaa dhany kaho",
+          "e": ""
+        },
+        {
+          "n": "कष्टों से छुडाया… धन्य कहो",
+          "r": "kashton se chhudaayaa dhany kaho",
+          "e": ""
+        },
+        {
+          "n": "अपनी शांति से भर दिया… धन्य कहो",
+          "r": "apanee shaanti se bhar diyaa dhany kaho",
           "e": ""
         }
       ]
@@ -86,48 +112,22 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "परिक्षा में संभाला धन्य कहो",
-          "r": "parikshaa men sanbhaalaa dhany kaho",
-          "e": ""
-        },
-        {
-          "n": "परिश्रम में विश्राम दिया धन्य कहो",
-          "r": "parishram men vishraam diyaa dhany kaho",
-          "e": ""
-        },
-        {
-          "n": "कष्टों से छुडाया धन्य कहो",
-          "r": "kashton se chhudaayaa dhany kaho",
-          "e": ""
-        },
-        {
-          "n": "अपनी शांति से भर दिया धन्य कहो",
-          "r": "apanee shaanti se bhar diyaa dhany kaho",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
-        {
-          "n": "सुबे शाम हमेशा धन्य कहो",
+          "n": "सुबे शाम हमेशा… धन्य कहो",
           "r": "sube shaam hameshaa dhany kaho",
           "e": ""
         },
         {
-          "n": "रात और दिन को धन्य कहो",
+          "n": "रात और दिन को… धन्य कहो",
           "r": "raat aur din ko dhany kaho",
           "e": ""
         },
         {
-          "n": "अपनी जीवन को दे दिया धन्य कहो",
+          "n": "अपनी जीवन को दे दिया… धन्य कहो",
           "r": "apanee jeevan ko de diyaa dhany kaho",
           "e": ""
         },
         {
-          "n": "और सदा जीवित है धन्य कहो",
+          "n": "और सदा जीवित है… धन्य कहो",
           "r": "aur sadaa jeevit hai dhany kaho",
           "e": ""
         }
@@ -135,7 +135,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

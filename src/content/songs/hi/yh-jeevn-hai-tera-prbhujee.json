@@ -50,19 +50,25 @@
           "n": "तेरे भवन में",
           "r": "tere bhavan men",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
-          "n": "भरपूरी भरपूरी, आनंद की भरपूरी",
+          "n": "भरपूरी, भरपूरी, आनंद की भरपूरी",
           "r": "bharapooree bharapooree, aanand kee bharapooree",
           "e": ""
         },
         {
-          "n": "संतुष्टि संतुष्टि, येशू में संतुष्टि",
+          "n": "संतुष्टि, संतुष्टि, येशू में संतुष्टि",
           "r": "santushti santushti, yeshoo men santushti",
           "e": ""
         },
         {
-          "n": "भरपूरी भरपूरी, आनंद की भरपूरी",
+          "n": "भरपूरी, भरपूरी, आनंद की भरपूरी",
           "r": "bharapooree bharapooree, aanand kee bharapooree",
           "e": ""
         },
@@ -90,7 +96,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

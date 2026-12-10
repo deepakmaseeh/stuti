@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "आवाज़ आसमां पे, गूंज रही है ये",
@@ -34,7 +34,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "दूतों ने मिलकर फिर इक नया गीत ऊंचे सुरो में है गाया",
@@ -66,7 +66,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "दाऊद भी देखो यहोवा के आंगन में झूम, झूम कर गाए",
@@ -98,7 +98,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "अदभुत अनुग्रह हवाओं में फैला है कैसा है अदभुत नज़ारा",
@@ -130,7 +130,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

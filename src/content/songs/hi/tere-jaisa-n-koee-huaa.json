@@ -16,20 +16,43 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तेरे जैसा न कोई हुआ, तेरा जैसा न कोई होगा",
-          "r": "tere jaisaa n koee huaa, teraa jaisaa n koee hogaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु तू है महान, यीशु तू सबसे भला।",
-          "r": "yeeshu too hai mahaan, yeeshu too sabase bhalaa.",
+          "r": "",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मुझको तूने जिन्दगी दी है, मेरे पापों से रिहा करके",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "खून बहाया तूने, मुझको बचाया तूने",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "दिल से कहता हूँ, तेरा शुक्रिया।……….. यीशु तू है महान",
+          "r": "dil se kahataa hoon, teraa shukriyaa... yeeshu too hai mahaan",
+          "e": ""
         }
       ]
     },
@@ -38,50 +61,27 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मुझको तूने जिन्दगी दी है, मेरे पापों से रिहा करके",
-          "r": "mujhako toone jindagee dee hai, mere paapon se rihaa karake",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "खून बहाया तूने, मुझको बचाया तूने",
-          "r": "khoon bahaayaa toone, mujhako bachaayaa toone",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "दिल से कहता हूँ, तेरा शुक्रिया।.. यीशु तू है महान",
-          "r": "dil se kahataa hoon, teraa shukriyaa... yeeshu too hai mahaan",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
           "n": "जीवन में तूने बरकत दी है, दिल की ख्वाईश पूरी की है",
-          "r": "jeevan men toone barakat dee hai, dil kee khvaaeesh pooree kee hai",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "जो कुछ माँगा तुझसे, पूरा किया है",
-          "r": "jo kuchh maangaa tujhase, pooraa kiyaa hai",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "दिल से कहता हूँ, तेरा शुक्रिया। .. यीशु तू है महान",
-          "r": "dil se kahataa hoon, teraa shukriyaa. .. yeeshu too hai mahaan",
+          "n": "दिल से कहता हूँ, तेरा शुक्रिया। ……….. यीशु तू है महान",
+          "r": "dil se kahataa hoon, teraa shukriyaa... yeeshu too hai mahaan",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -106,7 +106,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

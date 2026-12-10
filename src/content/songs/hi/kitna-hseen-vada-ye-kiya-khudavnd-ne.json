@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "कितना हसीन वादा ये, किया खुदावंद ने",
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तुझे अकेला ना छोड़ूँ मैं, रूह अपनी भेजूँ",
@@ -55,15 +55,15 @@
           "e": ""
         },
         {
-          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें..",
-          "r": "jahaan do yaa teen jamaa hon, main hoon haazir unamen..",
+          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें",
+          "r": "jahaan do yaa teen jamaa hon, main hoon haazir unamen",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "दस्तक वो देता है चाहे, हर दिल में आना",
@@ -83,15 +83,15 @@
           "e": ""
         },
         {
-          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें..",
-          "r": "jahaan do yaa teen jamaa hon, main hoon haazir unamen..",
+          "n": "जहाँ दो या तीन जमा हों, मैं हूँ हाज़िर उनमें",
+          "r": "jahaan do yaa teen jamaa hon, main hoon haazir unamen",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

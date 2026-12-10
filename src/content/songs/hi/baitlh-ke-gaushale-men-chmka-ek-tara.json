@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "बैतलह के गौशाले में चमका एक तारा",
@@ -38,7 +38,7 @@
           "e": ""
         },
         {
-          "n": "बैतलह के गौशाले में........",
+          "n": "बैतलह के गौशाले में",
           "r": "baitalah ke gaushaale men........",
           "e": ""
         }
@@ -46,7 +46,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "प्रेम जगत को आया बचाने",
@@ -79,7 +79,7 @@
           "e": ""
         },
         {
-          "n": "बैतलह के गौशाले में........",
+          "n": "बैतलह के गौशाले में",
           "r": "baitalah ke gaushaale men........",
           "e": ""
         }
@@ -87,10 +87,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "देश देश के राजा आए",
+          "n": "देश – देश के राजा आए",
           "r": "desh desh ke raajaa aae",
           "e": ""
         },
@@ -125,7 +125,7 @@
           "e": ""
         },
         {
-          "n": "बैतलह के गौशाले में........",
+          "n": "बैतलह के गौशाले में",
           "r": "baitalah ke gaushaale men........",
           "e": ""
         }
@@ -133,7 +133,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

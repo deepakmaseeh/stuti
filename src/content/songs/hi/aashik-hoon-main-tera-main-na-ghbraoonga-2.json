@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "आया हूँ मैं यहाँ यीशु तेरे दरबार मेंदरबार में हो तेरी स्तुतिदरबार में हो आराधना",
@@ -57,7 +57,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 1",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "आज तो मैं यीशु कुछ ऐसा गाऊँगाआज तो मैं यीशु कुछ ऐसा नाचूँगा",
@@ -80,7 +80,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

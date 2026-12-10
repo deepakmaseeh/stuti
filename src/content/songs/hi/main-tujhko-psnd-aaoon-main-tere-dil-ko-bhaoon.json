@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मैं तुझको पसंद आऊं, मैं तेरे दिल को भाऊं,",
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मेरे अंदर तेरी आदतों को भर दे,",
@@ -49,7 +49,7 @@
           "x": 2
         },
         {
-          "n": "मैं तुझको पसंद आऊं",
+          "n": "(मैं तुझको पसंद आऊं…)",
           "r": "main tujhako pasand aaoon",
           "e": ""
         }
@@ -57,7 +57,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मैं ना करूँ मेरे मन की, दौडू़ तेरी मर्जी को",
@@ -74,7 +74,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "तेरी हर ख्वाहिश को, मैं अपनी आदत बना लूं,",
@@ -91,11 +91,11 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
-          "n": "ऐसा तू भर दे",
-          "r": "aisaa too bhar de -",
+          "n": "ऐसा तू भर दे -2",
+          "r": "",
           "e": ""
         },
         {
@@ -104,8 +104,8 @@
           "e": ""
         },
         {
-          "n": "खुद सा बना दे",
-          "r": "khud saa banaa de -",
+          "n": "खुद सा बना दे -2",
+          "r": "",
           "e": ""
         },
         {
@@ -117,7 +117,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "तेरी हर ख्वाहिश को, मैं अपनी आदत बना लूं,",
@@ -134,7 +134,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -159,7 +159,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

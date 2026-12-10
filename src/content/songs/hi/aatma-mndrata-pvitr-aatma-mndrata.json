@@ -14,11 +14,11 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आत्मा मण्डरातापवित्र आत्मा मण्डराता",
+          "n": "आत्मा मण्डराता…पवित्र आत्मा मण्डराता",
           "r": "aatmaa mandaraataapavitr aatmaa mandaraataa",
           "e": "",
           "x": 2
@@ -37,10 +37,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "अन्धे देखते है बहरे सुनते है",
+          "n": "अन्धे देखते है… बहरे सुनते है",
           "r": "andhe dekhate hai bahare sunate hai",
           "e": "",
           "x": 2
@@ -51,7 +51,7 @@
           "e": ""
         },
         {
-          "n": "भिमारी चंगा पाते आत्मा मण्डराता",
+          "n": "भिमारी चंगा पाते… आत्मा मण्डराता",
           "r": "bhimaaree changaa paate aatmaa mandaraataa",
           "e": ""
         }
@@ -59,7 +59,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "लंगडे चलते है॥गुंगे बोलते है॥",
@@ -73,7 +73,7 @@
           "e": ""
         },
         {
-          "n": "भिमारी चंगा पाते आत्मा मण्डराता",
+          "n": "भिमारी चंगा पाते… आत्मा मण्डराता",
           "r": "bhimaaree changaa paate aatmaa mandaraataa",
           "e": ""
         }
@@ -81,10 +81,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "पापी क्षमा पाते भिमारी चंगा पाते",
+          "n": "पापी क्षमा पाते… भिमारी चंगा पाते",
           "r": "paapee kshamaa paate bhimaaree changaa paate",
           "e": "",
           "x": 2
@@ -95,7 +95,7 @@
           "e": ""
         },
         {
-          "n": "भिमारी चंगा पाते आत्मा मण्डराता",
+          "n": "भिमारी चंगा पाते… आत्मा मण्डराता",
           "r": "bhimaaree changaa paate aatmaa mandaraataa",
           "e": ""
         }
@@ -103,7 +103,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

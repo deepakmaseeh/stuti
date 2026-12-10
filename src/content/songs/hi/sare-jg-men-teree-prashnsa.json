@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "सारे जग में तेरी प्राशंसा",
@@ -23,19 +23,42 @@
           "e": ""
         },
         {
-          "n": "यीशु ही जीवन यीशु ही आशा",
+          "n": "यीशु ही जीवन… यीशु ही आशा",
           "r": "yeeshu hee jeevan yeeshu hee aashaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "तू ही सहारा तु ही भरोसा",
+          "n": "तू ही सहारा… तु ही भरोसा",
           "r": "too hee sahaaraa tu hee bharosaa",
           "e": ""
         },
         {
-          "n": "संगीत तू ही तू ही है भाषा",
+          "n": "संगीत तू ही… तू ही है भाषा",
           "r": "sangeet too hee too hee hai bhaashaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "गाऊ मैं गीत तेरे… गाऊ तेरी शरण में",
+          "r": "gaaoo main geet tere gaaoo teree sharan men",
+          "e": ""
+        },
+        {
+          "n": "आवाज गुंजे मेरी… धरती और आसमान में",
+          "r": "aavaaj gunje meree dharatee aur aasamaan men",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तेरे गम से है ये दुनिया…और कुछ भी जानो ना",
+          "r": "tere gam se hai ye duniyaaaur kuchh bhee jaano naa",
           "e": "",
           "x": 2
         }
@@ -46,41 +69,18 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "गाऊ मैं गीत तेरे गाऊ तेरी शरण में",
-          "r": "gaaoo main geet tere gaaoo teree sharan men",
-          "e": ""
-        },
-        {
-          "n": "आवाज गुंजे मेरी धरती और आसमान में",
-          "r": "aavaaj gunje meree dharatee aur aasamaan men",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तेरे गम से है ये दुनियाऔर कुछ भी जानो ना",
-          "r": "tere gam se hai ye duniyaaaur kuchh bhee jaano naa",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "चाररो तरफ है मेरी तेरी प्राशंसा का गाना",
+          "n": "चाररो तरफ है मेरी… तेरी प्राशंसा का गाना",
           "r": "chaararo taraph hai meree teree praashansaa kaa gaanaa",
           "e": ""
         },
         {
-          "n": "तू मुझे लाया है यहाँ यही है मेरा ठिकाना",
+          "n": "तू मुझे लाया है यहाँ… यही है मेरा ठिकाना",
           "r": "too mujhe laayaa hai yahaan yahee hai meraa thikaanaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "यीशु तेरे वचनों से ही भर जाये जीवन मेरा",
+          "n": "यीशु तेरे वचनों से ही भर जाये… जीवन मेरा",
           "r": "yeeshu tere vachanon se hee bhar jaaye jeevan meraa",
           "e": "",
           "x": 2
@@ -89,7 +89,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

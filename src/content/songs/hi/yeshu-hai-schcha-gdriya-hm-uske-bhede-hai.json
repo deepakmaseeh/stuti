@@ -16,16 +16,16 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "येशु है सच्चा गडरिया हम उसके भेडे है",
+          "n": "येशु है सच्चा गडरिया… हम उसके भेडे है",
           "r": "yeshu hai sachchaa gadariyaa ham usake bhede hai",
           "e": ""
         },
         {
-          "n": "हरी चराईयों में हमे चराता है",
+          "n": "हरी चराईयों में… हमे चराता है",
           "r": "haree charaaeeyon men hame charaataa hai",
           "e": "",
           "x": 2
@@ -34,7 +34,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "वादी पहाडी में ले चलता है",
@@ -51,7 +51,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "संकट मे मेरी रक्षा वो करता है",
@@ -68,7 +68,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "हमको किसी का अब तो डर नही है",
@@ -85,7 +85,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

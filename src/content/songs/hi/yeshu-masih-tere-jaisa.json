@@ -14,11 +14,11 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "येशु मसीह तेरे जैसा है कोई नहींतेरे चरणों मे झुके आसमांऔर महिमा गए सभीहम गए होसंनातू राजाओं का है राजातेरी महिमा होवे सदातू है प्रभु हमारा खुदा",
+          "n": "येशु मसीह तेरे जैसा है कोई नहींतेरे चरणों मे झुके आसमांऔर महिमा ग|ए सभीहम ग|ए होसंनातू राजाओं का है राजातेरी महिमा होवे सदातू है प्रभु हमारा खुदा",
           "r": "CHORUS chorusyeshu maseeh tere jaisaa hai koee naheentere charanon me jhuke aasamaanaur mahimaa ge sabheeham ge hosannaatoo raajaaon kaa hai raajaateree mahimaa hove sadaatoo hai prabhu hamaaraa k",
           "e": ""
         }
@@ -35,7 +35,7 @@
           "x": 2
         },
         {
-          "n": "हम गए होसंनातू राजाओं का है राजातेरी महिमा होवे सदातू है प्रभु हमारा खुदाहम गए होसंना",
+          "n": "हम ग|ए होसंनातू राजाओं का है राजातेरी महिमा होवे सदातू है प्रभु हमारा खुदाहम ग|ए होसंना",
           "r": "ham ge hosannaatoo raajaaon kaa hai raajaateree mahimaa hove sadaatoo hai prabhu hamaaraa khudaaham ge hosannaa",
           "e": ""
         }
@@ -43,7 +43,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

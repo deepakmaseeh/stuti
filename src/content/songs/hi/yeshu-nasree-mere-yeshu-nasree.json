@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "येशु नासरी मेरे येशु नासरी",
@@ -29,12 +29,12 @@
           "x": 2
         },
         {
-          "n": "हालेलुयाहालेलुयाहालेलुया",
+          "n": "हालेलुया…हालेलुया…हालेलुया",
           "r": "haaleluyaahaaleluyaahaaleluyaa",
           "e": ""
         },
         {
-          "n": "हालेलुयाहालेलुया",
+          "n": "हालेलुया…हालेलुया",
           "r": "haaleluyaahaaleluyaa",
           "e": ""
         }
@@ -42,7 +42,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तेरा गवाह बनकर जीना है मुझे",
@@ -65,7 +65,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मैं घटू और मुझमें तु बढता जाना",
@@ -88,7 +88,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "मैंने चख कर देखा तू कैसा है भला",
@@ -111,7 +111,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

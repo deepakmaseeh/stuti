@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "आशिष की बारिश तू भेज, यीशु तेरी होसन्ना",
@@ -39,7 +39,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "सृष्टि को तेरा सहारा, तुझ पर भरोसा हमारा",
@@ -48,7 +48,7 @@
         },
         {
           "n": "सुनता है सबकी दुआ, यीशु तू कितना है प्यारा",
-          "r": "sunataa hai sabakee duaa, yeeshu too kitanaa hai pyaaraa",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -68,7 +68,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "जो भी तेरे पास आया, तूने गले से लगाया",
@@ -77,7 +77,7 @@
         },
         {
           "n": "इंसान के हर पाप का, तेरा लहू है कफारा",
-          "r": "insaan ke har paap kaa, teraa lahoo hai kaphaaraa",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -97,7 +97,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -118,7 +118,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

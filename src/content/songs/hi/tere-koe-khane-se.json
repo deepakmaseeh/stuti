@@ -1,0 +1,119 @@
+{
+  "slug": "tere-koe-khane-se",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "452"
+    }
+  ],
+  "title": {
+    "native": "तेरे कोड़े खाने से",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "तेरे कोड़े खाने सेमिली चंगाईखून के वसीले सेपाऊं शिफासूली पे हर घाव नेबख्शी मेरी ज़िन्दगीकोई बीमारी अब न छू सके",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "तू चंगा करता है",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु तू चंगा करता हैतू जीवन देता है……...(2)यीशु तू जीवन देता है",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "मुश्किलों और दर्द मेंयीशु नाम पुकारूँसारा डर निकल जाए जबतुझको निहारूंतेरे वायदों पे मैंअटल दृढ बना रहूँहालात, हर वचन से बदलूंतू चंगा करता है",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "स्वर्ग से, धरती पेबरसे तेरी चंगाईस्वर्ग से, धरती पे बरसे",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू चंगा करता हैयीशु तू चंगा करता हैतू जीवन देता हैयीशु तू जीवन देता है",
+          "r": "",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": true
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "YYUH0Chiiis",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Changa | Jaago Music ft. Allen Ganta, Narsinga Bobbili, Prakruthi Angelina & Sheldon Bangera",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

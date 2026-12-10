@@ -16,17 +16,34 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "धन्यवाद करता ह हूँ प्रभु सतुति मैं करता प्रभु",
+          "n": "धन्यवाद करता ह हूँ प्रभु … सतुति मैं करता प्रभु",
           "r": "dhanyavaad karataa h hoon prabhu satuti main karataa prabhu",
           "e": ""
         },
         {
-          "n": "धन्य यीशु राजा धन्य यीशु राजा",
+          "n": "धन्य … यीशु राजा… धन्य … यीशु राजा",
           "r": "dhany yeeshu raajaa dhany yeeshu raajaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "अब तक संभाला… धन्य राजा",
+          "r": "ab tak sanbhaalaa dhany raajaa",
+          "e": ""
+        },
+        {
+          "n": "नया दिन दिखाया धन्य राजा…धन्य …यीशु राजा",
+          "r": "nayaa din dikhaayaa dhany raajaadhany yeeshu raajaa",
           "e": ""
         }
       ]
@@ -36,13 +53,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "अब तक संभाला धन्य राजा",
-          "r": "ab tak sanbhaalaa dhany raajaa",
+          "n": "शरणश्थान गढ, है मेरा धन्य राजा",
+          "r": "sharanashthaan gadh, hai meraa dhany raajaa",
           "e": ""
         },
         {
-          "n": "नया दिन दिखाया धन्य राजाधन्य यीशु राजा",
-          "r": "nayaa din dikhaayaa dhany raajaadhany yeeshu raajaa",
+          "n": "आराम शन्ति दता…धन्य राजा…धन्य …यीशु राजा",
+          "r": "aaraam shanti dataadhany raajaadhany yeeshu raajaa",
           "e": ""
         }
       ]
@@ -52,13 +69,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "शरणश्थान गढ, है मेरा धन्य राजा",
-          "r": "sharanashthaan gadh, hai meraa dhany raajaa",
+          "n": "संकट में रक्षा की धन्य राजा",
+          "r": "sankat men rakshaa kee dhany raajaa",
           "e": ""
         },
         {
-          "n": "आराम शन्ति दताधन्य राजाधन्य यीशु राजा",
-          "r": "aaraam shanti dataadhany raajaadhany yeeshu raajaa",
+          "n": "चमत्कार किया है…धन्य राजा…धन्य …यीशु राजा",
+          "r": "chamatkaar kiyaa haidhany raajaadhany yeeshu raajaa",
           "e": ""
         }
       ]
@@ -68,13 +85,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "संकट में रक्षा की धन्य राजा",
-          "r": "sankat men rakshaa kee dhany raajaa",
+          "n": "मुझको उठाया है… धन्य राजा",
+          "r": "mujhako uthaayaa hai dhany raajaa",
           "e": ""
         },
         {
-          "n": "चमत्कार किया हैधन्य राजाधन्य यीशु राजा",
-          "r": "chamatkaar kiyaa haidhany raajaadhany yeeshu raajaa",
+          "n": "चंगा किया है… धन्य राजा… धन्य … यीशु राजा",
+          "r": "changaa kiyaa hai dhany raajaa dhany yeeshu raajaa",
           "e": ""
         }
       ]
@@ -84,28 +101,12 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "मुझको उठाया है धन्य राजा",
-          "r": "mujhako uthaayaa hai dhany raajaa",
-          "e": ""
-        },
-        {
-          "n": "चंगा किया है धन्य राजा धन्य यीशु राजा",
-          "r": "changaa kiyaa hai dhany raajaa dhany yeeshu raajaa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
           "n": "मेरा तू मित्र बना धन्य राजा",
           "r": "meraa too mitr banaa dhany raajaa",
           "e": ""
         },
         {
-          "n": "माता सा प्यार दियाधन्य राजाधन्ययीशु राजा",
+          "n": "माता सा प्यार दिया…धन्य राजा…धन्य…यीशु राजा",
           "r": "maataa saa pyaar diyaadhany raajaadhanyyeeshu raajaa",
           "e": ""
         }
@@ -113,7 +114,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

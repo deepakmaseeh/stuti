@@ -14,21 +14,21 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आओ मिलकर गाये खुशी के ये गीत",
+          "n": "आओ मिलकर गाये… खुशी के ये गीत",
           "r": "aao milakar gaaye khushee ke ye geet",
           "e": ""
         },
         {
-          "n": "हालेलुया हालेलुया",
+          "n": "हालेलुया… हालेलुया",
           "r": "haaleluyaa haaleluyaa",
           "e": ""
         },
         {
-          "n": "हालेलुया आमेन",
+          "n": "हालेलुया… आमेन",
           "r": "haaleluyaa aamen",
           "e": ""
         }
@@ -36,10 +36,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "गीत हम गाते है उसके चरणों में",
+          "n": "गीत हम गाते है… उसके चरणों में",
           "r": "geet ham gaate hai usake charanon men",
           "e": ""
         },
@@ -52,10 +52,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "दुनिया को कह देंगे येशु हमारा राजा",
+          "n": "दुनिया को कह देंगे… येशु हमारा राजा",
           "r": "duniyaa ko kah denge yeshu hamaaraa raajaa",
           "e": ""
         },
@@ -68,7 +68,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

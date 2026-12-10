@@ -18,7 +18,7 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "कोरस आज का दिन यहोवा ने बनाया है,",
+          "n": "कोरस:- आज का दिन यहोवा ने बनाया है,",
           "r": "koras- aaj kaa din yahovaa ne banaayaa hai,",
           "e": ""
         },
@@ -26,7 +26,13 @@
           "n": "हम उस में आनन्दित हो, आनन्दित हों।",
           "r": "ham us men aanandit ho, aanandit hon.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "आता हूँ तेरे पास, मुझको है तुझसे आस",
           "r": "aataa hoon tere paas, mujhako hai tujhase aas",
@@ -36,7 +42,13 @@
           "n": "मुझको कबूल कर ले, पापों से शुद्ध कर दे।",
           "r": "mujhako kabool kar le, paapon se shuddh kar de.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "प्रभु को महिमा मिले, चाहे हो मेरा अपमान,",
           "r": "prabhu ko mahimaa mile, chaahe ho meraa apamaan,",
@@ -46,7 +58,13 @@
           "n": "वह बढ़े मैं घटूँ, रहे इसी का ध्यान।",
           "r": "vah b main ghatoon, rahe isee kaa dhyaan.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "जीवन से ज्योति जले, जीवन यह ऐसा बने,",
           "r": "jeevan se jyoti jale, jeevan yah aisaa bane,",
@@ -56,7 +74,13 @@
           "n": "ज्योति में चल हम सकें, दुआ है तुझसे यही।",
           "r": "jyoti men chal ham saken, duaa hai tujhase yahee.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "स्तुति प्रसंशा करें, क्यों न कुछ होता रहे,",
           "r": "stuti prasanshaa karen, kyon n kuchh hotaa rahe,",

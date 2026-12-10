@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मेरा दिल बने तेरा सिहांसन",
@@ -39,15 +39,16 @@
           "e": ""
         },
         {
-          "n": "येशु आ येशु आ मेरे मन में समाजा",
+          "n": "येशु आ … येशु आ …मेरे मन में समाजा",
           "r": "yeshu aa yeshu aa mere man men samaajaa",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मेरे चहरे पे तेरी रोशनी चमके, मेरी बातो से तेरी खुशबू महके",
@@ -61,15 +62,16 @@
           "e": ""
         },
         {
-          "n": "येशु आ येशु आ मेरे मन में समाजा",
+          "n": "येशु आ … येशु आ …मेरे मन में समाजा",
           "r": "yeshu aa yeshu aa mere man men samaajaa",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तुझे देखना मै चाहूँ तेरे और येशु करीब आऊ",
@@ -83,15 +85,16 @@
           "e": ""
         },
         {
-          "n": "येशु आयेशु आ..मेरे मन में समाजा",
-          "r": "yeshu aayeshu aa..mere man men samaajaa",
-          "e": ""
+          "n": "येशु आ…येशु आ..मेरे मन में समाजा",
+          "r": "yeshu aa yeshu aa mere man men samaajaa",
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "मेरी जिंदगी है तेरी, येशु तू है शान मेरी",
@@ -105,15 +108,16 @@
           "e": ""
         },
         {
-          "n": "येशु आयेशु आमेरे मन में समाजा",
-          "r": "yeshu aayeshu aamere man men samaajaa",
-          "e": ""
+          "n": "येशु आ…येशु आ…मेरे मन में समाजा",
+          "r": "yeshu aa yeshu aa mere man men samaajaa",
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

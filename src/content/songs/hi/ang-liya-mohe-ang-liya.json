@@ -16,28 +16,64 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "रंग लिया मोहे रंग लियामोहे अपने लहू में रंग लियायीशु ने दिया अपना मस्सा, दिया अपना जहन मुझे अपना रूप दिया",
           "r": "rang liyaa mohe rang liyaamohe apane lahoo men rang liyaayeeshu ne diyaa apanaa massaa, diyaa apanaa jahan mujhe apanaa roop diyaa",
           "e": "",
           "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "दिया जीने को रंग, रूहे पाक किया संग चौपान बनाओ,",
+          "r": "",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "दिया जीने को रंग, रूहे पाक किया संग चौपान बनाओ,...इक अजब खुशी इक अनोखा मज़ा, दिलो जान बनाओसंग लिया मोहे संग लिया",
-          "r": "VERSE  versediyaa jeene ko rang, roohe paak kiyaa sang chaupaan banaao,...ik ajab khushee ik anokhaa mazaa, dilo jaan banaaosang liyaa mohe sang liyaa",
+          "n": "इक अजब खुशी इक अनोखा मज़ा, दिलो जान बनाओसंग लिया मोहे संग लिया",
+          "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "वो ही प्यार का रूप, चाहे छाओं या धूप यीशु है खुदा,",
+          "r": "",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "वो ही प्यार का रूप, चाहे छाओं या धूप यीशु है खुदा,...वो ही देता है फल उसमे नहीं छल, यीशु है वफामांग लिया मोहे मांग लिया येशुने",
-          "r": "VERSE  versevo hee pyaar kaa roop, chaahe chhaaon yaa dhoop yeeshu hai khudaa,...vo hee detaa hai phal usame naheen chhal, yeeshu hai vaphaamaang liyaa mohe maang liyaa yeshune",
+          "n": "वो ही देता है फल उसमे नहीं छल, यीशु है वफामांग लिया मोहे मांग लिया (येशुने)",
+          "r": "",
           "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "अब जीना मसीह और मरना नफ़ायीशु के बिना जीना क्या जीना,",
+          "r": "",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "अब जीना मसीह और मरना नफ़ायीशु के बिना जीना क्या जीना,...केहता हूँ यही",
-          "r": "VERSE  verseab jeenaa maseeh aur maranaa nafaayeeshu ke binaa jeenaa kyaa jeenaa,...kehataa hoon yahee",
+          "n": "केहता हूँ यही",
+          "r": "",
           "e": ""
         },
         {
@@ -49,7 +85,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -74,7 +110,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

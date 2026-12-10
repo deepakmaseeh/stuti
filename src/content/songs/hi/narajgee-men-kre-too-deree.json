@@ -1,0 +1,112 @@
+{
+  "slug": "narajgee-men-kre-too-deree",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "454"
+    }
+  ],
+  "title": {
+    "native": "नाराज़गी में करे तू देरी",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "नाराज़गी में करे तू देरीप्यार से ढांके मेरी गलतियांराखे मुझको अपने पंखों तलेहर आंधी में, हर तूफान में",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "जैसा भी मैंने था मुझे अपना लियातू ही है मेरा सहायक पिता",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "तेरी दया कभी कम ना होगी",
+          "r": "",
+          "e": "",
+          "x": 3
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "रख्ता ना तू मेरे पापों का हिसाबअंजान था तुझसे तब भी किया तूने प्यारमेरा हृदय तू ने है",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "खोलागुनाहों में मुझे कभी ना तौला",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "जैसा भी मैंने था मुझे अपना लियातू ही है मेरा सहायक पिता",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "तेरी दया कभी कम ना होगी",
+          "r": "",
+          "e": "",
+          "x": 3
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": false
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "tZzNkRhv3xk",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Teri Daya  I Nehemiah Kulo ft. Anmol Daniel",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

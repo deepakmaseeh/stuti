@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हाल्लेलुयाह स्तुति करेंगे",
@@ -28,7 +28,7 @@
           "e": ""
         },
         {
-          "n": "हा हाल्लेलुयाह हाल्लेलुयाह",
+          "n": "हा… हाल्लेलुयाह हाल्लेलुयाह",
           "r": "haa haalleluyaah haalleluyaah",
           "e": ""
         },
@@ -47,23 +47,35 @@
     },
     {
       "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "क्रूस पर बलि द्वारा, अपना लहू बहाया…..(2)पाप को हटा कर, साफ़ है किया, हमको बचा लिया",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
       "label": "Verse 2",
       "lines": [
         {
-          "n": "क्रूस पर बलि द्वारा, अपना लहू बहाया..पाप को हटा कर, साफ़ है किया, हमको बचा लिया",
-          "r": "kroos par bali dvaaraa, apanaa lahoo bahaayaa..paap ko hataa kar, saaf hai kiyaa, hamako bachaa liyaa",
+          "n": "इस जीवन भर मैं, सदा तुझको ध्यान करूँगा…..(2)तेरी आत्मा पाके, तेरी इच्छा जानके, आगे को बढ़ता रहूँगा",
+          "r": "",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
-          "n": "इस जीवन भर मैं, सदा तुझको ध्यान करूँगा..तेरी आत्मा पाके, तेरी इच्छा जानके, आगे को बढ़ता रहूँगा",
-          "r": "VERSE  verseis jeevan bhar main, sadaa tujhako dhyaan karoongaa..teree aatmaa paake, teree ichchhaa jaanake, aage ko barhataa rahoongaa",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "यीशु के पास आओ, और मुक्ति को अपनाओ..आशीष वो देगा, साथ अपने लेगा, कभी नहीं छोड़ेगा",
-          "r": "VERSE  verseyeeshu ke paas aao, aur mukti ko apanaao..aasheesh vo degaa, saath apane legaa, kabhee naheen chhoregaa",
+          "n": "यीशु के पास आओ, और मुक्ति को अपनाओ…..(2)आशीष वो देगा, साथ अपने लेगा, कभी नहीं छोड़ेगा",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -71,7 +83,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -95,7 +107,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

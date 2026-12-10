@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "ज़िंदगी ये मेरी है तेरी ही अमानत, जब तलक साँस है, मैं करू तेरी इबादत,",
@@ -26,7 +26,7 @@
         },
         {
           "n": "ज़िंदगी कर दिया तेरे नाम यीशुआ, ज़िंदगी कर दिया तेरे नाम",
-          "r": "zindagee kar diyaa tere naam yeeshuaa, zindagee kar diyaa tere naam",
+          "r": "",
           "e": "",
           "x": 4
         }
@@ -34,7 +34,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "चला जा रहा था, गुमनामियों में, ना थी कोई ज़िंदगी, ये मेरी,",
@@ -48,7 +48,7 @@
         },
         {
           "n": "तू जो मिला है ऐसे मसीहा, जैसे मिली रोशनी",
-          "r": "too jo milaa hai aise maseehaa, jaise milee roshanee",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -56,10 +56,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "पाने से तुझको पा लिया सबकुछ, अब है ना कोई कमी कमी,",
+          "n": "पाने से तुझको पा लिया सबकुछ, अब है ना कोई कमी - कमी,",
           "r": "paane se tujhako paa liyaa sabakuchh, ab hai naa koee kamee - kamee,",
           "e": ""
         },
@@ -70,7 +70,7 @@
         },
         {
           "n": "अब जो चल रहा हूँ, तेरी दया है, तेरा अनुग्रह महान।",
-          "r": "ab jo chal rahaa hoon, teree dayaa hai, teraa anugrah mahaan.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -78,7 +78,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "मेरा आग़ाज़ तू है, मेरा अंजाम तू है, तू मेरा रहनुमा, मेरा रहबर भी तू है,",
@@ -99,7 +99,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -124,7 +124,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

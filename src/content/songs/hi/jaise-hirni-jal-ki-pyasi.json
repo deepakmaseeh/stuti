@@ -41,19 +41,13 @@
           "x": 2
         },
         {
-          "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।..",
-          "r": "too hee too tujhe chho, n koee teree stuti main karoon...",
+          "n": "तू ही तू तुझे छोड़, न कोई तेरी स्तुति मैं करूँ।",
+          "r": ")CHORUS (chorus)",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": ")Chorus",
-      "lines": [
+        },
         {
           "n": "जैसे हिरणी शीतल जल की प्यासी, मेरी आत्मा की प्यास है तू,",
-          "r": "jaise hiranee sheetal jal kee pyaasee, meree aatmaa kee pyaas hai too,",
+          "r": "jaise hiranee sheetal jal kee pyaasee, meree aatmaa kee pyaas hai too",
           "e": ""
         },
         {
@@ -69,7 +63,7 @@
       "lines": [
         {
           "n": "यीशु तू मेरी सामर्थ और ढ़ाल, तू ही प्रभु मेरी आत्मा सम्भाल,",
-          "r": "yeeshu too meree saamarth aur l, too hee prabhu meree aatmaa sambhaal,",
+          "r": "yeeshu too meree saamarth aur l, too hee prabhu meree aatmaa sambhaal",
           "e": "",
           "x": 2
         },

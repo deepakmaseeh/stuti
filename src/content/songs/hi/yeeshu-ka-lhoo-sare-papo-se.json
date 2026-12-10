@@ -14,16 +14,16 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "यीशु का लहू सारे पापो से शुद्ध करता हमे",
+          "n": "यीशु का लहू … सारे पापो से …शुद्ध करता हमे",
           "r": "yeeshu kaa lahoo saare paapo se shuddh karataa hame",
           "e": ""
         },
         {
-          "n": "उद्धार देता शान्ति दे्ता",
+          "n": "उद्धार देता… शान्ति दे्ता",
           "r": "uddhaar detaa shaanti detaa",
           "e": ""
         },
@@ -37,7 +37,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "ऐसा कभी ना सोचा मन में",
@@ -56,7 +56,7 @@
           "e": ""
         },
         {
-          "n": "अपने लहू का मोल देकर यीशु का लहू",
+          "n": "अपने लहू का मोल देकर… यीशु का लहू",
           "r": "apane lahoo kaa mol dekar yeeshu kaa lahoo",
           "e": ""
         }
@@ -64,7 +64,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "ना ही हम खुद के ना दुनिया के",
@@ -83,7 +83,7 @@
           "e": ""
         },
         {
-          "n": "गवाह है उसके लहू के यीशु का लहू",
+          "n": "गवाह है उसके लहू के … यीशु का लहू",
           "r": "gavaah hai usake lahoo ke yeeshu kaa lahoo",
           "e": ""
         }
@@ -91,7 +91,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "पवित्र स्थान में जायेंगे हम",
@@ -110,7 +110,7 @@
           "e": ""
         },
         {
-          "n": "वो ही है भोर का तारा यीशु का लहू",
+          "n": "वो ही है भोर का तारा … यीशु का लहू",
           "r": "vo hee hai bhor kaa taaraa yeeshu kaa lahoo",
           "e": ""
         }
@@ -118,7 +118,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

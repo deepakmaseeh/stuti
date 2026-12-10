@@ -1,0 +1,101 @@
+{
+  "slug": "sare-jhan-ka-badshah",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "447"
+    }
+  ],
+  "title": {
+    "native": "सारे जहाँ का बादशाह",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "सारे जहाँ का बादशाहहै मुझमें आकर बस गयाशान और शौकत से तू भराखुद जैसा मुझको है कियाहै हाज़िर है हाज़िरमेरी कहानी में तू है हाज़िर",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "मेरे हिस्से में थी सज़ातूने ले ली मेरी जगहयीशु ऐसी तेरी वफ़ाकि तूने सब कुछ सह लियाहै हाज़िर है हाज़िरमेरी कहानी में तू है हाज़िर",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "सारे हालातों मेंसारे लम्हातों मेंसारे जज़्बातों में तू हाज़िर हैशेरों की मांद में याभड़कती आग में भीहर इम्तिहान मेंतू हाज़िर हैमैं हाज़िर मैं हाज़िरतेरी कहानी में... हूँ",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "मैं हाज़िर",
+          "r": "",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": false
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "GSM3qsQ8P6A",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Haazir (Live) - Bridge Music ft. Nehemiah Kulo, Philemon Anand & Karen George",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

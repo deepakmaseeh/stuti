@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "कहता है दिल मेरा धन्यवाद प्रभु",
@@ -32,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तूने चुना एक निर्बल को",
@@ -47,7 +47,7 @@
           "x": 2
         },
         {
-          "n": "कहता है...",
+          "n": "कहता है",
           "r": "kahataa hai...",
           "e": ""
         }
@@ -55,7 +55,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तूने दिया जीवन नया",
@@ -70,15 +70,15 @@
           "x": 2
         },
         {
-          "n": "कहता है.",
-          "r": "kahataa hai.",
+          "n": "कहता है",
+          "r": "kahataa hai...",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

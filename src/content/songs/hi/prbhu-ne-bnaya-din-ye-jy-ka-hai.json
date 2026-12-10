@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "प्रभु ने बनाया दिन ये जय का है",
@@ -29,12 +29,12 @@
           "x": 2
         },
         {
-          "n": "आनन्दित हो हालेलुया गायेंगे",
+          "n": "आनन्दित हो… हालेलुया गायेंगे",
           "r": "aanandit ho haaleluyaa gaayenge",
           "e": ""
         },
         {
-          "n": "हल्लेलूया हार नही है हल्लेलुया जय हमारा",
+          "n": "हल्लेलूया हार नही है… हल्लेलुया जय हमारा",
           "r": "hallelooyaa haar nahee hai halleluyaa jay hamaaraa",
           "e": ""
         }
@@ -42,16 +42,16 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "मेरा सहायक जो परमेश्वर मरा रहता है साथ, साथ",
+          "n": "मेरा सहायक जो … परमेश्वर मरा रहता है साथ, साथ",
           "r": "meraa sahaayak jo parameshvar maraa rahataa hai saath, saath",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरे विरोध में जगक लोग थे क्या कर पायंेगे",
+          "n": "मेरे विरोध में… जगक लोग थे क्या कर पायंेगे",
           "r": "mere virodh men jagak log the kyaa kar paayange",
           "e": "",
           "x": 2
@@ -62,7 +62,7 @@
           "e": ""
         },
         {
-          "n": "हार नही हैं हमको जुय के साथ बढेंगे प्रभु ने बनाया",
+          "n": "हार नही हैं हमको जुय के साथ बढेंगे… प्रभु ने बनाया",
           "r": "haar nahee hain hamako juy ke saath badhenge prabhu ne banaayaa",
           "e": ""
         }
@@ -70,10 +70,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "प्रभु मेरा है बल वही मेरा भजन वही मरा उद्धार",
+          "n": "प्रभु मेरा है बल… वही मेरा भजन वही मरा उद्धार",
           "r": "prabhu meraa hai bal vahee meraa bhajan vahee maraa uddhaar",
           "e": "",
           "x": 2
@@ -90,7 +90,7 @@
           "e": ""
         },
         {
-          "n": "हार नही हैं हमको जुय के साथ बढेंगे प्रभु ने बनाया",
+          "n": "हार नही हैं हमको जुय के साथ बढेंगे… प्रभु ने बनाया",
           "r": "haar nahee hain hamako juy ke saath badhenge prabhu ne banaayaa",
           "e": ""
         }
@@ -98,7 +98,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "पत्थर जिसका वे त्यागे थे मगर, कोने का सिरा बना",
@@ -114,19 +114,19 @@
         },
         {
           "n": "हार नही हैं मुझ को, जुय के साथ बढुँगा",
-          "r": "haar nahee hain mujh ko, juy ke saath badhungaa",
+          "r": "haar nahee hain mujh ko juy ke saath badhungaa",
           "e": ""
         },
         {
-          "n": "हार नही हैं हमको, जुय के साथ बढेंगे प्रभु ने बनाया",
-          "r": "haar nahee hain hamako, juy ke saath badhenge prabhu ne banaayaa",
+          "n": "हार नही हैं हमको, जुय के साथ बढेंगे… प्रभु ने बनाया",
+          "r": "haar nahee hain hamako juy ke saath badhenge prabhu ne banaayaa",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "तू रहता सदा नाम तेरा प्यारा, कहते है हम सदा",
@@ -142,19 +142,19 @@
         },
         {
           "n": "हार नही हैं मुझ को, जुय के साथ बढुँगा",
-          "r": "haar nahee hain mujh ko, juy ke saath badhungaa",
+          "r": "haar nahee hain mujh ko juy ke saath badhungaa",
           "e": ""
         },
         {
-          "n": "हार नही हैं हमको, जुय के साथ बढेंगे प्रभु ने बनाया",
-          "r": "haar nahee hain hamako, juy ke saath badhenge prabhu ne banaayaa",
+          "n": "हार नही हैं हमको, जुय के साथ बढेंगे… प्रभु ने बनाया",
+          "r": "haar nahee hain hamako juy ke saath badhenge prabhu ne banaayaa",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

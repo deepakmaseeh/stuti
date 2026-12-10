@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हम होंगे कामयाब एक दिन",
@@ -35,7 +35,7 @@
           "e": ""
         },
         {
-          "n": "हम होंगे कामयाब एक दिन",
+          "n": "हम होंगे कामयाब …एक दिन",
           "r": "ham honge kaamayaab ek din",
           "e": "",
           "x": 2
@@ -44,7 +44,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "हम चलेंगे साथ, साथ",
@@ -68,7 +68,7 @@
           "e": ""
         },
         {
-          "n": "हम चलेंगे साथ, साथ एक दिन",
+          "n": "हम चलेंगे साथ, साथ …एक दिन",
           "r": "ham chalenge saath, saath ek din",
           "e": ""
         }
@@ -76,7 +76,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "होगी शांति चारों तरफ",
@@ -108,7 +108,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

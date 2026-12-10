@@ -14,22 +14,45 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "येशु मेरा हाथ ना छोडेगा",
           "r": "yeshu meraa haath naa chhodegaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
-          "n": "बडी आंधी आने से बडा तूफान आने से",
+          "n": "बडी आंधी आने से… बडा तूफान आने से",
           "r": "badee aandhee aane se badaa toophaan aane se",
           "e": ""
         },
         {
           "n": "येशु मेरा हाथ ना छोडेगा",
           "r": "yeshu meraa haath naa chhodegaa",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मैं भी उसका हाथ ना छोडूंगा",
+          "r": "main bhee usakaa haath naa chhodoongaa",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "बडी आंधी आने से… बडा तूफान आने से",
+          "r": "badee aandhee aane se badaa toophaan aane se",
+          "e": ""
+        },
+        {
+          "n": "मैं भी उसका हाथ ना छोडूंगा",
+          "r": "main bhee usakaa haath naa chhodoongaa",
           "e": ""
         }
       ]
@@ -39,18 +62,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मैं भी उसका हाथ ना छोडूंगा",
-          "r": "main bhee usakaa haath naa chhodoongaa",
-          "e": ""
+          "n": "मेरा दिया जलता रहेगा",
+          "r": "meraa diyaa jalataa rahegaa",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "बडी आंधी आने से बडा तूफान आने से",
+          "n": "बडी आंधी आने से… बडा तूफान आने से",
           "r": "badee aandhee aane se badaa toophaan aane se",
           "e": ""
         },
         {
-          "n": "मैं भी उसका हाथ ना छोडूंगा",
-          "r": "main bhee usakaa haath naa chhodoongaa",
+          "n": "मेरा दिया जलता रहेगा",
+          "r": "meraa diyaa jalataa rahegaa",
           "e": ""
         }
       ]
@@ -60,46 +84,27 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मेरा दिया जलता रहेगा",
-          "r": "meraa diyaa jalataa rahegaa",
-          "e": ""
-        },
-        {
-          "n": "बडी आंधी आने से बडा तूफान आने से",
-          "r": "badee aandhee aane se badaa toophaan aane se",
-          "e": ""
-        },
-        {
-          "n": "मेरा दिया जलता रहेगा",
-          "r": "meraa diyaa jalataa rahegaa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
           "n": "येशु मेरा हाथ ना छोडेगा",
           "r": "yeshu meraa haath naa chhodegaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
-          "n": "चाहे दुनिया छोड दे अपने मुह भी मोड ले",
+          "n": "चाहे दुनिया छोड दे… अपने मुह भी मोड ले",
           "r": "chaahe duniyaa chhod de apane muh bhee mod le",
           "e": ""
         },
         {
           "n": "येशु मेरा हाथ ना छोडेगा",
           "r": "yeshu meraa haath naa chhodegaa",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

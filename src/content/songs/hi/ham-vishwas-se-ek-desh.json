@@ -31,7 +31,13 @@
           "n": "वहाँ यीशु कर रहा तैयार, सबके लिए एक रहने का स्थान।",
           "r": "vahaan yeeshu kar rahaa taiyaar, sabake lie ek rahane kaa sthaan.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
           "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
@@ -54,23 +60,13 @@
           "e": ""
         },
         {
-          "n": "दुख और क्लेश और सब कष्ट होंगे दूर",
+          "n": "दुख और क्लेश और सब कष्ट होंगे दूर;",
           "r": "dukh aur klesh aur sab kasht honge door",
           "e": ""
         },
         {
           "n": "स्तुती भजन मनोहर वहाँ, हम सब गायेंगे हाल्लेलूय्याह।",
           "r": "stutee bhajan manohar vahaan, ham sab gaayenge haallelooyyaah.",
-          "e": ""
-        },
-        {
-          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
-          "e": ""
-        },
-        {
-          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
           "e": ""
         }
       ]
@@ -80,23 +76,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "यीशु के साथ रहेंगे वहाँ, सन्तों के साथ रहेंगे वहाँ",
+          "n": "यीशु के साथ रहेंगे वहाँ, सन्तों के साथ रहेंगे वहाँ;",
           "r": "yeeshu ke saath rahenge vahaan, santon ke saath rahenge vahaan",
           "e": ""
         },
         {
           "n": "फिर न होगा सन्ताप और विलाप, यीशु पोछेगा आँसू वहाँ।",
           "r": "phir n hogaa santaap aur vilaap, yeeshu pochhegaa aansoo vahaan.",
-          "e": ""
-        },
-        {
-          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
-          "e": ""
-        },
-        {
-          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
           "e": ""
         }
       ]
@@ -106,7 +92,7 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "उस देश के आनन्द के सामने, इस पृथ्वी का अनन्द कुछ नहीं",
+          "n": "उस देश के आनन्द के सामने, इस पृथ्वी का अनन्द कुछ नहीं;",
           "r": "us desh ke aanand ke saamane, is prithvee kaa anand kuchh naheen",
           "e": ""
         },
@@ -114,22 +100,12 @@
           "n": "उस देश के मीठे गान के सामने, इस पृथ्वी का संगीत कुछ नहीं।",
           "r": "us desh ke meethe gaan ke saamane, is prithvee kaa sangeet kuchh naheen.",
           "e": ""
-        },
-        {
-          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
-          "e": ""
-        },
-        {
-          "n": "थोड़ी देर में वहाँ, प्यारों जाके हम सब मिलेंगे।",
-          "r": "thoree der men vahaan, pyaaron jaake ham sab milenge.",
-          "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

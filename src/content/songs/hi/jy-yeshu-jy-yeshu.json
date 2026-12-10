@@ -14,17 +14,33 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "जय येशु जय येशु",
+          "n": "जय येशु… जय येशु",
           "r": "jay yeshu jay yeshu",
           "e": ""
         },
         {
-          "n": "जय येशु जय ॥जय येशु",
+          "n": "जय येशु… जय ॥जय येशु",
           "r": "jay yeshu jay .jay yeshu",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "मेरे मन में तू ही तू… मेरे नजर में तू ही तू",
+          "r": "mere man men too hee too mere najar men too hee too",
+          "e": ""
+        },
+        {
+          "n": "मेरे होठों पे तू ही तू… मेरे दिल में तू ही है",
+          "r": "mere hothon pe too hee too mere dil men too hee hai",
           "e": ""
         }
       ]
@@ -34,34 +50,12 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मेरे मन में तू ही तू मेरे नजर में तू ही तू",
-          "r": "mere man men too hee too mere najar men too hee too",
+          "n": "मेरे प्राार्थना में तू ही तू… मेरे स्तुति में तू ही तू",
+          "r": "mere praarthanaa men too hee too mere stuti men too hee too",
           "e": ""
         },
         {
-          "n": "मेरे होठों पे तू ही तू मेरे दिल में तू ही है",
-          "r": "mere hothon pe too hee too mere dil men too hee hai",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "मेरे प्राार्थना में तू ही तू मेरे स्तुति में तू ही तू",
-          "r": "mere praarthanaa men too hee too mere stuti men too hee too",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
-        {
-          "n": "मेरे आराधना में तू ही तू मेरे जीवन में तू येशु",
+          "n": "मेरे आराधना में तू ही तू… मेरे जीवन में तू येशु",
           "r": "mere aaraadhanaa men too hee too mere jeevan men too yeshu",
           "e": ""
         }
@@ -69,7 +63,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "तेरा हो अभिषेक, अमन के राजकुमार।",
@@ -29,7 +29,7 @@
         },
         {
           "n": "हे प्रभु यीशु महान।",
-          "r": "he prabhu yeeshu mahaan.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -37,7 +37,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "घोर अंधेरा था, राहें उलझी थीं,",
@@ -51,7 +51,7 @@
         },
         {
           "n": "तूने आकर फिर संभाला,",
-          "r": "toone aakar phir sanbhaalaa,",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -64,7 +64,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "क्या चढ़ाएँ हम भेंट में तुझको,",
@@ -78,7 +78,7 @@
         },
         {
           "n": "वर दे ऐसा तुझ पे कर दें",
-          "r": "var de aisaa tujh pe kar den",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -91,7 +91,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -113,7 +113,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

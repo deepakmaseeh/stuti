@@ -20,46 +20,13 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "स्वर्ग एसी सुंदर जगा मेरा यीशु रहता वहाँ",
+          "n": "स्वर्ग एसी सुंदर जगा… मेरा यीशु रहता वहाँ",
           "r": "svarg esee sundar jagaa meraa yeeshu rahataa vahaan",
           "e": ""
         },
         {
-          "n": "हालेलुयाह मेरा",
-          "r": "haaleluyaah  meraa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus 2",
-      "lines": [
-        {
-          "n": "पाप नही वहा शाप नहीहालेलुयाह मेरा",
-          "r": "paap nahee vahaa shaap naheehaaleluyaah  meraa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus 3",
-      "lines": [
-        {
-          "n": "भुख नही वहा प्यास नहीहालेलुयाह मेरा",
-          "r": "bhukh nahee vahaa pyaas naheehaaleluyaah meraa",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus 4",
-      "lines": [
-        {
-          "n": "रोग नही वहा दुख नहीहालेलुयाह मेरा",
-          "r": "rog nahee vahaa dukh naheehaaleluyaah meraa",
+          "n": "हालेलुयाह… 3 … मेरा",
+          "r": "",
           "e": ""
         }
       ]
@@ -92,7 +59,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

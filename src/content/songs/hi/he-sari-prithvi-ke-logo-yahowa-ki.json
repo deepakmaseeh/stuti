@@ -16,19 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "हे सारी पृथ्वी के लोगों, यहोवा की स्तुति तुम करो,",
-          "r": "he saaree prithvee ke logon, yahovaa kee stuti tum karo,",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "हे सारी पृथ्वी के लोगों, यहोवा की स्तुति तुम करो,",
@@ -49,7 +38,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "काम सामर्थी उसने किए है, पापी बचाने हुआ बलिदान,",
@@ -72,7 +61,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तुम जो प्रभु की निज प्रजा हो, लहू से उसने खरीदा तुम्हें,",
@@ -95,7 +84,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "प्रभु बुलाता अपनी सेवा में, आज आवाज़ तुम उसकी सुनो,",
@@ -118,7 +107,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

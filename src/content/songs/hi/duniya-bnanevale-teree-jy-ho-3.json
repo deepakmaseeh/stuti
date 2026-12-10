@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "दुनिया बनानेवाले तेरी जय हो",
@@ -33,7 +33,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तुम्हारे कहने से दुनिया बनि",
@@ -60,12 +60,13 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "दुनिया सजानेवाले तेरी जय हौ",
           "r": "duniyaa sajaanevaale teree jay hau",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "दुनिया रचानेवाले तेरी जय हौ",
@@ -75,13 +76,14 @@
         {
           "n": "जय हो सदा के लिए",
           "r": "jay ho sadaa ke lie",
-          "e": ""
+          "e": "",
+          "x": 4
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "येशु को तू ने कुर्बान कीया",
@@ -108,12 +110,13 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "दुनिया बचानेवाले तेरी जय हौ",
           "r": "duniyaa bachaanevaale teree jay hau",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "दुनिया रचानेवाले तेरी जय हौ",
@@ -123,13 +126,14 @@
         {
           "n": "जय हो सदा के लिए",
           "r": "jay ho sadaa ke lie",
-          "e": ""
+          "e": "",
+          "x": 4
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

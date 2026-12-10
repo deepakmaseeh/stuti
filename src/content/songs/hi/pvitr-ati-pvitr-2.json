@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "पवित्र अति पवित्र",
@@ -45,7 +45,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "यशाया ने देखा प्रभु को ऊँचाई पर",
@@ -63,7 +63,7 @@
           "e": ""
         },
         {
-          "n": "दूतों ने कहा पवित्र॥",
+          "n": "दूतों ने कहा | पवित्र॥",
           "r": "dooton ne kahaa  pavitr.",
           "e": ""
         }
@@ -71,7 +71,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "यूहन्ना ने देखा प्रभु को टापू पर",
@@ -97,7 +97,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

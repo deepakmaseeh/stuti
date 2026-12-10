@@ -14,26 +14,28 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "रूह आ रूह आ",
+          "n": "रूह आ… रूह आ",
           "r": "rooh aa rooh aa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
-          "n": "रूहे पाक खुदावन्त आ रूह आ रूह आ",
+          "n": "रूहे पाक खुदावन्त आ रूह आ… रूह आ",
           "r": "roohe paak khudaavant aa rooh aa rooh aa",
           "e": ""
         },
         {
           "n": "जान जिस्म और रूह मे तु बसजा",
           "r": "jaan jism aur rooh me tu basajaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
-          "n": "आ रूह आ",
+          "n": "आ… रूह आ",
           "r": "aa rooh aa",
           "e": ""
         }
@@ -41,7 +43,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "रूह के शोले लपक, लपक जब आते है",
@@ -51,13 +53,14 @@
         {
           "n": "बंधन सारे टूटक गिरते जाते है",
           "r": "bandhan saare tootak girate jaate hai",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "बारीश होगी रूहे पाक के बादल से",
@@ -67,13 +70,14 @@
         {
           "n": "धूल जायेंगे मैल ये मन के अम्दर से",
           "r": "dhool jaayenge mail ye man ke amdar se",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "रूह के सूरत में येशु जब आयेगा",
@@ -83,13 +87,14 @@
         {
           "n": "तहस नहस होगा शैतान हिल जायेगा",
           "r": "tahas nahas hogaa shaitaan hil jaayegaa",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

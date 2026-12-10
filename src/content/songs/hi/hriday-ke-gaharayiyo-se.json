@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "ह्रदय की गहराइयों से, करते हैं आराधना",
@@ -47,7 +47,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "सृष्टि को तेरा सहारा, तुझ पर भरोसा हमारा",
@@ -63,13 +63,13 @@
         },
         {
           "n": "यीशु तेरी होसन्ना",
-          "r": "yeeshu teree hosannaa",
+          "r": "",
           "e": "",
           "x": 3
         },
         {
           "n": "होसन्ना...होसन्ना...हालेलुयाह होसन्ना",
-          "r": "hosannaa...hosannaa...haaleluyaah hosannaa",
+          "r": "",
           "e": "",
           "x": 3
         }
@@ -77,7 +77,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "जो भी तेरे पास आया, तूने गले से लगाया",
@@ -107,7 +107,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"
@@ -128,7 +128,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मेरे छोटे हृदय से, मेरे महान प्रभु की आराधना करूँ",
@@ -36,7 +36,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "हो सन्ना....... हो सन्ना........ यहूदियों के राजा को",
@@ -52,7 +52,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मिट्टी से बनाया गया हूँ, फिर मिट्टी में जा मिलूँ",
@@ -70,16 +70,16 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "कदम लड़खड़ाते समय में, तेरी कृपा संभाला मुझे",
+          "n": "कदम लड़खड़ाते समय में, तेरी कृपा संभाला मुझे-",
           "r": "kadam lkhte samay men, teree kripaa sanbhaalaa mujhe-",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरे कदम सिद्ध करके, तेरी सेवा में कृपा से चलाया मुझे",
+          "n": "मेरे कदम सिद्ध करके, तेरी सेवा में कृपा से चलाया मुझे-",
           "r": "mere kadam siddh karake, teree sevaa men kripaa se chalaayaa mujhe-",
           "e": "",
           "x": 2
@@ -88,7 +88,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "इस संसार की यात्रा में, मेरे जीवन की सपना है",
@@ -106,7 +106,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

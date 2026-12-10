@@ -16,16 +16,16 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "मुक्ती दिलाए येशु नाम शांति दिलाए येशु नाम",
+          "n": "मुक्ती दिलाए येशु नाम… शांति दिलाए येशु नाम",
           "r": "muktee dilaae yeshu naam shaanti dilaae yeshu naam",
           "e": ""
         },
         {
-          "n": "मुक्ती दिलाए येशु नाम शांति दिलाए येशु नाम",
+          "n": "मुक्ती दिलाए येशु नाम… शांति दिलाए येशु नाम",
           "r": "muktee dilaae yeshu naam shaanti dilaae yeshu naam",
           "e": "",
           "x": 2
@@ -34,7 +34,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "चरणों मे तुने जनम लिया येशु",
@@ -52,7 +52,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "येशु दया का गहरा सागर",
@@ -70,7 +70,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "हम पर भी येशु कॄपा करना",
@@ -88,7 +88,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "हम सबके पापों को मिटाने",
@@ -106,7 +106,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "क्रुस पर अपना खून बहाया",
@@ -124,7 +124,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 7",
+      "label": "Verse 6",
       "lines": [
         {
           "n": "क्रूस पर ही येशु विजयी हुआ है",
@@ -142,7 +142,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

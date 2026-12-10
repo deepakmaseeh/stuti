@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "प्रभु मेरा जीवन तूने कितने आशीेषों से भरा",
@@ -41,7 +41,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "हर तरफ उदासी थी आँखे मेरी प्यासी थी",
@@ -63,7 +63,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तुही मेरा स्वामी है अन्तर्यामी है",
@@ -95,7 +95,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "आता तेरे क्रूस तले तेरा प्यार मुझको मिले",
@@ -127,7 +127,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

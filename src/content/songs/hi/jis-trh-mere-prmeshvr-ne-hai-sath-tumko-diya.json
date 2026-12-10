@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "वादा जो किया मैं निभाऊंगा सदाजिस तरह मेरे परमेश्वर ने है साथ मेरा दिया",
-          "r": "vaadaa jo kiyaa main nibhaaoongaa sadaajis tarah mere parameshvar ne hai saath meraa diyaa",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -27,10 +27,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "स्वार्थ ना हो, शर्त ना हो, प्यार ऐसा करो.",
+          "n": "स्वार्थ ना हो, शर्त ना हो, प्यार ऐसा करो",
           "r": "svaarth naa ho, shart naa ho, pyaar aisaa karo.",
           "e": ""
         },
@@ -40,7 +40,7 @@
           "e": ""
         },
         {
-          "n": "दिल से पूरा करो.",
+          "n": "दिल से पूरा करो",
           "r": "dil se pooraa karo.",
           "e": ""
         },
@@ -73,7 +73,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "आरज़ो है, घर तुम्हारा,",
@@ -91,7 +91,7 @@
           "e": ""
         },
         {
-          "n": "खुदा ही पहले रहे.",
+          "n": "खुदा ही पहले रहे",
           "r": "khudaa hee pahale rahe.",
           "e": ""
         },
@@ -101,7 +101,7 @@
           "e": ""
         },
         {
-          "n": "एक हुए हो, एक रहोगे ये आज वादा करो.",
+          "n": "एक हुए हो, एक रहोगे ये आज वादा करो",
           "r": "ek hue ho, ek rahoge ye aaj vaadaa karo.",
           "e": ""
         },
@@ -113,32 +113,6 @@
         {
           "n": "जिस तरह मेरे परमेश्वर ने है प्यार तुमसे किया।",
           "r": "jis tarah mere parameshvar ne hai pyaar tumase kiyaa.",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "वादा जो किया, वो निभाना तुम सदा",
-          "r": "vaadaa jo kiyaa, vo nibhaanaa tum sadaa",
-          "e": ""
-        },
-        {
-          "n": "जिस तरह मेरे परमेश्वर ने है साथ मेरा दिया।",
-          "r": "jis tarah mere parameshvar ne hai saath meraa diyaa.",
-          "e": ""
-        },
-        {
-          "n": "जिस तरह मेरे परमेश्वर ने है माफ़ मुझको किया।",
-          "r": "jis tarah mere parameshvar ne hai maaf mujhako kiyaa.",
-          "e": ""
-        },
-        {
-          "n": "जिस तरह मेरे परमेश्वर, ने है प्यार हमसे किया।",
-          "r": "jis tarah mere parameshvar, ne hai pyaar hamase kiyaa.",
           "e": ""
         }
       ]
@@ -166,7 +140,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

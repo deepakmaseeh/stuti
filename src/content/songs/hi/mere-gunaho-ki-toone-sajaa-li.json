@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मेरे गुनाहों की तूने सज़ा ली चाबुक की मार से",
@@ -38,7 +38,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "दर्द था मेरा जो तूने सहा, चढ़ के सलीब पे",
@@ -61,7 +61,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मरते हुए माफ़ करके गया ज़ुल्म ओ सितम मेरे",
@@ -76,7 +76,7 @@
         },
         {
           "n": "ये क्या किया तूने क्यों ये किया जान देके तूने ये जीवन दिया",
-          "r": "ye kyaa kiyaa toone kyon ye kiyaa jaan deke toone ye jeevan diyaa",
+          "r": "ye kyaa kiyaa toone kyon ye kiyaa, jaan deke toone ye jeevan diyaa",
           "e": "",
           "x": 2
         }
@@ -84,7 +84,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

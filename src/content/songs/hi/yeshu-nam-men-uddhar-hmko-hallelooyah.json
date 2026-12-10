@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "येशु नाम में उद्धार हमको ॥हाल्लेलूयाह",
@@ -32,7 +32,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "राजाओं का राजा येशु॥हाल्लेलूयाह",
@@ -55,7 +55,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "चंगा करनेवाला येशु॥हाल्लेलूयाह",
@@ -78,7 +78,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "अद,भुत करनेवाला येशु॥हाल्लेलूयाह",
@@ -101,7 +101,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "मुक्ति का है मार्ग येशु॥हाल्लेलूयाह",
@@ -124,7 +124,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

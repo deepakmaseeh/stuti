@@ -16,16 +16,16 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "देखू तेरी महिमा यही है मेरी आशा",
+          "n": "देखू तेरी महिमा… यही है मेरी आशा",
           "r": "dekhoo teree mahimaa yahee hai meree aashaa",
           "e": ""
         },
         {
-          "n": "रहे पाऊ तेरे आँगने मेंये ही है मेरी अभिलाषा",
+          "n": "रहे पाऊ तेरे आँगने में…ये ही है मेरी अभिलाषा",
           "r": "rahe paaoo tere aangane menye hee hai meree abhilaashaa",
           "e": ""
         },
@@ -35,7 +35,7 @@
           "e": ""
         },
         {
-          "n": "आदर महिमा स्तुती धन्यवाद",
+          "n": "आदर महिमा… स्तुती धन्यवाद",
           "r": "aadar mahimaa stutee dhanyavaad",
           "e": ""
         },
@@ -45,30 +45,32 @@
           "e": ""
         },
         {
-          "n": "तेरा है येशु तेरा है प्रभु तेरा है",
+          "n": "तेरा है… येशु तेरा है… प्रभु तेरा है",
           "r": "teraa hai yeshu teraa hai prabhu teraa hai",
           "e": ""
         },
         {
-          "n": "ला ला ला ला ला",
+          "n": "ला… ला… ला… ला… ला",
           "r": "laa laa laa laa laa",
-          "e": ""
+          "e": "",
+          "x": 8
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "मैं योग्य नही आऊ तेरे पास",
+          "n": "मैं योग्य नही… आऊ तेरे पास",
           "r": "main yogy nahee aaoo tere paas",
           "e": ""
         },
         {
           "n": "मुझ को तु कर दे प्रभु पास",
           "r": "mujh ko tu kar de prabhu paas",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे कॄस के पावन लहू से",
@@ -78,26 +80,27 @@
         {
           "n": "धुल जाए प्रभु पाप",
           "r": "dhul jaae prabhu paap",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "हमे कभी शक्ती नही है करूणा तेरी",
+          "n": "हमे कभी शक्ती नही है… करूणा तेरी",
           "r": "hame kabhee shaktee nahee hai karoonaa teree",
           "e": ""
         },
         {
-          "n": "क्या मैं कहु शबद नही करूणा तेरी",
+          "n": "क्या मैं कहु शबद नही… करूणा तेरी",
           "r": "kyaa main kahu shabad nahee karoonaa teree",
           "e": ""
         },
         {
-          "n": "बचते काम तेरी महिमा बन जाऊ मैं तेरी साथ",
+          "n": "बचते काम तेरी महिमा… बन जाऊ मैं तेरी साथ",
           "r": "bachate kaam teree mahimaa ban jaaoo main teree saath",
           "e": ""
         }
@@ -105,7 +108,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

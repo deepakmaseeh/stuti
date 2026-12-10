@@ -1,0 +1,139 @@
+{
+  "slug": "jnm-liyo-jnm-liyo",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "460"
+    },
+    {
+      "book": "XMAS",
+      "number": "14"
+    }
+  ],
+  "title": {
+    "native": "जनम लियो, जनम लियो",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "जनम लियो, जनम लियोमोर दिल में येशु जी जनम लियो",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "पालनहारे तुम ही हो,",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "तारणहारे तुम ही हो",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "सबसे प्यारे तुम ही हो,सबसे न्यारे तुम ही हो",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "पालनहारे, तारणहारे,सबसे प्यारे, सबसे न्यारे",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "दिल की चाहत तुम ही हो,रूह की राहत तुम हो",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "मेरा सुकुन तुम ही हो,मेरा जूनून तुम ही हो",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "दिल को चाहत, रूह की राहत,मेरा सुकुन, मेरा जूनून",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जनम लियो, जनम लियोमोर दिल में येशु जी जनम लियो",
+          "r": "",
+          "e": "",
+          "x": 4
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": true
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx",
+    "christmas"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "Eo7o053vrj8",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Janam Liyo | Pastor Shubham Saxena | New Hindi Christmas Song | Nagpur | 2020 | 2025",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

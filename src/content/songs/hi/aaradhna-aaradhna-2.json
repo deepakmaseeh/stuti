@@ -14,27 +14,29 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "आराधना ॥आराधना",
+          "n": "आराधना ॥|आराधना",
           "r": "aaraadhanaa .aaraadhanaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "मेरे येशु तेरे लिए",
           "r": "mere yeshu tere lie",
-          "e": ""
+          "e": "",
+          "x": 2
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "तेरे लहू से तूने हमारा",
+          "n": "तेरे लहू से … तूने हमारा",
           "r": "tere lahoo se toone hamaaraa",
           "e": ""
         },
@@ -44,12 +46,12 @@
           "e": ""
         },
         {
-          "n": "राजा के जैसेयाजक के जैसे",
+          "n": "राजा के जैसे…याजक के जैसे",
           "r": "raajaa ke jaiseyaajak ke jaise",
           "e": ""
         },
         {
-          "n": "तूने हमको बनाया आराधना",
+          "n": "तूने हमको बनाया… आराधना",
           "r": "toone hamako banaayaa aaraadhanaa",
           "e": ""
         }
@@ -57,10 +59,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "प्राकाश दिखाता मेरा सहायक",
+          "n": "प्राकाश दिखाता… मेरा सहायक",
           "r": "praakaash dikhaataa meraa sahaayak",
           "e": ""
         },
@@ -70,12 +72,12 @@
           "e": ""
         },
         {
-          "n": "प्रेम और सामर्थ अग्नि से तेरे",
+          "n": "प्रेम और सामर्थ … अग्नि से तेरे",
           "r": "prem aur saamarth agni se tere",
           "e": ""
         },
         {
-          "n": "हमारा तू अभिषेक कर आराधना",
+          "n": "हमारा तू अभिषेक कर… आराधना",
           "r": "hamaaraa too abhishek kar aaraadhanaa",
           "e": ""
         }
@@ -83,10 +85,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "आनेवाला राजा हमारा",
+          "n": "आनेवाला… राजा हमारा",
           "r": "aanevaalaa raajaa hamaaraa",
           "e": ""
         },
@@ -96,12 +98,12 @@
           "e": ""
         },
         {
-          "n": "तेरे नाम की स्तुति तेरा राज्य आये",
+          "n": "तेरे नाम की स्तुति… तेरा राज्य आये",
           "r": "tere naam kee stuti teraa raajy aaye",
           "e": ""
         },
         {
-          "n": "तेरी इच्छा पूरि हो आराधना",
+          "n": "तेरी इच्छा पूरि हो… आराधना",
           "r": "teree ichchhaa poori ho aaraadhanaa",
           "e": ""
         }
@@ -109,10 +111,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
-          "n": "अद्रभुत और पवित्र तेरा चमत्कार",
+          "n": "अद्रभुत और पवित्र… तेरा चमत्कार",
           "r": "adrabhut aur pavitr teraa chamatkaar",
           "e": ""
         },
@@ -127,7 +129,7 @@
           "e": ""
         },
         {
-          "n": "जैसी सच्ची ज्योति आराधना,",
+          "n": "जैसी सच्ची ज्योति… आराधना,",
           "r": "jaisee sachchee jyoti aaraadhanaa,",
           "e": ""
         }
@@ -135,7 +137,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

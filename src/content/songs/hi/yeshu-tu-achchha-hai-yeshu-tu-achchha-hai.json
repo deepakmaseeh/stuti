@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "येशु तु अच्छा है॥येशु तु अच्छा है॥",
@@ -36,7 +36,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "येशु मेरे लिए आया॥येशु मेरे लिएा जिया",
@@ -62,7 +62,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मेरे पापों को तुने क्षमा किया",
@@ -88,7 +88,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "मुझे चंगा किया॥मुझे शक्ति दिया",
@@ -101,7 +101,7 @@
           "e": ""
         },
         {
-          "n": "मुझे जीवन दिलाया॥मुझे खुशीयंा दिलाया",
+          "n": "मुझे जीवन दिलाया॥मुझे खुशीयं^ा दिलाया",
           "r": "mujhe jeevan dilaayaa.mujhe khusheeyan dilaayaa",
           "e": ""
         },
@@ -114,7 +114,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "मैं मेरा घर और मेरा घराना, नित यहोवा की स्तुति करू",
@@ -56,7 +56,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "टूटे हुए मन को तूने सवारा, खुशियों से है भरा",
@@ -74,7 +74,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "सब नामो से ऊँचा तेरा ही नाम, मांगने से ज्यादा मिला",
@@ -92,7 +92,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "ज्ञानिओं के बीच तेरी बुलाहट, मुझ मूर्खता को जीवन दिया",
@@ -110,7 +110,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

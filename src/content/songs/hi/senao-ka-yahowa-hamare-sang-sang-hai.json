@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "सेनाओं का यहोवा मेरे संग, संग है",
@@ -32,10 +32,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "जिसने आकाश बनाया जिसने पॄथ्वी बनाई",
+          "n": "जिसने आकाश बनाया… जिसने पॄथ्वी बनाई",
           "r": "jisane aakaash banaayaa jisane pthvee banaaee",
           "e": "",
           "x": 2
@@ -55,10 +55,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "समुद्र को जिसने दुभागाजंगल से मार्ग है निकाला",
+          "n": "समुद्र को जिसने दुभागा…जंगल से मार्ग है निकाला",
           "r": "samudr ko jisane dubhaagaajangal se maarg hai nikaalaa",
           "e": "",
           "x": 2
@@ -78,7 +78,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "लाजर को जिसने जिलाया जकई को जिसने बचाया",
@@ -101,7 +101,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

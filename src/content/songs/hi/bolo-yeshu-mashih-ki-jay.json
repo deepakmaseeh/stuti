@@ -19,7 +19,7 @@
       "lines": [
         {
           "n": "बोलो यीशु मसीह की जय",
-          "r": "bolo yeeshu maseeh kee jay",
+          "r": "",
           "e": "",
           "x": 4
         }
@@ -67,18 +67,6 @@
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "बोलो यीशु मसीह की जय",
-          "r": "bolo yeeshu maseeh kee jay",
-          "e": "",
-          "x": 4
-        }
-      ]
-    },
-    {
       "type": "verse",
       "label": "Verse 3",
       "lines": [
@@ -93,18 +81,6 @@
           "r": "yeeshu kaa jyoti lai bhaaree lai bhaaree",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "बोलो यीशु मसीह की जय",
-          "r": "bolo yeeshu maseeh kee jay",
-          "e": "",
-          "x": 4
         }
       ]
     }
@@ -131,7 +107,7 @@
     "checkedOn": ""
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

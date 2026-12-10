@@ -14,24 +14,25 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "जीतेंगे हम जीतेंगे हम",
+          "n": "जीतेंगे हम… जीतेंगे हम",
           "r": "jeetenge ham jeetenge ham",
           "e": ""
         },
         {
           "n": "यीशु में ही जीतेंगे हम",
           "r": "yeeshu men hee jeetenge ham",
-          "e": ""
+          "e": "",
+          "x": 4
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "विश्वास से मैं चलता रहूँ",
@@ -41,7 +42,8 @@
         {
           "n": "तेरी आत्मा की शक्ति से बढू",
           "r": "teree aatmaa kee shakti se badhoo",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "तेरे ही वचन दिल में रहे",
@@ -57,7 +59,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "ऊँचे पहाड हिल जायेंगे",
@@ -80,20 +82,22 @@
           "e": ""
         },
         {
-          "n": "जीतेंगे हम जीतेंगे हम",
+          "n": "जीतेंगे हम… जीतेंगे हम",
           "r": "jeetenge ham jeetenge ham",
-          "e": ""
+          "e": "",
+          "x": 4
         },
         {
           "n": "यीशु में ही जीतेंगे हम",
           "r": "yeeshu men hee jeetenge ham",
-          "e": ""
+          "e": "",
+          "x": 3
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

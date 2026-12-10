@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "यीशु मेरा चरवाहा, मैं उसका गुण गाता हूं,",
@@ -27,7 +27,7 @@
         },
         {
           "n": "छोटी उसकी भेड़ उसके पीछे जाता हूं।",
-          "r": "chhotee usakee bhe usake peechhe jaataa hoon.",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -35,7 +35,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "हरियाली चारागाह मुझे चराता है",
@@ -44,7 +44,7 @@
         },
         {
           "n": "और निर्मल सोतों से मुझे पिलाता है,",
-          "r": "aur nirmal soton se mujhe pilaataa hai,",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -62,7 +62,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मौत की घाटी से मुझे ले जाता है,",
@@ -71,7 +71,7 @@
         },
         {
           "n": "जंगल के खतरों से मुझे बचाता है,",
-          "r": "jangal ke khataron se mujhe bachaataa hai,",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -89,17 +89,17 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "दुश्मन के सामने वह मेज़ बिछाता है,",
-          "r": "dushman ke saamane vah me bichhaataa hai,",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "कटोरा आनन्द से उमड़ा जाता है,",
-          "r": "katoraa aanand se um jaataa hai,",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -117,7 +117,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -142,7 +142,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

@@ -16,8 +16,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "राजाओं का राजा है, वो प्रभुओं का प्रभु है",
@@ -39,10 +39,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "शत्रु को हरा दिया, संसार को जीत लिया",
+          "n": "शत्रु को हरा दिया, संसार को जीत लिया;",
           "r": "shatru ko haraa diyaa, sansaar ko jeet liyaa",
           "e": ""
         },
@@ -62,10 +62,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "बुलाया चुने हुओं को, लेकर उनका नाम",
+          "n": "बुलाया चुने हुओं को, लेकर उनका नाम;",
           "r": "bulaayaa chune huon ko, lekar unakaa naam",
           "e": ""
         },
@@ -85,7 +85,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown"

@@ -14,27 +14,43 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "कामयाब होंगे हमयेशु जो साथ है",
+          "n": "कामयाब होंगे हम…येशु जो साथ है",
           "r": "kaamayaab honge hamyeshu jo saath hai",
           "e": ""
         },
         {
-          "n": "जीतेंगे हम हर बाझीसर पर जो उसका हाथ है",
+          "n": "जीतेंगे हम हर बाझी…सर पर जो उसका हाथ है",
           "r": "jeetenge ham har baajheesar par jo usakaa haath hai",
           "e": ""
         },
         {
-          "n": "राजा हमारा हैयेशू मसीहा",
+          "n": "राजा हमारा है…येशू मसीहा",
           "r": "raajaa hamaaraa haiyeshoo maseehaa",
           "e": ""
         },
         {
-          "n": "हालेलुयाह",
-          "r": "haaleluyaah",
+          "n": "हा…ले…लु…याह 2",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "दोडेंगे ऐसी दौड का… पुरसकार हम पायेंगे",
+          "r": "dodenge aisee daud kaa purasakaar ham paayenge",
+          "e": ""
+        },
+        {
+          "n": "भारत के हर कोने में… होसन्ना गाये",
+          "r": "bhaarat ke har kone men hosannaa gaaye",
           "e": ""
         }
       ]
@@ -44,28 +60,12 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दोडेंगे ऐसी दौड का पुरसकार हम पायेंगे",
-          "r": "dodenge aisee daud kaa purasakaar ham paayenge",
-          "e": ""
-        },
-        {
-          "n": "भारत के हर कोने में होसन्ना गाये",
-          "r": "bhaarat ke har kone men hosannaa gaaye",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "क्रीया हम येशु का जायेंगे लेके दूर",
+          "n": "क्रीया हम येशु का… जायेंगे लेके दूर",
           "r": "kreeyaa ham yeshu kaa jaayenge leke door",
           "e": ""
         },
         {
-          "n": "भारत हो जायेंगा येशु मशभुर",
+          "n": "भारत हो जायेंगा… येशु मशभुर",
           "r": "bhaarat ho jaayengaa yeshu mashabhur",
           "e": ""
         }
@@ -73,7 +73,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -99,7 +99,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

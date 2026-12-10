@@ -7,11 +7,13 @@
     }
   ],
   "title": {
-    "native": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से (2)",
+    "native": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से",
     "roman": "teree stuti main karoon, aaraadhanaa karoon, dil se, dil se",
     "en": ""
   },
-  "aliases": [],
+  "aliases": [
+    "तेरी स्तुति मैं करूं आराधना करूं"
+  ],
   "sections": [
     {
       "type": "chorus",
@@ -33,12 +35,6 @@
           "n": "है प्रभु, तू ही तू",
           "r": "hai prabhu, too hee too",
           "e": ""
-        },
-        {
-          "n": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से",
-          "r": "teree stuti main karoon, aaraadhanaa karoon, dil se, dil se",
-          "e": "",
-          "x": 2
         }
       ]
     },
@@ -62,12 +58,6 @@
           "n": "है यीशु तू ही तू",
           "r": "hai yeeshu too hee too",
           "e": ""
-        },
-        {
-          "n": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से",
-          "r": "teree stuti main karoon, aaraadhanaa karoon, dil se, dil se",
-          "e": "",
-          "x": 2
         }
       ]
     },
@@ -91,12 +81,6 @@
           "n": "है प्रभु तू ही तू",
           "r": "hai prabhu too hee too",
           "e": ""
-        },
-        {
-          "n": "तेरी स्तुति मैं करूं, आराधना करूं, दिल से, दिल से",
-          "r": "teree stuti main karoon, aaraadhanaa karoon, dil se, dil se",
-          "e": "",
-          "x": 2
         }
       ]
     }
@@ -131,7 +115,7 @@
     "en": "missing"
   },
   "source": {
-    "scan": "song-zip:तेरी स्तुति मैं करूं.docx",
+    "scan": "song-zip:तेरी स्तुति मैं करूं.docx|merge-song-docx-dupes",
     "page": null
   },
   "chords": null,

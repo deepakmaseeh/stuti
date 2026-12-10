@@ -20,13 +20,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "महिमा तेरी धरती पर फ़ैल जाए तेरा राज्य आये",
+          "n": "महिमा तेरी धरती पर फ़ैल जाए- तेरा राज्य आये",
           "r": "mahimaa teree dharatee par l jaae- teraa raajy aaye",
           "e": "",
           "x": 3
         },
         {
-          "n": "घटते रहे जीवन में हम, तू बढ़ता जाए तू बढ़ता जाए",
+          "n": "घटते रहे जीवन में हम, तू बढ़ता जाए- तू बढ़ता जाए",
           "r": "ghatate rahe jeevan men ham, too btaa jaae- too btaa jaae",
           "e": "",
           "x": 3
@@ -77,18 +77,6 @@
           "r": "sab jeevan paae",
           "e": "",
           "x": 3
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "यीशु तू है सबका बादशाह, धरती तेरी तेरा आसमा",
-          "r": "yeeshu too hai sabakaa baadashaah, dharatee teree teraa aasamaa",
-          "e": "",
-          "x": 2
         }
       ]
     },

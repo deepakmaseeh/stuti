@@ -39,8 +39,8 @@
           "e": ""
         },
         {
-          "n": "प्रशंसा होवे, प्रभु यीशु की, कितना महान, कितना महान।",
-          "r": "prashansaa hove, prabhu yeeshu kee, kitanaa mahaan, kitanaa m-haan.",
+          "n": "प्रशंसा होवे, प्रभु यीशु की, कितना महान, कितना म-हान।",
+          "r": "prashansaa hove prabhu yeeshu kee, kitanaa mahaan, kitanaa mahaan",
           "e": ""
         },
         {
@@ -58,12 +58,24 @@
           "n": "वन के बीच में तराई मध्य विचरूँमधुर संगीत मैं चिड़ियों का सुनूँपहाड़ विशाल से जब मैं नीचे देखूँझरने बहते लगती शीतल वायु",
           "r": "van ke beech men taraaee madhy vicharoonmadhur sangeet main chiriyon kaa sunoonpahaar vishaal se jab main neeche dekhoonjharane bahate lagatee sheetal vaayu",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "जब सोचता हूँ कि पिता अपना पुत्रमरने भेजा है वर्णन से अपारकि क्रूस पर उसने मेरे पाप सब लेकररक्त बहाया कि मेरा हो उद्धार",
           "r": "VERSE  versejab sochataa hoon ki pitaa apanaa putramarane bhejaa hai varnan se apaaraki kroos par usane mere paap sab lekararakt bahaayaa ki meraa ho uddhaar",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "मसीह आएगा, शब्द तुरही का होगामुझे लेगा जहाँ आनन्द महानमैं झुकूँगा सदादर भक्ति देताऔर गाऊंगा प्रभु कितना महान",
           "r": "VERSE  versemaseeh aaegaa, shabd turahee kaa hogaamujhe legaa jahaan aanand mahaanamain jhukoongaa sadaadar bhakti detaaaur gaaoongaa prabhu kitanaa mahaan",

@@ -17,8 +17,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "सारी सृष्टि पर, तेरा अधिकार, तू राजाधिराज है प्रभु तुझसे हैं ज़मीं,",
@@ -41,10 +41,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "ऊँचनीच का, न कोई वजूद, तेरे राज्य में, तेरे राज्य में हर किसी का है,",
+          "n": "ऊँच-नीच का, न कोई वजूद, तेरे राज्य में, तेरे राज्य में हर किसी का है,",
           "r": "oonch-neech kaa, n koee vajood, tere raajy men, tere raajy men har kisee kaa hai,",
           "e": "",
           "x": 2
@@ -70,7 +70,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "शाहों का शाह है तु खुदा तेरा न कोई मुकाबला तेरा ही तख़्त रहे, सबसे ऊँचा",
@@ -78,15 +78,16 @@
           "e": ""
         },
         {
-          "n": "हज़ारों जुबानें गाएं, तेरा ही नाम दोहराएं यीशु तू पवित्र है ..",
-          "r": "hazaaron jubaanen gaaen, teraa hee naam doharaaen yeeshu too pavitr hai ..",
-          "e": ""
+          "n": "हज़ारों जुबानें गाएं, तेरा ही नाम दोहराएं यीशु तू पवित्र है",
+          "r": "hazaaron jubaanen gaaen, teraa hee naam doharaaen yeeshu too pavitr hai",
+          "e": "",
+          "x": 2
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

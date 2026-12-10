@@ -1,0 +1,130 @@
+{
+  "slug": "nirjl-desh-men-ndiyan-bhaega",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "451"
+    }
+  ],
+  "title": {
+    "native": "निर्जल देश में नदियाँ बहाएगा",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "निर्जल देश में नदियाँ बहाएगा,जंगल के बीच में, नया मार्ग बनाएगा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "क्या तुम देख पा रहे हो,कुछ होने वाला हैतुम्हारे जिंदगी में,आशीष आने वाला है",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "कुछ नया कर रहा हैपरमेश्वर नया कर रहा हैअब यहाँ कर रहा है",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "वह तेरे वंश पर आशीष बरसाएगातेरी संतान पर आत्मा उंडेलेगा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "क्या तुम देख पा रहे हो",
+          "r": "",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "बंद जो दरवाजे हैं, अब खुल रहे हैंबाँझ को बच्चों की आनंद से भरता हैजो आँखों ने न देखा, जो कानों ने न सुनायीशु नाम से अब होने वाला है",
+          "r": "",
+          "e": ""
+        },
+        {
+          "n": "कुछ नया कर रहा हैपरमेश्वर नया कर रहा हैअब यहाँ कर रहा है",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "मेरे घर में परिवार मेंमेरे बच्चों के भविष्य मेंमेरी कलीसिया और सेवा मेंकुछ नया कर रहा हैइस नगर में हर शहर मेंसब राज्यों में, मेरे देश मेंइस दुनिया के, हर कोने में",
+          "r": "",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": false
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "eGXLYpZNd2I",
+      "start": 0,
+      "kind": "lyric",
+      "title": "Kuch Naya Ft. Prince Mulla & Thanga Selvam | Official Music Video | NOW",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

@@ -17,12 +17,12 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "चाँद सूरज की परस्तिश, हम नहीं करते",
-          "r": "chaand sooraj kee parastish, ham naheen karate",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -32,19 +32,25 @@
           "e": ""
         },
         {
-          "n": "क्योंकि जिंदा खुदा है हमारा...............",
+          "n": "क्योंकि जिंदा खुदा है हमारा",
           "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
         {
           "n": "खुशखबरी फेलाएंगे, रूह से बढ़ते जाएंगे",
-          "r": "khushakhabaree phelaaenge, rooh se bte jaaenge",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "खोये सब इंसानों को पास यीशु के लाएंगे",
-          "r": "khoye sab insaanon ko paas yeeshu ke laaenge",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -55,15 +61,21 @@
         },
         {
           "n": "शैतानों के तूफ़ानों से, हम नहीं डरते",
-          "r": "shaitaanon ke toonon se, ham naheen darate",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "क्योंकि जिंदा खुदा है हमारा...............",
+          "n": "क्योंकि जिंदा खुदा है हमारा",
           "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "तेरे गम को बढ़ा देंगे, वो तुझे न शिफा देंगे",
           "r": "tere gam ko b denge, vo tujhe n shiphaa denge",
@@ -76,24 +88,30 @@
         },
         {
           "n": "इसलिए दर गैरों के, हम नहीं जाते",
-          "r": "isalie dar gairon ke, ham naheen jaate",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "क्योंकि जिंदा खुदा है हमारा...............",
+          "n": "क्योंकि जिंदा खुदा है हमारा",
           "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "जब सिताइश होती है, रूह कि बारिश होती है",
-          "r": "jab sitaaish hotee hai, rooh ki baarish hotee hai",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "यीशु तेरी हज़ूरी में, रूह की जुम्बिश होती है",
-          "r": "yeeshu teree hree men, rooh kee jumbish hotee hai",
+          "r": "",
           "e": "",
           "x": 2
         },
@@ -104,46 +122,46 @@
         },
         {
           "n": "तेरी कुव्वत से खाली, हम नहीं रहते",
-          "r": "teree kuvvat se khaalee, ham naheen rahate",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "क्योंकि जिंदा खुदा है हमारा..................",
-          "r": "kyonki jindaa khudaa hai hamaaraa..................",
+          "n": "क्योंकि जिंदा खुदा है हमारा",
+          "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "परम प्रधान शरण में तेरी, मैं सदा रहूँगा",
-          "r": "param pradhaan sharan men teree, main sadaa rahoongaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "सर्वशक्तिमान छाया में तेरी, मैं बना रहूँगा",
-          "r": "sarvashaktimaan chhaayaa men teree, main banaa rahoongaa",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "ऐ मेरे खुदा हुज़ूरी में तेरी",
+          "n": "ऐ मेरे खुदा- हुज़ूरी में तेरी",
           "r": "ai mere khudaa- huree men teree",
           "e": ""
         },
         {
-          "n": "पाऊँ मैं पनाह हर पल हर दिन",
-          "r": "paaoon main panaah- har pal har din",
+          "n": "पाऊँ मैं पनाह- हर पल हर दिन",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
-          "n": "येशुआ.............येशुआ............",
+          "n": "येशुआ.............येशुआ",
           "r": "yeshuaa.............yeshuaa............",
           "e": ""
         }
@@ -151,7 +169,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -176,7 +194,7 @@
     "checkedOn": "2026-11-19"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

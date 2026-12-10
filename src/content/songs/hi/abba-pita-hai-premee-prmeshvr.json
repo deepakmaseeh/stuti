@@ -14,16 +14,16 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "अब्बा पिता है प्रेमी परमेश्वर",
+          "n": "अब्बा पिता है… प्रेमी परमेश्वर",
           "r": "abbaa pitaa hai premee parameshvar",
           "e": ""
         },
         {
-          "n": "दयालु तारणहार त्रिएक परमेश्वर",
+          "n": "दयालु तारणहार… त्रिएक परमेश्वर",
           "r": "dayaalu taaranahaar triek parameshvar",
           "e": "",
           "x": 2
@@ -32,22 +32,22 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "खोए हुए थेभटके हुए थेढूंढते हमे आया",
+          "n": "खोए हुए थे…भटके हुए थे…ढूंढते हमे आया",
           "r": "khoe hue thebhatake hue thedhoondhate hame aayaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "गले लगाया चूमा है हमको शरण में ले आया",
+          "n": "गले लगाया… चूमा है हमको … शरण में ले आया",
           "r": "gale lagaayaa choomaa hai hamako sharan men le aayaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है",
           "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
@@ -55,10 +55,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "हम तो दलित थेहम तो पतित थे",
+          "n": "हम तो दलित थे…हम तो पतित थे",
           "r": "ham to dalit theham to patit the",
           "e": "",
           "x": 2
@@ -70,18 +70,12 @@
           "x": 2
         },
         {
-          "n": "ढ,ाढ,स बढ,ायाआसु को पोंछाथामा हमारा हाथ",
+          "n": "ढ,ाढ,स बढ,ाया…आसु को पोंछा…थामा हमारा हाथ",
           "r": "dh,dh,s badh,yaaaasu ko ponchhaathaamaa hamaaraa haath",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
+        },
         {
-          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है",
           "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
@@ -89,10 +83,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "दल, दल की कीच मेंहम तो पड,े थे",
+          "n": "दल, दल की कीच में…हम तो पड,े थे",
           "r": "dal, dal kee keech menham to pad, the",
           "e": "",
           "x": 2
@@ -103,13 +97,13 @@
           "e": ""
         },
         {
-          "n": "कलवरी खून से हमे खरीदा अपना बनय हमे",
+          "n": "कलवरी खून से हमे खरीदा… अपना बनय हमे",
           "r": "kalavaree khoon se hame khareedaa apanaa banay hame",
           "e": "",
           "x": 2
         },
         {
-          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है",
           "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
@@ -117,22 +111,22 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 4",
       "lines": [
         {
-          "n": "हर दम हमारे साथ रहकर हमे संभालता है",
+          "n": "हर दम हमारे साथ रहकर… हमे संभालता है",
           "r": "har dam hamaare saath rahakar hame sanbhaalataa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "अटल प्रभु जो अनंत प्रेमी महिम के योग्य है तू",
+          "n": "अटल प्रभु जो अनंत प्रेमी… महिम के योग्य है तू",
           "r": "atal prabhu jo anant premee mahim ke yogy hai too",
           "e": "",
           "x": 2
         },
         {
-          "n": "धन्यवाद प्रभु धन्यवाद अब्बा पिता है",
+          "n": "धन्यवाद … प्रभु धन्यवाद … … अब्बा पिता है",
           "r": "dhanyavaad prabhu dhanyavaad abbaa pitaa hai",
           "e": ""
         }
@@ -140,7 +134,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

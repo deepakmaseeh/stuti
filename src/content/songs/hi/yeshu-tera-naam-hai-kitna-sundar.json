@@ -65,32 +65,6 @@
       ]
     },
     {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "यीशु तेरा नाम है कितना सुन्दर,",
-          "r": "yeeshu teraa naam hai kitanaa sundar,",
-          "e": ""
-        },
-        {
-          "n": "यीशु तेरा नाम है कितना पावन।",
-          "r": "yeeshu teraa naam hai kitanaa paavan.",
-          "e": ""
-        },
-        {
-          "n": "तुझमें मिली है हमको क्षमा,",
-          "r": "tujhamen milee hai hamako kshamaa,",
-          "e": ""
-        },
-        {
-          "n": "तुझमें मिला है नया जीवन।",
-          "r": "tujhamen milaa hai nayaa jeevan.",
-          "e": ""
-        }
-      ]
-    },
-    {
       "type": "verse",
       "label": "Verse 3",
       "lines": [

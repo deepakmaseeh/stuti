@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "लहू की जय॥येशु के लहू की जय",
@@ -29,7 +29,7 @@
         },
         {
           "n": "करूणामय प्रभु की लहू की जय",
-          "r": "karoonaamay prabhu kee lahoo kee jay",
+          "r": "",
           "e": "",
           "x": 2
         }
@@ -37,7 +37,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "दुष्ट आत्मा भगाने वाले॥लहू की जय",
@@ -63,7 +63,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "पापों को दोनेवाला॥लहू की जय",
@@ -79,7 +79,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "श्रापों को मिटानेवाला ॥लहू की जय",
@@ -95,10 +95,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
-          "n": "छुटकारा देनेवाला लहू की जय",
+          "n": "छुटकारा देनेवाला |लहू की जय",
           "r": "chhutakaaraa denevaalaa lahoo kee jay",
           "e": ""
         },
@@ -121,7 +121,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "वकालत करनेवाला ॥लहू की जय",
@@ -147,7 +147,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 7",
+      "label": "Verse 6",
       "lines": [
         {
           "n": "निर्मल येशु की॥लहू की जय",
@@ -173,7 +173,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -199,7 +199,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

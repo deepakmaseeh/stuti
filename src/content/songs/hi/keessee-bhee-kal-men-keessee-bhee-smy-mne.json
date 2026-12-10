@@ -16,11 +16,11 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "कीस्सी भी काल में कीस्सी भी समय मंे",
+          "n": "कीस्सी भी काल में… कीस्सी भी समय मंे",
           "r": "keessee bhee kaal men keessee bhee samay man",
           "e": ""
         },
@@ -43,16 +43,32 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "आदि भी तु है अन्त भी तु है",
+          "n": "आदि भी तु है… अन्त भी तु है",
           "r": "aadi bhee tu hai ant bhee tu hai",
           "e": ""
         },
         {
-          "n": "ज्योती भी तु है मेरा बन्त भी है",
+          "n": "ज्योती भी तु है … मेरा बन्त भी है",
           "r": "jyotee bhee tu hai meraa bant bhee hai",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "ऊँचाई में तु … गहराई में तु",
+          "r": "oonchaaee men tu gaharaaee men tu",
+          "e": ""
+        },
+        {
+          "n": "भीमारी में तु … मेरा मार्ग में भी तु",
+          "r": "bheemaaree men tu meraa maarg men bhee tu",
           "e": ""
         }
       ]
@@ -62,13 +78,13 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "ऊँचाई में तु गहराई में तु",
-          "r": "oonchaaee men tu gaharaaee men tu",
+          "n": "दुख के समय… मेरा आनन्द भी है तु",
+          "r": "dukh ke samay meraa aanand bhee hai tu",
           "e": ""
         },
         {
-          "n": "भीमारी में तु मेरा मार्ग में भी तु",
-          "r": "bheemaaree men tu meraa maarg men bhee tu",
+          "n": "कष्ट के समय… मेरा प्राीय भी है तु",
+          "r": "kasht ke samay meraa praay bhee hai tu",
           "e": ""
         }
       ]
@@ -78,13 +94,13 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "दुख के समय मेरा आनन्द भी है तु",
-          "r": "dukh ke samay meraa aanand bhee hai tu",
+          "n": "छुटकारा भी तु… मेरा चरवाहा भी तु",
+          "r": "chhutakaaraa bhee tu meraa charavaahaa bhee tu",
           "e": ""
         },
         {
-          "n": "कष्ट के समय मेरा प्राीय भी है तु",
-          "r": "kasht ke samay meraa praay bhee hai tu",
+          "n": "आदर भी तु… मेरी महीमा भी तु",
+          "r": "aadar bhee tu meree maheemaa bhee tu",
           "e": ""
         }
       ]
@@ -94,28 +110,12 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "छुटकारा भी तु मेरा चरवाहा भी तु",
-          "r": "chhutakaaraa bhee tu meraa charavaahaa bhee tu",
-          "e": ""
-        },
-        {
-          "n": "आदर भी तु मेरी महीमा भी तु",
-          "r": "aadar bhee tu meree maheemaa bhee tu",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
-          "n": "मेरा प्रभु भी तु,मेरा जीवन भी तु",
+          "n": "मेरा प्रभु भी तु…,मेरा जीवन भी तु",
           "r": "meraa prabhu bhee tu,meraa jeevan bhee tu",
           "e": ""
         },
         {
-          "n": "राजा भी राज मेरा सरवस्ट भी तु",
+          "n": "राजा भी राज… मेरा सरवस्ट भी तु",
           "r": "raajaa bhee raaj meraa saravast bhee tu",
           "e": ""
         }
@@ -123,7 +123,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

@@ -14,12 +14,12 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "अद्भुत है यीशु अद्भुत है",
-          "r": "adbhut hai  yeeshu adbhut hai",
+          "n": "अद्भुत है… 4 यीशु अद्भुत है",
+          "r": "",
           "e": ""
         },
         {
@@ -28,7 +28,7 @@
           "e": ""
         },
         {
-          "n": "मानव जाति उसकी रचना यीशु अद्भुत है",
+          "n": "मानव जाति उसकी रचना… यीशु अद्भुत है",
           "r": "maanav jaati usakee rachanaa yeeshu adbhut hai",
           "e": "",
           "x": 2
@@ -37,15 +37,15 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "आँधी आये तुफान आये या",
+          "n": "आँधी आये… तुफान आये या",
           "r": "aandhee aaye tuphaan aaye yaa",
           "e": ""
         },
         {
-          "n": "आये गम के बादल यीशु अद्भुत है",
+          "n": "आये गम के बादल… यीशु अद्भुत है",
           "r": "aaye gam ke baadal yeeshu adbhut hai",
           "e": ""
         },
@@ -83,10 +83,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "कॄस पर ठोका गया बेगुन्हा उस्को",
+          "n": "कॄस पर ठोका गया… बेगुन्हा उस्को",
           "r": "ks par thokaa gayaa begunhaa usko",
           "e": ""
         },
@@ -124,10 +124,10 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
-          "n": "आयेगा हम को लेने आयेगा तुम को लेने",
+          "n": "आयेगा हम को लेने… आयेगा तुम को लेने",
           "r": "aayegaa ham ko lene aayegaa tum ko lene",
           "e": ""
         },
@@ -140,7 +140,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "देखेगी दुनिया और कहेगी देखो ये है",
@@ -171,7 +171,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -197,7 +197,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

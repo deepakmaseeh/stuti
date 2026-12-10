@@ -14,11 +14,11 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "यहोवा यिरे दाता मेरे",
+          "n": "यहोवा यिरे… दाता मेरे",
           "r": "yahovaa yire daataa mere",
           "e": ""
         },
@@ -28,7 +28,7 @@
           "e": ""
         },
         {
-          "n": "यहोवा राफा तू करता चंगा",
+          "n": "यहोवा राफा… तू करता चंगा",
           "r": "yahovaa raaphaa too karataa changaa",
           "e": "",
           "x": 2
@@ -37,7 +37,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "मिली चंगाई घाव से",
@@ -45,7 +45,7 @@
           "e": ""
         },
         {
-          "n": "यहोवा शम्मा तू संग रहता",
+          "n": "यहोवा शम्मा… तू संग रहता",
           "r": "yahovaa shammaa too sang rahataa",
           "e": ""
         },
@@ -55,18 +55,18 @@
           "e": ""
         },
         {
-          "n": "तू काफी है मेरे लिए",
-          "r": "too kaaphee hai  mere lie",
+          "n": "तू काफी है … 3 मेरे लिए",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "यहोवा एलोहिम सॄजन हारे",
+          "n": "यहोवा एलोहिम… सॄजन हारे",
           "r": "yahovaa elohim sjan haare",
           "e": ""
         },
@@ -76,7 +76,7 @@
           "e": ""
         },
         {
-          "n": "यहोवा एलशड,ाय तू सर्वशक्तीमान",
+          "n": "यहोवा एलशड,ाय… तू सर्वशक्तीमान",
           "r": "yahovaa elashad,y too sarvashakteemaan",
           "e": ""
         },
@@ -97,12 +97,12 @@
           "x": 2
         },
         {
-          "n": "तू काफी है मेरे लिए",
-          "r": "too kaaphee hai  mere lie",
+          "n": "तू काफी है … 3 मेरे लिए",
+          "r": "",
           "e": ""
         },
         {
-          "n": "यहोवा यिरे दाता मेरे",
+          "n": "यहोवा यिरे… दाता मेरे",
           "r": "yahovaa yire daataa mere",
           "e": ""
         },
@@ -115,7 +115,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -141,7 +141,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

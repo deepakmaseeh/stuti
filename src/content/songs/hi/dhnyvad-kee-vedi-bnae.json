@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "धन्यवाद की वेदि बनाए",
@@ -40,7 +40,7 @@
           "x": 2
         },
         {
-          "n": "धन्यवाद पिता धन्य तू ही है",
+          "n": "धन्यवाद पिता… धन्य तू ही है",
           "r": "dhanyavaad pitaa dhany too hee hai",
           "e": ""
         }
@@ -48,7 +48,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "जान देकर मुझे प्यार किया",
@@ -67,21 +67,21 @@
           "e": ""
         },
         {
-          "n": "मुझ को सेवा अब तूने दिया ...",
-          "r": "mujh ko sevaa ab toone diyaa ... dhanyavaad pitaa",
+          "n": "मुझ को सेवा अब तूने दिया",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "धन्यवाद पिता",
-          "r": "a",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "अपने सुन्दर वचन को दिय",
@@ -100,15 +100,21 @@
           "e": ""
         },
         {
-          "n": "बैरियों से बचाया मुझे ...धन्यवाद पिता",
-          "r": "bairiyon se bachaayaa mujhe ...dhanyavaad pitaa",
+          "n": "बैरियों से बचाया मुझे",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धन्यवाद पिता",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "अन्धकार के राज दूर किया",
@@ -127,21 +133,21 @@
           "e": ""
         },
         {
-          "n": "वारिस से बनगया तू उस के ...",
-          "r": "vaaris se banagayaa too us ke ... dhanyavaad pitaa",
+          "n": "वारिस से बनगया तू उस के",
+          "r": "",
           "e": "",
           "x": 2
         },
         {
           "n": "धन्यवाद पिता",
-          "r": "a",
+          "r": "",
           "e": ""
         }
       ]
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "आखें दी मुझे तू ने प्रभु",
@@ -160,15 +166,21 @@
           "e": ""
         },
         {
-          "n": "दाड,ने के लिए पैर दिया ...धन्यवाद पिता",
-          "r": "daad,ne ke lie pair diyaa ...dhanyavaad pitaa",
+          "n": "दाड,ने के लिए पैर दिया",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "धन्यवाद पिता",
+          "r": "",
           "e": ""
         }
       ]
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",
@@ -194,7 +206,7 @@
     "checkedOn": "2026-11-21"
   },
   "layers": {
-    "roman": "draft",
+    "roman": "missing",
     "en": "missing"
   },
   "source": {

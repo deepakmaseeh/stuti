@@ -20,8 +20,8 @@
   ],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "बैतलहम के गाँव में, एक छोटे गाँव में",
@@ -42,7 +42,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "ईश्वर का बेटा है वह सृष्टिकर्ता है मानव की रचना उसने की",
@@ -58,7 +58,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "दुनिया का सृष्टि करता दुनिया में जब आया दुनिया में जगह न मिली",
@@ -74,7 +74,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "आकाश में महिमा हो पृथ्वी पर शांति हो दूतों ने यह घोषणा की",
@@ -90,7 +90,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "उसके काँधों पर प्रभुता अद्भुत युक्ति करने वाला पराक्रमी परमेश्वर वो है",
@@ -106,7 +106,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

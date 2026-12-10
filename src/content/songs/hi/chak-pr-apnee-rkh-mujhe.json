@@ -1,0 +1,141 @@
+{
+  "slug": "chak-pr-apnee-rkh-mujhe",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "455"
+    }
+  ],
+  "title": {
+    "native": "चाक पर अपनी रख मुझे",
+    "roman": "",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "चाक पर अपनी रख मुझे, रूप अपना येशु दे मुझेजलाल का अपने बर्तन बनाआकार दे अपने हाथो से, तेरी मर्जी हो पूरी मुझसेएक ऐसी मसक मुझको बना",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "फरियाद ये तुझसे खुदा, मुझको उठा, मुझको बनाफरियाद ये तुझसे खुदा, मुझको उठा, मुझको बना",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "भरदे रूह से, अपनी सामर्थ सेपंखो में अपने छुपामिट्टी में जान हूँ, मुझको उठाले, हाथो से अपने बना",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "बिगड़ न जाऊं, बिखर न जाऊं मेंतेरे हाथो में ही रहेना चाहूँ मेंदुनिया की भीड़ में, कहीं खो न जाऊं मेंकिसी भीड़ में कुचलना जाऊं में",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अपने साये में मुझको छुपाअपने हाथो से मुझको सजा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "भरदे रूह से अपनी सामर्थ सेपंखो में अपने छुपामिट्टी में जान हूँ, मुझको उठाले, आँखों से अपना बना",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "मेहफ़ूज़ हु में तेरे, साये में खुदातेरा हाथ में कभी न छोडूंगा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "अपने साये में मुझको छुपाअपने हाथो से मुझको सजा",
+          "r": "",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "और भरदे रूह से, अपने सामर्थ से, पंखो में अपने छुपामिट्टी में जान हूँ, मुझको उठाले, हाथो से अपना बना",
+          "r": "",
+          "e": "",
+          "x": 2
+        }
+      ]
+    }
+  ],
+  "display": {
+    "chorusAfterEachVerse": true
+  },
+  "author": {
+    "name": "Unknown",
+    "born": null,
+    "died": null
+  },
+  "composer": null,
+  "tune": null,
+  "year": null,
+  "bibleRefs": [],
+  "tags": [
+    "tlbc",
+    "bhajan",
+    "imported-docx"
+  ],
+  "rights": {
+    "status": "licensed",
+    "basis": "Used by The Lucknow Baptist Church",
+    "evidence": "song.docx import",
+    "holder": "The Lucknow Baptist Church",
+    "checkedBy": "import-song-docx-new",
+    "checkedOn": "2026-11-19"
+  },
+  "layers": {
+    "roman": "missing",
+    "en": "missing"
+  },
+  "source": {
+    "scan": "song.docx",
+    "page": null
+  },
+  "chords": null,
+  "media": [
+    {
+      "youtubeId": "W-0MveA4Pug",
+      "start": 0,
+      "kind": "lyric",
+      "title": "CHAAK PAR APNI RAKH MUJHE ft. Abhinav Massey | Hindi Christian Worship Song | Praising My Saviour",
+      "status": "ok",
+      "checkedAt": "2026-11-19"
+    }
+  ],
+  "updated": "2026-11-19",
+  "publish": true
+}

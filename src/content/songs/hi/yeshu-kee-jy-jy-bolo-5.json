@@ -22,7 +22,8 @@
         {
           "n": "येशु की जय,जय बोलो",
           "r": "yeshu kee jay,jay bolo",
-          "e": ""
+          "e": "",
+          "x": 5
         }
       ]
     },
@@ -33,38 +34,20 @@
         {
           "n": "शांति मुक्ति हमें देने आया",
           "r": "shaanti mukti hamen dene aayaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "दुख और कष्ट खुद लेने आया",
           "r": "dukh aur kasht khud lene aayaa",
-          "e": ""
+          "e": "",
+          "x": 2
         },
         {
           "n": "हालेलुयाह आमेन",
           "r": "haaleluyaah aamen",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus 2",
-      "lines": [
-        {
-          "n": "आओ प्यारो उसे अपनाओ",
-          "r": "aao pyaaro use apanaao",
-          "e": ""
-        },
-        {
-          "n": "अपना बोझ उसे दिए जाओ",
-          "r": "apanaa bojh use die jaao",
-          "e": ""
-        },
-        {
-          "n": "हालेलुयाह आमेन",
-          "r": "haaleluyaah aamen",
-          "e": ""
+          "e": "",
+          "x": 3
         }
       ]
     }

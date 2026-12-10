@@ -18,7 +18,7 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "Building up the temple",
+          "n": "Building up the temple, building up the temple,Building up the temple of the Lord.Building up the temple, building up the temple,Building up the temple of the Lord",
           "r": "",
           "e": ""
         }
@@ -26,25 +26,21 @@
     },
     {
       "type": "verse",
-      "label": "Verse 1",
+      "label": "Verse 2",
       "lines": [
         {
-          "n": "Building up the temple, building up the temple,Building up the temple of the Lord.Building up the temple, building up the temple,Building up the temple of the Lord.",
+          "n": "Brother, won&apos;t you help me? Sister, won&apos;t you help me?Building up the temple of the Lord.Brother, won&apos;t you help me? Sister, won&apos;t you help me?Building up the temple of the Lord",
           "r": "",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
-          "n": "VERSE 2  (verse)Brother, won't you help me? Sister, won't you help me?Building up the temple of the Lord.Brother, won't you help me? Sister, won't you help me?Building up the",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "temple of the Lord.",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ChorusSo high, you can't get over it,So low, you can't get under it,So wide, you can't get around it,You must go in through the door.",
+          "n": "So high, you can&apos;t get over it,So low, you can&apos;t get under it,So wide, you can&apos;t get around it,You must go in through the door",
           "r": "",
           "e": ""
         }
@@ -52,7 +48,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

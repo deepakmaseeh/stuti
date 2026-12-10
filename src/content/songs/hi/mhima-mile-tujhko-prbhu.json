@@ -14,8 +14,8 @@
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "महिमा मिले तुझको प्रभु",
@@ -31,7 +31,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "तेरा नाम महान और सबसे ऊंचा है",
@@ -42,7 +42,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "महिमा मिले तुझको प्रभु",
@@ -58,7 +58,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "पावन कहते तुझको प्रभु",
@@ -66,8 +66,24 @@
           "e": ""
         },
         {
-          "n": "पावन तुझको प्रभु॥॥ तेरा नाम",
+          "n": "पावन तुझको प्रभु॥॥| तेरा नाम",
           "r": "paavan tujhako prabhu.. teraa naam",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "आदर देते तुझको प्रभु",
+          "r": "aadar dete tujhako prabhu",
+          "e": ""
+        },
+        {
+          "n": "आदर तुझको प्रभु॥॥|तेरा नाम",
+          "r": "aadar tujhako prabhu..teraa naam",
           "e": ""
         }
       ]
@@ -77,28 +93,12 @@
       "label": "Verse 5",
       "lines": [
         {
-          "n": "आदर देते तुझको प्रभु",
-          "r": "aadar dete tujhako prabhu",
-          "e": ""
-        },
-        {
-          "n": "आदर तुझको प्रभु॥॥तेरा नाम",
-          "r": "aadar tujhako prabhu..teraa naam",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 6",
-      "lines": [
-        {
           "n": "येशु किर्तीे तुझको प्रभु",
           "r": "yeshu kirtee tujhako prabhu",
           "e": ""
         },
         {
-          "n": "येशु तुझको प्रभु॥॥तेरा नाम",
+          "n": "येशु तुझको प्रभु॥॥|तेरा नाम",
           "r": "yeshu tujhako prabhu..teraa naam",
           "e": ""
         }
@@ -106,7 +106,7 @@
     }
   ],
   "display": {
-    "chorusAfterEachVerse": false
+    "chorusAfterEachVerse": true
   },
   "author": {
     "name": "Unknown",

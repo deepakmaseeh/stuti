@@ -1,0 +1,99 @@
+{
+  "dryRun": false,
+  "doc": "C:\\Users\\Asus\\Downloads\\song.docx",
+  "parsed": 18,
+  "added": 15,
+  "skipped": [
+    {
+      "title": "यीशु मसीह भरोसा मेरा",
+      "reason": "duplicate-title"
+    },
+    {
+      "title": "तुझसा इस जहां में और कोई है नहीं",
+      "reason": "duplicate-title"
+    },
+    {
+      "title": "तेरी स्तुति मैं करूं आराधना करूं",
+      "reason": "duplicate-title"
+    }
+  ],
+  "songs": [
+    {
+      "slug": "tere-pnkho-men-chngaee-hai",
+      "title": "तेरे पंखो में चंगाई है",
+      "tlbc": 446
+    },
+    {
+      "slug": "sare-jhan-ka-badshah",
+      "title": "सारे जहाँ का बादशाह",
+      "tlbc": 447
+    },
+    {
+      "slug": "vishvasyogy-prmeshvr-hai-tu",
+      "title": "विश्वासयोग्य परमेश्वर है तु",
+      "tlbc": 448
+    },
+    {
+      "slug": "toone-kiya-khalee-apne-aap-ko",
+      "title": "तूने किया खाली अपने आप को",
+      "tlbc": 449
+    },
+    {
+      "slug": "yhova-raja-hai-samrth-se-bhra",
+      "title": "यहोवा राजा है, सामर्थ से भरा",
+      "tlbc": 450
+    },
+    {
+      "slug": "nirjl-desh-men-ndiyan-bhaega",
+      "title": "निर्जल देश में नदियाँ बहाएगा",
+      "tlbc": 451
+    },
+    {
+      "slug": "tere-koe-khane-se",
+      "title": "तेरे कोड़े खाने से",
+      "tlbc": 452
+    },
+    {
+      "slug": "shara-mujhko-chahiye-shara-de-mujhe-khuda",
+      "title": "सहारा मुझको चाहिये सहारा दे मुझे खुदा",
+      "tlbc": 453
+    },
+    {
+      "slug": "narajgee-men-kre-too-deree",
+      "title": "नाराज़गी में करे तू देरी",
+      "tlbc": 454
+    },
+    {
+      "slug": "chak-pr-apnee-rkh-mujhe",
+      "title": "चाक पर अपनी रख मुझे",
+      "tlbc": 455
+    },
+    {
+      "slug": "dil-se-aaradhna-kroo-main",
+      "title": "दिल से आराधना करू मैं",
+      "tlbc": 456
+    },
+    {
+      "slug": "hr-sval-ka-jvab-too",
+      "title": "हर सवाल का जवाब तू",
+      "tlbc": 457
+    },
+    {
+      "slug": "chinta-n-kr-vo-tere-sath-hai",
+      "title": "चिंता न कर, वो तेरे साथ है",
+      "tlbc": 458
+    },
+    {
+      "slug": "aasma-se-koee-dahatee-pe-aaya",
+      "title": "आसमा से कोई, दाहाती पे आया",
+      "tlbc": 459,
+      "xmas": 13
+    },
+    {
+      "slug": "jnm-liyo-jnm-liyo",
+      "title": "जनम लियो, जनम लियो",
+      "tlbc": 460,
+      "xmas": 14
+    }
+  ]
+}
