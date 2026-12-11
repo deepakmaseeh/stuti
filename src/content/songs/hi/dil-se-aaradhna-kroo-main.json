@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "दिल से आराधना करू मैं",
-    "roman": "",
+    "native": "दिल से आराधना करूँ मैं",
+    "roman": "dil se aaraadhanaa karoon main",
     "en": ""
   },
   "aliases": [],
@@ -18,25 +18,30 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "दिल से आराधना करू मैंइस ज़ूबा से नाम तेरा ही लूँ मैंपुर दिल से आराधना करू मैंइस ज़ूबा से नाम तेरा ही लूँ मैं",
-          "r": "",
+          "n": "दिल से आराधना करूँ मैं, इस ज़ुबाँ से नाम तेरा ही लूँ मैं",
+          "r": "dil se aaraadhanaa karoon main, is jabaan se naam teraa hee loon main",
           "e": ""
         },
         {
-          "n": "करता हूँ तेरा शुक्रिया मैं प्रभुकरता हूँ तेरा शुक्रिया मैं",
-          "r": "",
+          "n": "पुर दिल से आराधना करूँ मैं, इस ज़ुबाँ से नाम तेरा ही लूँ मैं",
+          "r": "pur dil se aaraadhanaa karoon main, is jabaan se naam teraa hee loon main",
+          "e": ""
+        },
+        {
+          "n": "करता हूँ तेरा शुक्रिया मैं प्रभु, करता हूँ तेरा शुक्रिया मैं",
+          "r": "karataa hoon teraa shukriyaa main prabhu, karataa hoon teraa shukriyaa main",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरे फ़ज़ल में, तेरी दया मेंलिपटा मैं रहता हू",
-          "r": "",
+          "n": "तेरे फ़ज़ल में, तेरी दया में, लिपटा मैं रहता हूँ",
+          "r": "tere phajal men, teree dayaa men, lipataa main rahataa hoon",
           "e": "",
           "x": 2
         },
         {
-          "n": "मैं रहता हू",
-          "r": "",
+          "n": "मैं रहता हूँ",
+          "r": "main rahataa hoon",
           "e": "",
           "x": 2
         }
@@ -47,19 +52,24 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जब होता हू, बेचैन कभीतेरी रूह तब मुझको थामती हैमेरी मुश्किलो में हर एक दर्द और गम में",
-          "r": "",
+          "n": "जब होता हूँ, बेचैन कभी, तेरी रूह तब मुझको थामती है",
+          "r": "jab hotaa hoon, bechain kabhee, teree rooh tab mujhako thaamatee hai",
+          "e": ""
+        },
+        {
+          "n": "मेरी मुश्किलों में हर एक दर्द और गम में,",
+          "r": "meree mushkilon men har ek dard aur gam men,",
           "e": ""
         },
         {
           "n": "खुदवंद तू ही, मेरा शाफ़ी है",
-          "r": "",
+          "r": "khudavand too hee, meraa shaapha hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "करता हूँ तेरा",
-          "r": "",
+          "n": "करता हूँ तेरा...",
+          "r": "karataa hoon teraa...",
           "e": ""
         }
       ]
@@ -69,20 +79,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जब लेता हूँ, मैं नाम तेरातेरी समर्थ को तब मैं देखता हूतुझसे मिली, हर बरकत मुझेमहफूज़ तेरे, संग मैं रहता हूँ",
-          "r": "",
+          "n": "जब लेता हूँ, मैं नाम तेरा, तेरी समर्थ को तब मैं देखता हूँ",
+          "r": "jab letaa hoon, main naam teraa, teree samarth ko tab main dekhataa hoon",
+          "e": ""
+        },
+        {
+          "n": "तुझसे मिली, हर बरकत मुझे, महफ़ूज़ तेरे, संग मैं रहता हूँ",
+          "r": "tujhase milee, har barakat mujhe, mahaphaja tere, sang main rahataa hoon",
           "e": "",
           "x": 2
         },
         {
-          "n": "करता हूँ तेरा शुक्रिया मैं प्रभुकरता हूँ तेरा शुक्रिया मैं",
-          "r": "",
+          "n": "करता हूँ तेरा शुक्रिया मैं प्रभु, करता हूँ तेरा शुक्रिया मैं",
+          "r": "karataa hoon teraa shukriyaa main prabhu, karataa hoon teraa shukriyaa main",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरे फ़ज़ल में, तेरी दया मेंलिपटा मैं रहता हू",
-          "r": "",
+          "n": "तेरे फ़ज़ल में, तेरी दया में, लिपटा मैं रहता हूँ",
+          "r": "tere phajal men, teree dayaa men, lipataa main rahataa hoon",
           "e": "",
           "x": 2
         }

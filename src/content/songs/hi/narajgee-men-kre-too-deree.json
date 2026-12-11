@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "नाराज़गी में करे तू देरी",
-    "roman": "",
+    "roman": "naaraajagee men kare too deree",
     "en": ""
   },
   "aliases": [],
@@ -18,18 +18,38 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "नाराज़गी में करे तू देरीप्यार से ढांके मेरी गलतियांराखे मुझको अपने पंखों तलेहर आंधी में, हर तूफान में",
-          "r": "",
+          "n": "नाराज़गी में करे तू देरी",
+          "r": "naaraajagee men kare too deree",
           "e": ""
         },
         {
-          "n": "जैसा भी मैंने था मुझे अपना लियातू ही है मेरा सहायक पिता",
-          "r": "",
+          "n": "प्यार से ढाँके मेरी गलतियाँ",
+          "r": "pyaar se dhaanke meree galatiyaan",
+          "e": ""
+        },
+        {
+          "n": "राखे मुझको अपने पंखों तले",
+          "r": "raakhe mujhako apane pankhon tale",
+          "e": ""
+        },
+        {
+          "n": "हर आँधी में, हर तूफान में",
+          "r": "har aandhee men, har toophaan men",
+          "e": ""
+        },
+        {
+          "n": "जैसा भी मैं था मुझे अपना लिया",
+          "r": "jaisaa bhee main thaa mujhe apanaa liyaa",
+          "e": ""
+        },
+        {
+          "n": "तू ही है मेरा सहायक पिता",
+          "r": "too hee hai meraa sahaayak pitaa",
           "e": ""
         },
         {
           "n": "तेरी दया कभी कम ना होगी",
-          "r": "",
+          "r": "teree dayaa kabhee kam naa hogee",
           "e": "",
           "x": 3
         }
@@ -40,23 +60,38 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "रख्ता ना तू मेरे पापों का हिसाबअंजान था तुझसे तब भी किया तूने प्यारमेरा हृदय तू ने है",
-          "r": "",
+          "n": "रखता ना तू मेरे पापों का हिसाब",
+          "r": "rakhataa naa too mere paapon kaa hisaab",
           "e": ""
         },
         {
-          "n": "खोलागुनाहों में मुझे कभी ना तौला",
-          "r": "",
+          "n": "अंजान था तुझसे तब भी किया तूने प्यार",
+          "r": "anjaan thaa tujhase tab bhee kiyaa toone pyaar",
           "e": ""
         },
         {
-          "n": "जैसा भी मैंने था मुझे अपना लियातू ही है मेरा सहायक पिता",
-          "r": "",
+          "n": "मेरा हृदय तूने है खोला",
+          "r": "meraa hriday toone hai kholaa",
+          "e": ""
+        },
+        {
+          "n": "गुनाहों में मुझे कभी ना तौला",
+          "r": "gunaahon men mujhe kabhee naa taulaa",
+          "e": ""
+        },
+        {
+          "n": "जैसा भी मैं था मुझे अपना लिया",
+          "r": "jaisaa bhee main thaa mujhe apanaa liyaa",
+          "e": ""
+        },
+        {
+          "n": "तू ही है मेरा सहायक पिता",
+          "r": "too hee hai meraa sahaayak pitaa",
           "e": ""
         },
         {
           "n": "तेरी दया कभी कम ना होगी",
-          "r": "",
+          "r": "teree dayaa kabhee kam naa hogee",
           "e": "",
           "x": 3
         }

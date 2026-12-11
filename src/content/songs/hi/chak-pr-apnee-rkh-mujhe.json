@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "चाक पर अपनी रख मुझे",
-    "roman": "",
+    "native": "चाक पर अपनी रख मुझे,",
+    "roman": "chaak par apanee rakh mujhe,",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,23 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "चाक पर अपनी रख मुझे, रूप अपना येशु दे मुझेजलाल का अपने बर्तन बनाआकार दे अपने हाथो से, तेरी मर्जी हो पूरी मुझसेएक ऐसी मसक मुझको बना",
-          "r": "",
+          "n": "चाक पर अपनी रख मुझे, रूप अपना यीशु दे मुझे",
+          "r": "chaak par apanee rakh mujhe, roop apanaa yeeshu de mujhe",
+          "e": ""
+        },
+        {
+          "n": "जलाल का अपने बर्तन बना",
+          "r": "jalaal kaa apane bartan banaa",
+          "e": ""
+        },
+        {
+          "n": "आकार दे अपने हाथों से, तेरी मर्ज़ी हो पूरी मुझसे",
+          "r": "aakaar de apane haathon se, teree marja ho pooree mujhase",
+          "e": ""
+        },
+        {
+          "n": "एक ऐसी मसक मुझको बना",
+          "r": "ek aisee masak mujhako banaa",
           "e": "",
           "x": 2
         }
@@ -30,14 +45,24 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "फरियाद ये तुझसे खुदा, मुझको उठा, मुझको बनाफरियाद ये तुझसे खुदा, मुझको उठा, मुझको बना",
-          "r": "",
+          "n": "फरियाद ये तुझसे खुदा, मुझको उठा, मुझको बना",
+          "r": "phariyaad ye tujhase khudaa, mujhako uthaa, mujhako banaa",
+          "e": ""
+        },
+        {
+          "n": "फरियाद ये तुझसे खुदा, मुझको उठा, मुझको बना",
+          "r": "phariyaad ye tujhase khudaa, mujhako uthaa, mujhako banaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "भरदे रूह से, अपनी सामर्थ सेपंखो में अपने छुपामिट्टी में जान हूँ, मुझको उठाले, हाथो से अपने बना",
-          "r": "",
+          "n": "भर दे रूह से, अपनी सामर्थ से, पंखों में अपने छुपा",
+          "r": "bhar de rooh se, apanee saamarth se, pankhon men apane chhupaa",
+          "e": ""
+        },
+        {
+          "n": "मिट्टी मैं जान हूँ, मुझको उठा ले, हाथों से अपने बना",
+          "r": "mittee main jaan hoon, mujhako uthaa le, haathon se apane banaa",
           "e": "",
           "x": 2
         }
@@ -48,20 +73,30 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "बिगड़ न जाऊं, बिखर न जाऊं मेंतेरे हाथो में ही रहेना चाहूँ मेंदुनिया की भीड़ में, कहीं खो न जाऊं मेंकिसी भीड़ में कुचलना जाऊं में",
-          "r": "",
+          "n": "बिगड़ न जाऊँ, बिखर न जाऊँ मैं, तेरे हाथों में ही रहना चाहूँ मैं",
+          "r": "bigada n jaaoon, bikhar n jaaoon main, tere haathon men hee rahanaa chaahoon main",
+          "e": ""
+        },
+        {
+          "n": "दुनिया की भीड़ में, कहीं खो न जाऊँ मैं, किसी भीड़ में कुचलना जाऊँ मैं",
+          "r": "duniyaa kee bheeda men, kaheen kho n jaaoon main, kisee bheeda men kuchalanaa jaaoon main",
           "e": "",
           "x": 2
         },
         {
-          "n": "अपने साये में मुझको छुपाअपने हाथो से मुझको सजा",
-          "r": "",
+          "n": "अपने साये में मुझको छुपा, अपने हाथों से मुझको सजा",
+          "r": "apane saaye men mujhako chhupaa, apane haathon se mujhako sajaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "भरदे रूह से अपनी सामर्थ सेपंखो में अपने छुपामिट्टी में जान हूँ, मुझको उठाले, आँखों से अपना बना",
-          "r": "",
+          "n": "भर दे रूह से अपनी सामर्थ से, पंखों में अपने छुपा",
+          "r": "bhar de rooh se apanee saamarth se, pankhon men apane chhupaa",
+          "e": ""
+        },
+        {
+          "n": "मिट्टी मैं जान हूँ, मुझको उठा ले, आँखों से अपना बना",
+          "r": "mittee main jaan hoon, mujhako uthaa le, aankhon se apanaa banaa",
           "e": "",
           "x": 2
         }
@@ -72,20 +107,25 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "मेहफ़ूज़ हु में तेरे, साये में खुदातेरा हाथ में कभी न छोडूंगा",
-          "r": "",
+          "n": "मेहफ़ूज़ हूँ मैं तेरे, साये में खुदा, तेरा हाथ मैं कभी न छोडूंगा",
+          "r": "mehaphaja hoon main tere, saaye men khudaa, teraa haath main kabhee n chhodoongaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "अपने साये में मुझको छुपाअपने हाथो से मुझको सजा",
-          "r": "",
+          "n": "अपने साये में मुझको छुपा, अपने हाथों से मुझको सजा",
+          "r": "apane saaye men mujhako chhupaa, apane haathon se mujhako sajaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "और भरदे रूह से, अपने सामर्थ से, पंखो में अपने छुपामिट्टी में जान हूँ, मुझको उठाले, हाथो से अपना बना",
-          "r": "",
+          "n": "और भर दे रूह से, अपने सामर्थ से, पंखों में अपने छुपा",
+          "r": "aur bhar de rooh se, apane saamarth se, pankhon men apane chhupaa",
+          "e": ""
+        },
+        {
+          "n": "मिट्टी मैं जान हूँ, मुझको उठा ले, हाथों से अपना बना",
+          "r": "mittee main jaan hoon, mujhako uthaa le, haathon se apanaa banaa",
           "e": "",
           "x": 2
         }

@@ -11,8 +11,8 @@
     }
   ],
   "title": {
-    "native": "आसमा से कोई, दाहाती पे आया",
-    "roman": "",
+    "native": "आसमां से कोई, धरती पे आया",
+    "roman": "aasamaan se koee, dharatee pe aayaa",
     "en": ""
   },
   "aliases": [],
@@ -22,14 +22,34 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "आसमा से कोई, दाहाती पे आया दाहाती पे आयाफलक से खुदा ने, प्यार बरसया प्यार बरसया",
-          "r": "",
+          "n": "आसमां से कोई, धरती पे आया धरती पे आया",
+          "r": "aasamaan se koee, dharatee pe aayaa dharatee pe aayaa",
+          "e": ""
+        },
+        {
+          "n": "फलक से खुदा ने, प्यार बरसाया प्यार बरसाया",
+          "r": "phalak se khudaa ne, pyaar barasaayaa pyaar barasaayaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "प्यार से मशिहा ने सब को बुलायाज़िंदगी का बादशाह ज़िंदगी है लाया",
-          "r": "",
+          "n": "प्यार से मसीहा ने सब को बुलाया",
+          "r": "pyaar se maseehaa ne sab ko bulaayaa",
+          "e": ""
+        },
+        {
+          "n": "ज़िंदगी का बादशाह ज़िंदगी है लाया",
+          "r": "jandagee kaa baadashaah jandagee hai laayaa",
+          "e": ""
+        },
+        {
+          "n": "मेरी क्रिसमस टू यू",
+          "r": "meree krisamas too yoo",
+          "e": ""
+        },
+        {
+          "n": "मेरी क्रिसमस टू यू",
+          "r": "meree krisamas too yoo",
           "e": ""
         }
       ]
@@ -39,14 +59,34 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "उसके आने से, हर तरफ नूवर हुआपापो का अंधियारा, इस जहा से दूर हुआ",
-          "r": "",
+          "n": "उसके आने से, हर तरफ नूर हुआ",
+          "r": "usake aane se, har taraph noor huaa",
+          "e": ""
+        },
+        {
+          "n": "पापों का अंधियारा, इस जहाँ से दूर हुआ",
+          "r": "paapon kaa andhiyaaraa, is jahaan se door huaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "येशू के प्यार से, हर गम है दूर हुआउसने मिटाया है, मौत का भी साया",
-          "r": "",
+          "n": "यीशु के प्यार से, हर गम है दूर हुआ",
+          "r": "yeeshu ke pyaar se, har gam hai door huaa",
+          "e": ""
+        },
+        {
+          "n": "उसने मिटाया है, मौत का भी साया..",
+          "r": "usane mitaayaa hai, maut kaa bhee saayaa..",
+          "e": ""
+        },
+        {
+          "n": "मेरी क्रिसमस टू यू",
+          "r": "meree krisamas too yoo",
+          "e": ""
+        },
+        {
+          "n": "मेरी क्रिसमस टू यू",
+          "r": "meree krisamas too yoo",
           "e": ""
         }
       ]
@@ -56,14 +96,34 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "येशू के नाम से, मिलती है ज़िंदगीयेशू के नाम से, मिलती है हर ख़ुसी",
-          "r": "",
+          "n": "यीशु के नाम से, मिलती है ज़िंदगी",
+          "r": "yeeshu ke naam se, milatee hai jandagee",
+          "e": ""
+        },
+        {
+          "n": "यीशु के नाम से, मिलती है हर खुशी",
+          "r": "yeeshu ke naam se, milatee hai har khushee",
           "e": "",
           "x": 2
         },
         {
-          "n": "येशू के नाम से, मिलती है सॅंटीयेशू नाम देता है, सबको सहारा",
-          "r": "",
+          "n": "यीशु के नाम से, मिलती है शांति",
+          "r": "yeeshu ke naam se, milatee hai shaanti",
+          "e": ""
+        },
+        {
+          "n": "यीशु नाम देता है, सबको सहारा..",
+          "r": "yeeshu naam detaa hai, sabako sahaaraa..",
+          "e": ""
+        },
+        {
+          "n": "मेरी क्रिसमस टू यू",
+          "r": "meree krisamas too yoo",
+          "e": ""
+        },
+        {
+          "n": "मेरी क्रिसमस टू यू",
+          "r": "meree krisamas too yoo",
           "e": ""
         }
       ]

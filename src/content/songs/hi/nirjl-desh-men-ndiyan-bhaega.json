@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "निर्जल देश में नदियाँ बहाएगा",
-    "roman": "",
+    "native": "निर्जल देश में नदियाँ बहाएगा,",
+    "roman": "nirjal desh men nadiyaan bahaaegaa,",
     "en": ""
   },
   "aliases": [],
@@ -18,20 +18,43 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "निर्जल देश में नदियाँ बहाएगा,जंगल के बीच में, नया मार्ग बनाएगा",
-          "r": "",
+          "n": "निर्जल देश में नदियाँ बहाएगा,",
+          "r": "nirjal desh men nadiyaan bahaaegaa,",
+          "e": ""
+        },
+        {
+          "n": "जंगल के बीच में, नया मार्ग बनाएगा",
+          "r": "jangal ke beech men, nayaa maarg banaaegaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "क्या तुम देख पा रहे हो, कुछ होने वाला है",
+          "r": "kyaa tum dekh paa rahe ho, kuchh hone vaalaa hai",
+          "e": ""
+        },
+        {
+          "n": "तुम्हारे जिंदगी में, आशीष आने वाला है",
+          "r": "tumhaare jindagee men, aasheesh aane vaalaa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "क्या तुम देख पा रहे हो,कुछ होने वाला हैतुम्हारे जिंदगी में,आशीष आने वाला है",
-          "r": "",
+          "n": "कुछ नया कर रहा है, परमेश्वर नया कर रहा है",
+          "r": "kuchh nayaa kar rahaa hai, parameshvar nayaa kar rahaa hai",
           "e": ""
         },
         {
-          "n": "कुछ नया कर रहा हैपरमेश्वर नया कर रहा हैअब यहाँ कर रहा है",
-          "r": "",
-          "e": ""
+          "n": "अब यहाँ कर रहा है",
+          "r": "ab yahaan kar rahaa hai",
+          "e": "",
+          "x": 2
         }
       ]
     },
@@ -40,14 +63,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "वह तेरे वंश पर आशीष बरसाएगातेरी संतान पर आत्मा उंडेलेगा",
-          "r": "",
+          "n": "वह तेरे वंश पर आशीष बरसाएगा",
+          "r": "vah tere vansh par aasheesh barasaaegaa",
+          "e": ""
+        },
+        {
+          "n": "तेरी संतान पर आत्मा उंडेलेगा",
+          "r": "teree santaan par aatmaa undelegaa",
           "e": "",
           "x": 2
         },
         {
-          "n": "क्या तुम देख पा रहे हो",
-          "r": "",
+          "n": "क्या तुम देख पा रहे हो...",
+          "r": "kyaa tum dekh paa rahe ho...",
           "e": ""
         }
       ]
@@ -57,13 +85,39 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "बंद जो दरवाजे हैं, अब खुल रहे हैंबाँझ को बच्चों की आनंद से भरता हैजो आँखों ने न देखा, जो कानों ने न सुनायीशु नाम से अब होने वाला है",
-          "r": "",
+          "n": "बंद जो दरवाजे हैं, अब खुल रहे हैं",
+          "r": "band jo daravaaje hain, ab khul rahe hain",
           "e": ""
         },
         {
-          "n": "कुछ नया कर रहा हैपरमेश्वर नया कर रहा हैअब यहाँ कर रहा है",
-          "r": "",
+          "n": "बाँझ को बच्चों की आनंद से भरता है।",
+          "r": "baanjh ko bachchon kee aanand se bharataa hai.",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "जो आँखों ने न देखा, जो कानों ने न सुना",
+          "r": "jo aankhon ne n dekhaa, jo kaanon ne n sunaa",
+          "e": ""
+        },
+        {
+          "n": "यीशु नाम से अब होने वाला है",
+          "r": "yeeshu naam se ab hone vaalaa hai",
+          "e": ""
+        },
+        {
+          "n": "कुछ नया कर रहा है",
+          "r": "kuchh nayaa kar rahaa hai",
+          "e": ""
+        },
+        {
+          "n": "परमेश्वर नया कर रहा है",
+          "r": "parameshvar nayaa kar rahaa hai",
+          "e": ""
+        },
+        {
+          "n": "अब यहाँ कर रहा है",
+          "r": "ab yahaan kar rahaa hai",
           "e": "",
           "x": 2
         }
@@ -74,8 +128,23 @@
       "label": "Verse 4",
       "lines": [
         {
-          "n": "मेरे घर में परिवार मेंमेरे बच्चों के भविष्य मेंमेरी कलीसिया और सेवा मेंकुछ नया कर रहा हैइस नगर में हर शहर मेंसब राज्यों में, मेरे देश मेंइस दुनिया के, हर कोने में",
-          "r": "",
+          "n": "मेरे घर में परिवार में, मेरे बच्चों के भविष्य में",
+          "r": "mere ghar men parivaar men, mere bachchon ke bhavishy men",
+          "e": ""
+        },
+        {
+          "n": "मेरी कलीसिया और सेवा में, कुछ नया कर रहा है",
+          "r": "meree kaleesiyaa aur sevaa men, kuchh nayaa kar rahaa hai",
+          "e": ""
+        },
+        {
+          "n": "इस नगर में हर शहर में, सब राज्यों में, मेरे देश में",
+          "r": "is nagar men har shahar men, sab raajyon men, mere desh men",
+          "e": ""
+        },
+        {
+          "n": "इस दुनिया के, हर कोने में",
+          "r": "is duniyaa ke, har kone men",
           "e": ""
         }
       ]

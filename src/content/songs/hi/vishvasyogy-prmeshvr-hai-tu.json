@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "विश्वासयोग्य परमेश्वर है तु",
-    "roman": "",
+    "native": "विश्वासयोग्य परमेश्वर है तू",
+    "roman": "vishvaasayogy parameshvar hai too",
     "en": ""
   },
   "aliases": [],
@@ -18,33 +18,39 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "विश्वासयोग्य परमेश्वर है",
-          "r": "",
+          "n": "विश्वासयोग्य परमेश्वर है तू, देखा है मैंने अपने जीवन में",
+          "r": "vishvaasayogy parameshvar hai too, dekhaa hai mainne apane jeevan men",
           "e": ""
         },
         {
-          "n": "तुदेखा है",
-          "r": "",
+          "n": "दुनिया बदलती है तू न बदलता, बंद आँखों से भी मैं करता भरोसा",
+          "r": "duniyaa badalatee hai too n badalataa, band aankhon se bhee main karataa bharosaa",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "इंसानों से तू वफ़ादार, सुनता दिल की हर इक पुकार",
+          "r": "insaanon se too vaphadaar, sunataa dil kee har ik pukaar",
           "e": ""
         },
         {
-          "n": "मैंने अपने जीवन मेंदुनिया बदलती है",
-          "r": "",
+          "n": "बेहाली में रखता तू ध्यान, हालातों से तू शक्तिमान",
+          "r": "behaalee men rakhataa too dhyaan, haalaaton se too shaktimaan",
           "e": ""
         },
         {
-          "n": "तु न बदलताबंध आँखों से भी में करता भरोसा",
-          "r": "",
+          "n": "जब तू मिला मिली रिहाई, दम तोड़े हर कठिनाई",
+          "r": "jab too milaa milee rihaaee, dam toda har kathinaaee",
           "e": ""
         },
         {
-          "n": "इंसानों से तु वफादारसुनता दिल की हर इक पुकारबेहाली में रखता तु ध्यान, हालातों से तु शक्तिमान",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "जब तु मिला मिली रिहाई, दम थोड़े हर कठिनाईसंघ चले जैसे परछाई, जीते तु मेरी लड़ाई",
-          "r": "",
+          "n": "संग चले जैसे परछाई, जीते तू मेरी लड़ाई",
+          "r": "sang chale jaise parachhaaee, jeete too meree ladaee",
           "e": ""
         }
       ]
@@ -54,30 +60,25 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "रोशनी बनके जीवन में आयामेरी गुलामी से मुझको छुड़ायातोड़ा हर बंधन बेटा बनायाअपना हर वाधा तु ने निभाया",
-          "r": "",
+          "n": "क्या कोई है? इस जहाँ में, तुझ सा अज़ीम",
+          "r": "kyaa koee hai? is jahaan men, tujh saa ajam",
           "e": ""
         },
         {
-          "n": "इंसानो",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "क्या कोई है?",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "इस जहाँ में, तुझ सा अज़ीमक्या कोई है?",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "इस जहाँ मेंजो हो तुझ सा भला",
-          "r": "",
+          "n": "क्या कोई है? इस जहाँ में, जो हो तुझ सा भला",
+          "r": "kyaa koee hai? is jahaan men, jo ho tujh saa bhalaa",
           "e": "",
           "x": 2
+        },
+        {
+          "n": "जब तू मिला मिली रिहाई, दम तोड़े हर कठिनाई",
+          "r": "jab too milaa milee rihaaee, dam toda har kathinaaee",
+          "e": ""
+        },
+        {
+          "n": "संग चले जैसे परछाई, जीते तू मेरी लड़ाई",
+          "r": "sang chale jaise parachhaaee, jeete too meree ladaee",
+          "e": ""
         }
       ]
     }

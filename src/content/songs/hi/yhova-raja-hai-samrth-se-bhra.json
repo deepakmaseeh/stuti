@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "यहोवा राजा है, सामर्थ से भरा",
-    "roman": "",
+    "roman": "yahovaa raajaa hai, saamarth se bharaa",
     "en": ""
   },
   "aliases": [],
@@ -18,34 +18,40 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "अनादि परमेश्वर, वो न टलेगा",
-          "r": "",
-          "e": "",
-          "x": 2
+          "n": "यहोवा राजा है, सामर्थ से भरा",
+          "r": "yahovaa raajaa hai, saamarth se bharaa",
+          "e": ""
         },
         {
+          "n": "अनादि परमेश्वर, वो न टलेगा",
+          "r": "anaadi parameshvar, vo n talegaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
           "n": "युगों से युगों तक, एक ही है राजा",
-          "r": "",
+          "r": "yugon se yugon tak, ek hee hai raajaa",
           "e": ""
         },
         {
           "n": "महिमा के सिंहासन पर बैठा बादशाह",
-          "r": "",
+          "r": "mahimaa ke sinhaasan par baithaa baadashaah",
           "e": ""
         },
         {
           "n": "वो है महान, सर्वशक्तिमान",
-          "r": "",
+          "r": "vo hai mahaan, sarvashaktimaan",
           "e": ""
         },
         {
-          "n": "उसकी हुकूमत और उसका ही प्रताप",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सदा, राजा",
-          "r": "",
+          "n": "उसकी हुकूमत और उसका ही प्रताप, सदा, राजा",
+          "r": "usakee hukoomat aur usakaa hee prataap, sadaa, raajaa",
           "e": ""
         }
       ]
@@ -55,29 +61,19 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "समुन्दर की लहरों से",
-          "r": "",
+          "n": "समुन्दर की लहरों से, यहोवा है महान",
+          "r": "samundar kee laharon se, yahovaa hai mahaan",
           "e": ""
         },
         {
-          "n": "यहोवा है महान",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "पर्वत की ऊँचाई से",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "ऊँचा यीशु नाम",
-          "r": "",
+          "n": "पर्वत की ऊँचाई से, ऊँचा यीशु नाम",
+          "r": "parvat kee oonchaaee se, oonchaa yeeshu naam",
           "e": "",
           "x": 2
         },
         {
-          "n": "युगों से युगों तक",
-          "r": "",
+          "n": "युगों से युगों तक...",
+          "r": "yugon se yugon tak...",
           "e": ""
         }
       ]
@@ -87,29 +83,19 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "आओ मिलकर हम सब गाएं",
-          "r": "",
+          "n": "आओ मिलकर हम सब गाएं, उसका परचम हम लहराएं",
+          "r": "aao milakar ham sab gaaen, usakaa paracham ham laharaaen",
           "e": ""
         },
         {
-          "n": "उसका परचम हम लहराएं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उसके सामने सर झुकाएं",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "उसके नाम की जय, जय गाएं",
-          "r": "",
+          "n": "उसके सामने सर झुकाएं, उसके नाम की जय, जय गाएं",
+          "r": "usake saamane sar jhukaaen, usake naam kee jay, jay gaaen",
           "e": "",
           "x": 2
         },
         {
           "n": "युगों से युगों तक....",
-          "r": "",
+          "r": "yugon se yugon tak....",
           "e": ""
         }
       ]

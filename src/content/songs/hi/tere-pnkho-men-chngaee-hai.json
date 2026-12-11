@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "तेरे पंखो में चंगाई है",
-    "roman": "",
+    "native": "तेरे पंखों में चंगाई है",
+    "roman": "tere pankhon men changaaee hai",
     "en": ""
   },
   "aliases": [],
@@ -18,34 +18,45 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "येशु नाम बड़ा ही चमत्कारी है",
-          "r": "",
+          "n": "तेरे पंखों में चंगाई है",
+          "r": "tere pankhon men changaaee hai",
+          "e": ""
+        },
+        {
+          "n": "यीशु नाम बड़ा ही चमत्कारी है",
+          "r": "yeeshu naam bada hee chamatkaaree hai",
           "e": ""
         },
         {
           "n": "तेरे छूने से स्वस्थ हो गया मैं",
-          "r": "",
+          "r": "tere chhoone se svasth ho gayaa main",
           "e": ""
         },
         {
           "n": "तुझसे मिल के संपूर्ण हो गया मैं",
-          "r": "",
+          "r": "tujhase mil ke sanpoorn ho gayaa main",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
-          "n": "तेरे वचन, पर मैं खड़ा, हूँ मैं चंगा, हूँ मैं रिहा",
-          "r": "",
+          "n": "तेरे वचन, पर मैं खड़ा, हूँ मैं चंगा, हूँ मैं रिहा",
+          "r": "tere vachan, par main khada, hoon main changaa, hoon main rihaa",
           "e": ""
         },
         {
           "n": "तेरा वचन, सबसे महान, प्रबल हुआ, है सर्वदा",
-          "r": "",
+          "r": "teraa vachan, sabase mahaan, prabal huaa, hai sarvadaa",
           "e": ""
         },
         {
-          "n": "चंगाई मेरी विरासत है, येशु तू ही मेरी हिफाज़त है",
-          "r": "",
+          "n": "चंगाई मेरी विरासत है, यीशु तू ही मेरी हिफ़ाज़त है",
+          "r": "changaaee meree viraasat hai, yeeshu too hee meree hiphajat hai",
           "e": "",
           "x": 2
         }
@@ -56,38 +67,23 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "आज यहां पे चंगाई है",
-          "r": "",
+          "n": "आज यहाँ पे चंगाई है",
+          "r": "aaj yahaan pe changaaee hai",
           "e": ""
         },
         {
           "n": "तेरे चमत्कार की बारी आयी है",
-          "r": "",
+          "r": "tere chamatkaar kee baaree aayee hai",
           "e": ""
         },
         {
           "n": "तुझको छूकर वो स्वस्थ कर रहा है",
-          "r": "",
+          "r": "tujhako chhookar vo svasth kar rahaa hai",
           "e": ""
         },
         {
-          "n": "सम्पूर्णता का समय आ गया है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरे वचन, पर मैं खड़ा, हूँ मैं चंगा, हूँ मैं रिहा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तेरा वचन, सबसे महान, प्रबल हुआ, है सर्वदा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "चंगाई मेरी विरासत है, येशु तू ही मेरी हिफाज़त है",
-          "r": "",
+          "n": "संपूर्णता का समय आ गया है",
+          "r": "sanpoornataa kaa samay aa gayaa hai",
           "e": "",
           "x": 2
         }
@@ -99,53 +95,38 @@
       "lines": [
         {
           "n": "अँधेरे को रौशनी तू बनाता है",
-          "r": "",
+          "r": "andhere ko raushanee too banaataa hai",
           "e": ""
         },
         {
           "n": "जो है नहीं, कहकर उसे बुलाता है",
-          "r": "",
+          "r": "jo hai naheen, kahakar use bulaataa hai",
           "e": ""
         },
         {
-          "n": "सुखी हुई हड्डियां तू जिलाता है",
-          "r": "",
+          "n": "सूखी हुई हड्डियाँ तू जिलाता है",
+          "r": "sookhee huee haddiyaan too jilaataa hai",
           "e": ""
         },
         {
           "n": "नामुमकिन को मुमकिन कर दिखता है",
-          "r": "",
+          "r": "naamumakin ko mumakin kar dikhataa hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "तेरा लहू, जिस दिन बहा",
-          "r": "",
+          "n": "तेरा लहू, जिस दिन बहा, सलीब से, बन कर शिफ़ा",
+          "r": "teraa lahoo, jis din bahaa, saleeb se, ban kar shipha",
           "e": ""
         },
         {
-          "n": "सलीब से, बन कर शिफा",
-          "r": "",
+          "n": "उस दिन से मैं, सब पापों से, सब श्रापों से, आज़ाद हुआ!",
+          "r": "us din se main, sab paapon se, sab shraapon se, aajad huaa!",
           "e": ""
         },
         {
-          "n": "उस दिन से मैं, सब पापोंसे",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "सब श्रापों से, आज़ाद हुआ !",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "चंगाई मेरी विरासत है",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "येशु तू ही मेरी हिफाज़त है",
-          "r": "",
+          "n": "चंगाई मेरी विरासत है, यीशु तू ही मेरी हिफ़ाज़त है",
+          "r": "changaaee meree viraasat hai, yeeshu too hee meree hiphajat hai",
           "e": "",
           "x": 2
         }

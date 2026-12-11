@@ -8,7 +8,7 @@
   ],
   "title": {
     "native": "सारे जहाँ का बादशाह",
-    "roman": "",
+    "roman": "saare jahaan kaa baadashaah",
     "en": ""
   },
   "aliases": [],
@@ -18,8 +18,24 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "सारे जहाँ का बादशाहहै मुझमें आकर बस गयाशान और शौकत से तू भराखुद जैसा मुझको है कियाहै हाज़िर है हाज़िरमेरी कहानी में तू है हाज़िर",
-          "r": "",
+          "n": "सारे जहाँ का बादशाह, है मुझमें आकर बस गया",
+          "r": "saare jahaan kaa baadashaah, hai mujhamen aakar bas gayaa",
+          "e": ""
+        },
+        {
+          "n": "शान और शौकत से तू भरा, खुद जैसा मुझको है किया",
+          "r": "shaan aur shaukat se too bharaa, khud jaisaa mujhako hai kiyaa",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "है हाज़िर है हाज़िर, मेरी कहानी में तू है हाज़िर",
+          "r": "hai haajar hai haajar, meree kahaanee men too hai haajar",
           "e": ""
         }
       ]
@@ -29,8 +45,13 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "मेरे हिस्से में थी सज़ातूने ले ली मेरी जगहयीशु ऐसी तेरी वफ़ाकि तूने सब कुछ सह लियाहै हाज़िर है हाज़िरमेरी कहानी में तू है हाज़िर",
-          "r": "",
+          "n": "मेरे हिस्से में थी सज़ा, तूने ले ली मेरी जगह",
+          "r": "mere hisse men thee saja, toone le lee meree jagah",
+          "e": ""
+        },
+        {
+          "n": "यीशु ऐसी तेरी वफ़ा, कि तूने सब कुछ सह लिया",
+          "r": "yeeshu aisee teree vapha, ki toone sab kuchh sah liyaa",
           "e": ""
         }
       ]
@@ -40,13 +61,23 @@
       "label": "Verse 3",
       "lines": [
         {
-          "n": "सारे हालातों मेंसारे लम्हातों मेंसारे जज़्बातों में तू हाज़िर हैशेरों की मांद में याभड़कती आग में भीहर इम्तिहान मेंतू हाज़िर हैमैं हाज़िर मैं हाज़िरतेरी कहानी में... हूँ",
-          "r": "",
+          "n": "सारे हालातों में, सारे लम्हातों में",
+          "r": "saare haalaaton men, saare lamhaaton men",
           "e": ""
         },
         {
-          "n": "मैं हाज़िर",
-          "r": "",
+          "n": "सारे जज़्बातों में तू हाज़िर है, शेरों की मांद में या",
+          "r": "saare jajabaaton men too haajar hai, sheron kee maand men yaa",
+          "e": ""
+        },
+        {
+          "n": "भड़कती आग में भी, हर इम्तिहान में, तू हाज़िर है",
+          "r": "bhadakatee aag men bhee, har imtihaan men, too haajar hai",
+          "e": ""
+        },
+        {
+          "n": "मैं हाज़िर मैं हाज़िर तेरी कहानी में... हूँ मैं हाज़िर",
+          "r": "main haajar main haajar teree kahaanee men... hoon main haajar",
           "e": ""
         }
       ]

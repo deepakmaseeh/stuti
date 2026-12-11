@@ -7,8 +7,8 @@
     }
   ],
   "title": {
-    "native": "तुझसा इस जहां में और कोई है नहीं",
-    "roman": "tujhasaa is jahaan men aur koee hai naheen, tujh bin aasaraa meraa hai naa kaheen.",
+    "native": "तुझसा इस जहाँ में और कोई है नहीं",
+    "roman": "tujhasaa is jahaan men aur koee hai naheen",
     "en": ""
   },
   "aliases": [
@@ -16,40 +16,44 @@
   ],
   "sections": [
     {
-      "type": "chorus",
-      "label": "Chorus",
+      "type": "verse",
+      "label": "Verse 1",
       "lines": [
         {
-          "n": "तुझसा इस जहां में और कोई है नहीं, तुझ बिन आसरा मेरा है ना कहीं।",
-          "r": "tujhasaa is jahaan men aur koee hai naheen, tujh bin aasaraa meraa hai naa kaheen.",
+          "n": "तुझसा इस जहाँ में और कोई है नहीं",
+          "r": "tujhasaa is jahaan men aur koee hai naheen",
           "e": ""
         },
         {
-          "n": "रहूँ तेरी बाहों में प्रियतम मेरे, तू ही मेरा सर्वस्व यीशु मेरे।",
-          "r": "rahoon teree baahon men priyatam mere, too hee meraa sarvasv yeeshu mere.",
-          "e": "",
-          "x": 2
+          "n": "तुझ बिन आसरा मेरा है ना कहीं।",
+          "r": "tujh bin aasaraa meraa hai naa kaheen.",
+          "e": ""
         },
         {
-          "n": "आराधना तेरी आराधना, यीशु मेरे, तेरी आराधना",
-          "r": "aaraadhanaa teree aaraadhanaa, yeeshu mere, teree aaraadhanaa",
+          "n": "रहूँ तेरी बाहों में प्रियतम मेरे",
+          "r": "rahoon teree baahon men priyatam mere",
+          "e": ""
+        },
+        {
+          "n": "तू ही मेरा सर्वस्व यीशु मेरे।",
+          "r": "too hee meraa sarvasv yeeshu mere.",
           "e": "",
           "x": 2
         }
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
-          "n": "अर्पण करता हूँ खुद को हाथों में तेरे, धो दे मुझको तू प्रभु वचनों से तेरे",
-          "r": "arpan karataa hoon khud ko haathon men tere, dho de mujhako too prabhu vachanon se tere",
+          "n": "आराधना तेरी आराधना",
+          "r": "aaraadhanaa teree aaraadhanaa",
           "e": ""
         },
         {
-          "n": "तेरी इच्छा पर ही तू मुझको चला, भर दे पवित्र आत्मा से मुझको ख़ुदा",
-          "r": "teree ichchhaa par hee too mujhako chalaa, bhar de pavitr aatmaa se mujhako khudaa",
+          "n": "यीशु मेरे, तेरी आराधना",
+          "r": "yeeshu mere, teree aaraadhanaa",
           "e": "",
           "x": 2
         }
@@ -60,13 +64,50 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "चलता मैं रहूँ तेरी राहों पर सदा, बनके रहबर मेरा तू चलना संग ख़ुदा",
-          "r": "chalataa main rahoon teree raahon par sadaa, banake rahabar meraa too chalanaa sang khudaa",
+          "n": "अर्पण करता हूँ खुद को हाथों में तेरे",
+          "r": "arpan karataa hoon khud ko haathon men tere",
           "e": ""
         },
         {
-          "n": "तुझ पर ही बना रहे मेरा भरोसा, तू मेरी चट्टान, रहूँ तुझ में स्थिर सदा",
-          "r": "tujh par hee banaa rahe meraa bharosaa, too meree chattaan, rahoon tujh men sthir sadaa",
+          "n": "धो दे मुझको तू प्रभु वचनों से तेरे",
+          "r": "dho de mujhako too prabhu vachanon se tere",
+          "e": ""
+        },
+        {
+          "n": "तेरी इच्छा पर ही तू मुझको चला",
+          "r": "teree ichchhaa par hee too mujhako chalaa",
+          "e": ""
+        },
+        {
+          "n": "भर दे पवित्र आत्मा से मुझको खुदा",
+          "r": "bhar de pavitr aatmaa se mujhako khudaa",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "चलता मैं रहूँ तेरी राहों पर सदा",
+          "r": "chalataa main rahoon teree raahon par sadaa",
+          "e": ""
+        },
+        {
+          "n": "बनके रहबर मेरा तू चलना संग खुदा",
+          "r": "banake rahabar meraa too chalanaa sang khudaa",
+          "e": ""
+        },
+        {
+          "n": "तुझ पर ही बना रहे मेरा भरोसा",
+          "r": "tujh par hee banaa rahe meraa bharosaa",
+          "e": ""
+        },
+        {
+          "n": "तू मेरी चट्टान, रहूँ तुझ में स्थिर सदा",
+          "r": "too meree chattaan, rahoon tujh men sthir sadaa",
           "e": "",
           "x": 2
         }

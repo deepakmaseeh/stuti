@@ -8,35 +8,73 @@
   ],
   "title": {
     "native": "चिंता न कर, वो तेरे साथ है",
-    "roman": "",
+    "roman": "chintaa n kar, vo tere saath hai",
     "en": ""
   },
   "aliases": [],
   "sections": [
     {
-      "type": "verse",
-      "label": "Verse 1",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "चिंता न कर, वो तेरे साथ है",
-          "r": "",
+          "r": "chintaa n kar, vo tere saath hai",
           "e": "",
           "x": 2
         },
         {
-          "n": "आँधिया तुझे, डरा न सकेगीलेहरे तुझे, डूबा न सकेगी",
-          "r": "",
+          "n": "आँधियाँ तुझे, डरा न सकेंगी",
+          "r": "aandhiyaan tujhe, daraa n sakengee",
+          "e": ""
+        },
+        {
+          "n": "लहरें तुझे, डुबा न सकेंगी",
+          "r": "laharen tujhe, dubaa n sakengee",
           "e": "",
           "x": 2
         },
         {
-          "n": "क्यूंकि तेरा परमेश्वर तेरे साथ है",
-          "r": "",
+          "n": "क्यूँकि तेरा परमेश्वर तेरे साथ है",
+          "r": "kyoonki teraa parameshvar tere saath hai",
           "e": ""
         },
         {
           "n": "चिंता न कर, वो तेरे साथ है",
-          "r": "",
+          "r": "chintaa n kar, vo tere saath hai",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "जीवन की राहों में, हालात यूँ होंगे",
+          "r": "jeevan kee raahon men, haalaat yoon honge",
+          "e": ""
+        },
+        {
+          "n": "सूझेगा न कुछ भी, जब द्वार बंद होंगे",
+          "r": "soojhegaa n kuchh bhee, jab dvaar band honge",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "फिर भी भरोसा तेरा यीशु पे रखना",
+          "r": "phir bhee bharosaa teraa yeeshu pe rakhanaa",
+          "e": ""
+        },
+        {
+          "n": "मतलब की इस दुनिया में यीशु है अपना",
+          "r": "matalab kee is duniyaa men yeeshu hai apanaa",
+          "e": ""
+        },
+        {
+          "n": "चिंता न कर, वो तेरे साथ है",
+          "r": "chintaa n kar, vo tere saath hai",
           "e": "",
           "x": 2
         }
@@ -47,42 +85,29 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "जीवन की राहों में, हालात यूँ होंगेसुझेगा न कुछ भी, जब द्वार बंद होंगे",
-          "r": "",
+          "n": "कोई नहीं है, किसी का यहाँ पर",
+          "r": "koee naheen hai, kisee kaa yahaan par",
+          "e": ""
+        },
+        {
+          "n": "बस एक यीशु है, सच्चा यहाँ पर",
+          "r": "bas ek yeeshu hai, sachchaa yahaan par",
           "e": "",
           "x": 2
         },
         {
-          "n": "फिर भी भरोसा तेरा येशु पे रखनामतलब की इस दुनिया में येशु है अपना",
-          "r": "",
+          "n": "तेरी उंगली को पकड़के, तुझको चलाएगा",
+          "r": "teree ungalee ko pakadake, tujhako chalaaegaa",
+          "e": ""
+        },
+        {
+          "n": "गिरने न देगा तुझको, बाहों में उठाएगा",
+          "r": "girane n degaa tujhako, baahon men uthaaegaa",
           "e": ""
         },
         {
           "n": "चिंता न कर, वो तेरे साथ है",
-          "r": "",
-          "e": "",
-          "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
-        {
-          "n": "कोई नहीं है, किसीका यहाँ परबस एक येशु है, सच्चा यहाँ पर",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "तेरी उंगली को पकड़के, तुझको चलाएगागिरने न देगा तुझको, बाहों में उठाएगा",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "चिंता न कर, वो तेरे साथ है",
-          "r": "",
+          "r": "chintaa n kar, vo tere saath hai",
           "e": "",
           "x": 2
         }

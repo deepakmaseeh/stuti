@@ -1,0 +1,150 @@
+{
+  "slug": "tere-kode-khane-se",
+  "numbers": [
+    {
+      "book": "TLBC",
+      "number": "501"
+    }
+  ],
+  "title": {
+    "native": "तेरे कोड़े खाने से",
+    "roman": "tere koda khaane se",
+    "en": ""
+  },
+  "aliases": [],
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Verse 1",
+      "lines": [
+        {
+          "n": "तेरे कोड़े खाने से, मिली चंगाई",
+          "r": "tere koda khaane se, milee changaaee",
+          "e": ""
+        },
+        {
+          "n": "खून के वसीले से, पाऊँ शिफा",
+          "r": "khoon ke vaseele se, paaoon shiphaa",
+          "e": ""
+        },
+        {
+          "n": "सूली पे हर घाव ने, बख्शी मेरी ज़िन्दगी",
+          "r": "soolee pe har ghaav ne, bakhshee meree jandagee",
+          "e": ""
+        },
+        {
+          "n": "कोई बीमारी अब न छू सके",
+          "r": "koee beemaaree ab n chhoo sake",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
+        {
+          "n": "तू चंगा करता है",
+          "r": "too changaa karataa hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु तू चंगा करता है",
+          "r": "yeeshu too changaa karataa hai",
+          "e": ""
+        },
+        {
+          "n": "तू जीवन देता है",
+          "r": "too jeevan detaa hai",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "यीशु तू जीवन देता है",
+          "r": "yeeshu too jeevan detaa hai",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
+        {
+          "n": "मुश्किलों और दर्द में, यीशु नाम पुकारूँ",
+          "r": "mushkilon aur dard men, yeeshu naam pukaaroon",
+          "e": ""
+        },
+        {
+          "n": "सारा डर निकल जाए जब, तुझको निहारूँ",
+          "r": "saaraa dar nikal jaae jab, tujhako nihaaroon",
+          "e": ""
+        },
+        {
+          "n": "तेरे वायदों पे मैं, अटल दृढ़ बना रहूँ",
+          "r": "tere vaayadon pe main, atal dridha banaa rahoon",
+          "e": ""
+        },
+        {
+          "n": "हालात, हर वचन से बदलूँ",
+          "r": "haalaat, har vachan se badaloon",
+          "e": ""
+        },
+        {
+          "n": "तू चंगा करता है...",
+          "r": "too changaa karataa hai...",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "स्वर्ग से, धरती पे, बरसे तेरी चंगाई",
+          "r": "svarg se, dharatee pe, barase teree changaaee",
+          "e": ""
+        },
+        {
+          "n": "स्वर्ग से, धरती पे बरसे",
+          "r": "svarg se, dharatee pe barase",
+          "e": "",
+          "x": 2
+        },
+        {
+          "n": "तू चंगा करता है",
+          "r": "too changaa karataa hai",
+          "e": ""
+        },
+        {
+          "n": "यीशु तू चंगा करता है",
+          "r": "yeeshu too changaa karataa hai",
+          "e": ""
+        },
+        {
+          "n": "तू जीवन देता है",
+          "r": "too jeevan detaa hai",
+          "e": ""
+        },
+        {
+          "n": "यीशु तू जीवन देता है",
+          "r": "yeeshu too jeevan detaa hai",
+          "e": ""
+        }
+      ]
+    }
+  ],
+  "topics": [],
+  "rights": {
+    "status": "public_domain",
+    "basis": "Traditional Hindi worship song"
+  },
+  "layers": {
+    "n": "verified",
+    "r": "draft",
+    "e": "missing"
+  },
+  "updated": "2026-04-01"
+}

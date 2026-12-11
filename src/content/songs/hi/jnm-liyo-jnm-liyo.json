@@ -12,7 +12,7 @@
   ],
   "title": {
     "native": "जनम लियो, जनम लियो",
-    "roman": "",
+    "roman": "janam liyo, janam liyo",
     "en": ""
   },
   "aliases": [],
@@ -22,8 +22,13 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "जनम लियो, जनम लियोमोर दिल में येशु जी जनम लियो",
-          "r": "",
+          "n": "जनम लियो, जनम लियो",
+          "r": "janam liyo, janam liyo",
+          "e": ""
+        },
+        {
+          "n": "मोर दिल में येशु जी जनम लियो",
+          "r": "mor dil men yeshu jee janam liyo",
           "e": "",
           "x": 2
         }
@@ -34,25 +39,20 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "पालनहारे तुम ही हो,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "तारणहारे तुम ही हो",
-          "r": "",
+          "n": "पालनहारे तुम ही हो, तारणहारे तुम ही हो",
+          "r": "paalanahaare tum hee ho, taaranahaare tum hee ho",
           "e": "",
           "x": 2
         },
         {
-          "n": "सबसे प्यारे तुम ही हो,सबसे न्यारे तुम ही हो",
-          "r": "",
+          "n": "सबसे प्यारे तुम ही हो, सबसे न्यारे तुम ही हो",
+          "r": "sabase pyaare tum hee ho, sabase nyaare tum hee ho",
           "e": "",
           "x": 2
         },
         {
-          "n": "पालनहारे, तारणहारे,सबसे प्यारे, सबसे न्यारे",
-          "r": "",
+          "n": "पालनहारे, तारणहारे, सबसे प्यारे, सबसे न्यारे",
+          "r": "paalanahaare, taaranahaare, sabase pyaare, sabase nyaare",
           "e": "",
           "x": 2
         }
@@ -63,26 +63,26 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "दिल की चाहत तुम ही हो,रूह की राहत तुम हो",
-          "r": "",
+          "n": "दिल की चाहत तुम ही हो, रूह की राहत तुम हो",
+          "r": "dil kee chaahat tum hee ho, rooh kee raahat tum ho",
           "e": "",
           "x": 2
         },
         {
-          "n": "मेरा सुकुन तुम ही हो,मेरा जूनून तुम ही हो",
-          "r": "",
+          "n": "मेरा सुकून तुम ही हो, मेरा जुनून तुम ही हो",
+          "r": "meraa sukoon tum hee ho, meraa junoon tum hee ho",
           "e": "",
           "x": 2
         },
         {
-          "n": "दिल को चाहत, रूह की राहत,मेरा सुकुन, मेरा जूनून",
-          "r": "",
+          "n": "दिल की चाहत, रूह की राहत, मेरा सुकून, मेरा जुनून",
+          "r": "dil kee chaahat, rooh kee raahat, meraa sukoon, meraa junoon",
           "e": "",
           "x": 2
         },
         {
-          "n": "जनम लियो, जनम लियोमोर दिल में येशु जी जनम लियो",
-          "r": "",
+          "n": "जनम लियो, जनम लियो, मोर दिल में यीशु जी जनम लियो",
+          "r": "janam liyo, janam liyo, mor dil men yeeshu jee janam liyo",
           "e": "",
           "x": 4
         }

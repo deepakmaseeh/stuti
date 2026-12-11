@@ -18,14 +18,28 @@
       "label": "Verse 1",
       "lines": [
         {
-          "n": "यीशु मसीह भरोसा मेरा, तू ही सहारा है मेरा",
-          "r": "yeeshu maseeh bharosaa meraa, too hee sahaaraa hai meraa",
-          "e": "",
-          "x": 2
+          "n": "यीशु मसीह भरोसा मेरा, तू ही सहारा मेरा।",
+          "r": "yeeshu maseeh bharosaa meraa, too hee sahaaraa meraa.",
+          "e": ""
         },
         {
-          "n": "मुश्किल समय में तू ही दिलासा, साथ रहेगा तू सदा",
-          "r": "mushkil samay men too hee dilaasaa, saath rahegaa too sadaa",
+          "n": "मुश्किल समय में तू ही दिलासा",
+          "r": "mushkil samay men too hee dilaasaa",
+          "e": ""
+        },
+        {
+          "n": "साथ रहेगा तू सदा। करुणा भलाई तेरी",
+          "r": "saath rahegaa too sadaa. karunaa bhalaaee teree",
+          "e": ""
+        },
+        {
+          "n": "सदा रहेगी मुझ पर, तेरी विश्वास योग्यता",
+          "r": "sadaa rahegee mujh par, teree vishvaas yogyataa",
+          "e": ""
+        },
+        {
+          "n": "देखूँगा मैं उम्र भर...",
+          "r": "dekhoongaa main umr bhar...",
           "e": ""
         }
       ]
@@ -35,18 +49,14 @@
       "label": "Chorus",
       "lines": [
         {
-          "n": "करुणा भलाई तेरी, सदा रहेगी मुझ पर",
-          "r": "karunaa bhalaaee teree, sadaa rahegee mujh par",
-          "e": ""
+          "n": "मैं हाथ उठाकर गाऊँगा, यीशु तेरा नाम रहे ऊँचा।",
+          "r": "main haath uthaakar gaaoongaa, yeeshu teraa naam rahe oonchaa.",
+          "e": "",
+          "x": 2
         },
         {
-          "n": "तेरी विश्वासयोग्यता, देखुंगा मैं उम्र भर",
-          "r": "teree vishvaasayogyataa, dekhungaa main umr bhar",
-          "e": ""
-        },
-        {
-          "n": "मैं हाथ उठा कर गाऊंगा, यीशु तेरा नाम रहे ऊंचा",
-          "r": "main haath uthaa kar gaaoongaa, yeeshu teraa naam rahe oonchaa",
+          "n": "मैं हाथ उठाकर गाऊँगा, यीशु तेरा नाम रहे ऊँचा।",
+          "r": "main haath uthaakar gaaoongaa, yeeshu teraa naam rahe oonchaa.",
           "e": "",
           "x": 2
         }
@@ -62,31 +72,47 @@
           "e": ""
         },
         {
-          "n": "नाम लेकर पुकारा मुझे, महिमा से मुझको भर दिया",
-          "r": "naam lekar pukaaraa mujhe, mahimaa se mujhako bhar diyaa",
+          "n": "नाम ले कर पुकारा मुझे, महिमा से मुझको भर दिया",
+          "r": "naam le kar pukaaraa mujhe, mahimaa se mujhako bhar diyaa",
+          "e": ""
+        },
+        {
+          "n": "करुणा भलाई तेरी, सदा रहेगी मुझ पर",
+          "r": "karunaa bhalaaee teree, sadaa rahegee mujh par",
+          "e": ""
+        },
+        {
+          "n": "तेरी विश्वास योग्यता, देखूँगा मैं उम्र भर",
+          "r": "teree vishvaas yogyataa, dekhoongaa main umr bhar",
           "e": ""
         }
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 3",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
+        {
+          "n": "मैं हाथ उठाकर गाऊँगा, यीशु तेरा नाम रहे ऊँचा।",
+          "r": "main haath uthaakar gaaoongaa, yeeshu teraa naam rahe oonchaa.",
+          "e": "",
+          "x": 2
+        },
         {
           "n": "आदर और महिमा हो तेरी, तू ही हमारा खुदा",
           "r": "aadar aur mahimaa ho teree, too hee hamaaraa khudaa",
           "e": ""
         },
         {
-          "n": "पूरी हो तेरी ही मर्जी, आए तेरा राज्य यहां",
-          "r": "pooree ho teree hee marjee, aae teraa raajy yahaan",
-          "e": ""
-        },
-        {
-          "n": "हम हाथ उठा कर गाएंगे, यीशु तेरा नाम रहे ऊंचा",
-          "r": "ham haath uthaa kar gaaenge, yeeshu teraa naam rahe oonchaa",
+          "n": "पूरी हो तेरी ही मर्ज़ी, आये तेरा राज यहाँ।",
+          "r": "pooree ho teree hee marja, aaye teraa raaj yahaan.",
           "e": "",
           "x": 2
+        },
+        {
+          "n": "हम हाथ उठाकर गायेंगे, यीशु तेरा नाम रहे ऊँचा",
+          "r": "ham haath uthaakar gaayenge, yeeshu teraa naam rahe oonchaa",
+          "e": ""
         }
       ]
     }
