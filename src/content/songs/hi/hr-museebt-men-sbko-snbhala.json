@@ -27,13 +27,7 @@
           "n": "हर मुसीबत में सबको संभाला",
           "r": "har museebat men sabako sanbhaalaa",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "रखवाला... यीशु है रखवाला",
           "r": "rakhavaalaa... yeeshu hai rakhavaalaa -",
@@ -43,7 +37,13 @@
           "n": "रखवाला. आ...आ...आ...",
           "r": "rakhavaalaa. aa...aa...aa... -",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "ओ रखवाला रखवाला .रखवाला",
           "r": "o rakhavaalaa rakhavaalaa .rakhavaalaa",

@@ -59,7 +59,13 @@
           "n": "हर खुशी हर गम में भी तुम दोनों साथ रहो।",
           "r": "har khushee har gam men bhee tum donon saath raho.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "हर कदम पे, बन के ताक़त,",
           "r": "har kadam pe, ban ke taaqat,",
@@ -90,7 +96,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "आरज़ो है, घर तुम्हारा,",
@@ -111,7 +117,13 @@
           "n": "खुदा ही पहले रहे.",
           "r": "khudaa hee pahale rahe.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "सारे सपने, सारे अरमान, साथ पूरे करो,",
           "r": "saare sapane, saare aramaan, saath poore karo,",
@@ -138,7 +150,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 6",
       "lines": [
         {
           "n": "वादा जो किया, वो निभाना तुम सदा",

@@ -129,7 +129,13 @@
           "r": "saaraa jeevan de do prabhu ko,",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "तब आशीषें पाना है।",
           "r": "tab aasheeshen paanaa hai.",

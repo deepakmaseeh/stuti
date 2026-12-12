@@ -39,7 +39,13 @@
           "r": "kroos par sab huee samaapti, haaraa shaitaan, milee paapon se mukti",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "तेरी मौत से मिली है आज़ादी, रोक सके ना हूमें अब कोई शक्ति",
           "r": "teree maut se milee hai aazaadee, rok sake naa hoomen ab koee shakti",
@@ -60,7 +66,13 @@
           "n": "संतुष्टि संतुष्टि, येशू में संतुष्टि",
           "r": "santushti santushti, yeshoo men santushti",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "भरपूरी भरपूरी, आनंद की भरपूरी",
           "r": "bharapooree bharapooree, aanand kee bharapooree",

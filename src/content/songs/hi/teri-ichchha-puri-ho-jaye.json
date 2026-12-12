@@ -39,7 +39,13 @@
           "n": "अपनी मर्जी से मैं चलता रहा,",
           "r": "apanee marjee se main chalataa rahaa,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "तुझको कभी भी अपना न कहा,",
           "r": "tujhako kabhee bhee apanaa n kahaa,",
@@ -50,24 +56,12 @@
           "r": "lekin prabhu aaj se main, apane kroos ko le letaa hoon.",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "मुश्किलो को सागर मेनैय्या मेरी डूब रहीखेवन हारे यीशू तू हैआता तेरे पास",
           "r": "mushkilo ko saagar menaiyyaa meree doob raheekhevan haare yeeshoo too haiaataa tere paas",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "जीवन मेरा तुम ही होसाथी मेरा तुम ही बनोमेरा आधार,मेरी चट्टानतुम ही तो थे,तुम ही रहो",
           "r": "jeevan meraa tum hee hosaathee meraa tum hee banomeraa aadhaar,meree chattaanatum hee to the,tum hee raho",

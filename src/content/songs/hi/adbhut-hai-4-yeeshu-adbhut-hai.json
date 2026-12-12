@@ -58,7 +58,13 @@
           "n": "यीशु तेरा साथ है",
           "r": "yeeshu teraa saath hai",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "आओ, आओ यीशु के पास",
           "r": "aao, aao yeeshu ke paas",
@@ -83,7 +89,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "कॄस पर ठोका गया बेगुन्हा उस्को",
@@ -99,7 +105,13 @@
           "n": "सबने कहा मारो इसको फिर भी कहा",
           "r": "sabane kahaa maaro isako phir bhee kahaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "क्षमा करो कैसा प्यार किया",
           "r": "kshamaa karo kaisaa pyaar kiyaa",
@@ -124,7 +136,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 6",
       "lines": [
         {
           "n": "आयेगा हम को लेने आयेगा तुम को लेने",
@@ -140,7 +152,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 7",
       "lines": [
         {
           "n": "देखेगी दुनिया और कहेगी देखो ये है",

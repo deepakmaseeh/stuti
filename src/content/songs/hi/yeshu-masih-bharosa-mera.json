@@ -75,7 +75,13 @@
           "n": "आदर और महिमा हो तेरी, तू ही हमारा खुदा",
           "r": "aadar aur mahimaa ho teree, too hee hamaaraa khudaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "पूरी हो तेरी ही मर्जी, आए तेरा राज्य यहां",
           "r": "pooree ho teree hee marjee, aae teraa raajy yahaan",

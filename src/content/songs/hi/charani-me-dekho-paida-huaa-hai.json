@@ -38,7 +38,13 @@
           "n": "हम भी चलें उसका वंदन करें, हम भी चलें उसका वंदन करें",
           "r": "ham bhee chalen usakaa vandan karen, ham bhee chalen usakaa vandan karen",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "आओ तन मन धन अर्पण करें",
           "r": "aao tan man dhan arpan karen",

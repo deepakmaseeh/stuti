@@ -27,13 +27,7 @@
           "r": "he jeevan daattaa teraa sammukh aate hai",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "आराधना हो ॥ आराधना",
           "r": "aaraadhanaa ho . aaraadhanaa",
@@ -43,7 +37,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तेरा सिवा कोई नही आराधना के योग्य",

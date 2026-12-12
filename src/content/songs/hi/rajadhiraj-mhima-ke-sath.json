@@ -38,7 +38,13 @@
           "n": "खत्म होने का समय आ गया",
           "r": "khatm hone kaa samay aa gayaa-",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "मेरे प्रिय का जलाली चेहरा",
           "r": "mere priy kaa jalaalee cheharaa",
@@ -53,7 +59,13 @@
           "n": "सब दुःखों से परे अनंत वास में,",
           "r": "sab duhkhon se pare anant vaas men,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "ले जाने के लिये वो आ रहा है",
           "r": "le jaane ke liye vo aa rahaa hai-",

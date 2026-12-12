@@ -23,13 +23,7 @@
           "n": "अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता",
           "r": "apane haathon se mujhe chalaataa, apanee sharan men mujhe letaa",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता",
           "r": "apane haathon se mujhe chalaataa, apanee sharan men mujhe letaa",
@@ -39,7 +33,13 @@
           "n": "अपने अनुग्रह से भरपूर करता, अपने वायदों को पूरा तू करता।",
           "r": "apane anugrah se bharapoor karataa, apane vaayadon ko pooraa too karataa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "अनुग्रह का दाता है तू, पापों से छुड़ाता है तू",
           "r": "anugrah kaa daataa hai too, paapon se chhutaa hai too",

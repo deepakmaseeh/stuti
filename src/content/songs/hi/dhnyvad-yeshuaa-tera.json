@@ -23,13 +23,7 @@
           "n": "धन्यवाद येशुआ तेरा",
           "r": "dhanyavaad yeshuaa teraa",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "मेरी हर चाहत को, पूरा तूने है किया येशुआ",
           "r": "meree har chaahat ko, pooraa toone hai kiyaa yeshuaa",
@@ -39,13 +33,7 @@
           "n": "हर भूख मेरी, तूने है जाना,",
           "r": "har bhookh meree, toone hai jaanaa,",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "धन्यवाद येशुआ तेरा, धन्यवाद येशुआ",
           "r": "dhanyavaad yeshuaa teraa, dhanyavaad yeshuaa",
@@ -55,7 +43,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मेरी सोच से परे, आश्चर्य कामो से",

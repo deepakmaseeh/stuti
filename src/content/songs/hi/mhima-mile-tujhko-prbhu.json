@@ -26,13 +26,7 @@
           "n": "महिमा तुझको प्रभु",
           "r": "mahimaa tujhako prabhu",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "तेरा नाम महान और सबसे ऊंचा है",
           "r": "teraa naam mahaan aur sabase oonchaa hai",
@@ -42,7 +36,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "महिमा मिले तुझको प्रभु",
@@ -58,7 +52,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "पावन कहते तुझको प्रभु",
@@ -74,7 +68,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "आदर देते तुझको प्रभु",
@@ -90,7 +84,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "येशु किर्तीे तुझको प्रभु",

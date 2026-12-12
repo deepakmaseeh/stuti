@@ -36,7 +36,13 @@
           "n": "मुझको कबूल कर ले, पापों से शुद्ध कर दे।",
           "r": "mujhako kabool kar le, paapon se shuddh kar de.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "प्रभु को महिमा मिले, चाहे हो मेरा अपमान,",
           "r": "prabhu ko mahimaa mile, chaahe ho meraa apamaan,",
@@ -51,7 +57,13 @@
           "n": "जीवन से ज्योति जले, जीवन यह ऐसा बने,",
           "r": "jeevan se jyoti jale, jeevan yah aisaa bane,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "ज्योति में चल हम सकें, दुआ है तुझसे यही।",
           "r": "jyoti men chal ham saken, duaa hai tujhase yahee.",

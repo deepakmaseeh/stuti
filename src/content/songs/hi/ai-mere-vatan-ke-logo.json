@@ -33,7 +33,13 @@
           "n": "पर मत भूलो सीमा पर, वीरों ने हैं प्राण गवाये",
           "r": "par mat bhoolo seemaa par, veeron ne hain praan gavaaye",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "कुछ याद उन्हें भी कर लो, कुछ याद उन्हें भी कर लो",
           "r": "kuchh yaad unhen bhee kar lo, kuchh yaad unhen bhee kar lo",
@@ -69,7 +75,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "जब घायल हुआ हिमालय, ख़तरे में पड़ी आज़ादी",
@@ -95,7 +101,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "जब देश में थी दीवाली, वो खेल रहे थे होली",
@@ -121,7 +127,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "कोई सिख कोई जाट मराठा कोई सिख कोई जाट मराठा",
@@ -147,7 +153,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 5",
+      "label": "Verse 6",
       "lines": [
         {
           "n": "थी खून से लथपथ काया, फिर भी बंदुक उठाके",
@@ -168,7 +174,13 @@
           "n": "जब अंत समय आया तो, कह गये के अब मरते हैं",
           "r": "jab ant samay aayaa to, kah gaye ke ab marate hain",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 7",
+      "lines": [
         {
           "n": "खुश रहना देश के प्यारों,",
           "r": "khush rahanaa desh ke pyaaron,",
@@ -198,7 +210,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 6",
+      "label": "Verse 8",
       "lines": [
         {
           "n": "जय हिंद, जय हिंद, जय हिंद की सेना",

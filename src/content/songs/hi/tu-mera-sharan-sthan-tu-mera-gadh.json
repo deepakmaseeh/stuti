@@ -37,7 +37,13 @@
           "n": "मैं तुझको ढूँढूंगा सम्पूर्ण हृदय से",
           "r": "main tujhako dhoondhoongaa sampoorn hriday se",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "तेरी सेवा करूँगा तन मन और धन से",
           "r": "teree sevaa karoongaa tan man aur dhan se",
@@ -69,7 +75,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "तू मेरा चरवाहा, मुझको चरायेगा,",

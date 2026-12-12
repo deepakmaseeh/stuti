@@ -34,28 +34,6 @@
           "r": "jis naam men hai bandagee, vo naam hai yeeshu maseeh .",
           "e": "",
           "x": 2
-        },
-        {
-          "n": "यीशु नाम यीशु नाम",
-          "r": "yeeshu naam yeeshu naam",
-          "e": "",
-          "x": 3
-        },
-        {
-          "n": "की जय...",
-          "r": "kee jay...",
-          "e": ""
-        },
-        {
-          "n": "यीशु नाम यीशु नाम",
-          "r": "yeeshu naam yeeshu naam",
-          "e": "",
-          "x": 3
-        },
-        {
-          "n": "की जय...",
-          "r": "kee jay...",
-          "e": ""
         }
       ]
     },
@@ -63,22 +41,6 @@
       "type": "verse",
       "label": "Verse 2",
       "lines": [
-        {
-          "n": "यीशु नाम में मिलती है क्षमा, यीशु नाम में मिलती है शिफा",
-          "r": "yeeshu naam men milatee hai kshamaa, yeeshu naam men milatee hai shiphaa",
-          "e": ""
-        },
-        {
-          "n": "यीशु नाम में मिलती है कृपा, यीशु नाम में करना दुआ।",
-          "r": "yeeshu naam men milatee hai kripaa, yeeshu naam men karanaa duaa.",
-          "e": ""
-        },
-        {
-          "n": "यीशु नाम यीशु नाम यीशु नाम यीशु नाम",
-          "r": "yeeshu naam yeeshu naam yeeshu naam yeeshu naam",
-          "e": "",
-          "x": 2
-        },
         {
           "n": "यीशु नाम यीशु नाम",
           "r": "yeeshu naam yeeshu naam",
@@ -108,6 +70,56 @@
       "label": "Verse 3",
       "lines": [
         {
+          "n": "यीशु नाम में मिलती है क्षमा, यीशु नाम में मिलती है शिफा",
+          "r": "yeeshu naam men milatee hai kshamaa, yeeshu naam men milatee hai shiphaa",
+          "e": ""
+        },
+        {
+          "n": "यीशु नाम में मिलती है कृपा, यीशु नाम में करना दुआ।",
+          "r": "yeeshu naam men milatee hai kripaa, yeeshu naam men karanaa duaa.",
+          "e": ""
+        },
+        {
+          "n": "यीशु नाम यीशु नाम यीशु नाम यीशु नाम",
+          "r": "yeeshu naam yeeshu naam yeeshu naam yeeshu naam",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
+        {
+          "n": "यीशु नाम यीशु नाम",
+          "r": "yeeshu naam yeeshu naam",
+          "e": "",
+          "x": 3
+        },
+        {
+          "n": "की जय...",
+          "r": "kee jay...",
+          "e": ""
+        },
+        {
+          "n": "यीशु नाम यीशु नाम",
+          "r": "yeeshu naam yeeshu naam",
+          "e": "",
+          "x": 3
+        },
+        {
+          "n": "की जय...",
+          "r": "kee jay...",
+          "e": ""
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
+        {
           "n": "जिस नाम में है ज़िन्दगी, वो नाम है यीशु मसीह",
           "r": "jis naam men hai zindagee, vo naam hai yeeshu maseeh",
           "e": ""
@@ -123,7 +135,13 @@
           "r": "yeeshu naam yeeshu naam",
           "e": "",
           "x": 3
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 6",
+      "lines": [
         {
           "n": "की जय...",
           "r": "kee jay...",

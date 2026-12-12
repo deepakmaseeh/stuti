@@ -36,7 +36,13 @@
           "n": "एबेनेज़र, एबेनेज़र, तूने मुझे संभाला",
           "r": "ebenezar, ebenezar, toone mujhe sanbhaalaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "एबेनेज़र, एबेनेज़र, तूने मुझे बचाया है",
           "r": "ebenezar, ebenezar, toone mujhe bachaayaa hai",
@@ -56,7 +62,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "टूटे हुए मन को तूने सवारा, खुशियों से है भरा",
@@ -74,7 +80,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "सब नामो से ऊँचा तेरा ही नाम, मांगने से ज्यादा मिला",
@@ -92,7 +98,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "ज्ञानिओं के बीच तेरी बुलाहट, मुझ मूर्खता को जीवन दिया",

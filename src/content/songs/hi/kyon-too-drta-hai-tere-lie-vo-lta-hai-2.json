@@ -35,7 +35,13 @@
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
           "r": "jab saath hai maseehaa, jab saath hai maseehaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "जब साथ है मसीहा, जीत हम जायेंगे",
           "r": "jab saath hai maseehaa, jeet ham jaayenge",
@@ -57,7 +63,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "उसके लोगो को जो भी कोई ललकारता है,",
@@ -75,7 +81,13 @@
           "r": "daaood jaise goliyaath haraaenge",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
           "r": "jab saath hai maseehaa, jab saath hai maseehaa",
@@ -100,7 +112,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 5",
       "lines": [
         {
           "n": "हम लेके चलेंगे अपने साथ हथियार रूहानी,",
@@ -118,7 +130,13 @@
           "r": "yeeshu naam men ham to badhate jaayenge",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 6",
+      "lines": [
         {
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
           "r": "jab saath hai maseehaa, jab saath hai maseehaa",
@@ -143,7 +161,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 7",
       "lines": [
         {
           "n": "पैगाम मोहब्बत का घर, घर पहुचाएंगे,",
@@ -161,7 +179,13 @@
           "r": "yeeshu aanevaalaa sabako bataaenge",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 8",
+      "lines": [
         {
           "n": "जब साथ है मसीहा, जब साथ है मसीहा",
           "r": "jab saath hai maseehaa, jab saath hai maseehaa",

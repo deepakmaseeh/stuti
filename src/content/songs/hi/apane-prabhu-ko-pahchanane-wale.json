@@ -32,7 +32,13 @@
           "n": "प्रभु से न हटायेगा ..हां हां हां हां",
           "r": "prabhu se n hataayegaa ..haan haan haan haan",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "कोई उन्हें झूठी शिक्षा से न भटकाएगा",
           "r": "koee unhen jhoothee shikshaa se n bhatakaaegaa",
@@ -75,7 +81,13 @@
           "n": "कठिनाई से न वे कभी डरेंगे",
           "r": "kathinaaee se n ve kabhee darenge",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "परीक्षा पर जय पाएंगे",
           "r": "pareekshaa par jay paaenge",

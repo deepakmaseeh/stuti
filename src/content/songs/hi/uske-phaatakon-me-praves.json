@@ -37,7 +37,13 @@
           "n": "मैं खुश हूं कि उसने आनन्दित किया",
           "r": "main khush hoon ki usane aanandit kiyaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "आनन्दित किया मुझे आनन्दित किया",
           "r": "aanandit kiyaa mujhe aanandit kiyaa",

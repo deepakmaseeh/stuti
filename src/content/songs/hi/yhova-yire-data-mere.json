@@ -84,7 +84,13 @@
           "n": "तेरे जैसा नही कोई और",
           "r": "tere jaisaa nahee koee aur",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "यहोवा शालोम तू शान्ती दाता",
           "r": "yahovaa shaalom too shaantee daataa",

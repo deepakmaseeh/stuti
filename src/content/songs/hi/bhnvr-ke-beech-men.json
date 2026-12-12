@@ -17,7 +17,7 @@
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "भंवर के बीच में तू कहता है थम जा, तू मेरी ताकत है तू ही मेरा ईमान।",
@@ -29,13 +29,7 @@
           "n": "बीते कल में तू साथ मेरे था, आज भी मेरे साथ है खड़ा।",
           "r": "beete kal men too saath mere thaa, aaj bhee mere saath hai kh.",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "उठते हुए उफ्फानो में, तू ही मेरी चट्टान,",
           "r": "uthate hue uphphaano men, too hee meree chattaan,",
@@ -45,7 +39,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "बीमारियों में तू कहता है उठ जा, यहोवा राफा तू ही मेरी शिफा।",

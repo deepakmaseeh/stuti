@@ -44,30 +44,18 @@
     },
     {
       "type": "verse",
-      "label": "Verse 1",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "तू ही है नर्गिस ख़ास शारोन का,हाँ तू सोसन भी वादियों का।..संतों में तू है अति पवित्र,..कैसा कामिल और शान से भरा",
           "r": "too hee hai nargis khaas shaaron kaa,haan too sosan bhee vaadiyon kaa...santon men too hai ati pavitr,..kaisaa kaamil aur shaan se bharaa",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "इत्र के समान है तेरा नाम,ख़ुशबू फैलाता है जहाँ में।..तंगी, मुसीबत और बदनामी में,..बनूँ ख़ुशबूदार तेरे समान।",
           "r": "itr ke samaan hai teraa naam,khushaboo phailaataa hai jahaan men...tangee, museebat aur badanaamee men,..banoon khushaboodaar tere samaan.",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 3",
-      "lines": [
+        },
         {
           "n": "घबराहट की लहरों से गर,डूबूँ दुख के सागर में।..अपने ज़ोरावर हाथ को बढ़ा,..मुझे अपने सीने से लगा।",
           "r": "ghabaraahat kee laharon se gar,dooboon dukh ke saagar men...apane zoraavar haath ko barhaa,..mujhe apane seene se lagaa.",

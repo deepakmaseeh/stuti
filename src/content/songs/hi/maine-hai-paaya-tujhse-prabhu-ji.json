@@ -33,7 +33,13 @@
           "r": "jeevan kee yaatraa men aaj tak chalaa main",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "पूरे समय मेरा साथ है दिया",
           "r": "poore samay meraa saath hai diyaa",

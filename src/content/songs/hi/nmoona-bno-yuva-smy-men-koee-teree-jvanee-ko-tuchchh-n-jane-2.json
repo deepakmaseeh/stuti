@@ -30,13 +30,7 @@
           "r": "koee teree javaanee ko tuchchh n jaane",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "चाल से चलन से नमूना बनो,युवा समय में",
           "r": "chaal se chalan se namoonaa bano,yuvaa samay men",
@@ -47,32 +41,20 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "प्रार्थना करने में नमूना बनो,युवा समय में",
           "r": "praarthanaa karane men namoonaa bano,yuvaa samay men",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 4",
-      "lines": [
+        },
         {
           "n": "संगती करने में नमूना बनो,युवा समय में",
           "r": "sangatee karane men namoonaa bano,yuvaa samay men",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 5",
-      "lines": [
+        },
         {
           "n": "वचन पढ़ने में नमूना बनो युवा समय में",
           "r": "vachan pne men namoonaa bano yuvaa samay men",

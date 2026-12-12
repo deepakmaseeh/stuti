@@ -31,7 +31,13 @@
           "n": "ऊँचा॥ऊँचा॥ऊँचा॥ऊँचा॥ऊँचा",
           "r": "oonchaa.oonchaa.oonchaa.oonchaa.oonchaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "ऊँचा॥ऊँचा॥येशु को उठाओ",
           "r": "oonchaa.oonchaa.yeshu ko uthaao",

@@ -35,13 +35,7 @@
           "r": "phir se too abhishek kar de hame",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "आ पवित्र आत्मा आ",
           "r": "aa pavitr aatmaa aa",
@@ -51,7 +45,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "बहने दे उस हवा को छू ले हर एक दिल को",
@@ -68,7 +62,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "तू बदल दे मेरे मन कोदे आशिष इस ज्ीवन को",

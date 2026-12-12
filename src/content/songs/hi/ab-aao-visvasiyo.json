@@ -23,13 +23,7 @@
           "n": "अब आओ विश्वासियों, जय जय करते आओ",
           "r": "ab aao vishvaasiyon, jay jay karate aao",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "अब आओ विश्वासियों, जय जय करते आओ",
           "r": "ab aao vishvaasiyon, jay jay karate aao",
@@ -39,7 +33,13 @@
           "n": "अब आओ हम चलें, बैतलहम को",
           "r": "ab aao ham chalen, baitalaham ko",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "चरनी में देखो महिमा का राजा",
           "r": "charanee men dekho mahimaa kaa raajaa",

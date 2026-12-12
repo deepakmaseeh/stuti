@@ -31,7 +31,13 @@
           "n": "मेरे जीवन का एक ही सहारा वह है",
           "r": "mere jeevan kaa ek hee sahaaraa vah hai",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "गाऊंगा गुण सदा यीशु के।",
           "r": "gaaoongaa gun sadaa yeeshu ke.",
@@ -69,7 +75,13 @@
           "n": "जिसने तुझे देखा प्रकाशित हो गया",
           "r": "jisane tujhe dekhaa prakaashit ho gayaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "लज्जित वह न हुआ आनन्द से भर गया।",
           "r": "lajjit vah n huaa aanand se bhar gayaa.",

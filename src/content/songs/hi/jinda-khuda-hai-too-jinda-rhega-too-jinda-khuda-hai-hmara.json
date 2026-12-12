@@ -41,7 +41,13 @@
           "r": "khushakhabaree phelaaenge, rooh se bte jaaenge",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "खोये सब इंसानों को पास यीशु के लाएंगे",
           "r": "khoye sab insaanon ko paas yeeshu ke laaenge",
@@ -63,7 +69,13 @@
           "n": "क्योंकि जिंदा खुदा है हमारा...............",
           "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "तेरे गम को बढ़ा देंगे, वो तुझे न शिफा देंगे",
           "r": "tere gam ko b denge, vo tujhe n shiphaa denge",
@@ -84,7 +96,13 @@
           "n": "क्योंकि जिंदा खुदा है हमारा...............",
           "r": "kyonki jindaa khudaa hai hamaaraa...............",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "जब सिताइश होती है, रूह कि बारिश होती है",
           "r": "jab sitaaish hotee hai, rooh ki baarish hotee hai",

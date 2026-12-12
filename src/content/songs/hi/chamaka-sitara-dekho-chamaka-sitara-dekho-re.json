@@ -61,7 +61,13 @@
           "r": "dekho aayaa yeeshu jag men, saare jag kaa vo raajaa hai",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus 2",
+      "lines": [
         {
           "n": "चमका सितारा देखो, चमका सितारा देखो, चमका सितारा रे",
           "r": "chamakaa sitaaraa dekho, chamakaa sitaaraa dekho, chamakaa sitaaraa re",
@@ -79,7 +85,13 @@
           "r": "dooton ne milakar geet ye gaayaa, charanee men aayaa ham sab kaa raajaa",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus 2",
+      "lines": [
         {
           "n": "सारे लोगों को छुटकारा देता, पापी जीवन से मुक्ति दिलाता",
           "r": "saare logon ko chhutakaaraa detaa, paapee jeevan se mukti dilaataa",

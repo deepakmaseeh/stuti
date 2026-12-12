@@ -36,7 +36,13 @@
           "n": "जयवन्त है यहोवा आज, जय जय हाल्लेलूयाह।",
           "r": "jayavant hai yahovaa aaj, jay jay haallelooyaah.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "घोड़े सवारों को दुश्मन के फेंक दिया समुद्र में",
           "r": "gho- savaaron ko dushman ke phenk diyaa samudr men",
@@ -51,7 +57,13 @@
           "n": "यहोवा युद्ध करता है, तेरा नाम यहोवा है",
           "r": "yahovaa yuddh karataa hai, teraa naam yahovaa hai",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "महान नाम की जय जय हो, जय जय हाल्लेलुयाह।",
           "r": "mahaan naam kee jay jay ho, jay jay haalleluyaah.",

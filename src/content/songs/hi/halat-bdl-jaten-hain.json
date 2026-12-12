@@ -53,7 +53,13 @@
           "n": "सूली की राहों पर, गम से न ढाल हुआ",
           "r": "soolee kee raahon par, gam se n dhaal huaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "बीमार शिफ़ा पाते हैं२ यीशु तेरे आने से",
           "r": "beemaar shi paate hain- yeeshu tere aane se-",
@@ -69,7 +75,13 @@
           "n": "मुर्दा लाज़र को, यीशु ने जिंदा किया",
           "r": "murdaa laar ko, yeeshu ne jindaa kiyaa",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "मुर्दे भी जी उठते हैं २ यीशु तेरे आने से",
           "r": "murde bhee jee uthate hain - yeeshu tere aane se",
