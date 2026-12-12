@@ -63,7 +63,13 @@
           "n": "नाम है जीसका यीशु मसीह",
           "r": "naam hai jeesakaa yeeshu maseeh",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "देता संदेश ज़हां को",
           "r": "detaa sandesh zahaan ko",
@@ -83,7 +89,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "देश देश के राजा आए",
@@ -99,7 +105,13 @@
           "n": "द्वार खुले हम हृदय लेकर आए",
           "r": "dvaar khule ham hriday lekar aae",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "हम भी उसके द्वार पर जाएं",
           "r": "ham bhee usake dvaar par jaaen",

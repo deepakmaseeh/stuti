@@ -57,7 +57,13 @@
           "n": "अपनी खुदी से हाथ धोता हूँ,",
           "r": "apanee khudee se haath dhotaa hoon,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "तू बढ़ता जा मैं कम होता हूँ",
           "r": "too btaa jaa main kam hotaa hoon",
@@ -78,7 +84,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "तेरा कलाम जीवन की रोटी, तेरा कलाम राहों की ज्योति",
@@ -96,7 +102,13 @@
           "n": "दिल की माला में पिरोता हूँ,",
           "r": "dil kee maalaa men pirotaa hoon,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "तू बढ़ता जा मैं कम होता हूँ",
           "r": "too btaa jaa main kam hotaa hoon",

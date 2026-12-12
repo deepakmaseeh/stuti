@@ -46,8 +46,8 @@
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 2",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "प्रभु को महिमा मिले, चाहे हो मेरा अपमान,",
@@ -69,7 +69,13 @@
           "n": "जीवन से ज्योति जले, जीवन यह ऐसा बने,",
           "r": "jeevan se jyoti jale, jeevan yah aisaa bane,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "ज्योति में चल हम सकें, दुआ है तुझसे यही।",
           "r": "jyoti men chal ham saken, duaa hai tujhase yahee.",

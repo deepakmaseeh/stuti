@@ -64,7 +64,13 @@
           "n": "उस दूत ने कहा, जाओ तुम भी बैतलहम",
           "r": "us doot ne kahaa, jaao tum bhee baitalaham",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "चरनी में पाओगे, प्रभु यीशु के दर्शन",
           "r": "charanee men paaoge, prabhu yeeshu ke darshan",
@@ -89,7 +95,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "एक बालक ने रखा, इस दुनियाँ में कदम",

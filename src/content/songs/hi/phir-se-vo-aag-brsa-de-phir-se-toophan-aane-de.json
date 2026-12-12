@@ -39,25 +39,7 @@
         {
           "n": "आ पवित्र आत्मा आ",
           "r": "aa pavitr aatmaa aa",
-          "e": "",
-          "x": 6
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 1",
-      "lines": [
-        {
-          "n": "बहने दे उस हवा को… छू ले हर एक दिल को",
-          "r": "bahane de us havaa ko chhoo le har ek dil ko",
           "e": ""
-        },
-        {
-          "n": "तेरा दर्शन हमे मिले… करते है प्राार्थना तुझ से",
-          "r": "teraa darshan hame mile karate hai praarthanaa tujh se",
-          "e": "",
-          "x": 2
         }
       ]
     },
@@ -66,7 +48,24 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तू बदल दे मेरे मन को…दे आशिष इस ज्ीवन को",
+          "n": "बहने दे उस हवा को छू ले हर एक दिल को",
+          "r": "bahane de us havaa ko chhoo le har ek dil ko",
+          "e": ""
+        },
+        {
+          "n": "तेरा दर्शन हमे मिले करते है प्राार्थना तुझ से",
+          "r": "teraa darshan hame mile karate hai praarthanaa tujh se",
+          "e": "",
+          "x": 2
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "तू बदल दे मेरे मन कोदे आशिष इस ज्ीवन को",
           "r": "too badal de mere man kode aashish is jvan ko",
           "e": ""
         },

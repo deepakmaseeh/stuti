@@ -15,7 +15,7 @@
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "ला, ला, ला, ला, ला",
@@ -31,7 +31,13 @@
           "n": "प्यार प्यार प्यार यीशु से प्यार प्यार प्यार",
           "r": "pyaar pyaar pyaar yeeshu se pyaar pyaar pyaar",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "क्या हुआ क्या हुआ, क्या हुआ तुझे क्या हुआ",
           "r": "kyaa huaa kyaa huaa, kyaa huaa tujhe kyaa huaa",

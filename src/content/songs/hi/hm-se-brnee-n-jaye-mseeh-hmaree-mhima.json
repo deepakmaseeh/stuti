@@ -36,7 +36,13 @@
           "n": "पापी लिए बचाये",
           "r": "paapee lie bachaaye",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "अन्धो को आँखें दिना,",
           "r": "andho ko aankhen dinaa,",
@@ -56,7 +62,13 @@
           "n": "पानी पर चल दिखलाया,",
           "r": "paanee par chal dikhalaayaa,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "तू ने हवा को डांट थमाया,",
           "r": "too ne havaa ko daant thamaayaa,",
@@ -86,7 +98,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "तू ने क्रूस पर बर्छी खाई,",

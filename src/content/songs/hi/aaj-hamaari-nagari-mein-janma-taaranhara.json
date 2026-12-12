@@ -47,7 +47,13 @@
           "n": "दूत मिले हैं मेषपाल से, खुशखबरी सुनाने को;",
           "r": "doot mile hain meshapaal se, khushakhabaree sunaane ko",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "ज्ञानियों ने भी देखा है, सुन्दर तारा पूरब में।",
           "r": "gyaaniyon ne bhee dekhaa hai, sundar taaraa poorab men.",
@@ -67,8 +73,8 @@
       ]
     },
     {
-      "type": "verse",
-      "label": "Verse 2",
+      "type": "chorus",
+      "label": "Chorus",
       "lines": [
         {
           "n": "कितना पावन है यह दिवस, जब पापी ईश्वर से मिले;",

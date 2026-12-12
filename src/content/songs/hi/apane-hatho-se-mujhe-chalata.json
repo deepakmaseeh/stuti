@@ -25,37 +25,14 @@
           "e": ""
         },
         {
+          "n": "अपने हाथों से मुझे चलाता, अपनी शरण में मुझे लेता",
+          "r": "apane haathon se mujhe chalaataa, apanee sharan men mujhe letaa",
+          "e": ""
+        },
+        {
           "n": "अपने अनुग्रह से भरपूर करता, अपने वायदों को पूरा तू करता।",
-          "r": "",
-          "e": "",
-          "x": 2
-        },
-        {
-          "n": "अनुग्रह का दाता है तू, पापों से छुड़ाता है तू;",
-          "r": "anugrah kaa daataa hai too, paapon se chhutaa hai too",
+          "r": "apane anugrah se bharapoor karataa, apane vaayadon ko pooraa too karataa.",
           "e": ""
-        },
-        {
-          "n": "दया का सोता है तू, शान्ति का राजकुमार है... तू।",
-          "r": "dayaa kaa sotaa hai too, shaanti kaa raajakumaar hai... too.",
-          "e": ""
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
-        {
-          "n": "यीशु तेरा प्यार कितना महान,",
-          "r": "",
-          "e": ""
-        },
-        {
-          "n": "बेश-कीमती तेरा बलिदान",
-          "r": "",
-          "e": "",
-          "x": 3
         }
       ]
     },
@@ -64,7 +41,29 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "हमें अब तक बचाए रखा, प्रभु अन्त तक बनाये रखना;",
+          "n": "अनुग्रह का दाता है तू, पापों से छुड़ाता है तू",
+          "r": "anugrah kaa daataa hai too, paapon se chhutaa hai too",
+          "e": ""
+        },
+        {
+          "n": "दया का सोता है तू, शान्ति का राजकुमार है... तू।",
+          "r": "dayaa kaa sotaa hai too, shaanti kaa raajakumaar hai... too.",
+          "e": ""
+        },
+        {
+          "n": "यीशु तेरा प्यार कितना महान, बेशकीमती तेरा बलिदान",
+          "r": "yeeshu teraa pyaar kitanaa mahaan, besh-keematee teraa balidaan",
+          "e": "",
+          "x": 3
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
+        {
+          "n": "हमें अब तक बचाए रखा, प्रभु अन्त तक बनाये रखना",
           "r": "hamen ab tak bachaae rakhaa, prabhu ant tak banaaye rakhanaa",
           "e": ""
         },

@@ -57,7 +57,13 @@
           "r": "usakaa koee bhee vaadaa",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "उसके आने का वादा भी पूरा होगा, देखेगा सारा जहाँ।",
           "r": "usake aane kaa vaadaa bhee pooraa hogaa, dekhegaa saaraa jahaan.",
@@ -79,7 +85,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "यह विश्वास है मेरा जो होगा पूरा",
@@ -96,7 +102,13 @@
           "r": "yah vishvaas hai meraa",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "उसके संग हम रहेंगे अपने यीशु के, देखेगा सारा जहाँ।",
           "r": "usake sang ham rahenge apane yeeshu ke, dekhegaa saaraa jahaan.",

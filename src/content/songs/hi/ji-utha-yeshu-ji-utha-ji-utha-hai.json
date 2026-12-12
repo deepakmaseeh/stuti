@@ -68,7 +68,13 @@
           "n": "हुई घबराहट डर कर बोली।",
           "r": "huee ghabaraahat dar kar bolee.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "किसने लाश चुरा ली",
           "r": "kisane laash churaa lee",
@@ -89,7 +95,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "खून बहाया सब की खातिर,",
@@ -106,7 +112,13 @@
           "n": "धुंधले जीवन सब हो उजागर,",
           "r": "dhundhale jeevan sab ho ujaagar,",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "नूर जो उसका छाये",
           "r": "noor jo usakaa chhaaye",
@@ -127,7 +139,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 6",
       "lines": [
         {
           "n": "उसकी तम्मना मुक्त हो हर रूह,",
@@ -144,7 +156,13 @@
           "n": "हर कोई हो स्वर्ग का वासी",
           "r": "har koee ho svarg kaa vaasee",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 7",
+      "lines": [
         {
           "n": "दोज़क से बच जाए",
           "r": "dozak se bach jaae",

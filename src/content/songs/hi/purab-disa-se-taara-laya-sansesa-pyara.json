@@ -32,7 +32,13 @@
           "n": "आ, आ...",
           "r": "aa, aa...",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "पूरे हुए है इरादे, किये थे जो तुझे वादे",
           "r": "poore hue hai iraade, kiye the jo tujhe vaade",
@@ -52,7 +58,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "आओ मसिहो आओ",
@@ -106,7 +112,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "पुरे हुये है इरादे",

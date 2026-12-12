@@ -33,7 +33,13 @@
           "n": "आराधना तेरी ही हो",
           "r": "aaraadhanaa teree hee ho",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "आदर महिमा… स्तुती धन्यवाद",
           "r": "aadar mahimaa stutee dhanyavaad",
@@ -59,7 +65,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 1",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "मैं योग्य नही… आऊ तेरे पास",
@@ -87,7 +93,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "हमे कभी शक्ती नही है… करूणा तेरी",

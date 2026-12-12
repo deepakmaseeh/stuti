@@ -21,13 +21,7 @@
           "n": "हो जय जयकार जय जयकार करे",
           "r": "ho jay jayakaar jay jayakaar kare",
           "e": ""
-        }
-      ]
-    },
-    {
-      "type": "verse",
-      "label": "Verse 2",
-      "lines": [
+        },
         {
           "n": "वो है हमारा राजादुख संकट से बचाता",
           "r": "vo hai hamaaraa raajaadukh sankat se bachaataa",
@@ -52,7 +46,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "उसपर जिसका भरोसावो तो कभी ना गिरेगा",
@@ -73,7 +67,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 4",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "स्वर्ग है उसका सिहासनपॄथ्वी बनि है आसन",

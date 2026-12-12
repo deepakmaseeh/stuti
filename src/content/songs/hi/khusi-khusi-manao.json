@@ -15,7 +15,7 @@
   "sections": [
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 1",
       "lines": [
         {
           "n": "खुशी खुशी मनाओ, खुशी खुशी मनाओ",
@@ -42,7 +42,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 1",
+      "label": "Verse 2",
       "lines": [
         {
           "n": "मेरे लिए आया, मेरे लिए जीया,",
@@ -63,7 +63,13 @@
           "n": "मेरे लिये यीशु ने दुख उठाया।",
           "r": "mere liye yeeshu ne dukh uthaayaa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "मेरे लिये मारा गया, मेरे लिये गाड़ा गया,",
           "r": "mere liye maaraa gayaa, mere liye gaaraa gayaa,",
@@ -78,7 +84,13 @@
           "n": "मेरे लिये फिर जी उठा, मेरा है मसीह।",
           "r": "mere liye phir jee uthaa, meraa hai maseeh.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "मेरे लिये फिर जी उठा, मेरा है मसीहा।",
           "r": "mere liye phir jee uthaa, meraa hai maseehaa.",

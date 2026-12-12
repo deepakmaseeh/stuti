@@ -68,7 +68,13 @@
           "n": "मैं घूमता,घूमता रहा यहां वहां",
           "r": "main ghoomataa,ghoomataa rahaa yahaan vahaan",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "मैं घूमता, घूमता रहा यहां वहां, कोई नही",
           "r": "main ghoomataa, ghoomataa rahaa yahaan vahaan, koee nahee",

@@ -63,7 +63,13 @@
           "n": "तेरी ही तरह मैं बनना चाहूँ",
           "r": "teree hee tarah main bananaa chaahoon",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "तेरे ही हाथों में रहना चाहूँ",
           "r": "tere hee haathon men rahanaa chaahoon",

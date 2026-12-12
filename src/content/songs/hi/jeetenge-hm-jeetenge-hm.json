@@ -75,7 +75,13 @@
           "n": "ना मुमकीन मैं मुमकीन करू",
           "r": "naa mumakeen main mumakeen karoo",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "तेरे विश्वास से यीशु",
           "r": "tere vishvaas se yeeshu",

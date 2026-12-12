@@ -57,7 +57,13 @@
           "r": "",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "तेरी आराधना है मधुर गीत",
           "r": "teree aaraadhanaa hai madhur geet",
@@ -82,7 +88,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "सृष्टि के हर एक कण, कण में",
@@ -100,7 +106,13 @@
           "r": "",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "हर पल सुनाते है ॥|आनंद का राग",
           "r": "har pal sunaate hai .aanand kaa raag",
@@ -120,7 +132,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 6",
       "lines": [
         {
           "n": "पतित जीवन में ज्योति जला दे",
@@ -138,7 +150,13 @@
           "r": "",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 7",
+      "lines": [
         {
           "n": "पूर्ण हो अभिलाषा मेरी",
           "r": "poorn ho abhilaashaa meree",

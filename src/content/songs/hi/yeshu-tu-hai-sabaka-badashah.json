@@ -100,7 +100,13 @@
           "r": "hain nayee ndagee tere saleeb ke tale",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 4",
+      "lines": [
         {
           "n": "इस ज़िन्दगी की राह पर हम चलते जाएँ",
           "r": "is ndagee kee raah par ham chalate jaaen",

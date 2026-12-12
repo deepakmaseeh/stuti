@@ -34,7 +34,13 @@
           "n": "पूरब में देखो चमका एक तारा, जन्म है देखो यीशु हमारा।",
           "r": "poorab men dekho chamakaa ek taaraa, janm hai dekho yeeshu hamaaraa.",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "पूरब में देखो चमका एक तारा, जन्म है देखो यीशु हमारा",
           "r": "poorab men dekho chamakaa ek taaraa, janm hai dekho yeeshu hamaaraa",
@@ -54,7 +60,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 3",
       "lines": [
         {
           "n": "वो तारा जिसमें मिलती है शांति, वो तारा जिसमें मिलती है चंगाई।,",
@@ -85,7 +91,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 3",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "मिलने को देखो ज्ञानी है आये, साथ वो अपने भेंट भी लाये",

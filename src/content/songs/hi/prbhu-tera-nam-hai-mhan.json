@@ -31,7 +31,13 @@
           "n": "तु आया स्वर्ग से धरतीपर, मुझको राह दिखाने को",
           "r": "tu aayaa svarg se dharateepar, mujhako raah dikhaane ko",
           "e": ""
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 2",
+      "lines": [
         {
           "n": "धरती से क्रुस पर, मेरा कर्ज चुकाने को",
           "r": "dharatee se krus par, meraa karj chukaane ko",

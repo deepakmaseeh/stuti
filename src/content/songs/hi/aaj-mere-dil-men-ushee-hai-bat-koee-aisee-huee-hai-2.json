@@ -58,7 +58,13 @@
           "r": "rooh men ek nayaa geet gaane lagaa,",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 3",
+      "lines": [
         {
           "n": "नया आनंद, आनंद छाने लगा।",
           "r": "nayaa aanand, aanand chhaane lagaa.",
@@ -79,7 +85,7 @@
     },
     {
       "type": "verse",
-      "label": "Verse 2",
+      "label": "Verse 4",
       "lines": [
         {
           "n": "हाथ रुकते नहीं पैर थकते नहीं,",
@@ -97,7 +103,13 @@
           "r": "saath men hai maseehaa to darate naheen",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "verse",
+      "label": "Verse 5",
+      "lines": [
         {
           "n": "हम अंधेरों की राहों में चलते नहीं।",
           "r": "ham andheron kee raahon men chalate naheen.",

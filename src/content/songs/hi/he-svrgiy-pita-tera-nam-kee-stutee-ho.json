@@ -27,15 +27,9 @@
           "r": "he jeevan daattaa teraa sammukh aate hai",
           "e": "",
           "x": 2
-        }
-      ]
-    },
-    {
-      "type": "chorus",
-      "label": "Chorus",
-      "lines": [
+        },
         {
-          "n": "आराधना… हो ॥ आराधना",
+          "n": "आराधना हो ॥ आराधना",
           "r": "aaraadhanaa ho . aaraadhanaa",
           "e": ""
         }
@@ -46,7 +40,7 @@
       "label": "Verse 2",
       "lines": [
         {
-          "n": "तेरा सिवा कोई नही… आराधना के योग्य",
+          "n": "तेरा सिवा कोई नही आराधना के योग्य",
           "r": "teraa sivaa koee nahee aaraadhanaa ke yogy",
           "e": ""
         },

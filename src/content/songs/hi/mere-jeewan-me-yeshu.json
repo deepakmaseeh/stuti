@@ -35,7 +35,13 @@
           "r": "paap par main kaise jeetoon? mukh dekhe tere bin",
           "e": "",
           "x": 2
-        },
+        }
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Chorus",
+      "lines": [
         {
           "n": "वचन पे भी मन ला लागे, तू सिखाए ना तो",
           "r": "vachan pe bhee man laa laage, too sikhaae naa to",
